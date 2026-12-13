@@ -163,7 +163,7 @@ local function ensureTick(server, battle, unit)
 	local has = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "h4ProcTick" end)
 	if has:size() > 0 then return end
 	server:addBattleBonus(battle, {
-		type = "BATTLE_EVENT_TRIGGER", subtype = "h4Proc", val = 0, hidden = true, addInfo = { mode = "tick" },
+		type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h4:h4Proc", val = 0, hidden = true, addInfo = { mode = "tick" },
 		duration = "ONE_BATTLE", sourceType = "OTHER", stacking = "h4ProcTick"
 	})
 end
@@ -713,7 +713,7 @@ function Script:divineGuard(server, battle, unit)
 	local has = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == tag end)
 	if has:size() > 0 then return end
 	server:addBattleBonus(battle, {
-		type = "BATTLE_EVENT_TRIGGER", subtype = "h4Proc", val = self.val or 20, hidden = true,
+		type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h4:h4Proc", val = self.val or 20, hidden = true,
 		addInfo = { mode = "divineWatch", side = side, schools = self.schools or {} },
 		duration = "ONE_BATTLE", sourceType = "OTHER", stacking = tag
 	})

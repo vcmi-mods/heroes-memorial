@@ -72,8 +72,8 @@ function P.damage(server, battle, t, hp, o)
 	hp = math.floor(hp or 0)
 	if t == nil or not t:isAlive() or t:isGhost() or hp < 1 or P.immune(t, o) then return 0 end
 	hp = math.min(hp, t:getAvailableHealth())
-	server:damageUnit(battle, t, hp)
-	return hp
+	local dealt = server:damageUnit(battle, t, hp)
+	return dealt
 end
 
 --- proxy buff for own side (F5): add a native bonus and let the engine value it. d is the bonus description; source defaults to other, hidden
@@ -145,7 +145,7 @@ end
 
 --- shooter (with ammo)
 function P.shooter(u)
-	return u:isShooter()
+	return u:canShoot()
 end
 
 --- nearest enemy of unit
@@ -161,7 +161,7 @@ end
 --- total value of a side (sum of unit value x count)
 function P.armyValue(battle, pred)
 	local total = 0
-	for _, u in ipairs(battle:getUnitsIf(function(x) return x:isAlive() and not x:isTurret() and pred(x) end)) do
+	for _, u in ipairs(battle:getUnitsIf(function(x) return x:isAlive() and not x:isGhost() and not x:isTurret() and pred(x) end)) do
 		total = total + P.value(u) * u:getCount()
 	end
 	return total
@@ -186,7 +186,7 @@ function P.creditSide(server, battle, side, value)
 	if value == nil or value <= 0 then return 0 end
 	local best = nil
 	for _, u in ipairs(battle:getUnitsIf(function(x) return x:isAlive() and not x:isGhost() and not x:isTurret() and x:getSide() ~= side end)) do
-		if best == nil or u:getAvailableHealth() > best:getAvailableHealth() then best = u end
+		if not u:isInvincible() and u:getAvailableHealth() >= 2 and (best == nil or u:getAvailableHealth() > best:getAvailableHealth()) then best = u end
 	end
 	if best == nil then return 0 end
 	return P.damage(server, battle, best, math.min(P.hpOf(value, best), best:getAvailableHealth() * 0.5))
@@ -197,7 +197,7 @@ function P.credit(server, battle, actor, value)
 	if value == nil or value <= 0 then return 0 end
 	local best = nil
 	for _, u in ipairs(battle:getUnitsIf(function(x) return P.hostile(battle, actor, x) end)) do
-		if best == nil or u:getAvailableHealth() > best:getAvailableHealth() then best = u end
+		if not u:isInvincible() and u:getAvailableHealth() >= 2 and (best == nil or u:getAvailableHealth() > best:getAvailableHealth()) then best = u end
 	end
 	if best == nil then return 0 end
 	return P.damage(server, battle, best, math.min(P.hpOf(value, best), best:getAvailableHealth() * 0.5))
@@ -207,7 +207,7 @@ end
 function P.capWeak(hp, battle, caster, t)
 	local e = P.nearestHostile(battle, caster)
 	if e == nil then return hp end
-	local atk = P.attackEstimate(caster, e, 100, caster:isShooter())
+	local atk = P.attackEstimate(caster, e, 100, caster:canShoot())
 	local capHp = P.hpOf(atk / e:getMaxHealth() * P.value(e), t) * 0.8
 	return math.min(hp, capHp)
 end
@@ -216,11 +216,11 @@ end
 function P.threat(battle, unit)
 	local total = 0
 	for _, e in ipairs(battle:getUnitsIf(function(x) return P.hostile(battle, unit, x) end)) do
-		local ok, speed = pcall(function() return e:getBonusesValue({ type = "STACKS_SPEED" }) end)
+		local ok, speed = pcall(function() return e:getMovementRange() end)
 		if not ok or type(speed) ~= "number" then speed = 0 end
-		if e:isShooter() then
+		if e:canShoot() then
 			total = total + P.attackEstimate(e, unit, 100, true)
-		elseif P.unitsDistance(e, unit) - 1 <= speed then
+		elseif e:isMeleeAttacker() and P.unitsDistance(e, unit) - 1 <= speed then
 			total = total + P.attackEstimate(e, unit, 100, false)
 		end
 	end

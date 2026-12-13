@@ -37,7 +37,16 @@ function Script:apply(mechanics, server, target)
 			local bonuses = self:getDispelableBonuses(mechanics, unit)
 			if bonuses:size() > 0 then
 				if self.mode == "one" then
-					local pick = bonuses:getBonus(server:rngInt(1, bonuses:size())):getSourceID()
+					-- Select a spell, not an individual bonus: multi-bonus spells must not get extra weight.
+					local spells, seen = {}, {}
+					for i = 1, bonuses:size() do
+						local id = bonuses:getBonus(i):getSourceID()
+						if not seen[id] then
+							seen[id] = true
+							spells[#spells + 1] = id
+						end
+					end
+					local pick = spells[server:rngInt(1, #spells)]
 					bonuses = bonuses:filter(function(b) return b:getSourceID() == pick end)
 				end
 				local anim = own(mechanics, unit) and self.animAlly or self.animEnemy

@@ -87,7 +87,7 @@ function Script:apply(mechanics, server, target)
 			if resurrected > 0 and server:describeChanges() then
 				server:appendLog(battle, {
 					append         = { resurrected == 1 and "core.genrltxt.117" or "core.genrltxt.116" },
-					replaceStrings = { unit:getCreature():getNameTextID(unit:getCount()) },
+					replaceStrings = { unit:getCreature():getNameTextID(resurrected) },
 					replaceNumbers = { resurrected }
 				})
 			end

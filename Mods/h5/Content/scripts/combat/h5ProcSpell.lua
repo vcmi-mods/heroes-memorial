@@ -81,16 +81,24 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 
 	-- Sleep Attack: records who put it to sleep; that stack's next hit on it deals maximum damage (damage rule see damage/h5DamagePatch)
 	if name == "h5AbSleep" then
+		local key = spell:getJsonKey()
+		local active = target:getBonuses({ type = "H5_SLEEP_H5C", sourceType = ENUM.BonusSource.spellEffect }):filter(function(b)
+			return b:getSourceID() == key and b:getStacking() ~= "h5Sleep"
+		end)
+		if active:size() == 0 then return end
+		-- Remove any previous owner marker, including one from a pre-fix saved battle.
+		H5.removeByStacking(server, battle, target, "H5_SLEEP_H5C", "h5Sleep")
 		server:addUnitBonus(battle, target, {
 			type       = "H5_SLEEP_H5C",
 			val        = unit:unitID() + 1,
 			duration   = { "N_TURNS", "UNTIL_AFTER_ATTACK_SEQUENCE" },
 			turns      = turns,
-			sourceType = ENUM.BonusSource.other,
-			sourceID   = unit:getCreature():getJsonKey(),
+			sourceType = ENUM.BonusSource.spellEffect,
+			sourceID   = key,
+			sourceSecondaryID = 0,
 			stacking   = "h5Sleep",
 			hidden     = true
-		}, false)
+		}, true)
 	end
 	server:refreshBattleUnits(battle)
 end

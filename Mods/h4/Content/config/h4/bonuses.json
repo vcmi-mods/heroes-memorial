@@ -29,7 +29,7 @@
 	"H4_POISON_H4C": {
 		"creatureNature": false,
 		"graphics": { "icon": "h4/abilities/poisoned" },
-		"description": "{Poisoned}\nTakes ${val} damage at the start of each turn."
+		"description": "{Poisoned}\nTakes ${val} damage at the start of each combat round."
 	},
 	"H4_FEAR_IMMUNE_H4C": {
 		"hidden": true,
@@ -56,7 +56,7 @@
 			"2": "%s terrify %s into stillness.",
 			"3": "%s freeze %s.",
 			"4": "%s swallow %d %s.",
-			"5": "%s are poisoned and will lose %d HP each turn.",
+			"5": "%s are poisoned and will lose %d HP each combat round.",
 			"6": "%s suffer %d poison damage.",
 			"8": "%s shield %s, taking %d damage.",
 			"9": "%s suffer %d damage from Spell Shackle.",

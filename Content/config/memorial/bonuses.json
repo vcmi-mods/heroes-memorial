@@ -3,10 +3,14 @@
 		"hidden": true,
 		"creatureNature": false,
 		"valueDescriptions": {
-			"1": "Enemies draw near, and %s are revealed."
+			"1": "Stealth revealed: %s (enemy nearby)."
 		}
 	},
 	"MEMORIAL_AI_GATE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"MEMORIAL_ELEMENTAL_TERRAIN": {
 		"hidden": true,
 		"creatureNature": false
 	},

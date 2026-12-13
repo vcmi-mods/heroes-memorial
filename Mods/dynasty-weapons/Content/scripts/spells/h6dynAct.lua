@@ -130,7 +130,8 @@ function Script:apply(mechanics, server, target)
 	if describe and self.onceIndex then Lib.markUsed(mechanics, server, self.onceIndex, self.cooldown) end
 
 	-- Display bonuses added at runtime get a description and icon (spell name + the spell's status icon), otherwise they show blank
-	local shown = { description = "@" .. spell:getNameTextID(), icon = "h6dyn/spells/" .. key .. "/Effect" }
+	local iconKey = key:match(":(.+)$") or key
+	local shown = { description = "@" .. spell:getNameTextID(), icon = "h6dyn/spells/" .. iconKey .. "/Effect" }
 	local totalDamage, totalKilled, firstHit, hits = 0, 0, nil, 0
 	local animated = false
 	local beamMain = nil   -- Round 316t: end point of the first jump of the lightning beam

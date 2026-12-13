@@ -39,12 +39,18 @@ function Script:getBaseDamageBlessCurse(info)
 	if self:hasBonusOfType(info.defenderBonuses, SLEEP) then
 		local want = info.attacker:unitID() + 1
 		local marks = info.defender:getBonuses({ type = SLEEP })
+		local active, owner = false, false
 		for i = 1, marks:size() do
 			local b = marks:getBonus(i)
 			if b:getStacking() == "h5Sleep" and b:getVal() == want then
-				return maxDamage, maxDamage
+				owner = true
+			elseif b:getStacking() ~= "h5Sleep" and b:getSource() == ENUM.BonusSource.spellEffect
+				and b:getSourceID() == "heroes-memorial.h5:h5AbSleep" then
+				active = true
 			end
 		end
+		-- An owner marker alone does not mean that the target is still asleep.
+		if active and owner then return maxDamage, maxDamage end
 	end
 
 	local blessed = self:hasBonusOfType(info.attackerBonuses, BLESS)

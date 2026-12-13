@@ -281,7 +281,7 @@ function M.attackValue(battle, unit)
 	if unit == nil or not unit:isAlive() then return 0 end
 	local best = 0
 	for _, e in ipairs(battle:getUnitsIf(function(x) return Proxy.hostile(battle, unit, x) end)) do
-		local dmg = math.min(Proxy.attackEstimate(unit, e, 100, unit:isShooter()), e:getAvailableHealth())
+		local dmg = math.min(Proxy.attackEstimate(unit, e, 100, unit:canShoot()), e:getAvailableHealth())
 		local v = dmg / math.max(1, e:getMaxHealth()) * Proxy.value(e)
 		if v > best then best = v end
 	end

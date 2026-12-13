@@ -143,7 +143,7 @@ end
 function M.ensureTracker(server, battle, unit)
 	if byStacking(unit, "BATTLE_EVENT_TRIGGER", M.TRACKER):size() > 0 then return end
 	server:addBattleBonus(battle, {
-		type = "BATTLE_EVENT_TRIGGER", subtype = "h4Proc", val = 0, hidden = true, addInfo = { mode = "tick" },
+		type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h4:h4Proc", val = 0, hidden = true, addInfo = { mode = "tick" },
 		duration = "ONE_BATTLE", sourceType = "OTHER", stacking = M.TRACKER
 	})
 end
