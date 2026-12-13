@@ -29,7 +29,13 @@
 					"heal": {
 						"type": "heal",
 						"healLevel": "heal",
-						"healPower": "permanent"
+						"healPower": "permanent",
+						"optional": true
+					},
+					"curePoison": {
+						"type": "heroes-memorial.h4:h4SpellFx",
+						"mode": "curePoison",
+						"optional": true
 					},
 					"cure": {
 						"type": "dispel",
@@ -180,7 +186,7 @@
 						"bonus": {
 							"max": {
 								"type": "ALWAYS_MAXIMUM_DAMAGE",
-								"valueType": "INDEPENDENT_MAX",
+								"valueType": "AT_LEAST",
 								"duration": "N_TURNS",
 								"val": 0
 							},

@@ -8,9 +8,20 @@
 ---   smoke    Smoke: smoke on the target hex and the ring around it; shots through smoke deal half damage (settled in the tick of combat/h4Proc)
 ---   proxy    Proxy: effect and immunity all follow the original spell spell (every mod's changes to it still apply), only the animation is this spell's own (Heroes IV effect).
 ---            Used to give original spells cast actively by creatures a new effect (Mermaid's Hypnotize)
+---   curePoison  Heal / Potion of Healing: removes the Heroes IV attack poison (H4_POISON_H4C and its remaining-rounds mark, see combat/h4Proc).
+---            Optional effect: a poisoned stack at full health is still a valid target
 local Base = require("spells/unitEffect")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
+
+--- Heroes IV attack poison (combat/h4Proc): display bonus H4_POISON_H4C (stacking h4Poison) and the mark H4_STATE_H4C (stacking h4Poison:left), both with source OTHER,
+--- so the engine's dispel (spell effects only) does not remove them
+local function h4Poisoned(unit)
+	local ok, n = pcall(function()
+		return unit:getBonuses({ type = "H4_POISON_H4C" }):filter(function(b) return b:getStacking() == "h4Poison" end):size()
+	end)
+	return ok and n > 0
+end
 
 local function amount(self, mechanics)
 	local lvl = (mechanics:getEffectLevel() or 0) + 1
@@ -61,6 +72,7 @@ function Script:isValidTarget(mechanics, unit)
 	if not Base.isValidTarget(self, mechanics, unit) then return false end
 	if self.mode == "banish" then return unit:copy():isSummoned() or unit:isClone() end
 	if self.mode == "drain" then return unit:hasBonuses({ type = "SPELLCASTER" }) end
+	if self.mode == "curePoison" then return h4Poisoned(unit) end
 	return true
 end
 
@@ -149,6 +161,12 @@ function Script:apply(mechanics, server, target)
 		if u and u:isAlive() then
 			if self.mode == "banish" then
 				server:damageUnit(battle, u, amount(self, mechanics))
+			elseif self.mode == "curePoison" then
+				if h4Poisoned(u) then
+					local L = require("heroes-memorial.h4:combat/h4StatusLib")
+					L.removeByStacking(server, battle, u, "H4_POISON_H4C", "h4Poison")
+					L.clearMark(server, battle, u, "h4Poison:left")
+				end
 			elseif self.mode == "drain" then
 				server:addUnitBonus(battle, u, {
 					type = "CASTS", val = -1, duration = "ONE_BATTLE", sourceType = "SPELL_EFFECT", sourceID = key,

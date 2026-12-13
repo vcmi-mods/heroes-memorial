@@ -1257,7 +1257,7 @@
 						"bonus": {
 							"min": {
 								"type": "ALWAYS_MINIMUM_DAMAGE",
-								"valueType": "INDEPENDENT_MAX",
+								"valueType": "AT_LEAST",
 								"duration": "N_TURNS",
 								"val": 0
 							}
@@ -1972,8 +1972,7 @@
 								"val": 100,
 								"addInfo": {
 									"mode": "poison",
-									"turns": 15,
-									"ranged": false
+									"turns": 15
 								},
 								"duration": "N_TURNS"
 							}
@@ -1996,22 +1995,22 @@
 			"none": {
 				"cost": 8,
 				"power": 1000,
-				"description": "{Poison Attack (H4)}\n\nThe melee attacks of the target poison its foes for 15 turns.\n\nMelee attacks poison the target for 15 turns, losing 1/4 of the first damage each turn for (spell power) turns"
+				"description": "{Poison Attack (H4)}\n\nThe attacks of the target poison its foes for 15 turns.\n\nMelee and ranged attacks poison the target for 15 turns, losing 1/4 of the first damage each turn for (spell power) turns"
 			},
 			"basic": {
 				"cost": 8,
 				"power": 1000,
-				"description": "{Basic Poison Attack (H4)}\n\nThe melee attacks of the target poison its foes for 15 turns.\n\nMelee attacks poison the target for 15 turns, losing 1/4 of the first damage each turn for (spell power) turns"
+				"description": "{Basic Poison Attack (H4)}\n\nThe attacks of the target poison its foes for 15 turns.\n\nMelee and ranged attacks poison the target for 15 turns, losing 1/4 of the first damage each turn for (spell power) turns"
 			},
 			"advanced": {
 				"cost": 8,
 				"power": 1000,
-				"description": "{Advanced Poison Attack (H4)}\n\nThe melee attacks of the target poison its foes for 15 turns.\n\nMelee attacks poison the target for 15 turns, losing 1/4 of the first damage each turn for (spell power) turns"
+				"description": "{Advanced Poison Attack (H4)}\n\nThe attacks of the target poison its foes for 15 turns.\n\nMelee and ranged attacks poison the target for 15 turns, losing 1/4 of the first damage each turn for (spell power) turns"
 			},
 			"expert": {
 				"cost": 8,
 				"power": 1000,
-				"description": "{Expert Poison Attack (H4)}\n\nThe melee attacks of the target poison its foes for 15 turns.\n\nMelee attacks poison the target for 15 turns, losing 1/4 of the first damage each turn for (spell power) turns"
+				"description": "{Expert Poison Attack (H4)}\n\nThe attacks of the target poison its foes for 15 turns.\n\nMelee and ranged attacks poison the target for 15 turns, losing 1/4 of the first damage each turn for (spell power) turns"
 			}
 		},
 		"sounds": {
@@ -2695,7 +2694,7 @@
 						"bonus": {
 							"min": {
 								"type": "ALWAYS_MINIMUM_DAMAGE",
-								"valueType": "INDEPENDENT_MAX",
+								"valueType": "AT_LEAST",
 								"duration": "N_TURNS",
 								"val": 0
 							}
@@ -4913,7 +4912,7 @@
 							"imm": {
 								"type": "LEVEL_SPELL_IMMUNITY",
 								"val": 5,
-								"valueType": "INDEPENDENT_MAX",
+								"valueType": "AT_LEAST",
 								"duration": "N_TURNS"
 							}
 						},
@@ -7948,7 +7947,7 @@
 						"bonus": {
 							"mirror": {
 								"type": "MAGIC_MIRROR",
-								"valueType": "INDEPENDENT_MAX",
+								"valueType": "AT_LEAST",
 								"val": 33,
 								"duration": "N_TURNS"
 							}
@@ -8997,7 +8996,7 @@
 						"bonus": {
 							"max": {
 								"type": "ALWAYS_MAXIMUM_DAMAGE",
-								"valueType": "INDEPENDENT_MAX",
+								"valueType": "AT_LEAST",
 								"duration": "N_TURNS",
 								"val": 0
 							}
@@ -9594,7 +9593,13 @@
 					"heal": {
 						"type": "heal",
 						"healLevel": "heal",
-						"healPower": "permanent"
+						"healPower": "permanent",
+						"optional": true
+					},
+					"curePoison": {
+						"type": "heroes-memorial.h4:h4SpellFx",
+						"mode": "curePoison",
+						"optional": true
 					},
 					"cure": {
 						"type": "dispel",
@@ -10484,7 +10489,7 @@
 						"bonus": {
 							"max": {
 								"type": "ALWAYS_MAXIMUM_DAMAGE",
-								"valueType": "INDEPENDENT_MAX",
+								"valueType": "AT_LEAST",
 								"duration": "N_TURNS",
 								"val": 0
 							}
@@ -10715,6 +10720,9 @@
 					"attach": {
 						"type": "heroes-memorial:h5Attach",
 						"eventScript": "h5RegenTick",
+						"eventParameters": {
+							"fx": "h4/fx/regeneration"
+						},
 						"base": [
 							7,
 							7,

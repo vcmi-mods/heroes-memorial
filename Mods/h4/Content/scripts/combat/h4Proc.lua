@@ -1,10 +1,10 @@
 local Base = require("battleEvent/battleEvent")
-local L = require("heroes-memorial.h4:combat/h7StatusLib")
+local L = require("heroes-memorial.h4:combat/h4StatusLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
 --- Heroes IV Memorial: chance-based abilities after attacks (Stun, Fear, Freeze, Swallow) and Giant Slayer.
---- Chances read Deduction (CHANGECHANCE_BOOST, via h7StatusLib.roll).
+--- Chances read Deduction (CHANGECHANCE_BOOST, via h4StatusLib.roll).
 ---
 --- Parameters (addInfo of BATTLE_EVENT_TRIGGER):
 ---   mode   "incap" makes the target unable to act; "swallow" swallow; "slayer" giant slayer
@@ -34,7 +34,7 @@ Script.__index = Script
 ---   negateFirstStrike: Negate First Strike (Pikeman, Air Elemental, Dragon Golem, Goblin Knight; round 588). The engine decides "the target retaliates first" before the attack and scripts cannot change the order,
 ---          so the result is reproduced: damage taken from the first-strike retaliation is healed at once (resurrection counts as permanent), and after its own hit, if the opponent is still alive and able to act, the damage is dealt again by the opponent's remaining count
 ---          so it is as if the opponent retaliated after the attack as usual.
---- Unable to act: NOT_ACTIVE + NO_RETALIATION (as h7StatusLib.incapacitate); for 2 rounds after it ends it cannot be incapacitated again.
+--- Unable to act: NOT_ACTIVE + NO_RETALIATION (as the Heroes VII h7StatusLib.incapacitate); for 2 rounds after it ends it cannot be incapacitated again.
 
 local D = ENUM.BonusDuration
 local BLOCK = "h4BlockHit"   -- Damage reduction mark of this blocked hit
@@ -128,7 +128,7 @@ function Script:incap(server, battle, unit, t, payload)
 	end
 	L.setShow(server, battle, t, self.show or "H4_STUN_H4C", turns, turns, "h7Incap", key, 0)
 	L.setMark(server, battle, t, "h7IncapImmune", 1, turns + 2)
-	server:showBattleAnimation(battle, { { unit = t } }, self.fx or "h7/fx/h7Incap", self.sound or "PARALYZE", 1.0, true)
+	server:showBattleAnimation(battle, { { unit = t } }, self.fx or "h4/fx/stun", self.sound or "PARALYZE", 1.0, true)
 	server:refreshBattleUnits(battle)
 	if self.tint then
 		local sp = nil
@@ -204,7 +204,7 @@ function Script:onRoundStart(server, battle, unit, other, payload)
 	if amount == nil then return end
 	local left = (L.markValue(unit, "h4Poison:left") or 1) - 1
 	if not unit:isInvincible() then
-		server:showBattleAnimation(battle, { { unit = unit } }, "h7/fx/h7WitherTick", "", 1.0, true)
+		server:showBattleAnimation(battle, { { unit = unit } }, "h4/fx/poison", "", 1.0, true)
 		local dealt, killed = server:damageUnit(battle, unit, amount)
 		log(server, battle, 6, { L.name(unit) }, { dealt or amount })
 		require("battleLog").creaturesPerish(server, battle, unit, killed)
@@ -449,7 +449,28 @@ end
 
 -- ---- The target cannot retaliate against active attacks (Bone Dragon) ----
 local NORET = "h4NoRetal"
+local SLAY = "h4GiantSlayer"
+
+function Script:onWait(server, battle, unit, other, payload)
+	if self.mode ~= "tick" or not unit:isAlive() then return end
+	L.setMark(server, battle, unit, "h4Waited", 1, 1)
+end
 function Script:onActionFinished(server, battle, unit, other, payload)
+	if self.mode == "tick" then
+		-- Action tracking for h4StatusLib.acted / turnsFor: waiting does not count as acting
+		if other == nil or other:unitID() ~= unit:unitID() or not unit:isAlive() then return end
+		if L.markValue(unit, "h4Waited") ~= nil then
+			L.clearMark(server, battle, unit, "h4Waited")
+			return
+		end
+		if not L.acted(unit) then L.setMark(server, battle, unit, "h4Acted", 1, 1) end
+		return
+	end
+	if self.mode == "slayer" then
+		-- Giant Slayer: the temporary Attack bonus is only for the exchange that has just ended
+		L.removeByStacking(server, battle, unit, "PRIMARY_SKILL", SLAY)
+		return
+	end
 	if self.mode == "negateFirstStrike" then
 		if other ~= nil and other:unitID() == unit:unitID() then self:nfsClear(server, battle, unit) end
 		return
@@ -477,7 +498,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 		return
 	end
 	if self.mode == "poison" then
-		if not unit:isAlive() or payload.isCounter == true and self.counter == false then return end
+		if not unit:isAlive() or not self:allowed(payload) then return end
 		local e = primary(unit, other, payload)
 		if e ~= nil and (e.damage or 0) > 0 and L.canHit(battle, unit, e.unit) then self:poison(server, battle, unit, e.unit, e.damage) end
 		return
@@ -615,8 +636,7 @@ function Script:randomCurse(server, battle, unit, t)
 	log(server, battle, 12, { L.name(unit), L.name(t), sp:getNameTextID() }, {})
 end
 
--- Giant Slayer: checks the opponent's level before the exchange; if high enough, temporary Attack is added and removed when the exchange ends (after 1 round at the latest)
-local SLAY = "h4GiantSlayer"
+-- Giant Slayer: checks the opponent's level before the exchange; if high enough, temporary Attack is added and removed when the action ends (onActionFinished; after 1 round at the latest)
 function Script:slay(server, battle, unit, foe)
 	L.removeByStacking(server, battle, unit, "PRIMARY_SKILL", SLAY)
 	if foe == nil or not battle:isHostile(unit, foe) then return end

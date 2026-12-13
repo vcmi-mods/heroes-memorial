@@ -54,7 +54,7 @@
 		"bonuses": {
 			"global": {
 				"h5ElemTerrain_lava": {
-					"type": "NONE",
+					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -68,7 +68,7 @@
 					]
 				},
 				"h5ElemTerrain_water": {
-					"type": "NONE",
+					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 2,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -82,7 +82,7 @@
 					]
 				},
 				"h5ElemTerrain_snow": {
-					"type": "NONE",
+					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 2,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -96,7 +96,7 @@
 					]
 				},
 				"h5ElemTerrain_swamp": {
-					"type": "NONE",
+					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 2,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -110,7 +110,7 @@
 					]
 				},
 				"h5ElemTerrain_dirt": {
-					"type": "NONE",
+					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 3,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -124,7 +124,7 @@
 					]
 				},
 				"h5ElemTerrain_rough": {
-					"type": "NONE",
+					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 3,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -138,7 +138,7 @@
 					]
 				},
 				"h5ElemTerrain_subterra": {
-					"type": "NONE",
+					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 3,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -152,7 +152,7 @@
 					]
 				},
 				"h5ElemTerrain_rock": {
-					"type": "NONE",
+					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 3,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -166,7 +166,7 @@
 					]
 				},
 				"h5ElemTerrain_grass": {
-					"type": "NONE",
+					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 4,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -180,7 +180,7 @@
 					]
 				},
 				"h5ElemTerrain_sand": {
-					"type": "NONE",
+					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 4,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,

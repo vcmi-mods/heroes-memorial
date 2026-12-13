@@ -15,7 +15,7 @@
 		"bonuses": {
 			"global": {
 				"h5ElemTerrain_hota_highlandsterrain_highlands": {
-					"type": "NONE",
+					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 3,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,

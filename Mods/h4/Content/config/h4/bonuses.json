@@ -1,6 +1,11 @@
 {
 	// Heroes IV Memorial: display bonuses and battle log texts used by the script combat/h4Proc
 	// Round 587: display bonus of Heroes IV Necromancy (combat/h4NecroRaise)
+	// Hidden marks of combat/h4StatusLib (kept apart by stacking group), so Heroes IV does not need the Heroes VII H7_STATE_H7C
+	"H4_STATE_H4C": {
+		"hidden": true,
+		"creatureNature": false
+	},
 	"H4_NECRO_RAISE_H4C": {
 		"creatureNature": false,
 		"graphics": { "icon": "h4/abilities/necroRaise" },

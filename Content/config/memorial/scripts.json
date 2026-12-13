@@ -284,7 +284,11 @@
 		"priority": 0,
 		"schema": {
 			"type": "object",
-			"properties": {},
+			"properties": {
+				"fx": {
+					"type": "string"
+				}
+			},
 			"additionalProperties": false
 		},
 		"description": "{Vitality Regeneration}\nRestores ${val} Hit Points at the start of each round."

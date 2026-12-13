@@ -2,7 +2,7 @@
 --- Parameters:
 ---   ids          list of creatures that can be summoned; with several, one is picked by battlefield, random on unrecognized battlefields
 ---   byTerrain    ids are Fire, Water, Earth and Air elementals in order: first special battlefields (Fiery Fields/Rocklands/Magic Clouds/Lucid Pools),
----                then the terrain marker (global hidden bonus NONE limited by terrain in the mod settings, value 1 Fire 2 Water 3 Earth 4 Air)
+---                then the terrain marker (global hidden bonus MEMORIAL_ELEMENTAL_TERRAIN limited by terrain in the mod settings, value 1 Fire 2 Water 3 Earth 4 Air)
 ---   fx           summon animations matching ids, deferred until the new stack appears
 ---   base, perPower  count (or total health with byHealth) = trunc(base + perPower*SP)
 ---   byHealth     true: count converted from total health (Summon Phoenix: 30x(10+SP)x ratio)
@@ -58,7 +58,8 @@ function Script:terrainIndex(battle)
 		end
 	end
 	for _, u in ipairs(units) do
-		local mk = u:getBonuses({ type = "NONE", sourceType = ENUM.BonusSource.global })
+		local ok, mk = pcall(function() return u:getBonuses({ type = "MEMORIAL_ELEMENTAL_TERRAIN", sourceType = ENUM.BonusSource.global }) end)
+		if not ok or mk == nil then return nil end
 		for i = 1, mk:size() do
 			local v = mk:getBonus(i):getVal()
 			if v >= 1 and v <= 4 then return v end

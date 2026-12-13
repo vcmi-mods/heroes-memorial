@@ -1,12 +1,12 @@
 {
 	"name": "Heroes VI Memorial",
-	"description": "Heroes VI creatures, bosses with their treasuries, hero spells and creature skills, racial Gating and Bloodrage, and the Memorial Magic Academies, Troop Exchanges and Sanctum.",
+	"description": "Heroes VI creatures, bosses with their treasuries, hero spells and creature skills, racial Gating and Bloodrage, and the Memorial Magic Academies, Troop Exchanges and Sanctum. Needs the Heroes VII Memorial submod (shared mobile shooter mechanics).",
 	"chinese": {
 		"name": "英雄无敌6纪念版",
 		"translations": [
 			"config/translations/chinese.json"
 		],
-		"description": "英雄无敌6的兵种、首领和首领宝屋、英雄魔法和兵种技能、种族能力异界之门和血怒，以及纪念魔法学院、换兵所和纪念圣殿。"
+		"description": "英雄无敌6的兵种、首领和首领宝屋、英雄魔法和兵种技能、种族能力异界之门和血怒，以及纪念魔法学院、换兵所和纪念圣殿。需要同时开启英雄无敌7纪念版子 mod（共用移动射手机制）。"
 	},
 	"version": "0.1.3",
 	"author": "yche2990",

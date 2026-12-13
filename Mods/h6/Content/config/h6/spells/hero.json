@@ -2118,6 +2118,9 @@
 					"2main": {
 						"type": "heroes-memorial:h5Attach",
 						"eventScript": "heroes-memorial:h5RegenTick",
+						"eventParameters": {
+							"fx": "h6/spellfx/regeneration_target"
+						},
 						"base": [
 							68.0,
 							68.0,
@@ -2641,6 +2644,9 @@
 					"2main": {
 						"type": "heroes-memorial:h5Attach",
 						"eventScript": "heroes-memorial:h5RegenTick",
+						"eventParameters": {
+							"fx": "h6/spellfx/regeneration_target"
+						},
 						"base": [
 							27.0,
 							27.0,
