@@ -2414,6 +2414,34 @@
 						"message": "You paid 500 gold for the Vial of Choking Gas."
 					},
 					{
+						"limiter": {
+							"resources": {
+								"gold": 750
+							}
+						},
+						"resources": {
+							"gold": -750
+						},
+						"description": "Drink Potion of Mana (750 gold)",
+						"message": "You pay 750 gold and drink a Potion of Mana on the spot: the hero gains 25 mana (may exceed the maximum).",
+						"manaPoints": 25,
+						"manaOverflowFactor": 100
+					},
+					{
+						"limiter": {
+							"resources": {
+								"gold": 500
+							}
+						},
+						"resources": {
+							"gold": -500
+						},
+						"description": "Drink Potion of Endurance (500 gold)",
+						"message": "You pay 500 gold and drink a Potion of Endurance on the spot: the hero gains 300 movement points for today (about 3 tiles).",
+						"movePoints": 300,
+						"moveOverflowFactor": 100
+					},
+					{
 						"appearChance": {
 							"dice": 5,
 							"min": 95,
@@ -2432,34 +2460,6 @@
 						],
 						"description": "Buy Vial of Binding Liquid (500 gold)",
 						"message": "You paid 500 gold for the Vial of Binding Liquid."
-					},
-					{
-						"limiter": {
-							"resources": {
-								"gold": 750
-							}
-						},
-						"resources": {
-							"gold": -750
-						},
-						"description": "Buy Vial of Binding Liquid (500 gold)",
-						"message": "You paid 500 gold for the Vial of Binding Liquid.",
-						"manaPoints": 25,
-						"manaOverflowFactor": 100
-					},
-					{
-						"limiter": {
-							"resources": {
-								"gold": 500
-							}
-						},
-						"resources": {
-							"gold": -500
-						},
-						"description": "Drink Potion of Mana (750 gold)",
-						"message": "You pay 750 gold and drink a Potion of Mana on the spot: the hero gains 25 mana (may exceed the maximum).",
-						"movePoints": 300,
-						"moveOverflowFactor": 100
 					}
 				],
 				"templates": {

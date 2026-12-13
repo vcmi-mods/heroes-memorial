@@ -586,12 +586,12 @@
 		"valueDescriptions": {
 			"1": "The Celestial Armor of %s absorbs %d damage.",
 			"2": "The Retribution of %s hits %s for %d Light damage.",
-			"3": "%s are tormented by Suffering, taking %d Dark damage.",
-			"4": "%s are cursed, and the %s effect is removed.",
-			"5": "%s shield %s, sharing %d damage.",
+			"3": "Suffering on %s: %d Dark damage.",
+			"4": "Curse on %s: %s effect removed.",
+			"5": "Martyr: %s protecting %s, sharing %d damage.",
 			"6": "The Shadow Cloak of %s lets the mirror image dodge the blow.",
 			"7": "A haunting spirit torments %s for %d Dark damage.",
-			"8": "%s are Haunted."
+			"8": "Haunted: %s."
 		}
 	},
 	"H7_MARTYR_H7C": {
@@ -657,13 +657,13 @@
 		"hidden": true,
 		"creatureNature": false,
 		"valueDescriptions": {
-			"1": "Unstoppable Momentum: %s deal +%d percent damage on their extra Morale action.",
-			"2": "Eternal Servitude: %s raise %d of their fallen.",
-			"3": "Second Nature: %s took no retaliation and strike again at once.",
+			"1": "Unstoppable Momentum: %s, +%d percent damage on the extra Morale action.",
+			"2": "Eternal Servitude of %s: %d fallen raised.",
+			"3": "Second Nature: %s avoided retaliation and can strike again at once.",
 			"4": "Sky Wrath: %s are wiped out, Blood Rage +2.",
-			"5": "Nature's Luck: %s land a sure lucky strike on %s.",
+			"5": "Nature's Luck: guaranteed lucky strike by %s against %s.",
 			"6": "Rune of Scattering: %d damage scatters to %d enemy stacks inside the rune aura.",
-			"7": "Sanctum Garrison: %s (%d) arrive to join the fight."
+			"7": "Sanctum Garrison: %s (%d) joining the fight."
 		}
 	},
 	"H7_SKYFURY_H7C": {

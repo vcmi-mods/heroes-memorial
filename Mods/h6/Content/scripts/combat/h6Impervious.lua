@@ -33,9 +33,10 @@ function Script:onAfterAttacked(server, battle, unit, other, payload)
 	local entry = self:ownEntry(unit, payload)
 	local d = entry and L.unhealed(unit, other, entry.damage) or 0
 	if d <= 0 then return end
-	server:healUnit(battle, unit, d, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent)
-	L.addHealed(server, battle, unit, other, d)
-	setDebt(server, battle, unit, (L.markValue(unit, DEBT) or 0) + d)
+	local restored = server:healUnit(battle, unit, d, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent) or 0
+	if restored <= 0 then return end
+	L.addHealed(server, battle, unit, other, restored)
+	setDebt(server, battle, unit, (L.markValue(unit, DEBT) or 0) + restored)
 	if server:describeChanges() then server:refreshBattleUnits(battle) end
 end
 

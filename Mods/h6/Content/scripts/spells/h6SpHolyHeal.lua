@@ -57,8 +57,8 @@ function Script:extras(mechanics, server, battle, u)
 end
 
 local function ring(u)
-	local ok, v = pcall(function() return u:getBonusesValue({ type = "HOTA_RING_OF_OBLIVION" }) end)
-	return ok and v and v > 0
+	local ok, v = pcall(function() return u:hasBonuses({ type = "HOTA_RING_OF_OBLIVION" }) end)
+	return ok and v == true
 end
 
 function Script:apply(mechanics, server, target)

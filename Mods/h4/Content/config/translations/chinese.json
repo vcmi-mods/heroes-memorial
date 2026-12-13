@@ -2339,5 +2339,7 @@
 	"spell.heroes-memorial.h4.h4Weakness.description.basic": "{初级虚弱（H4）}\n\n虚弱导致目标在战斗中伤害能力降低25％。\n\n造成的伤害-25%，持续回合＝法力强度",
 	"spell.heroes-memorial.h4.h4Weakness.description.expert": "{高级虚弱（H4）}\n\n虚弱导致目标在战斗中伤害能力降低25％。\n\n造成的伤害-25%，持续回合＝法力强度",
 	"spell.heroes-memorial.h4.h4Weakness.description.none": "{虚弱（H4）}\n\n虚弱导致目标在战斗中伤害能力降低25％。\n\n造成的伤害-25%，持续回合＝法力强度",
-	"spell.heroes-memorial.h4.h4Weakness.name": "虚弱（H4）"
+	"spell.heroes-memorial.h4.h4Weakness.name": "虚弱（H4）",
+	"core.bonus.H4_FEAR_IMMUNE_H4C.description": "{恐惧免疫}\n不受恐惧效果影响。",
+	"core.bonus.H4_LOG_H4C.description": "{英雄无敌4}\n用于战斗日志。"
 }

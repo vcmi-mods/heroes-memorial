@@ -34,12 +34,12 @@ end
 --- Returns the amount restored
 local function healBack(server, battle, unit, dealt)
 	if dealt <= 0 then return 0 end
-	local _, absorbed = Lib.absorb(server, battle, unit, dealt)
-	if absorbed > 0 then
-		local level = Lib.ringOfOblivion(unit) and ENUM.HealLevel.heal or ENUM.HealLevel.resurrect
-		server:healUnit(battle, unit, absorbed, level, ENUM.HealPower.permanent)
-	end
-	return absorbed
+	local capacity = Lib.shieldCapacity(unit, dealt)
+	if capacity <= 0 then return 0 end
+	local level = Lib.ringOfOblivion(unit) and ENUM.HealLevel.heal or ENUM.HealLevel.resurrect
+	local restored = server:healUnit(battle, unit, capacity, level, ENUM.HealPower.permanent) or 0
+	if restored > 0 then Lib.absorb(server, battle, unit, restored) end
+	return restored
 end
 
 function Script:onBeforeAttacked(server, battle, unit, other, payload)

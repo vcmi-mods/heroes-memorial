@@ -37,16 +37,20 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	end)
 	if #victims == 0 then return end
 	local each = math.max(1, math.floor(extra / #victims))
-	local total = 0
+	local total, affected = 0, 0
 	for _, v in ipairs(victims) do
 		local d = L.hit(server, battle, v, each, ANIM, "")
-		total = total + (d or 0)
+		if d and d > 0 then
+			total = total + d
+			affected = affected + 1
+		end
 	end
 	server:refreshBattleUnits(battle)
+	if affected == 0 then return end
 	server:appendLog(battle, {
 		append = { "core.bonus.H7_SANCTUM_H7C.description.6" },
 		replaceStrings = {},
-		replaceNumbers = { total, #victims }
+		replaceNumbers = { total, affected }
 	})
 end
 

@@ -14,9 +14,12 @@ function Script:onRoundStart(server, battle, unit, other, payload)
 	if amt <= 0 then return end
 	-- The effect is shown only when something is healed (reviveHeal returns 0 when healing is blocked, e.g. Ring of Oblivion with a full top creature);
 	-- each generation passes its own effect in "fx" (default: the Heroes V one)
-	server:showBattleAnimation(battle, { { unit = unit } }, self.fx or "h5/fx/Spells_Regeneration_Effect", "", 0.8, true)
+	-- No effect or redraw during AI simulation
+	if server:describeChanges() then
+		server:showBattleAnimation(battle, { { unit = unit } }, self.fx or "h5/fx/Spells_Regeneration_Effect", "", 0.8, true)
+	end
 	server:healUnit(battle, unit, amt, lvl, ENUM.HealPower.oneBattle)
-	server:refreshBattleUnits(battle)
+	if server:describeChanges() then server:refreshBattleUnits(battle) end
 end
 
 return Script

@@ -78,11 +78,12 @@ function Script:lineDamage(server, battle, griffin, home, land, hexes)
 			seen[victim:unitID()] = true
 			local damage = self:diveDamage(server, griffin, victim)
 			server:showBattleAnimation(battle, { { unit = victim } }, "h47/fx/fx_diveStrike", "", 1.0, true)
+			local victimName = victim:getCreature():getNameTextID(victim:getCount())
 			local dealt, killed = 0, 0
 			if damage > 0 then dealt, killed = server:damageUnit(battle, victim, damage) end
 			server:appendLog(battle, {
 				append         = { "core.bonus." .. self.mark .. ".description.2" },
-				replaceStrings = { name, victim:getCreature():getNameTextID(victim:getCount()) },
+				replaceStrings = { name, victimName },
 				replaceNumbers = { dealt }
 			})
 			BattleLog.creaturesPerish(server, battle, victim, killed)

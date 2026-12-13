@@ -1801,7 +1801,7 @@
 	"heroes-memorial.h5.script.h5AxeOfSlaughter.description": "{屠杀之刃}\n攻击或反击额外造成目标数量×${val}伤害",
 	"heroes-memorial.h5.script.h5BattleFrenzy.description": "{战斗狂怒}\n每次反击的伤害是上一次反击的${val}%。",
 	"heroes-memorial.h5.script.h5BattleRage.description": "{战怒}\n受到伤害后攻击+${attack}、主动性+${initiative}，持续${turns}回合。",
-	"heroes-memorial.h5.script.h5BearRoar.description": "{熊之咆哮}\n攻击几率吓退目标和邻敌；自己士气、生命提高",
+	"heroes-memorial.h5.script.h5BearRoar.description": "{熊之咆哮}\n攻击时有几率吓退目标及其周围的敌军，使其行动推迟；对小型生物的触发几率翻倍。同时自身士气+${morale}，生命值+${health}%，持续${turns}轮。",
 	"heroes-memorial.h5.script.h5ChainShot.description": "{连环射击}\n箭再跳向最近${targets}支敌军，每跳减半",
 	"heroes-memorial.h5.script.h5ChampionCharge.description": "{冠军冲锋}\n冲锋${minDistance}格以上，目标后方敌军受${val}%伤害",
 	"heroes-memorial.h5.script.h5Cowardice.description": "{怯懦}\n被近战攻击后不反击，逃到移动范围内的随机空格",
@@ -1811,7 +1811,7 @@
 	"heroes-memorial.h5.script.h5Enraged.description": "{激怒}\n友军每全灭一队，攻击按该队实力占比提高",
 	"heroes-memorial.h5.script.h5FastAttack.description": "{迅捷攻击}\n攻击被减速的目标时，目标不能反击。",
 	"heroes-memorial.h5.script.h5FierceRetaliation.description": "{狂暴反击}\n反击伤害为正常伤害的${val}%。",
-	"heroes-memorial.h5.script.h5Flamewave.description": "{火浪}\n攻击有几率卷起火浪，身后第N排受1/N伤害",
+	"heroes-memorial.h5.script.h5Flamewave.description": "{火浪}\n攻击时有几率释放扇形火浪；目标身后${length}排范围内，第N排受到基础伤害的1/N。",
 	"heroes-memorial.h5.script.h5FrightAura.description": "{恐惧光环}\n${range}格内的敌军士气-${morale}",
 	"heroes-memorial.h5.script.h5LightningBreath.description": "{闪电吐息}\n主动攻击时目标和相邻敌军平分伤害",
 	"heroes-memorial.h5.script.h5LiquidFlame.description": "{液火吐息}\n目标格留火${turns}回合，进入者每只受${val}火伤",
@@ -2621,5 +2621,6 @@
 	"spell.tears-of-ashan.gate74DevilSpec.description.advanced": "{中级传送恶魔}\r\n\r\n允许你用异界之门来传送召唤(力量 x 1)恶魔。\r\n\r\n一旦传送召唤，其他生物也可以被传送召唤。\r\n\r\n英雄无敌5联动：己方战场上有至少4队英雄无敌5的恶魔（不算召唤物）时，改为召唤同样数量的英雄无敌5魔鬼。",
 	"spell.tears-of-ashan.gate74DevilSpec.description.basic": "{初级传送恶魔}\r\n\r\n允许你用异界之门来传送召唤(力量 x 1)恶魔。\r\n\r\n一旦传送召唤，其他生物也可以被传送召唤。\r\n\r\n英雄无敌5联动：己方战场上有至少4队英雄无敌5的恶魔（不算召唤物）时，改为召唤同样数量的英雄无敌5魔鬼。",
 	"spell.tears-of-ashan.gate74DevilSpec.description.expert": "{高级传送恶魔}\r\n\r\n允许你用异界之门来传送召唤(力量 x 1)恶魔。\r\n\r\n一旦传送召唤，其他生物也可以被传送召唤。\r\n\r\n英雄无敌5联动：己方战场上有至少4队英雄无敌5的恶魔（不算召唤物）时，改为召唤同样数量的英雄无敌5魔鬼。",
-	"spell.tears-of-ashan.gate74DevilSpec.description.none": "{传送恶魔}\r\n\r\n允许你用异界之门来传送召唤恶魔。\r\n\r\n一旦传送召唤，其他生物也可以被传送召唤。\r\n\r\n英雄无敌5联动：己方战场上有至少4队英雄无敌5的恶魔（不算召唤物）时，改为召唤同样数量的英雄无敌5魔鬼。"
+	"spell.tears-of-ashan.gate74DevilSpec.description.none": "{传送恶魔}\r\n\r\n允许你用异界之门来传送召唤恶魔。\r\n\r\n一旦传送召唤，其他生物也可以被传送召唤。\r\n\r\n英雄无敌5联动：己方战场上有至少4队英雄无敌5的恶魔（不算召唤物）时，改为召唤同样数量的英雄无敌5魔鬼。",
+	"core.bonus.H5_MARK_H5C.description.13": "%s受到中毒伤害%d点。"
 }

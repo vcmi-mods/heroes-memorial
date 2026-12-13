@@ -449,8 +449,7 @@ function M.heal(server, battle, u, amount)
 	local lost = u:getMaxHealth() - u:getFirstHPleft()
 	local h = math.min(math.floor(amount), lost)
 	if h <= 0 then return 0 end
-	server:healUnit(battle, u, h, ENUM.HealLevel.heal, ENUM.HealPower.permanent)
-	return h
+	return server:healUnit(battle, u, h, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0
 end
 
 --- Battle log (valueDescriptions of H7_LOG_W_H7C)

@@ -12,8 +12,11 @@ function Script:onRoundStart(server, battle, unit, other, payload)
 	local amount = self.val or 0
 	if amount <= 0 then return end
 	if unit:getTotalHealth() <= unit:getAvailableHealth() then return end
-	E.anim(server, battle, { unit }, "h7/fx/h7eRegenTick", "h7/spell_regeneration_tick.ogg", true)
-	E.revive(server, battle, unit, amount)
+	local restored = E.revive(server, battle, unit, amount) or 0
+	if restored <= 0 then return end
+	if server:describeChanges() then
+		E.anim(server, battle, { unit }, "h7/fx/h7eRegenTick", "h7/spell_regeneration_tick.ogg", true)
+	end
 	server:refreshBattleUnits(battle)
 end
 

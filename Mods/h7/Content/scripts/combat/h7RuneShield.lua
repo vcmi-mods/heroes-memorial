@@ -92,8 +92,10 @@ function Script:onSpellHit(server, battle, unit, other, payload)
 	local lost = before:getAvailableHealth() - unit:getAvailableHealth()
 	if lost <= 0 then return end
 	local absorbed = math.min(lost, pool)
+	-- Only charge and report HP actually restored by the engine.
+	absorbed = server:healUnit(battle, unit, absorbed, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent) or 0
+	if absorbed <= 0 then return end
 	SL.anim(server, battle, { unit }, ANIM, "", 0.85)
-	server:healUnit(battle, unit, absorbed, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent)
 	self:setPool(server, battle, unit, pool - absorbed)
 	server:refreshBattleUnits(battle)
 	log(server, battle, unit, absorbed)

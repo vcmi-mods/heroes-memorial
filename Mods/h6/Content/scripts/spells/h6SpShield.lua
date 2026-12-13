@@ -19,6 +19,8 @@ function Script:apply(mechanics, server, target)
 			if Proxy.trial(server) then
 				Proxy.buff(server, battle, u, { type = "PRIMARY_SKILL", subtype = "defence", val = 2 + math.floor(amount / math.max(1, u:getMaxHealth())), turns = 3 })
 			else
+				-- A recast must update the values and event parameters, not just duration.
+				S.removeSpell(server, battle, u, key)
 				local function add(d)
 					d.duration = "ONE_BATTLE"; d.sourceType = "SPELL_EFFECT"; d.sourceID = key; d.sourceSecondaryID = lvl
 					server:addUnitBonus(battle, u, d, false)

@@ -9603,7 +9603,6 @@
 					},
 					"cure": {
 						"type": "dispel",
-						"indirect": true,
 						"optional": true,
 						"dispelNegative": true,
 						"dispelPositive": false,

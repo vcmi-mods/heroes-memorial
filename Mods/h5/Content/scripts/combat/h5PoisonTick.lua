@@ -10,11 +10,14 @@ function Script:onRoundStart(server, battle, unit, other, payload)
 	if not unit:isAlive() or unit:isGhost() or unit:isInvincible() then return end
 	local amount = self.val or 0
 	if amount <= 0 then return end
-	server:showBattleAnimation(battle, { { unit = unit } }, "h5/fx/Characters_hits_poison_hit", "", 0.8, true)
+	local count = unit:getCount()
+	local name = unit:getCreature():getNameTextID(count)
 	local dealt, killed = server:damageUnit(battle, unit, amount)
+	if dealt <= 0 or not server:describeChanges() then return end
+	server:showBattleAnimation(battle, { { unit = unit } }, "h5/fx/Characters_hits_poison_hit", "", 0.8, true)
 	server:appendLog(battle, {
-		append         = { "core.bonus.H5_MARK_H5C.description.6" },
-		replaceStrings = { unit:getCreature():getNameTextID(2) },
+		append         = { count == 1 and "core.bonus.H5_MARK_H5C.description.13" or "core.bonus.H5_MARK_H5C.description.6" },
+		replaceStrings = { name },
 		replaceNumbers = { dealt }
 	})
 	BattleLog.creaturesPerish(server, battle, unit, killed)

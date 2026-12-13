@@ -8,7 +8,7 @@
 		],
 		"description": "把《英雄无敌》4、5、6、7 代的兵种、魔法、能力和地图物件搬进 VCMI，尽量贴近原作。每一代是一个子 mod，可以单独关闭（6 代需要 7 代，宝箱需要四代全开）。素材来自《英雄无敌》4、5、6、7 代原版（© Ubisoft），由作者渲染转换为 VCMI 格式；部分图标、头像、地图物件和战斗特效用 AI（OpenArt）制作或在原画基础上重绘。攻城槌脚本来自 Karyoplasma 的 batteringRam mod。非商业同人作品，与 Ubisoft 无关。"
 	},
-	"version": "0.1.6",
+	"version": "0.1.7",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/heroes-memorial",
 	"changelog": {
@@ -45,6 +45,12 @@
 			"Heroes IV no longer needs Heroes VII or Heroes V in the background: its own status marks, poison and regeneration effects; shared spell scripts work when Heroes V is switched off",
 			"Heroes IV: Heal and Potion of Healing also cure attack poison (and can target a poisoned stack at full health); the Poison Attack spell says that shots poison too (as they already did); the Giant Slayer attack bonus ends with the action",
 			"Safer Stealth, Summon Elementals terrain and AI immunity checks; dependencies between the submods explained in the descriptions"
+		],
+		"0.1.7": [
+			"Second round of fixes from misiokles' follow-up audit (QA14): Regeneration ticks for its full duration; a recast Celestial Shield or Celestial Armor starts again at full strength; shields, sacrifice and resurrection effects of Heroes VI and VII count only the health actually restored",
+			"Heroes IV: the round tracker and status effects of Heroes IV now load reliably; Potion of Healing and Heal can also remove other harmful spell effects from a stack at full health",
+			"Heroes V Sleep only guarantees maximum damage while the target is really asleep; Rune of Scattering, poison and resurrection battle log messages fixed",
+			"Dynasty Weaponsmith: the Factory hero classes and the Curse of the Nameless fixed; Apothecary rewards match their descriptions; AI estimates use current shots and movement; Blacksmith description no longer mentions guards that are not there; missing Chinese texts added"
 		]
 	},
 	"modType": "Creatures",

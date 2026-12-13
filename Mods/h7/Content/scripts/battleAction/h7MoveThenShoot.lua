@@ -35,7 +35,7 @@ end
 
 function Script:isAvailable(battle, unit, option)
 	if M.inPhase(unit) or battle:getTacticDistance() > 0 then return false end
-	return Base.isAvailable(self, battle, unit, option) and unit:getShotsLeft() > 0
+	return Base.isAvailable(self, battle, unit, option) and unit:canShoot()
 end
 
 function Script:getPriority(battle, option, unit, target)
@@ -44,7 +44,7 @@ end
 
 function Script:validate(battle, action, problem)
 	local unit = action.actor
-	if M.inPhase(unit) then return false end
+	if M.inPhase(unit) or battle:getTacticDistance() > 0 or not unit:canShoot() then return false end
 	if not Base.validate(self, battle, action, problem) then return false end
 	local hex = battle:toWhichHexMove(unit, action.target[1].hex)
 	if not unit:hasBonuses({ type = "FREE_SHOOTING" }) and adjacentEnemy(battle, unit, hex) then

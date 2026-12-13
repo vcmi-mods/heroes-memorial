@@ -29,7 +29,7 @@ function Script:apply(mechanics, server, target)
 		local unit = target[1] and target[1].unit
 		if unit == nil or not unit:isAlive() or not unit:isShooter() then return end
 		local n = math.ceil(caster:getCount() / (self.perCreatures or 10)) + (self.bonus or 1)
-		local left = unit:getBonusesValue({ type = "SHOTS" })
+		local left = unit:getShotsLeft()
 		local hp = Proxy.capWeak(unit:getAvailableHealth() * math.min(n, math.max(0, left)) / 8 * 0.6, battle, caster, unit)
 		if hp >= unit:getMaxHealth() then Proxy.damage(server, battle, unit, hp) end
 		return

@@ -18,8 +18,9 @@ function Script:onAfterAttacked(server, battle, unit, other, payload)
 	local share = math.floor(dmg * (self.pct or 10) / 100)
 	if share <= 0 then return end
 	local g = guards[server:rngInt(1, #guards)]
-	server:healUnit(battle, unit, share, ENUM.HealLevel.heal, ENUM.HealPower.permanent)
-	L.rawHit(server, battle, g, share, self.animation, self.sound)
+	local restored = server:healUnit(battle, unit, share, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0
+	if restored <= 0 then return end
+	L.rawHit(server, battle, g, restored, self.animation, self.sound)
 	if server:describeChanges() then server:refreshBattleUnits(battle) end
 end
 

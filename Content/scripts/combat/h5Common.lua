@@ -213,8 +213,8 @@ end
 -- ---- Spell power -------------------------------------------------------------------------------
 
 function M.growth(unit)
-	local g = unit:getBonusesValue({ type = "H5_GROWTH_H5C" })
-	if g and g > 0 then return g end
+	local found, g = pcall(function() return unit:getBonusesValue({ type = "H5_GROWTH_H5C" }) end)
+	if found and type(g) == "number" and g > 0 then return g end
 	local ok, eg = pcall(function() return unit:getCreature():getGrowth() end)
 	if ok and type(eg) == "number" and eg > 0 then return eg end
 	return 1

@@ -12,7 +12,8 @@
 		"min": "1.8.0"
 	},
 	"depends": [
-		"tears-of-ashan.toa-sanctuary-town"
+		"tears-of-ashan.toa-sanctuary-town",
+		"heroes-memorial.h6.compat-toa-sanctuary-town"
 	],
 	"objects": [
 		"config/ai/objects-visit.json"

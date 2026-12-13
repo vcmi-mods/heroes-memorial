@@ -8,7 +8,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -17,7 +17,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -26,7 +26,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -35,7 +35,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -44,7 +44,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -53,7 +53,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -62,7 +62,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -71,7 +71,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -80,7 +80,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -89,7 +89,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -98,7 +98,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -107,7 +107,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -116,7 +116,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -125,7 +125,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -134,7 +134,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryMClass"
+									"hota.factory:artificer"
 								]
 							}
 						}
@@ -143,7 +143,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -152,7 +152,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -161,7 +161,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -170,7 +170,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -179,7 +179,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -188,7 +188,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -197,7 +197,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -206,7 +206,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -215,7 +215,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -224,7 +224,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -233,7 +233,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -242,7 +242,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -251,7 +251,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -260,7 +260,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -269,7 +269,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -278,7 +278,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
@@ -287,7 +287,7 @@
 						"limiter": {
 							"heroClasses": {
 								"appendItems": [
-									"hota.factory:factoryAClass"
+									"hota.factory:mercenary"
 								]
 							}
 						}
