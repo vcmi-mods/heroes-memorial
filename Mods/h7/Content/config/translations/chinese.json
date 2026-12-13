@@ -8,7 +8,7 @@
 	"artifact.heroes-memorial.h7.h7RuneArtifactResilience.description": "{坚韧符文石 初级}\r\n\r\n在战场上可以使用{坚韧符文（H7）}：召出一块坚韧符文石。\r\n习得{符文学}可以提升效果。\r\n拥有3次使用次数，无需魔法书，不消耗魔法值。\r\n次数耗尽后，符文石将会消失。",
 	"artifact.heroes-memorial.h7.h7RuneArtifactResilience.event": "矮人旧哨站的门槛下压着一块刻着白色符文的石板，几百年的风雪都没能磨掉它。你得到了坚韧符文石。",
 	"artifact.heroes-memorial.h7.h7RuneArtifactResilience.name": "坚韧符文石",
-	"building.highlands-town.highlands.special2.description": "符文石商店可以出售13种符文石，每天只能购买一次。来访英雄带着至少 4 种英雄无敌7堡垒兵种时，还出售3种英雄无敌7符文石。",
+	"building.highlands-town.04modern.highlands.special2.description": "符文石商店可以出售13种符文石，每天只能购买一次。来访英雄带着至少 4 种英雄无敌7堡垒兵种时，还出售3种英雄无敌7符文石。",
 	"core.bonus.H47_SHOVE_FEAR_H7C.description.1": "%s吓退了%s。",
 	"core.bonus.H47_SHOVE_FEAR_H7C.description.2": "%s把%s拉了过来。",
 	"core.bonus.H7_ABE_LOG_H7C.description.1": "%s复活了%s：恢复%d点生命，复活%d个。",

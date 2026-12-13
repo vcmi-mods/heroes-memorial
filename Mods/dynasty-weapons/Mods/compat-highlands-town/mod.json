@@ -9,7 +9,7 @@
 	"author": "yche2990",
 	"modType": "Compatibility",
 	"depends": [
-		"highlands-town"
+		"highlands-town.04modern"
 	],
 	"objects": [
 		"config/h6dyn/classes.json"

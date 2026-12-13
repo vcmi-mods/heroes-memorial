@@ -15,7 +15,7 @@
 		"min": "1.8.0"
 	},
 	"depends": [
-		"highlands-town",
+		"highlands-town.04modern",
 		"tears-of-ashan"
 	],
 	"creatures": [

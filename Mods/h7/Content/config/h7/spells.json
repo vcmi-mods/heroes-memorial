@@ -1774,7 +1774,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"highlands-town:runeHighlands": true
+			"highlands-town.04modern:runeHighlands": true
 		},
 		"level": 1,
 		"power": 0,
@@ -1905,7 +1905,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"highlands-town:runeHighlands": true
+			"highlands-town.04modern:runeHighlands": true
 		},
 		"level": 1,
 		"power": 0,
@@ -2035,7 +2035,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"highlands-town:runeHighlands": true
+			"highlands-town.04modern:runeHighlands": true
 		},
 		"level": 1,
 		"power": 0,

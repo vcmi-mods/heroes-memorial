@@ -23,7 +23,7 @@ Sprites are included at 1x only, and most images are stored as 256-colour PNGs w
 
 - VCMI 1.8 or later (the mod uses Lua battle scripts)
 - [Tears of Ashan](https://github.com/vcmi-mods/tears-of-ashan) for Heroes IV–VII and the Dynasty Weapons: their spells and creatures use its light and dark magic schools, demon marker, Blood Rage, Gating and warcries
-- [Highlands Town](https://github.com/vcmi-mods/highlands-town) for Heroes V and VII (the dwarves)
+- [Highlands Town](https://github.com/vcmi-mods/highlands-town), Modern edition (its default), for Heroes V and VII (the dwarves)
 
 Optional: small compatibility submods load automatically when their target is enabled:
 - Horn of the Abyss: Cove, Factory and Bulwark classes at the Dynasty Weaponsmith, Ring of Oblivion, Highlands and Wasteland terrains for Summon Elementals

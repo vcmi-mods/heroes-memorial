@@ -5,7 +5,7 @@
 			"plural": "Ardent Dragons"
 		},
 		"description": "In the deepest underground tunnels, rolling lakes of lava cast a scorching glow; this is the lair of the Ardent Dragons. Rarely seen on the surface, these fiery dragons are among the most beautiful creatures in all of Ashan. Their bodies are made entirely of clear, glittering red crystal, revealing the blazing heart that beats within.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 7,
 		"cost": {
 			"gold": 3365,
@@ -289,7 +289,7 @@
 			"plural": "War Bears"
 		},
 		"description": "When the dwarves of the Winterwind clan travel beyond their underground realm, they often detour to hunt around nearby fortresses, sometimes capturing wild animals. This is how they came to tame these fierce bears to fight at their side.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 3,
 		"cost": {
 			"gold": 265
@@ -480,7 +480,7 @@
 			"plural": "Black Bears"
 		},
 		"description": "Bigger and stronger than ordinary bears, Black Bears often wear heavy armor and undergo strict training. These fierce bears are loyal comrades of the Winterwind dwarves when they enter battle led by their bear tamers.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 3,
 		"cost": {
 			"gold": 295
@@ -678,7 +678,7 @@
 			"plural": "Warders"
 		},
 		"description": "Warders of the Coldiron clan meet enemy assaults with rock-like resolve. Bearing huge shields that symbolize the walls of the fortress, these warriors are an obstacle no foe can ignore.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 2,
 		"cost": {
 			"gold": 110
@@ -862,7 +862,7 @@
 			"plural": "Disir"
 		},
 		"description": "With bodies like ash and majestic wings of fire, the Disir are symbols of Arkath. They are born on battlefields where many dwarves have fallen. Blessed by Arkath, the souls of the fallen dwarves gather, and their soul sparks give life to these mighty warrior spirits.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 4,
 		"cost": {
 			"gold": 305
@@ -1085,7 +1085,7 @@
 			"plural": "Einherjar"
 		},
 		"description": "The Einherjar are Arkath's chosen champions, picked on the battlefield by the Valkyries and forged in the searing breath of dragons into the ultimate embodiment of war. Becoming an Einherjar is the lifelong dream of a dwarven warrior. But the glory is brief: in the end, the Einherjar are consumed by the very flames that give them their unmatched power.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 7,
 		"cost": {
 			"gold": 3365,
@@ -1404,7 +1404,7 @@
 			"plural": "Fire Giants"
 		},
 		"description": "To the dwarves, every volcanic eruption is a major event, a chance to offer a gift to their dragon god Arkath, and many warriors willingly leap into the magma. The few who survive this brutal ritual fuse with the elements of fire and rock. They become Fire Giants, basalt giants with lava flowing through their bodies.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 7,
 		"cost": {
 			"gold": 2590,
@@ -1649,7 +1649,7 @@
 			"plural": "Kobold Pathfinders"
 		},
 		"description": "With their animal nature, Kobolds have a strong affinity with the wilds. They have a keen sense of smell, and their fur protects them from the harsh weather common in the mountains. The dwarves of Thardugard soon recognized the Kobolds' gifts and put them to good use as trackers and pathfinders.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 1,
 		"cost": {
 			"gold": 55
@@ -1872,7 +1872,7 @@
 			"plural": "Kobold Scouts"
 		},
 		"description": "As a beastman race native to the Aegin Peninsula, Kobolds do not like discussing how they were created. Judging by their size and customs, people guess that Kobolds are a fusion of dwarves and large rodents. The way the dwarves of Thardugard welcomed them into their clans without a second thought seems to support this theory.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 1,
 		"cost": {
 			"gold": 45
@@ -2085,7 +2085,7 @@
 			"plural": "Lava Elementals"
 		},
 		"description": "Made of molten rock and lava from Grimheim's great volcano, Lava Elementals take many forms. They are often born spontaneously in flowing lava, but Rune Clerics can make these magical creatures serve the dwarven kingdom.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 5,
 		"cost": {
 			"gold": 420
@@ -2311,7 +2311,7 @@
 			"plural": "Magma Elementals"
 		},
 		"description": "Magma Elementals are the ultimate form of Lava Elementals, born in the most spectacular and destructive eruptions. These spirits are an unstoppable force of nature, tireless, burning everything in their path.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 5,
 		"cost": {
 			"gold": 560
@@ -2545,7 +2545,7 @@
 			"plural": "Scarlet Dragons"
 		},
 		"description": "Scarlet Dragons are incarnations of Arkath, the Dragon of Fire and god of the dwarves. These majestic fire-breathing beasts are the guardians of Grimheim, able to turn the dwarves' enemies into a wisp of smoke.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 7,
 		"cost": {
 			"gold": 2590,
@@ -2811,7 +2811,7 @@
 			"plural": "Rune Hierarchs"
 		},
 		"description": "Only the most skilled Rune Clerics are chosen to undergo a sacred ritual in the most secret halls of the Deepfire clan and become Rune Hierarchs. They are the closest thing to an impartial power in dwarven society, and are often sent to settle clan disputes that might grow into civil war.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 6,
 		"cost": {
 			"gold": 1170
@@ -3073,7 +3073,7 @@
 			"plural": "Rune Clerics"
 		},
 		"description": "Rune Clerics are a unique caste in dwarven society. Only children born with golden eyes, the mark of Arkath, are chosen and raised to become these battle priests. Rune Clerics carve intricate runic marks into their own skin, turning their bodies into channels to the elemental powers of the Spirit World.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 6,
 		"cost": {
 			"gold": 900
@@ -3331,7 +3331,7 @@
 			"plural": "Shield Keepers"
 		},
 		"description": "Shield Keepers are battle-hardened veterans whose duty is to protect the other dwarven troops. With their heavy shields, Shield Keepers can form an unbreakable shield wall that reduces all damage dealt by the enemy. When they do, they always bring utterly deadly power.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 2,
 		"cost": {
 			"gold": 145
@@ -3525,7 +3525,7 @@
 			"plural": "Valkyries"
 		},
 		"description": "Valkyries are the mightiest of the Disir and the heralds of Arkath himself. They are the patron spirits of the dwarven clans and lend support on the battlefield. When Valkyries appear in battle, dwarven warriors fight all the harder, because the souls of fallen heroes are sometimes reborn as mighty Einherjar.",
-		"faction": "highlands-town:highlands",
+		"faction": "highlands-town.04modern:highlands",
 		"level": 4,
 		"cost": {
 			"gold": 400

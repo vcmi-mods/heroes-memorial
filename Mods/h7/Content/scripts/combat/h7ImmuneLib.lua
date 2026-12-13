@@ -23,7 +23,7 @@ M.CANDIDATES = {
 	"slow", "curse", "weakness", "sorrow", "misfortune", "blind", "berserk", "hypnotize", "forgetfulness", "disruptingRay",
 	-- Dependency chain
 	"tears-of-ashan:agingTOA", "tears-of-ashan:diseaseTOA", "tears-of-ashan:forbearance",
-	"highlands-town:iceFrozen",
+	"highlands-town.04modern:iceFrozen",
 	-- H7 spells (this mod's spell batches, ids h7<English name>)
 	"h7Entangle", "h7Blizzard", "h7Despair", "h7Weakness", "h7Purge", "h7Agony", "h7WaspSwarm", "h7PoisonSpray",
 	"h7PoisonCloud", "h7HauntingPlague", "h7TimeControl", "h7TimeStasis", "h7FogShroud", "h7LightningBurst", "h7Frenzy",
