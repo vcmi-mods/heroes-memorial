@@ -10,8 +10,8 @@ local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
 local function ring(u)
-	local ok, v = pcall(function() return u:getBonusesValue({ type = "HOTA_RING_OF_OBLIVION" }) end)
-	return ok and v and v > 0
+	local ok, v = pcall(function() return u:hasBonuses({ type = "HOTA_RING_OF_OBLIVION" }) end)
+	return ok and v == true
 end
 
 --- dealt: damage of this hit not yet restored; full: all damage of this hit (pct% is taken of it). Returns the absorbed amount
@@ -22,15 +22,17 @@ function Script:absorb(server, battle, unit, dealt, full)
 	local take = math.min(left, dealt, math.floor((full or dealt) * (self.pct or 100) / 100))
 	if take <= 0 then return 0 end
 	local level = ring(unit) and ENUM.HealLevel.heal or ENUM.HealLevel.resurrect
-	server:healUnit(battle, unit, take, level, ENUM.HealPower.permanent)
-	left = left - take
+	-- The engine returns the actual restored HP (resurrection can be blocked).
+	local restored = server:healUnit(battle, unit, take, level, ENUM.HealPower.permanent) or 0
+	if restored <= 0 then return 0 end
+	left = left - restored
 	if left <= 0 then
 		L.clearMark(server, battle, unit, self.key)
 		S.removeSpell(server, battle, unit, self.spell)
 	else
 		L.setMark(server, battle, unit, self.key, left)
 	end
-	return take
+	return restored
 end
 
 function Script:onBeforeAttacked(server, battle, unit, other, payload)

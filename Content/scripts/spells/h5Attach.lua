@@ -24,6 +24,11 @@ function Script:apply(mechanics, server, target)
 	local sp, lvl = Lib.power(mechanics), Lib.level(mechanics)
 	local val = math.floor(Lib.value(self.base, self.perPower, lvl, sp))
 	local turns = Lib.duration(self.durBase, self.durPer, lvl, sp) or mechanics:getEffectDuration()
+	-- The engine expires N_TURNS bonuses before the round-start trigger. Reserve the
+	-- casting round so Regeneration actually ticks the advertised number of times.
+	if self.eventScript == "h5RegenTick" or self.eventScript == "heroes-memorial:h5RegenTick" then
+		turns = math.max(1, turns or 1) + 1
+	end
 	if self.eventScript == "h5PlagueTick" and Proxy.trial(server) then
 		-- Round 375: AI simulation branch (Plague). Combat scripts on stacks are worth 0 in the AI's estimate, so it was never cast;
 		-- in the simulation it instead deducts damage per action x rounds (at most 3) x 0.6 at once; real casts do not go through here
@@ -38,6 +43,27 @@ function Script:apply(mechanics, server, target)
 	for _, dest in ipairs(target) do
 		local unit = dest.unit
 		if unit and unit:isAlive() then
+			-- A new Celestial Shield starts with its full newly calculated capacity.
+			-- The native non-cumulative update only extends duration, not val or addInfo.
+			if self.eventScript == "h5ShieldTick" or self.eventScript == "heroes-memorial.h5:h5ShieldTick" then
+				local old = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER", sourceType = ENUM.BonusSource.spellEffect }):filter(function(b)
+					return b:getSourceID() == spellKey
+				end)
+				if old:size() > 0 then server:removeUnitBonuses(battle, unit, old) end
+				local used = unit:getBonuses({ type = "H5_SHIELD_USED_H5C" })
+				if used:size() > 0 then server:removeUnitBonuses(battle, unit, used) end
+			end
+			local parameters = self.eventParameters
+			if self.eventScript == "heroes-memorial.h7:h7CelestialArmor" then
+				-- A recast replaces the depleted shield; retain mastery when the pool is rewritten.
+				local old = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER", sourceType = ENUM.BonusSource.spellEffect }):filter(function(b)
+					return b:getSourceID() == spellKey and b:getStacking() == spellKey
+				end)
+				Proxy.removeExact(server, battle, unit, old)
+				parameters = {}
+				for k, v in pairs(self.eventParameters or {}) do parameters[k] = v end
+				parameters.attachLevel = mechanics:getEffectLevel()
+			end
 			local d = {
 				type = "BATTLE_EVENT_TRIGGER",
 				subtype = self.eventScript,
@@ -48,7 +74,7 @@ function Script:apply(mechanics, server, target)
 				sourceID = spellKey,
 				sourceSecondaryID = mechanics:getEffectLevel(), -- Round 339: since engine 89ce99f1, omitting the casting level means "any level", and looking at a stack's spell status reads the description with that level out of range, giving garbage (log: Unable to find localization); the level is stated
 				stacking = spellKey,
-				addInfo = self.eventParameters
+				addInfo = parameters
 			}
 			if self.icon then d.icon = self.icon end
 			server:addUnitBonus(battle, unit, d, false)

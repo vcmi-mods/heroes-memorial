@@ -46,7 +46,7 @@ local function ensureTick(server, battle)
 	end)
 	if #any > 0 then return end
 	server:addBattleBonus(battle, {
-		type = "BATTLE_EVENT_TRIGGER", subtype = "h4Proc", val = 0, hidden = true, addInfo = { mode = "tick" },
+		type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h4:h4Proc", val = 0, hidden = true, addInfo = { mode = "tick" },
 		duration = "ONE_BATTLE", sourceType = "OTHER", stacking = "h4ProcTick"
 	})
 end
@@ -146,7 +146,7 @@ function Script:apply(mechanics, server, target)
 		local martyr, prot = target[1] and target[1].unit, target[2] and target[2].unit
 		if not martyr or not prot then return end
 		server:addUnitBonus(battle, prot, {
-			type = "BATTLE_EVENT_TRIGGER", subtype = "h4Proc", val = martyr:unitID() + 1, addInfo = { mode = "martyrProt" },
+			type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h4:h4Proc", val = martyr:unitID() + 1, addInfo = { mode = "martyrProt" },
 			duration = "ONE_BATTLE", sourceType = "SPELL_EFFECT", sourceID = key, sourceSecondaryID = mechanics:getEffectLevel(),
 			stacking = "h4Martyr", hidden = true
 		}, false)

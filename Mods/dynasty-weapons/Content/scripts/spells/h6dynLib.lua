@@ -61,8 +61,8 @@ end
 
 --- With the Ring of Oblivion (HotA) in play, resurrection effects only heal, no resurrection (checklist section 10); without HotA the type does not exist, guarded by pcall
 function Lib.ringOfOblivion(unit)
-	local ok, v = pcall(function() return unit:getBonusesValue({ type = "HOTA_RING_OF_OBLIVION" }) end)
-	return ok and v and v > 0
+	local ok, v = pcall(function() return unit:hasBonuses({ type = "HOTA_RING_OF_OBLIVION" }) end)
+	return ok and v == true
 end
 
 --- Copies a bonus description (table in json form), fills in default duration and source, and adds it to the stack
@@ -227,11 +227,16 @@ end
 
 --- Heavenly Armor / Frost Armor: absorb with the shield first, return the damage still to be dealt
 local SHIELD_ON, SHIELD_LEFT = "H6DYN_SHIELD_ON", "H6DYN_SHIELD_LEFT"
+-- Separate capacity calculation from charging: post-hit healing may be limited.
+function Lib.shieldCapacity(unit, amount)
+	if amount <= 0 or unit:getBonusesValue({ type = SHIELD_ON }) <= 0 then return 0 end
+	return math.max(0, math.min(amount, unit:getBonusesValue({ type = SHIELD_LEFT })))
+end
+
 function Lib.absorb(server, battle, unit, amount)
-	if amount <= 0 or unit:getBonusesValue({ type = SHIELD_ON }) <= 0 then return amount, 0 end
-	local left = unit:getBonusesValue({ type = SHIELD_LEFT })
-	local absorbed = math.min(amount, left)
+	local absorbed = Lib.shieldCapacity(unit, amount)
 	if absorbed <= 0 then return amount, 0 end
+	local left = unit:getBonusesValue({ type = SHIELD_LEFT })
 	Lib.setCounter(server, battle, unit, SHIELD_LEFT, left - absorbed)
 	if left - absorbed <= 0 then
 		server:removeUnitBonuses(battle, unit, unit:getBonuses({ type = SHIELD_ON }))
@@ -266,7 +271,7 @@ end
 function Lib.status(server, battle, target, name, caster)
 	if not target or not target:isAlive() or not name or name == "" then return end
 	if not server:describeChanges() then return end   -- Not cast during the AI simulation (checklist: Lua skips the AI simulation with describeChanges)
-	local sp = LIBRARY:getSpellByName("kad-mechanics:" .. name)
+	local sp = LIBRARY:getSpellByName("heroes-memorial:" .. name)
 	if not sp then return end
 	if caster == nil or not caster:isAlive() then
 		local side = target:getSide()

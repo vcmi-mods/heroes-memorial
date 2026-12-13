@@ -1805,10 +1805,10 @@
 	"mapObject.heroes-memorial.h7.h7MemorialSwapMid.h7MemorialSwapMid.name": "英雄无敌7纪念·中级换兵所",
 	"mapObject.heroes-memorial.h7.h7MemorialSwapMid.h7MemorialSwapMid.onEmpty": "{英雄无敌7纪念·中级换兵所}\n\n你的部队里没有能在这里换的兵：这里只换原版七族兵和英雄无敌7同阵营的1～5级兵，以及把缩小、降级的部队变回原兵（1～5级和8级以上）。",
 	"mapObject.heroes-memorial.h7.h7MemorialSwapMid.h7MemorialSwapMid.onSelect": "{英雄无敌7纪念·中级换兵所}\n\n选一个图标：图标是换成后的兵种，选中后你军中对应的那种部队全部换过去。一次只换一种兵，要换别的再按空格键重新拜访。可换的是原版七族兵和英雄无敌7同阵营的1～5级兵（基础兵换基础兵，升级兵之间随意互换），缩小、降级的部队可以变回原兵。免费，不限次数；换成更贵的战争之潮、第三升级形态时按只数补差价。",
-	"mapObject.heroes-memorial.h7.h7WarfareSmithy.h7WarfareSmithy.description": "{H7纪念铁匠铺}\n\n纪念英雄无敌7的铁匠铺。由英雄无敌7某一族1～7级的大军镇守，还带着该族的5级军备单位。击败守军后，有初级以上炮术、工程学或急救术的英雄可以在这里领取对应位置的标记：之后开战时，英雄的原版器械换成本族的英雄无敌7军备单位（炮术：弩车、弹药车位；工程学：投石车位；急救术：急救帐篷位）。\n等级：对应技能初级2级、中级3级、高级4级；同时有炮术、工程学、急救术时5级（不死帝王的死神术算三项都有）。学了新技能可以再来领。",
+	"mapObject.heroes-memorial.h7.h7WarfareSmithy.h7WarfareSmithy.description": "{H7纪念铁匠铺}\n\n纪念英雄无敌7的铁匠铺。由英雄无敌7某一族1～7级的大军镇守。击败守军后，有初级以上炮术、工程学或急救术的英雄可以在这里领取对应位置的标记：之后开战时，英雄的原版器械换成本族的英雄无敌7军备单位（炮术：弩车、弹药车位；工程学：投石车位；急救术：急救帐篷位）。\n等级：对应技能初级2级、中级3级、高级4级；同时有炮术、工程学、急救术时5级（不死帝王的死神术算三项都有）。学了新技能可以再来领。",
 	"mapObject.heroes-memorial.h7.h7WarfareSmithy.h7WarfareSmithy.name": "H7纪念铁匠铺",
 	"mapObject.heroes-memorial.h7.h7WarfareSmithy.h7WarfareSmithy.onEmpty": "{H7纪念铁匠铺}\n\n要有初级以上的炮术、工程学或急救术，才能在这里领取军备单位的标记。",
-	"mapObject.heroes-memorial.h7.h7WarfareSmithy.h7WarfareSmithy.onGuarded": "{H7纪念铁匠铺}\n\n英雄无敌7某一族的大军镇守着铁匠铺，还带着该族的5级军备单位。要进攻吗？",
+	"mapObject.heroes-memorial.h7.h7WarfareSmithy.h7WarfareSmithy.onGuarded": "{H7纪念铁匠铺}\n\n英雄无敌7某一族的大军镇守着铁匠铺。要进攻吗？",
 	"mapObject.heroes-memorial.h7.h7WarfareSmithy.h7WarfareSmithy.rewards.0": "{H7纪念铁匠铺}\n你有炮术：拿到弩车位、弹药车位的标记。",
 	"mapObject.heroes-memorial.h7.h7WarfareSmithy.h7WarfareSmithy.rewards.1": "{H7纪念铁匠铺}\n你有工程学：拿到投石车位的标记。",
 	"mapObject.heroes-memorial.h7.h7WarfareSmithy.h7WarfareSmithy.rewards.10": "{H7纪念铁匠铺}\n只有英雄无敌7七族（圣堂、学院、墓园、据点、森林、地下城、堡垒）的英雄才能换上本族的军备单位，你的英雄不属于这七族。",
@@ -2375,5 +2375,7 @@
 	"spell.heroes-memorial.h7.h7wfTentHeal.description.none": "{帐篷治疗}\n治疗帐篷为一支友军回复生命（亡灵无效）。",
 	"spell.heroes-memorial.h7.h7wfTentHeal.name": "帐篷治疗",
 	"battleAction.heroes-memorial.h7.h7ShootThenMove.tooltip": "射后移动：先射击一个敌军，本回合还能再移动一次",
-	"battleAction.heroes-memorial.h7.h7MoveThenShoot.tooltip": "移后射击：先移动到身边没有敌军的格子，本回合还能再射击一次"
+	"battleAction.heroes-memorial.h7.h7MoveThenShoot.tooltip": "移后射击：先移动到身边没有敌军的格子，本回合还能再射击一次",
+	"core.bonus.H7_MOBILE_MOVED_H7C.description": "{移后射击}\n本轮已移动，仍可射击。",
+	"core.bonus.H7_MOBILE_SHOT_H7C.description": "{射后移动}\n本轮已射击，仍可移动。"
 }

@@ -139,7 +139,8 @@ end
 -- Crippling Sting: this hit deals half damage and is not retaliated; the target cannot retaliate until the end of the next round (retaliation ban only, 0.15)
 ARM.H7_STING_ARMED_H7C = function(battle, c, e)
 	local hits = { { e, T.est(c, e, 50, false) } }
-	local extra = T.val(c, T.est(e, c, 100, false)) + T.val(e, e:getAvailableHealth()) * Proxy.controlRatio(1, 0.15)
+	local avoided = e:ableToRetaliate() and not c:hasBonuses({ type = "BLOCKS_RETALIATION" }) and T.val(c, T.est(e, c, 100, false)) or 0
+	local extra = avoided + T.val(e, e:getAvailableHealth()) * Proxy.controlRatio(1, 0.15)
 	return hits, extra
 end
 local RANGED = { H7_NOVA_ARMED_H7C = true, H7_SCATTER_ARMED_H7C = true, H7_LEAF_ARMED_H7C = true, H7_IMPLODE_ARMED_H7C = true }
@@ -147,7 +148,9 @@ local RANGED = { H7_NOVA_ARMED_H7C = true, H7_SCATTER_ARMED_H7C = true, H7_LEAF_
 --- Value of a normal attack (the hit it would make without preparing; retaliation deducted in melee)
 local function plain(battle, c, e, ranged)
 	local v = T.val(e, T.est(c, e, 100, ranged))
-	if not ranged and not e:isShooter() then v = v - T.val(c, T.est(e, c, 100, false)) end
+	if not ranged and e:ableToRetaliate() and not c:hasBonuses({ type = "BLOCKS_RETALIATION" }) then
+		v = v - T.val(c, T.est(e, c, 100, false))
+	end
 	return v
 end
 
@@ -155,7 +158,7 @@ function T.arm(server, battle, caster, mark)
 	local f = ARM[mark]
 	if f == nil then return end
 	local ranged = RANGED[mark] or false
-	if ranged and (not caster:isShooter() or enemyAdjacent(battle, caster)) then return end
+	if ranged and (not caster:canShoot() or enemyAdjacent(battle, caster)) then return end
 	local best, bestHits, bestExtra, bestGain = nil, nil, 0, 0
 	for _, e in ipairs(battle:getUnitsIf(function(x) return Proxy.hostile(battle, caster, x) end)) do
 		if ranged or T.reach(caster, e) then
@@ -251,7 +254,7 @@ end
 --- a melee stack teleports next to an enemy it could not reach this round: 0.6 x one attack
 function T.runeTeleport(server, battle, caster, land)
 	local near = battle:getUnitsIf(function(x) return Proxy.hostile(battle, caster, x) and Proxy.unitDistance(x, land) <= 1 end)
-	if caster:isShooter() then
+	if caster:canShoot() then
 		if not enemyAdjacent(battle, caster) or #near > 0 then return end
 		local best, bv = nil, 0
 		for _, e in ipairs(battle:getUnitsIf(function(x) return Proxy.hostile(battle, caster, x) end)) do
@@ -299,7 +302,7 @@ function T.runePlace(server, battle, caster, centersNew, centersCur)
 	local side = caster:getSide()
 	local gain = shareValue(battle, side, centersNew) - shareValue(battle, side, centersCur)
 	if gain <= 0 then return end
-	local ranged = caster:isShooter() and not enemyAdjacent(battle, caster)
+	local ranged = caster:canShoot() and not enemyAdjacent(battle, caster)
 	local alt = 0
 	for _, e in ipairs(battle:getUnitsIf(function(x) return Proxy.hostile(battle, caster, x) end)) do
 		if ranged or T.reach(caster, e) then alt = math.max(alt, plain(battle, caster, e, ranged)) end
@@ -323,8 +326,8 @@ function T.rune(server, battle, stone, kind, mode, inAura, amount, auraPoints)
 		for _, u in ipairs(allies) do
 			local e = Proxy.nearestHostile(battle, u)
 			if e ~= nil then
-				if kind == "fortune" then value = value + T.val(e, T.est(u, e, 100, u:isShooter())) * 0.04 * extra
-				elseif kind == "destruction" then value = value + T.val(e, T.est(u, e, 100, u:isShooter())) * math.min(0.05 * extra, 1)
+				if kind == "fortune" then value = value + T.val(e, T.est(u, e, 100, u:canShoot())) * 0.04 * extra
+				elseif kind == "destruction" then value = value + T.val(e, T.est(u, e, 100, u:canShoot())) * math.min(0.05 * extra, 1)
 				else value = value + T.val(u, Proxy.threat(battle, u)) * math.min(0.025 * extra, 0.7) end
 			end
 		end
@@ -335,7 +338,7 @@ function T.rune(server, battle, stone, kind, mode, inAura, amount, auraPoints)
 			for _, e in ipairs(Proxy.adjacent(battle, u, function(x) return Proxy.hostile(battle, u, x) end)) do
 				if inAura(e) then
 					if not e:isShooter() then value = value + T.val(u, T.est(e, u, 100, false)) * 0.3 end
-					if u:isShooter() then value = value + T.val(e, T.est(u, e, 50, true)) end
+					if u:canShoot() then value = value + T.val(e, T.est(u, e, 50, true)) end
 				end
 			end
 		end

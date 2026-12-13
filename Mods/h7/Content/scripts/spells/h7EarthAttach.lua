@@ -10,6 +10,7 @@
 ---   stacking      stacking group (one per group, recasting refreshes), default the spell name
 local Base = require("spells/unitEffect")
 local Lib = require("spells/h5SpellLib")
+local Proxy = require("lib/kadAiProxy")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
@@ -32,6 +33,12 @@ function Script:apply(mechanics, server, target)
 			local val = math.floor(raw)
 			if self.adjust then val = Lib.adjust(mechanics, unit, raw) end
 			if val > 0 then
+				-- Native updates only extend duration. Replace this spell's event to refresh value and duration mode.
+				local stacking = self.stacking or spellKey
+				local old = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER", sourceType = ENUM.BonusSource.spellEffect }):filter(function(b)
+					return b:getSourceID() == spellKey and b:getStacking() == stacking
+				end)
+				Proxy.removeExact(server, battle, unit, old)
 				local d = {
 					type = "BATTLE_EVENT_TRIGGER",
 					subtype = self.eventScript,

@@ -7,7 +7,7 @@ Script.__index = Script
 
 function Script:isAvailable(battle, unit, option)
 	if M.inPhase(unit) then return false end
-	return Base.isAvailable(self, battle, unit, option) and unit:canMove()
+	return Base.isAvailable(self, battle, unit, option) and unit:canMove() and unit:getMovementRange() > 0
 end
 
 function Script:getPriority(battle, option, unit, target)
@@ -15,7 +15,7 @@ function Script:getPriority(battle, option, unit, target)
 end
 
 function Script:validate(battle, action, problem)
-	if M.inPhase(action.actor) then return false end
+	if M.inPhase(action.actor) or not action.actor:canMove() or action.actor:getMovementRange() <= 0 then return false end
 	return Base.validate(self, battle, action, problem)
 end
 

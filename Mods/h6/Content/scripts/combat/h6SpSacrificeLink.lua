@@ -11,8 +11,8 @@ local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
 local function ring(u)
-	local ok, v = pcall(function() return u:getBonusesValue({ type = "HOTA_RING_OF_OBLIVION" }) end)
-	return ok and v and v > 0
+	local ok, v = pcall(function() return u:hasBonuses({ type = "HOTA_RING_OF_OBLIVION" }) end)
+	return ok and v == true
 end
 
 function Script:findPartner(battle)
@@ -25,15 +25,16 @@ function Script:transfer(server, battle, unit, lost)
 	if lost <= 0 then return 0 end
 	local p = self:findPartner(battle)
 	if p == nil or not p:isAlive() then S.removeSpell(server, battle, unit, self.spell); return 0 end
-	server:healUnit(battle, unit, lost, ring(unit) and ENUM.HealLevel.heal or ENUM.HealLevel.resurrect, ENUM.HealPower.permanent)
-	local dmg = math.floor(lost * (100 - (self.reduce or 33)) / 100)
+	local restored = server:healUnit(battle, unit, lost, ring(unit) and ENUM.HealLevel.heal or ENUM.HealLevel.resurrect, ENUM.HealPower.permanent) or 0
+	if restored <= 0 then return 0 end
+	local dmg = math.floor(restored * (100 - (self.reduce or 33)) / 100)
 	if dmg > 0 then
 		local _, killed = server:damageUnit(battle, p, dmg)
 		if server:describeChanges() then BattleLog.creaturesPerish(server, battle, p, killed) end
 	end
 	if not p:isAlive() then S.removeSpell(server, battle, unit, self.spell) end
 	if server:describeChanges() then server:refreshBattleUnits(battle) end
-	return lost
+	return restored
 end
 
 function Script:onBeforeAttacked(server, battle, unit, other, payload)

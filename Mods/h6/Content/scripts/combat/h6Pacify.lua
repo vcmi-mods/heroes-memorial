@@ -24,7 +24,13 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	local spell = L.spell(self.spell or "heroes-memorial.h6:h6Pacified")
 	if spell == nil then return end
 	server:applySpellEffects(battle, unit, spell, { target }, 3, 1, false)
-	L.log(server, battle, "H6_PACIFY_H6C", 1, { L.name(unit), L.name(target) }, {})
+	-- applySpellEffects respects spell immunity. Only report an active Pacified effect.
+	local applied = target:getBonuses({ type = "NOT_ACTIVE", sourceType = ENUM.BonusSource.spellEffect }):filter(function(b)
+		return b:getSourceID() == spell:getJsonKey()
+	end)
+	if applied:size() > 0 then
+		L.log(server, battle, "H6_PACIFY_H6C", 1, { L.name(unit), L.name(target) }, {})
+	end
 end
 
 return Script

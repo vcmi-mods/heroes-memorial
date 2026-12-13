@@ -11,8 +11,8 @@ local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
 local function ring(u)
-	local ok, v = pcall(function() return u:getBonusesValue({ type = "HOTA_RING_OF_OBLIVION" }) end)
-	return ok and v and v > 0
+	local ok, v = pcall(function() return u:hasBonuses({ type = "HOTA_RING_OF_OBLIVION" }) end)
+	return ok and v == true
 end
 
 local function others(battle, unit)
@@ -35,8 +35,8 @@ function Script:onAfterAttacked(server, battle, unit, other, payload)
 	local rest = L.unhealed(unit, other, dealt)
 	if rest > 0 then
 		local level = ring(unit) and ENUM.HealLevel.heal or ENUM.HealLevel.resurrect
-		server:healUnit(battle, unit, rest, level, ENUM.HealPower.permanent)
-		L.addHealed(server, battle, unit, other, rest)
+		local restored = server:healUnit(battle, unit, rest, level, ENUM.HealPower.permanent) or 0
+		L.addHealed(server, battle, unit, other, restored)
 	end
 	L.removeByStacking(server, battle, unit, "H6_MM_FEIGN_H6C", "h6MmFeign")
 	L.log(server, battle, "H6_MM_STATUS_H6C", 3, { L.name(unit) }, {})

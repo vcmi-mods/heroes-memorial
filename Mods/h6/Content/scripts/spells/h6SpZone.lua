@@ -16,7 +16,8 @@ local S = require("lib/h6SpLib")
 local Proxy = require("lib/kadAiProxy")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
-local BLANK = "h5/fx/fx_blank"
+-- H7 is a declared dependency of H6; H5 is optional.
+local BLANK = "h7/fx/h7dBlank"
 
 local function blocked(battle, h)
 	return battle:getUnitByPos(h, true) ~= nil or #(battle:getObstaclesOnPos(h, false) or {}) > 0

@@ -2367,5 +2367,8 @@
 	"spell.heroes-memorial.h6.h6Wounded.description.basic": "{致残之伤}\n\n阴影豹的致残创伤：速度 -3，持续 2 回合。",
 	"spell.heroes-memorial.h6.h6Wounded.description.expert": "{致残之伤}\n\n阴影豹的致残创伤：速度 -3，持续 2 回合。",
 	"spell.heroes-memorial.h6.h6Wounded.description.none": "{致残之伤}\n\n阴影豹的致残创伤：速度 -3，持续 2 回合。",
-	"spell.heroes-memorial.h6.h6Wounded.name": "致残之伤"
+	"spell.heroes-memorial.h6.h6Wounded.name": "致残之伤",
+	"core.bonus.H6_MM_STATUS_H6C.description": "{H6纪念圣所}\n用于战斗日志。",
+	"core.bonus.H6_RC_GATE_ON_H6C.description": "{H6异界门}\n英雄拥有亚山之泪的异界之门技能。",
+	"core.bonus.H6_RC_RAGE_ON_H6C.description": "{H6血怒}\n英雄拥有亚山之泪的血怒技能。"
 }

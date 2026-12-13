@@ -51,7 +51,8 @@
 			"9": "%s enter Battle Rage.",
 			"10": "The Slaying Blade of %s deals %d extra damage.",
 			"11": "The Soul Stealer of %s kills %d enemies.",
-			"12": "%s land a Lethal Blow for %d extra damage."
+			"12": "%s land a Lethal Blow for %d extra damage.",
+			"13": "%s takes %d poison damage."
 		}
 	},
 	"H5_PIERCING_H5C": {
@@ -344,7 +345,7 @@
 		"hidden": true,
 		"creatureNature": false,
 		"valueDescriptions": {
-			"1": "%s turn traitor and defect to the enemy!"
+			"1": "Treachery: %s defected to the enemy!"
 		}
 	},
 	"H5_BEAR_ROAR_H5C": {
@@ -375,7 +376,7 @@
 		},
 		"description": "{Follower of Light}\nWhen your hero or units cast Light Magic on an ally (except damage spells and Transposition), it gains the same effect at Expert level.",
 		"valueDescriptions": {
-			"900001": "%s follow the Light and also receive %s."
+			"900001": "Follower of Light: %s also affected by %s."
 		}
 	},
 	"H5_MANEUVER_H5C": {
@@ -403,14 +404,14 @@
 		"hidden": true,
 		"creatureNature": false,
 		"valueDescriptions": {
-			"1": "%s drain mana from %s, restoring %d HP."
+			"1": "Mana Drain: %s siphoning mana from %s, restoring %d HP."
 		}
 	},
 	"H5_RAGE_LOG_H5C": {
 		"hidden": true,
 		"creatureNature": false,
 		"valueDescriptions": {
-			"1": "%s reach Blood Rage level %d!",
+			"1": "Blood Rage of %s: level %d reached!",
 			"2": "The rage of %s absorbs %d damage."
 		}
 	},
@@ -604,7 +605,7 @@
 		"hidden": true,
 		"creatureNature": false,
 		"valueDescriptions": {
-			"1": "%s turn invisible for %d rounds."
+			"1": "Invisibility: %s hidden for %d rounds."
 		}
 	},
 	"H5_BERSERKER_SHOW_H5C": {

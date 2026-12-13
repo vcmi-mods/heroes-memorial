@@ -40,10 +40,11 @@ function Script:onRoundStart(server, battle, unit, other)
 			for _, victim in ipairs(victims) do
 				local dmg = A.attackDamage(server, griffin, victim, self.pct or 75, false)
 				server:showBattleAnimation(battle, { { unit = victim } }, "h5/fx/fx_diveStrike", "ERTHQUAK", 1.0, true)
+				local victimName = victim:getCreature():getNameTextID(victim:getCount())
 				local dealt, killed = server:damageUnit(battle, victim, dmg)
 				server:appendLog(battle, {
 					append         = { "core.bonus." .. self.mark .. ".description.2" },
-					replaceStrings = { name, victim:getCreature():getNameTextID(victim:getCount()) },
+					replaceStrings = { name, victimName },
 					replaceNumbers = { dealt }
 				})
 				BattleLog.creaturesPerish(server, battle, victim, killed)
