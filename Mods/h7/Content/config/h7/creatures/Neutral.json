@@ -1442,6 +1442,7 @@
 			"map": "h7/FireElemental/map.json",
 			"mapMask": [
 				"VV",
+				"VV",
 				"VA"
 			],
 			"mapAttackFromLeft": "h7/FireElemental/map/atkL.png",

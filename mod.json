@@ -8,7 +8,7 @@
 		],
 		"description": "把《英雄无敌》4、5、6、7 代的兵种、魔法、能力和地图物件搬进 VCMI，尽量贴近原作。每一代是一个子 mod，可以单独关闭。素材来自《英雄无敌》4、5、6、7 代原版（© Ubisoft），由作者渲染转换为 VCMI 格式；部分图标、头像、地图物件和战斗特效用 AI（OpenArt）制作或在原画基础上重绘。攻城槌脚本来自 Karyoplasma 的 batteringRam mod。非商业同人作品，与 Ubisoft 无关。"
 	},
-	"version": "0.1.3",
+	"version": "0.1.4",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/heroes-memorial",
 	"changelog": {
@@ -31,6 +31,11 @@
 			"Heroes V: Pack Hunter wolves next to the target now really join the attack (with animation; the target retaliates as usual)",
 			"Heroes VII and VI: the Marauder Centaur, Medusa Sorceress and Mother Breeder get two action buttons, Shoot then Move and Move then Shoot, in place of the old free-shooting approximation; the Heroes VI submod now requires the Heroes VII submod",
 			"Updated for the current VCMI 1.8 development builds (December 2026): battle scripts use the renamed battle event API; please update VCMI"
+		],
+		"0.1.4": [
+			"Adventure map images of the Rakshasa Kshatri (H5), Light Elemental (H6) and Fire Elemental (H7) redrawn at 64x96, with matching map footprints",
+			"Heroes VI Gating descriptions now also say that the skill reduces and strengthens Gating spells",
+			"Heroes IV Swallow ability icon redrawn"
 		]
 	},
 	"modType": "Creatures",

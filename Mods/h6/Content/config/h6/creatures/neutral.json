@@ -1417,6 +1417,7 @@
 			"map": "h6/units/h6NeutralLightElemental/map.json",
 			"mapMask": [
 				"VV",
+				"VV",
 				"VA"
 			],
 			"mapAttackFromLeft": "h6/units/h6NeutralLightElemental/map/atkL.png",

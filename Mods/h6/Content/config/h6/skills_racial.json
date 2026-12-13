@@ -43,10 +43,10 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Gating}\n\nGrants the ability to gate Imps, Gogs, and Hell Hounds.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I and II (no Spell Book needed). Only affects H6 Inferno units."
+			"description": "{Basic Gating}\n\nReduces the Spell Points the hero spends on Gating spells.\nAllows the hero to gate Imps, Gogs, and Hell Hounds.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I and II (no Spell Book needed). Only affects H6 Inferno units."
 		},
 		"advanced": {
-			"description": "{Advanced Gating}\n\nGrants the ability to gate Demons, Pit Fiends, and Succubi in addition to previous creatures.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, and III (no Spell Book needed). Only affects H6 Inferno units.",
+			"description": "{Advanced Gating}\n\nReduces the Spell Points the hero spends on Gating spells and increases their effect.\nAllows the hero to gate Demons, Pit Fiends, and Succubi.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, and III (no Spell Book needed). Only affects H6 Inferno units.",
 			"effects": {
 				"h6RcGatingIII": {
 					"type": "SPELL",
@@ -57,7 +57,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Gating}\n\nGrants the ability to gate Efreet, Hell Steeds, and Devils in addition to previous creatures.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, III, and IV (no Spell Book needed). Only affects H6 Inferno units.",
+			"description": "{Expert Gating}\n\nReduces the Spell Points the hero spends on Gating spells and maximizes their effect.\nAllows the hero to gate Efreet, Hell Steeds, and Devils.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, III, and IV (no Spell Book needed). Only affects H6 Inferno units.",
 			"effects": {
 				"h6RcGatingIII": {
 					"type": "SPELL",
@@ -118,10 +118,10 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Gating}\n\nGrants the ability to gate Imps, Gogs, and Hell Hounds.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I and II (no Spell Book needed). Only affects H6 Inferno units."
+			"description": "{Basic Gating}\n\nReduces the Spell Points the hero spends on Gating spells.\nAllows the hero to gate Imps, Gogs, and Hell Hounds.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I and II (no Spell Book needed). Only affects H6 Inferno units."
 		},
 		"advanced": {
-			"description": "{Advanced Gating}\n\nGrants the ability to gate Demons, Pit Fiends, and Succubi in addition to previous creatures.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, and III (no Spell Book needed). Only affects H6 Inferno units.",
+			"description": "{Advanced Gating}\n\nReduces the Spell Points the hero spends on Gating spells and increases their effect.\nAllows the hero to gate Demons, Pit Fiends, and Succubi.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, and III (no Spell Book needed). Only affects H6 Inferno units.",
 			"effects": {
 				"h6RcGatingIII": {
 					"type": "SPELL",
@@ -132,7 +132,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Gating}\n\nGrants the ability to gate Efreet, Hell Steeds, Devils, and Arch Devils in addition to previous creatures.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, III, and IV (no Spell Book needed). Only affects H6 Inferno units.",
+			"description": "{Expert Gating}\n\nReduces the Spell Points the hero spends on Gating spells and maximizes their effect.\nAllows the hero to gate Efreet, Hell Steeds, Devils, and Arch Devils.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, III, and IV (no Spell Book needed). Only affects H6 Inferno units.",
 			"effects": {
 				"h6RcGatingIII": {
 					"type": "SPELL",
@@ -193,10 +193,10 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Gating}\n\nGrants the ability to gate Imps, Gogs, and Hell Hounds.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I and II (no Spell Book needed). Only affects H6 Inferno units."
+			"description": "{Basic Gating}\n\nReduces the Spell Points the hero spends on Gating spells.\nAllows the hero to gate Imps, Gogs, and Hell Hounds.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I and II (no Spell Book needed). Only affects H6 Inferno units."
 		},
 		"advanced": {
-			"description": "{Advanced Gating}\n\nGrants the ability to gate Demons, Pit Fiends, and Succubi in addition to previous creatures.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, and III (no Spell Book needed). Only affects H6 Inferno units.",
+			"description": "{Advanced Gating}\n\nReduces the Spell Points the hero spends on Gating spells and increases their effect.\nAllows the hero to gate Demons, Pit Fiends, and Succubi.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, and III (no Spell Book needed). Only affects H6 Inferno units.",
 			"effects": {
 				"h6RcGatingIII": {
 					"type": "SPELL",
@@ -207,7 +207,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Gating}\n\nGrants the ability to gate Efreet, Hell Steeds, Nightmares, and Devils in addition to previous creatures.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, III, and IV (no Spell Book needed). Only affects H6 Inferno units.",
+			"description": "{Expert Gating}\n\nReduces the Spell Points the hero spends on Gating spells and maximizes their effect.\nAllows the hero to gate Efreet, Hell Steeds, Nightmares, and Devils.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, III, and IV (no Spell Book needed). Only affects H6 Inferno units.",
 			"effects": {
 				"h6RcGatingIII": {
 					"type": "SPELL",
@@ -268,10 +268,10 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Gating}\n\nGrants the ability to gate Imps, Gogs, and Hell Hounds.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I and II (no Spell Book needed). Only affects H6 Inferno units."
+			"description": "{Basic Gating}\n\nReduces the Spell Points the hero spends on Gating spells.\n\nAllows the hero to gate Imps, Gogs, and Hell Hounds.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I and II (no Spell Book needed). Only affects H6 Inferno units."
 		},
 		"advanced": {
-			"description": "{Advanced Gating}\n\nGrants the ability to gate Demons, Pit Fiends, Succubi, and Succubus Seducers in addition to previous creatures.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, and III (no Spell Book needed). Only affects H6 Inferno units.",
+			"description": "{Advanced Gating}\n\nReduces the Spell Points the hero spends on Gating spells and increases their effect.\n\nAllows the hero to gate Demons, Pit Fiends, Succubi, and Succubus Seducers.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, and III (no Spell Book needed). Only affects H6 Inferno units.",
 			"effects": {
 				"h6RcGatingIII": {
 					"type": "SPELL",
@@ -282,7 +282,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Gating}\n\nGrants the ability to gate Efreet, Hell Steeds, and Devils in addition to previous creatures.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, III, and IV (no Spell Book needed). Only affects H6 Inferno units.",
+			"description": "{Expert Gating}\n\nReduces the Spell Points the hero spends on Gating spells and maximizes their effect.\n\nAllows the hero to gate Efreet, Hell Steeds, and Devils.\n\n{H6 Gating}\nH6 Inferno units build Gating charge when attacking (max 400); the hero can cast Gating I, II, III, and IV (no Spell Book needed). Only affects H6 Inferno units.",
 			"effects": {
 				"h6RcGatingIII": {
 					"type": "SPELL",
@@ -330,10 +330,10 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Blood Rage}\n\nBasic Blood Rage allows the hero's Stronghold units to accumulate up to 5 Rage Levels in combat. Each Rage Level gives bonuses to the unit's stats:\n\n{1}: +1 Damage, {2}: +1 Attack, {3}: +1 Health, {4}: +1 Defense, {5}: +1 Speed\n\nThe bonuses of all achieved Rage Levels are cumulative. Units gain +3 Rage Levels when a buffing Warcry is cast; +2 Rage Levels when they attack; +1 Rage Levels when they take damage; -1 Rage levels when they move, and -2 Rage Levels when they take a defensive stance.\n\n{H6 Blood Rage}\nBlood Rage charge: whenever any unit on the battlefield takes damage, it gains +16 for enemy losses and +8 for friendly losses (damage over time does not count); the bar fills at 400.\nAt the start of each round, Blood Rage automatically activates at the level matching the number of filled charge tiers (max level II), spending that much charge:\nAll your H6 Stronghold units get that Blood Rage level for the round:\n  Blood Rage I: +1 Speed\n  Blood Rage II: +1 Speed, +2 Attack\nOnly affects H6 Stronghold units (they are not affected by Tears of Ashan Blood Rage)."
+			"description": "{Basic Blood Rage}\n\nBasic Blood Rage lets the hero's units accumulate up to 5 Rage Levels in combat. Each Rage Level grants bonuses to creature stats:\n\n{1}: +1 Damage, {2}: +1 Attack, {3}: +1 Hit Points, {4}: +1 Defense, {5}: +1 Speed\n\nThe bonuses of all achieved Rage Levels are cumulative. When a buffing Warcry is cast, your Blood Rage units gain Rage Levels (Call of Blood and Rallying Cry +2, Word of the Chief +3, Battlecry +4; the same Warcry does not stack); +2 Rage Levels when attacking; +1 Rage Level when taking damage; -1 Rage Level when moving; -2 Rage Levels when defending.\n\n{H6 Blood Rage}\nBlood Rage charge: whenever any unit on the battlefield takes damage, it gains +16 for enemy losses and +8 for friendly losses (damage over time does not count); the bar fills at 400.\nAt the start of each round, Blood Rage automatically activates at the level matching the number of filled charge tiers (max level II), spending that much charge:\nAll your H6 Stronghold units get that Blood Rage level for the round:\n  Blood Rage I: +1 Speed\n  Blood Rage II: +1 Speed, +2 Attack\nOnly affects H6 Stronghold units (they are not affected by Tears of Ashan Blood Rage)."
 		},
 		"advanced": {
-			"description": "{Advanced Blood Rage}\n\nAdvanced Blood Rage allows the hero's Stronghold units to accumulate up to 10 Rage Levels in combat. Each Rage Level gives bonuses to the unit's stats:\n\n{1}: +1 Damage, {2}: +1 Attack, {3}: +1 Health, {4}: +1 Defense, {5}: +1 Speed\n\n{6}: +2 Damage, {7}: +2 Attack, {8}: +2 Health, {9}: +2 Defense, {10}: +2 Speed\n\nThe bonuses of all achieved Rage Levels are cumulative. Units gain +3 Rage Levels when a buffing Warcry is cast; +2 Rage Levels when they attack; +1 Rage Levels when they take damage; -1 Rage levels when they move, and -2 Rage Levels when they take a defensive stance.\n\n{H6 Blood Rage}\nBlood Rage charge: whenever any unit on the battlefield takes damage, it gains +16 for enemy losses and +8 for friendly losses (damage over time does not count); the bar fills at 400.\nAt the start of each round, Blood Rage automatically activates at the level matching the number of filled charge tiers (max level III), spending that much charge:\nAll your H6 Stronghold units get that Blood Rage level for the round:\n  Blood Rage I: +1 Speed\n  Blood Rage II: +1 Speed, +2 Attack\n  Blood Rage III: +1 Speed, +2 Attack, 1 extra retaliation\nOnly affects H6 Stronghold units (they are not affected by Tears of Ashan Blood Rage).",
+			"description": "{Advanced Blood Rage}\n\nAdvanced Blood Rage lets the hero's units accumulate up to 10 Rage Levels in combat. Each Rage Level grants bonuses to creature stats:\n\n{1}: +1 Damage, {2}: +1 Attack, {3}: +1 Hit Points, {4}: +1 Defense, {5}: +1 Speed\n\n{6}: +2 Damage, {7}: +2 Attack, {8}: +2 Hit Points, {9}: +2 Defense, {10}: +2 Speed\n\nThe bonuses of all achieved Rage Levels are cumulative. When a buffing Warcry is cast, your Blood Rage units gain Rage Levels (Call of Blood and Rallying Cry +2, Word of the Chief +3, Battlecry +4; the same Warcry does not stack); +2 Rage Levels when attacking; +1 Rage Level when taking damage; -1 Rage Level when moving; -2 Rage Levels when defending.\n\n{H6 Blood Rage}\nBlood Rage charge: whenever any unit on the battlefield takes damage, it gains +16 for enemy losses and +8 for friendly losses (damage over time does not count); the bar fills at 400.\nAt the start of each round, Blood Rage automatically activates at the level matching the number of filled charge tiers (max level III), spending that much charge:\nAll your H6 Stronghold units get that Blood Rage level for the round:\n  Blood Rage I: +1 Speed\n  Blood Rage II: +1 Speed, +2 Attack\n  Blood Rage III: +1 Speed, +2 Attack, 1 extra retaliation\nOnly affects H6 Stronghold units (they are not affected by Tears of Ashan Blood Rage).",
 			"effects": {
 				"h6RcRageOn": {
 					"val": 3
@@ -341,7 +341,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Blood Rage}\n\nExpert Blood Rage allows the hero's Stronghold units to accumulate up to 15 Rage Levels in combat. Each Rage Level gives bonuses to the unit's stats:\n\n{1}: +1 Damage, {2}: +1 Attack, {3}: +1 Health, {4}: +1 Defense, {5}: +1 Speed\n\n{6}: +2 Damage, {7}: +2 Attack, {8}: +2 Health, {9}: +2 Defense, {10}: +2 Speed\n\n{11}: +3 Damage, {12}: +3 Attack, {13}: +3 Health, {14}: +3 Defense, {15}: No enemy retaliation\n\nThe bonuses of all achieved Rage Levels are cumulative. Units gain +3 Rage Levels when a buffing Warcry is cast; +2 Rage Levels when they attack; +1 Rage Levels when they take damage; -1 Rage levels when they move, and -2 Rage Levels when they take a defensive stance.\n\n{H6 Blood Rage}\nBlood Rage charge: whenever any unit on the battlefield takes damage, it gains +16 for enemy losses and +8 for friendly losses (damage over time does not count); the bar fills at 400.\nAt the start of each round, Blood Rage automatically activates at the level matching the number of filled charge tiers (max level IV), spending that much charge:\nAll your H6 Stronghold units get that Blood Rage level for the round:\n  Blood Rage I: +1 Speed\n  Blood Rage II: +1 Speed, +2 Attack\n  Blood Rage III: +1 Speed, +2 Attack, 1 extra retaliation\n  Blood Rage IV: +2 Speed, +3 Attack, 1 extra retaliation, targets cannot retaliate\nOnly affects H6 Stronghold units (they are not affected by Tears of Ashan Blood Rage).",
+			"description": "{Expert Blood Rage}\n\nExpert Blood Rage lets the hero's units accumulate up to 15 Rage Levels in combat. Each Rage Level grants bonuses to creature stats:\n\n{1}: +1 Damage, {2}: +1 Attack, {3}: +1 Hit Points, {4}: +1 Defense, {5}: +1 Speed\n\n{6}: +2 Damage, {7}: +2 Attack, {8}: +2 Hit Points, {9}: +2 Defense, {10}: +2 Speed\n\n{11}: +3 Damage, {12}: +3 Attack, {13}: +3 Hit Points, {14}: +3 Defense, {15}: No enemy retaliation\n\nThe bonuses of all achieved Rage Levels are cumulative. When a buffing Warcry is cast, your Blood Rage units gain Rage Levels (Call of Blood and Rallying Cry +2, Word of the Chief +3, Battlecry +4; the same Warcry does not stack); +2 Rage Levels when attacking; +1 Rage Level when taking damage; -1 Rage Level when moving; -2 Rage Levels when defending.\n\n{H6 Blood Rage}\nBlood Rage charge: whenever any unit on the battlefield takes damage, it gains +16 for enemy losses and +8 for friendly losses (damage over time does not count); the bar fills at 400.\nAt the start of each round, Blood Rage automatically activates at the level matching the number of filled charge tiers (max level IV), spending that much charge:\nAll your H6 Stronghold units get that Blood Rage level for the round:\n  Blood Rage I: +1 Speed\n  Blood Rage II: +1 Speed, +2 Attack\n  Blood Rage III: +1 Speed, +2 Attack, 1 extra retaliation\n  Blood Rage IV: +2 Speed, +3 Attack, 1 extra retaliation, targets cannot retaliate\nOnly affects H6 Stronghold units (they are not affected by Tears of Ashan Blood Rage).",
 			"effects": {
 				"h6RcRageOn": {
 					"val": 4

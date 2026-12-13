@@ -1405,6 +1405,7 @@
 			"map": "h5/Academy_3rd_RakshasaKshatri/map.json",
 			"mapMask": [
 				"VV",
+				"VV",
 				"VA"
 			],
 			"mapAttackFromLeft": "h5/Academy_3rd_RakshasaKshatri/map/atkL.png",
