@@ -19,10 +19,12 @@ Script.__index = Script
 local TAG = "h47Stealth"
 local REVEAL_ANIMATION = "h47/fx/fx_stealthReveal" -- Round 150: dedicated reveal animation (it used to borrow the Dispel glow C05SPW)
 
---- Effects attached by this mod's Stealth spell (source is a spell whose name contains h47Stealth)
-local function stealthBonuses(unit)
+--- Effects attached by this mod's Stealth spell: the source is exactly that spell (its full id, or the id without mod prefix),
+--- not any spell whose name merely contains h47Stealth
+local function stealthBonuses(unit, spellId)
 	return unit:getBonuses({ sourceType = ENUM.BonusSource.spellEffect }):filter(function(b)
-		return string.find(b:getSourceID(), TAG, 1, true) ~= nil
+		local id = b:getSourceID() or ""
+		return id == spellId or id == TAG or string.sub(id, -(#TAG + 1)) == ":" .. TAG
 	end)
 end
 
@@ -50,7 +52,7 @@ end
 function Script:onRoundStart(server, battle, unit, other, payload)
 	if not unit:isAlive() then return end
 
-	local bonuses = stealthBonuses(unit)
+	local bonuses = stealthBonuses(unit, self.spell)
 	if bonuses:size() == 0 then return end
 
 	local side = unit:getSide()

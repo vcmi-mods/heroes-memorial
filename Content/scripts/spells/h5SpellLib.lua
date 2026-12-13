@@ -12,9 +12,17 @@ local Lib = {}
 
 local ENCODED = 1000000
 
+--- Value of a bonus type registered by the Heroes V submod. The library is shared with Heroes VI and VII, which can run without Heroes V:
+--- an unknown bonus type is read as 0 instead of raising a Lua error
+local function h5Value(unit, typeName)
+	local ok, v = pcall(function() return unit:getBonusesValue({ type = typeName }) end)
+	if ok and type(v) == "number" then return v end
+	return 0
+end
+
 function Lib.unitSP(unit)
 	if not unit then return 0 end
-	local g = unit:getBonusesValue({ type = "H5_GROWTH_H5C" })
+	local g = h5Value(unit, "H5_GROWTH_H5C")
 	if not g or g <= 0 then
 		local ok, cg = pcall(function() return unit:getCreature():getGrowth() end)
 		g = (ok and cg and cg > 0) and cg or 1
@@ -57,7 +65,7 @@ function Lib.power(mechanics)
 		end
 		sp = sp * mult
 		-- Goblin Witch-Doctor's Magic Hindrance: cast power reduced to val%
-		local d = u:getBonusesValue({ type = "H5_DEFILED_H5C" })
+		local d = h5Value(u, "H5_DEFILED_H5C")
 		if d and d > 0 then sp = math.floor(sp * d / 100) end
 	end
 	return sp
@@ -74,9 +82,8 @@ end
 function Lib.casterDamageFactor(mechanics)
 	if mechanics:getHeroCaster() then return 1 end
 	local u = mechanics:getUnitCaster()
-	if u and u:getBonusesValue({ type = "H5_SPELLDMG30_H5C" }) > 0 then
-		return u:getBonusesValue({ type = "H5_SPELLDMG30_H5C" }) / 100
-	end
+	local f = u and h5Value(u, "H5_SPELLDMG30_H5C") or 0
+	if f > 0 then return f / 100 end
 	return 1
 end
 

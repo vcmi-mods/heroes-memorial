@@ -1,12 +1,12 @@
 {
 	"name": "Guarded Treasure Chests",
-	"description": "Three kinds of treasure chests on the adventure map (supplies, scrolls, relics), guarded by Heroes III-VII creatures.",
+	"description": "Three kinds of treasure chests on the adventure map (supplies, scrolls, relics), guarded by Heroes III-VII creatures. Needs all four generation submods (IV, V, VI and VII).",
 	"chinese": {
 		"name": "守军宝箱",
 		"translations": [
 			"config/translations/chinese.json"
 		],
-		"description": "地图上的三种宝箱（军资、秘卷、遗物），由英雄无敌3～7的兵种守护。"
+		"description": "地图上的三种宝箱（军资、秘卷、遗物），由英雄无敌3～7的兵种守护。需要同时开启 4、5、6、7 代四个子 mod。"
 	},
 	"version": "0.1.3",
 	"author": "yche2990",

@@ -1,4 +1,9 @@
 {
+	// Terrain marker of Summon Elementals (spells/h5Summon, byTerrain): global bonus limited by terrain, value 1 Fire 2 Water 3 Earth 4 Air (mod settings and the HotA terrain compatibility submods)
+	"MEMORIAL_ELEMENTAL_TERRAIN": {
+		"hidden": true,
+		"creatureNature": false
+	},
 	"H5_BLESS_H5C": {
 		"hidden": true,
 		"creatureNature": false

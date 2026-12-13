@@ -473,7 +473,7 @@
 							},
 							{
 								"type": "SPELL",
-								"subtype": "heroes-memorial:h5Dispel",
+								"subtype": "heroes-memorial.h5:h5Dispel",
 								"val": 1,
 								"duration": "PERMANENT",
 								"stacking": "h5MemorialSpell"
@@ -530,7 +530,7 @@
 							},
 							{
 								"type": "SPELL",
-								"subtype": "heroes-memorial:h5Dispel",
+								"subtype": "heroes-memorial.h5:h5Dispel",
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h5MemorialSpell"
@@ -615,7 +615,7 @@
 							},
 							{
 								"type": "SPELL",
-								"subtype": "heroes-memorial:h5Dispel",
+								"subtype": "heroes-memorial.h5:h5Dispel",
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h5MemorialSpell"
@@ -1678,7 +1678,7 @@
 							},
 							{
 								"type": "SPELL",
-								"subtype": "heroes-memorial:h5Dispel",
+								"subtype": "heroes-memorial.h5:h5Dispel",
 								"val": 1,
 								"duration": "PERMANENT",
 								"stacking": "h5MemorialSpell"
@@ -1735,7 +1735,7 @@
 							},
 							{
 								"type": "SPELL",
-								"subtype": "heroes-memorial:h5Dispel",
+								"subtype": "heroes-memorial.h5:h5Dispel",
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h5MemorialSpell"
@@ -1820,7 +1820,7 @@
 							},
 							{
 								"type": "SPELL",
-								"subtype": "heroes-memorial:h5Dispel",
+								"subtype": "heroes-memorial.h5:h5Dispel",
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h5MemorialSpell"
@@ -2764,7 +2764,7 @@
 							},
 							{
 								"type": "SPELL",
-								"subtype": "heroes-memorial:h5Dispel",
+								"subtype": "heroes-memorial.h5:h5Dispel",
 								"val": 1,
 								"duration": "PERMANENT",
 								"stacking": "h5MemorialSpell"
@@ -2821,7 +2821,7 @@
 							},
 							{
 								"type": "SPELL",
-								"subtype": "heroes-memorial:h5Dispel",
+								"subtype": "heroes-memorial.h5:h5Dispel",
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h5MemorialSpell"
@@ -2871,7 +2871,7 @@
 							},
 							{
 								"type": "SPELL",
-								"subtype": "heroes-memorial:h5Dispel",
+								"subtype": "heroes-memorial.h5:h5Dispel",
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h5MemorialSpell"

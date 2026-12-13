@@ -4,7 +4,7 @@
 
 ## Contents
 
-The main mod holds what the generations share (spell-effect scripts, the four Heroes VI battlefield statuses Chilled, Frozen, Soaked and Dazed, Stealth). Each generation is a submod that can be switched off on its own:
+The main mod holds what the generations share (spell-effect scripts, the four Heroes VI battlefield statuses Chilled, Frozen, Soaked and Dazed, Stealth). Each generation is a submod that can be switched off on its own (see the dependencies below):
 
 - **Heroes IV Memorial** — the Heroes IV creatures (stats from the Equilibris / EQEM edition) placed in the matching VCMI towns with their original abilities, the Heroes IV hero spells and potions, ten Heroes IV creature banks, the Memorial Apothecary, Magic Schools, Troop Exchanges and Sanctum (grail building blessings and the expansion divine artifacts), and the Heroes IV Elemental Conflux.
 - **Heroes V Memorial** — 178 creatures (base, upgrade and alternative upgrade of every faction, plus neutrals) placed in the matching VCMI towns, with their original abilities, active skills and Blood Rage; 134 spells; the Memorial Magic Academies (three tiers), the Troop Exchanges and the Memorial Sanctum, whose rewards are the faction ultimates; the Heroes V Elemental Conflux.
@@ -24,6 +24,11 @@ Sprites are included at 1x only, and most images are stored as 256-colour PNGs w
 - VCMI 1.8 or later (the mod uses Lua battle scripts)
 - [Tears of Ashan](https://github.com/vcmi-mods/tears-of-ashan) for Heroes IV–VII and the Dynasty Weapons: their spells and creatures use its light and dark magic schools, demon marker, Blood Rage, Gating and warcries
 - [Highlands Town](https://github.com/vcmi-mods/highlands-town), Modern edition (its default), for Heroes V and VII (the dwarves)
+
+Dependencies between the submods (VCMI enables them for you, but switching one off also switches off what needs it):
+- Heroes VI Memorial needs Heroes VII Memorial (shared shoot-and-move mechanics of the mobile shooters), so it also needs Highlands Town
+- Guarded Treasure Chests needs all four generations (IV, V, VI and VII), because the guards are mixed armies from all of them
+- Heroes IV and Heroes V Memorial do not need any other generation
 
 Optional: small compatibility submods load automatically when their target is enabled:
 - Horn of the Abyss: Cove, Factory and Bulwark classes at the Dynasty Weaponsmith, Ring of Oblivion, Highlands and Wasteland terrains for Summon Elementals

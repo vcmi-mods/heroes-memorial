@@ -43,10 +43,14 @@ function P.immune(u, o)
 	o = o or {}
 	if u:isInvincible() then return true end
 	if o.spell then
-		local short = string.gsub(o.spell, "^.*:", "")
-		if u:hasBonuses({ type = "SPELL_IMMUNITY", subtype = short }) then return true end
+		-- The full id first (a short name can be ambiguous when several mods have a spell of that name), then the short name only for core spells; both guarded
 		local ok, r = pcall(function() return u:hasBonuses({ type = "SPELL_IMMUNITY", subtype = o.spell }) end)
 		if ok and r then return true end
+		local short = string.gsub(o.spell, "^.*:", "")
+		if short ~= o.spell and string.sub(o.spell, 1, 5) == "core:" then
+			ok, r = pcall(function() return u:hasBonuses({ type = "SPELL_IMMUNITY", subtype = short }) end)
+			if ok and r then return true end
+		end
 	end
 	if o.school then
 		if u:hasBonuses({ type = "SPELL_SCHOOL_IMMUNITY", subtype = o.school }) then return true end
