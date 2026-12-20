@@ -1,0 +1,17 @@
+{
+	"name": "Dynasty Weaponsmith: Citadel Classes",
+	"description": "Takes effect when Heroes 7.5: Citadel (h75-citadel) is installed: its Might and Magic hero classes can also receive Dynasty Weapons from the Dynasty Weaponsmith.",
+	"chinese": {
+		"name": "王朝武器匠·城塞职业",
+		"description": "装了英雄无敌7.5：城塞（h75-citadel）时生效：它的力量型、魔法型英雄职业也能在王朝武器匠领到王朝武器。"
+	},
+	"version": "0.1.8",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"h75-citadel"
+	],
+	"objects": [
+		"config/h6dyn/classes.json"
+	]
+}

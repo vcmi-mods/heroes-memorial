@@ -34,6 +34,7 @@ Optional: small compatibility submods load automatically when their target is en
 - Horn of the Abyss: Cove, Factory and Bulwark classes at the Dynasty Weaponsmith, Ring of Oblivion, Highlands and Wasteland terrains for Summon Elementals
 - Tears of Ashan submods: Sanctuary (the Heroes VI Memorial Shrine accepts the Sanctuary faction), Cathedral (Inquisitors at the Heroes VII Memorial Blacksmith and the Dynasty Weaponsmith), Boss Encounters
 - Highlands Town: its hero classes at the Dynasty Weaponsmith
+- [Heroes 7.5: Xel](https://github.com/yche2990/h75-xel) and [Heroes 7.5: Citadel](https://github.com/yche2990/h75-citadel): their hero classes at the Dynasty Weaponsmith
 - Heroes V Memorial: Sacred Ground of Heroes IV also blocks the Heroes V Animate Dead spells
 
 ## Credits

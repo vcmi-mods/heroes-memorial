@@ -2976,7 +2976,7 @@
 					"lowerY": -9
 				},
 				"attackClimaxFrame": 5,
-				"projectile": "h7/projectiles/H7KnifeProjectile.json"
+				"projectile": "h7/projectiles/H7GnollKnifeProjectile.json"
 			}
 		},
 		"sound": {
@@ -3231,7 +3231,7 @@
 					"lowerY": -10
 				},
 				"attackClimaxFrame": 5,
-				"projectile": "h7/projectiles/H7KnifeProjectile.json"
+				"projectile": "h7/projectiles/H7GnollKnifeProjectile.json"
 			}
 		},
 		"sound": {

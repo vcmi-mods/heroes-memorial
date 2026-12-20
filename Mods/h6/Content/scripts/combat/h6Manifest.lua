@@ -14,7 +14,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 			local a = math.floor(amount * (100 - L.schoolReduction(u, "01lightSchool")) / 100)
 			if a > 0 then L.hit(server, battle, u, a, self.animation, self.sound) end
 		else
-			server:healUnit(battle, u, amount, ENUM.HealLevel.heal, ENUM.HealPower.oneBattle)
+			server:healUnit(battle, u, amount, ENUM.HealLevel.heal, ENUM.HealPower.permanent)
 		end
 	end
 	if server:describeChanges() then server:refreshBattleUnits(battle) end

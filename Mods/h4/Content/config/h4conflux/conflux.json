@@ -6,7 +6,7 @@
 			"elementalConfluxH4": {
 				"name": "Elemental Conflux H4",
 				"kingdomOverviewImage": "icons/kingdomOverview/object-pack-h4-memorial/elementalConfluxH4",
-				"bannedForRandomDwelling": true,
+				"bannedForRandomDwelling": false,
 				"creatures": [
 					[
 						"heroes-memorial.h4:h4AirElemental"
@@ -48,13 +48,15 @@
 				"templates": {
 					"default": {
 						"animation": "objects/elementalConflux/elementalConfluxH4.json",
+						// Footprint kept within 2x2 (was VVVV/BBBB/BBAB)
 						"mask": [
 							"VVVV",
-							"BBBB",
-							"BBAB"
+							"VBBV",
+							"VBAV"
 						]
 					}
-				}
+				},
+				"rmg" : { "value" : 7812, "rarity" : 40 }
 			}
 		}
 	}

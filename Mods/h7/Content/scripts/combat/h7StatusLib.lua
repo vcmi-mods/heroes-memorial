@@ -247,7 +247,7 @@ function M.incapacitate(server, battle, src, target, opt)
 	M.setShow(server, battle, target, opt.showType or "H7_INCAP_H7C", turns, turns, "h7Incap", key, extra)
 	M.setMark(server, battle, target, "h7IncapImmune", 1, turns + 2)
 
-	server:showBattleAnimation(battle, { { unit = target } }, opt.anim or "h7/fx/h7Incap", opt.sound or "PARALYZE", 1.0, true)
+	if server:describeChanges() then server:showBattleAnimation(battle, { { unit = target } }, opt.anim or "h7/fx/h7Incap", opt.sound or "PARALYZE", 1.0, true) end
 	server:refreshBattleUnits(battle)
 	M.log(server, battle, opt.logN or 1, { M.name(target) }, {})
 	return true
@@ -304,9 +304,13 @@ function M.tickDots(server, battle, unit)
 				else hurt = require("combat/h7AttackLib").schoolDamage(unit, amount, K.school) end
 			end
 			if hurt > 0 and not unit:isInvincible() then
-				server:showBattleAnimation(battle, { { unit = unit } }, K.anim, "", 1.0, true)
+				-- No animation during AI simulation; take the name before the damage
+				if server:describeChanges() then
+					server:showBattleAnimation(battle, { { unit = unit } }, K.anim, "", 1.0, true)
+				end
+				local name = M.name(unit)
 				local dealt, killed = server:damageUnit(battle, unit, hurt)
-				M.log(server, battle, K.logN, { M.name(unit) }, { dealt })
+				M.log(server, battle, K.logN, { name }, { dealt })
 				BattleLog.creaturesPerish(server, battle, unit, killed)
 			end
 			left = left - 1
@@ -391,7 +395,7 @@ function M.randomDebuff(server, battle, src, target)
 		return sourceIs(b, pick.spell)
 	end):size() > 0
 	if not applied then return false end
-	server:showBattleAnimation(battle, { { unit = target } }, pick.anim, pick.sound, 1.0, true)
+	if server:describeChanges() then server:showBattleAnimation(battle, { { unit = target } }, pick.anim, pick.sound, 1.0, true) end
 	server:refreshBattleUnits(battle)
 	M.log(server, battle, 6, { M.name(target), spell:getNameTextID() }, {})
 	return true
