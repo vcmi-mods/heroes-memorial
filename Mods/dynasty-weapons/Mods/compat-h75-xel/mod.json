@@ -1,0 +1,17 @@
+{
+	"name": "Dynasty Weaponsmith: Xel Classes",
+	"description": "Takes effect when Heroes 7.5: Xel (h75-xel) is installed: its Might and Magic hero classes can also receive Dynasty Weapons from the Dynasty Weaponsmith.",
+	"chinese": {
+		"name": "王朝武器匠·秽巢职业",
+		"description": "装了英雄无敌7.5：秽巢（h75-xel）时生效：它的力量型、魔法型英雄职业也能在王朝武器匠领到王朝武器。"
+	},
+	"version": "0.1.8",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"h75-xel"
+	],
+	"objects": [
+		"config/h6dyn/classes.json"
+	]
+}

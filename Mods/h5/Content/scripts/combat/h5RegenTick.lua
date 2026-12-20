@@ -18,7 +18,9 @@ function Script:onRoundStart(server, battle, unit, other, payload)
 	if server:describeChanges() then
 		server:showBattleAnimation(battle, { { unit = unit } }, self.fx or "h5/fx/Spells_Regeneration_Effect", "", 0.8, true)
 	end
-	server:healUnit(battle, unit, amt, lvl, ENUM.HealPower.oneBattle)
+	-- Plain healing must be permanent (the engine ignores heal + oneBattle); resurrection stays oneBattle
+	local power = (lvl == ENUM.HealLevel.heal) and ENUM.HealPower.permanent or ENUM.HealPower.oneBattle
+	server:healUnit(battle, unit, amt, lvl, power)
 	if server:describeChanges() then server:refreshBattleUnits(battle) end
 end
 
