@@ -1,17 +1,23 @@
 {
-	"name": "Dynasty Weaponsmith: Tears of Ashan Classes",
-	"description": "Takes effect when Tears of Ashan is installed: its Might and Magic hero classes can also receive Dynasty Weapons from the Dynasty Weaponsmith.",
+	"name": "Dynasty Weapons: Tears of Ashan",
+	"description": "Takes effect when Tears of Ashan is installed: its Might and Magic hero classes can also receive Dynasty Weapons from the Dynasty Weaponsmith, and the weapons use its Light and Dark schools.",
 	"chinese": {
-		"name": "王朝武器匠·亚山之泪职业",
-		"description": "装了亚山之泪时生效：它的力量型、魔法型英雄职业也能在王朝武器匠领到王朝武器。"
+		"name": "王朝武器：亚山之泪",
+		"description": "装了亚山之泪时生效：它的力量型、魔法型英雄职业也能在王朝武器匠领到王朝武器，武器的光暗加成改用它的学派。"
 	},
-	"version": "0.1.3",
+	"version": "0.1.0",
 	"author": "yche2990",
 	"modType": "Compatibility",
+	"compatibility": {
+		"min": "1.8.0"
+	},
 	"depends": [
 		"tears-of-ashan"
 	],
 	"objects": [
 		"config/h6dyn/classes.json"
+	],
+	"artifacts": [
+		"config/toa/artifacts.json"
 	]
 }

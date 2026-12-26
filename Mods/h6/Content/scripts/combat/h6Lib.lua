@@ -11,6 +11,7 @@
 ---   Battle log: log, name
 
 local Proxy = require("lib/kadAiProxy") -- Round 354: some bonus removals use Proxy.removeExact (the engine ignores the stacking group when removing bonuses, so other marks of the same type and value would be removed too)
+local Schools = require("heroes-memorial:lib/memorialSchools")
 local M = {}
 
 M.W = 17
@@ -400,8 +401,7 @@ end
 function M.schoolReduction(u, school)
 	local r = u:getBonusesValue({ type = "SPELL_DAMAGE_REDUCTION", subtype = "spellSchool.any" })
 	if school then
-		local ok, l = pcall(function() return u:getBonusesValue({ type = "SPELL_DAMAGE_REDUCTION", subtype = "spellSchool." .. school }) end)
-		if ok and l then r = r + l end
+		r = r + Schools.sum(u, "SPELL_DAMAGE_REDUCTION", "spellSchool." .. school)
 	end
 	return math.max(-100, math.min(r, 100))
 end

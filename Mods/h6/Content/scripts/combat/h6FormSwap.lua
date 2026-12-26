@@ -246,11 +246,17 @@ function M.hide(server, battle, O)
 	server:addUnitBonus(battle, O, { type = "LEVEL_SPELL_IMMUNITY", val = 5, addInfo = 1, hidden = true,
 		duration = ENUM.BonusDuration.oneBattle, sourceType = ENUM.BonusSource.other, stacking = M.HIDE_IMMUNE,
 		valueType = ENUM.BonusValueType.additiveValue }, false)
+	-- 2026-12-25: for units whose shots work like spells (SPELL_LIKE_ATTACK, e.g. Titans) the engine collects targets by hex and ignores the ghost flag; such a shot is non-magical, level 0,
+	-- so the spell immunity above does not stop it: the hidden original stack is hit too, its hit animation never ends and the battle freezes. The engine only skips invincible units here, hence the extra hidden invincibility
+	server:addUnitBonus(battle, O, { type = "INVINCIBLE", val = 0, hidden = true,
+		duration = ENUM.BonusDuration.oneBattle, sourceType = ENUM.BonusSource.other, stacking = M.HIDE_IMMUNE,
+		valueType = ENUM.BonusValueType.additiveValue }, false)
 end
 
 --- Put the original stack back: position and health as G (G must be removed first to free the hex)
 function M.restore(server, battle, O, pos, health)
 	L.removeByStacking(server, battle, O, "LEVEL_SPELL_IMMUNITY", M.HIDE_IMMUNE)
+	L.removeByStacking(server, battle, O, "INVINCIBLE", M.HIDE_IMMUNE)
 	local st = O:copy()
 	st:setGhost(false)
 	st:setPosition(pos)

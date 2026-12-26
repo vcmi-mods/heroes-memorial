@@ -1,0 +1,48 @@
+{
+	"name": "Heroes V Memorial: Tears of Ashan",
+	"description": "Takes effect when Tears of Ashan is installed: Heroes V spells, creatures and Magic Academies use its Light and Dark schools, skills and demon marker; Heroes V Blood Rage follows its Blood Rage skill; its Gating can summon Heroes V demons; its Light and Darkness Elementals join the Heroes V Elemental Conflux.",
+	"chinese": {
+		"name": "英雄无敌5纪念版：亚山之泪",
+		"description": "装了亚山之泪时生效：英雄无敌5的魔法、兵种和魔法学院改用它的光暗学派、技能和恶魔标记；狂暴之血按它的血怒技能分级；它的异界之门可以召来英雄无敌5的恶魔；元素汇集H5加入它的光、暗元素。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"depends": [
+		"tears-of-ashan"
+	],
+	"creatures": [
+		"config/toa/creatures.json"
+	],
+	"spells": [
+		"config/toa/spells.json",
+		"config/toa/frag_D_gateDesc.json"
+	],
+	"objects": [
+		"config/toa/objects.json",
+		"config/toa/conflux.json"
+	],
+	"settings": {
+		"bonuses": {
+			"perHero": {
+				"h5MemorialRage": {
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "heroes-memorial:MEMORIAL_NEVER"
+						}
+					]
+				}
+			}
+		}
+	},
+	"skills": [
+		"config/toa/skills.json"
+	]
+}

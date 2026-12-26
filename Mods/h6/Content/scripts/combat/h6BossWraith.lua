@@ -40,7 +40,7 @@ function Script:onRoundStart(server, battle, unit)
 	local list = battle:getUnitsIf(function(u) return L.real(u) and battle:isHostile(unit, u) and not u:isInvincible() end)
 	local total = 0
 	for _, u in ipairs(list) do
-		total = total + (L.hit(server, battle, u, math.floor((self.per or 80) * (100 - L.schoolReduction(u, "02darkSchool")) / 100), self.animation, self.sound) or 0)
+		total = total + (L.hit(server, battle, u, math.floor((self.per or 80) * (100 - L.schoolReduction(u, "darkSchool")) / 100), self.animation, self.sound) or 0)
 	end
 	if #list > 0 then
 		if server:describeChanges() then server:refreshBattleUnits(battle) end

@@ -10,11 +10,22 @@
 		"hidden": true,
 		"creatureNature": false
 	},
+	"MEMORIAL_DEMONIC": {
+		"creatureNature": false,
+		"description": "{Demonic}\nA demon. Holy magic and demon-slaying abilities treat it accordingly.",
+		"graphics": {
+			"icon": "memorial/demonic"
+		}
+	},
 	"MEMORIAL_ELEMENTAL_TERRAIN": {
 		"hidden": true,
 		"creatureNature": false
 	},
 	"MEMORIAL_MARK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"MEMORIAL_NEVER": {
 		"hidden": true,
 		"creatureNature": false
 	}

@@ -28,7 +28,7 @@ function Script:apply(mechanics, server, target)
 	local list = battle:getUnitsIf(function(u) return L.real(u) and battle:isHostile(caster, u) and not u:isInvincible() end)
 	local total = 0
 	for _, u in ipairs(list) do
-		local a = math.floor(L.initialHealth(u) * (self.dmg or 5) / 100 * (100 - L.schoolReduction(u, "01lightSchool")) / 100)
+		local a = math.floor(L.initialHealth(u) * (self.dmg or 5) / 100 * (100 - L.schoolReduction(u, "lightSchool")) / 100)
 		total = total + (L.hit(server, battle, u, a, self.animation, self.sound) or 0)
 	end
 	if server:describeChanges() then server:refreshBattleUnits(battle) end

@@ -13,6 +13,7 @@
 --- so no dependency is added. Use the evaluation branch only in apply of active ability spells; not in obstacle trigger spells or combat scripts
 --- (the AI also evaluates trigger spells when estimating obstacle damage). P.isAi can be used in combat scripts.
 
+local Schools = require("heroes-memorial:lib/memorialSchools")
 local P = {}
 P.VERSION = 1
 
@@ -53,9 +54,9 @@ function P.immune(u, o)
 		end
 	end
 	if o.school then
-		if u:hasBonuses({ type = "SPELL_SCHOOL_IMMUNITY", subtype = o.school }) then return true end
+		if Schools.has(u, "SPELL_SCHOOL_IMMUNITY", o.school) then return true end
 		if u:hasBonuses({ type = "SPELL_SCHOOL_IMMUNITY", subtype = "any" }) then return true end
-		if o.negative and u:hasBonuses({ type = "NEGATIVE_EFFECTS_IMMUNITY", subtype = o.school }) then return true end
+		if o.negative and Schools.has(u, "NEGATIVE_EFFECTS_IMMUNITY", o.school) then return true end
 	end
 	if o.negative and u:hasBonuses({ type = "NEGATIVE_EFFECTS_IMMUNITY", subtype = "any" }) then return true end
 	if o.level and u:getBonusesValue({ type = "LEVEL_SPELL_IMMUNITY" }) >= o.level then return true end

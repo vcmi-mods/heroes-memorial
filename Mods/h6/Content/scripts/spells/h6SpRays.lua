@@ -85,7 +85,7 @@ function Script:apply(mechanics, server, target)
 	end
 	local raw = S.value(mechanics, self.base, self.per)
 	for _, u in pairs(hit) do
-		local d = S.spellDamage(mechanics, u, raw, "01lightSchool")
+		local d = S.spellDamage(mechanics, u, raw, "lightSchool")
 		if Proxy.trial(server) then Proxy.damage(server, battle, u, d, {}) else L.hit(server, battle, u, d, self.animation, self.sound) end
 	end
 	if server:describeChanges() then server:refreshBattleUnits(battle) end
@@ -147,7 +147,7 @@ function Script:getHealthChange(mechanics, spellTarget)
 		local raw = S.value(mechanics, self.base, self.per)
 		local out = { hpDelta = 0, unitsDelta = 0 }
 		for _, u in ipairs(rayVictims(mechanics:getBattle(), c, mechanics:getCasterSide())) do
-			local d, killed = hcHit(u, S.spellDamage(mechanics, u, raw, "01lightSchool"))
+			local d, killed = hcHit(u, S.spellDamage(mechanics, u, raw, "lightSchool"))
 			out.hpDelta, out.unitsDelta = out.hpDelta - d, out.unitsDelta - killed
 		end
 		return out

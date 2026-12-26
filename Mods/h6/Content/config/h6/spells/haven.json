@@ -289,7 +289,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 0,
 		"power": 0,

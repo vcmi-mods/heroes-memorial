@@ -26,7 +26,7 @@
 		},
 		"abilities": {
 			"demonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
 			},
 			"demonFireResistance": {
@@ -37,7 +37,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -464,7 +464,7 @@
 		},
 		"abilities": {
 			"demonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
 			},
 			"demonFireResistance": {
@@ -475,7 +475,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -1393,7 +1393,7 @@
 		},
 		"abilities": {
 			"demonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
 			},
 			"demonFireResistance": {
@@ -1404,7 +1404,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -1419,7 +1419,7 @@
 				"val": 75,
 				"addInfo": {
 					"mode": "schoolWard",
-					"school": "01lightSchool"
+					"school": "lightSchool"
 				},
 				"description": "{Life Protection}\nHalf damage from Light magic",
 				"icon": "h4/abilities/lifeWard"

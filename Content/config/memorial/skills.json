@@ -1,0 +1,163 @@
+// Light Magic and Dark Magic of the memorial. With Tears of Ashan they are replaced by its own two skills (see compat-tears-of-ashan)
+{
+	"memorialLightMagic": {
+		"name": "Light Magic",
+		"gainChance": {
+			"might": 2,
+			"magic": 4,
+			"knight": 4,
+			"cleric": 8,
+			"ranger": 2,
+			"druid": 5,
+			"alchemist": 2,
+			"wizard": 4,
+			"demoniac": 1,
+			"heretic": 1,
+			"deathknight": 1,
+			"necromancer": 1,
+			"overlord": 1,
+			"warlock": 2,
+			"barbarian": 1,
+			"battlemage": 3,
+			"beastmaster": 2,
+			"witch": 3,
+			"planeswalker": 2,
+			"elementalist": 4
+		},
+		"specialty": [],
+		"tags": {
+			"spellSchool": true
+		},
+		"base": {
+			"effects": {
+				"light": {
+					"type": "MAGIC_SCHOOL_SKILL",
+					"subtype": "spellSchool.lightSchool",
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Light Magic}\n\nBasic Light Magic allows your hero to cast Light spells at reduced cost.\n\nThe Memorial Magic Academies teach Light spells according to this skill.",
+			"effects": {
+				"light": {
+					"val": 1
+				}
+			},
+			"images": {
+				"small": "memorial/skills/lightMagic/small1",
+				"medium": "memorial/skills/lightMagic/medium1",
+				"large": "memorial/skills/lightMagic/large1",
+				"scenarioBonus": "memorial/skills/lightMagic/scenario1"
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Light Magic}\n\nAdvanced Light Magic allows your hero to cast Light spells at reduced cost and increased effectiveness.\n\nThe Memorial Magic Academies teach Light spells according to this skill.",
+			"effects": {
+				"light": {
+					"val": 2
+				}
+			},
+			"images": {
+				"small": "memorial/skills/lightMagic/small2",
+				"medium": "memorial/skills/lightMagic/medium2",
+				"large": "memorial/skills/lightMagic/large2",
+				"scenarioBonus": "memorial/skills/lightMagic/scenario2"
+			}
+		},
+		"expert": {
+			"description": "{Expert Light Magic}\n\nExpert Light Magic allows your hero to cast Light spells at reduced cost and maximum effectiveness.\n\nThe Memorial Magic Academies teach Light spells according to this skill.",
+			"effects": {
+				"light": {
+					"val": 3
+				}
+			},
+			"images": {
+				"small": "memorial/skills/lightMagic/small3",
+				"medium": "memorial/skills/lightMagic/medium3",
+				"large": "memorial/skills/lightMagic/large3",
+				"scenarioBonus": "memorial/skills/lightMagic/scenario3"
+			}
+		}
+	},
+	"memorialDarkMagic": {
+		"name": "Dark Magic",
+		"gainChance": {
+			"might": 2,
+			"magic": 4,
+			"knight": 1,
+			"cleric": 1,
+			"ranger": 1,
+			"druid": 2,
+			"alchemist": 2,
+			"wizard": 4,
+			"demoniac": 4,
+			"heretic": 7,
+			"deathknight": 5,
+			"necromancer": 8,
+			"overlord": 3,
+			"warlock": 6,
+			"barbarian": 2,
+			"battlemage": 4,
+			"beastmaster": 2,
+			"witch": 5,
+			"planeswalker": 2,
+			"elementalist": 3
+		},
+		"specialty": [],
+		"tags": {
+			"spellSchool": true
+		},
+		"base": {
+			"effects": {
+				"dark": {
+					"type": "MAGIC_SCHOOL_SKILL",
+					"subtype": "spellSchool.darkSchool",
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Dark Magic}\n\nBasic Dark Magic allows your hero to cast Dark spells at reduced cost.\n\nThe Memorial Magic Academies teach Dark spells according to this skill.",
+			"effects": {
+				"dark": {
+					"val": 1
+				}
+			},
+			"images": {
+				"small": "memorial/skills/darkMagic/small1",
+				"medium": "memorial/skills/darkMagic/medium1",
+				"large": "memorial/skills/darkMagic/large1",
+				"scenarioBonus": "memorial/skills/darkMagic/scenario1"
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Dark Magic}\n\nAdvanced Dark Magic allows your hero to cast Dark spells at reduced cost and increased effectiveness.\n\nThe Memorial Magic Academies teach Dark spells according to this skill.",
+			"effects": {
+				"dark": {
+					"val": 2
+				}
+			},
+			"images": {
+				"small": "memorial/skills/darkMagic/small2",
+				"medium": "memorial/skills/darkMagic/medium2",
+				"large": "memorial/skills/darkMagic/large2",
+				"scenarioBonus": "memorial/skills/darkMagic/scenario2"
+			}
+		},
+		"expert": {
+			"description": "{Expert Dark Magic}\n\nExpert Dark Magic allows your hero to cast Dark spells at reduced cost and maximum effectiveness.\n\nThe Memorial Magic Academies teach Dark spells according to this skill.",
+			"effects": {
+				"dark": {
+					"val": 3
+				}
+			},
+			"images": {
+				"small": "memorial/skills/darkMagic/small3",
+				"medium": "memorial/skills/darkMagic/medium3",
+				"large": "memorial/skills/darkMagic/large3",
+				"scenarioBonus": "memorial/skills/darkMagic/scenario3"
+			}
+		}
+	}
+}

@@ -1,10 +1,11 @@
 -- Gating (H5 Creatures and Magic): a patch on the summon effect core:summon.
--- When the casting side has at least 4 stacks of H5 demons on the field (this mod's creatures with Tears of Ashan's DEMONIC, not summoned creatures or copies),
+-- When the casting side has at least 4 stacks of H5 demons on the field (this mod's creatures with the demon marker, not summoned creatures or copies),
 -- the demons summoned by the Gating "Portal ..." spells (tears-of-ashan:gate*) are swapped for the corresponding H5 creatures, same count,
 -- still summoned (vanishing after battle). See MAP for the table; creatures not in it are summoned unchanged.
 -- How: the original spell is not changed; only the creature id to summon is swapped when the original summon logic is called (proxy table), so landing spot, count
 -- and entrance animation (Tears of Ashan's toaSummonAppear hell portal) all go through the original code.
 -- When the H5 creature takes two hexes and the original one, the landing spot is found for the new creature first; where the new one does not fit the original is summoned.
+local Schools = require("heroes-memorial:lib/memorialSchools")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
@@ -41,11 +42,6 @@ local function isGating(mechanics)
 	return string.find(key, "tears-of-ashan:gate", 1, true) == 1
 end
 
-local function hasType(u, t)
-	local ok, r = pcall(function() return u:hasBonuses({ type = t }) end)
-	return ok and r == true
-end
-
 --- Creature ids: copied creatures such as shrunk or downgraded versions read the source mark (H5_SOURCE_H5C, stacking "h5Src|<source creature>", see h5Common.sourceKey),
 --- so shrunk or downgraded H5 creatures still count
 local function sourceKey(u)
@@ -65,7 +61,7 @@ local function isH5Demon(u)
 	if u:copy():isSummoned() then return false end
 	local key = sourceKey(u)
 	if string.sub(key, 1, #PREFIX) ~= PREFIX then return false end
-	return hasType(u, "tears-of-ashan:DEMONIC") or hasType(u, "DEMONIC")
+	return Schools.demonic(u)
 end
 
 --- Returns (H5 creature, original creature) when the condition is met, otherwise nil

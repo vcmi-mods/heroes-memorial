@@ -1,0 +1,4308 @@
+{
+	"h7SanctuarySharkWarrior": {
+		"name": {
+			"singular": "Shark Warrior",
+			"plural": "Shark Warriors"
+		},
+		"description": "During the creation of new types of Beastmen, the Wizards from House Chimera experimented with different types of animals, intending to bestow the most suitable talents on their creations. Unlike Shark Guards, Shark Warriors were created from sand sharks that roamed the Sahaar Desert with the same ease as their sea brethren swam through the deep waters. Thanks to their ability to move unhindered under almost any surface, these Beastmen could be of great use to the Seven Cities, if not for their wild unbridled temper. Neither the Wizards nor the Nagas of Hashima were able to subdue these unruly creatures, and only the inhabitants of Shanria were able to find some way to approach them.",
+		"faction": "neutral",
+		"level": 1,
+		"cost": {
+			"gold": 45
+		},
+		"speed": 5,
+		"hitPoints": 7,
+		"attack": 6,
+		"defense": 3,
+		"damage": {
+			"min": 1,
+			"max": 4
+		},
+		"doubleWide": false,
+		"fightValue": 92,
+		"aiValue": 93,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"description": "{Ghostwalk}\nMoves through units and obstacles."
+			},
+			"h7SanBleed": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"val": 1,
+				"addInfo": {
+					"kind": "bleed",
+					"turns": 3
+				},
+				"stacking": "h7San_bleed",
+				"icon": "h7/abilities/h7SanBleed",
+				"description": "{Bleeding}\nWounds bleed 1 per unit, 3 rounds, max ×3"
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/Shark/battle.json",
+			"map": "h7/sanctuary/Shark/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/Shark/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/Shark/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuarySharkWarrior_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuarySharkWarrior_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_lizardman_attack.ogg",
+			"defend": "h7/creature_lizardman_defend.ogg",
+			"wince": "h7/creature_lizardman_hit.ogg",
+			"killed": "h7/creature_lizardman_die.ogg",
+			"move": "h7/creature_lizardman_move_01.ogg"
+		},
+		"upgrades": [
+			"h7SanctuaryWanizame"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		]
+	},
+	"h7SanctuaryWanizame": {
+		"name": {
+			"singular": "Wanizame",
+			"plural": "Wanizame"
+		},
+		"description": "For Shark Guards, the title of Wanizame is a recognition of their valor and dependability, while their savage brethren embody the true meaning of this word. Shark Warriors consider their main weapon to be the one bestowed on them by nature itself - sharp teeth which tear the flesh of victims. The status of a fighter in the tribe depends on the number of defeated enemies, and the stronger they were, the more honor he receives. After earning the right to become a Wanizame, a warrior covers his body with battle tattoos and his bloodlust becomes truly unquenchable.",
+		"faction": "neutral",
+		"level": 1,
+		"cost": {
+			"gold": 60
+		},
+		"speed": 6,
+		"hitPoints": 9,
+		"attack": 8,
+		"defense": 3,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"doubleWide": false,
+		"fightValue": 107,
+		"aiValue": 108,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"description": "{Ghostwalk}\nMoves through units and obstacles."
+			},
+			"h7SanBleed": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"val": 1,
+				"addInfo": {
+					"kind": "bleed",
+					"turns": 3
+				},
+				"stacking": "h7San_bleed",
+				"icon": "h7/abilities/h7SanBleed",
+				"description": "{Bleeding}\nWounds bleed 1 per unit, 3 rounds, max ×3"
+			},
+			"cast_h7AbSanFeast": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbSanFeast",
+				"val": 0,
+				"icon": "h7/abilities/h7SanFeast",
+				"description": "{Feast}\nOnce: heals 10% total HP per bleeding foe"
+			},
+			"casts_h7AbSanFeast": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbSanFeast": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/Wanizame/battle.json",
+			"map": "h7/sanctuary/Wanizame/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/Wanizame/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/Wanizame/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuaryWanizame_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuaryWanizame_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_lizardman_attack.ogg",
+			"defend": "h7/creature_lizardman_defend.ogg",
+			"wince": "h7/creature_lizardman_hit.ogg",
+			"killed": "h7/creature_lizardman_die.ogg",
+			"move": "h7/creature_lizardman_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			}
+		]
+	},
+	"h7SanctuaryKappaShoya": {
+		"name": {
+			"singular": "Kappa Shoya",
+			"plural": "Kappa Shoya"
+		},
+		"description": "It is said that Kappas cannot dwell in muddy bodies of water and only the most venerable of them are able to purify the waters from which they obtain their strength. Bound to the most sacred rivers and lakes, Shoyas constantly strive to maintain the purity of their native element. In the process of purification they accumulate concentrated doses of spiritual toxins, which do not harm, but, on the contrary, give them strength. It allows them to make giant jumps and crush enemies with all their might.",
+		"faction": "neutral",
+		"level": 2,
+		"cost": {
+			"gold": 160
+		},
+		"speed": 4,
+		"hitPoints": 18,
+		"attack": 6,
+		"defense": 11,
+		"damage": {
+			"min": 2,
+			"max": 2
+		},
+		"doubleWide": false,
+		"fightValue": 163,
+		"aiValue": 183,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"resWater": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "water",
+				"val": 50,
+				"description": "{Water Resistance}\nTakes half damage from Water."
+			},
+			"vulnEarth": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "earth",
+				"val": -25,
+				"description": "{Earth Vulnerability}\nTakes 25% more Earth damage."
+			},
+			"cast_h7AbMightyPounce": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbMightyPounce",
+				"val": 0,
+				"icon": "h7/abilities/h7MightyPounce",
+				"description": "{Mighty Pounce}\nOnce: leaps at a foe, hits all adjacent foes"
+			},
+			"casts_h7AbMightyPounce": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbMightyPounce": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/KappaShoya/battle.json",
+			"map": "h7/sanctuary/KappaShoya/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/KappaShoya/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/KappaShoya/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuaryKappaShoya_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuaryKappaShoya_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/kappa_attacklaunchmelee.ogg",
+			"defend": "h7/kappa_defend.ogg",
+			"wince": "h7/kappa_hit.ogg",
+			"killed": "h7/kappa_die.ogg",
+			"move": "h7/kappa_walk_earth1.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			}
+		]
+	},
+	"h7SanctuaryNagaFisher": {
+		"name": {
+			"singular": "Naga Yokujin",
+			"plural": "Naga Yokujin"
+		},
+		"description": "Even after declaring their independence from the Eternal Empress, the Nagas of Shanria continue to practice a philosophy of self-perfection that manifests itself in all aspects of their daily lives, whether it be the peaceful craft or the art of war. Through persistent and long training, Yokujins hone their battle skills to such an extent that the accuracy of their shots is only slightly inferior to the Elven. However, the lack of strong armor and the use of a bow as their main weapon does not mean that they are helpless in close combat. If necessary, it is enough for Yokujin to cast a short glance at the enemies to immobilize and turn them into perfect targets.",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 230
+		},
+		"speed": 5,
+		"hitPoints": 19,
+		"attack": 10,
+		"defense": 6,
+		"damage": {
+			"min": 2,
+			"max": 5
+		},
+		"doubleWide": true,
+		"fightValue": 255,
+		"aiValue": 302,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h7SanPetrify": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"val": 30,
+				"addInfo": {
+					"kind": "petrify"
+				},
+				"stacking": "h7San_petrify",
+				"icon": "h7/abilities/h7SanPetrify",
+				"description": "{Petrifying Aura}\n30% to petrify adjacent foes each round."
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/NagaFisher/battle.json",
+			"map": "h7/sanctuary/NagaFisher/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/NagaFisher/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/NagaFisher/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuaryNagaFisher_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuaryNagaFisher_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 32,
+					"upperY": -93,
+					"middleX": 73,
+					"middleY": -88,
+					"lowerX": 87,
+					"lowerY": -71
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/H7ArrowProjectile_s85.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/medusa_attacklaunchmelee.ogg",
+			"shoot": "h7/creature_arcane_archer_attack_ranged.ogg",
+			"defend": "h7/medusa_defend.ogg",
+			"wince": "h7/medusa_hit.ogg",
+			"killed": "h7/medusa_die.ogg",
+			"move": "h7/medusa_move_ground1.ogg"
+		},
+		"shots": 21,
+		"upgrades": [
+			"h7SanctuaryNagaBather"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7SanctuaryNagaBather": {
+		"name": {
+			"singular": "Naga Ryoshi",
+			"plural": "Naga Ryoshi"
+		},
+		"description": "The desire of some Yokujins to become stronger leads them to the path of Ryoshi, which is filled with many dangers. Together with their mentors, they go to the mountains, where they become hunters, who contribute to the prosperity of Shanria. Initially relying only on their own skills, Yokujins gradually learn the basic knowledge about hunting, which greatly increases their chances of survival. The ability to hide their presence and leave no traces when moving helps them track down prey, as well as avoid encounters with dangerous predators. The time spent in such difficult environment tempers Ryoshis' spirit and makes their connection to Shalassa much stronger. Therefore, not a single enemy is able to escape their sharp gaze.",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 305
+		},
+		"speed": 7,
+		"hitPoints": 22,
+		"attack": 16,
+		"defense": 10,
+		"damage": {
+			"min": 4,
+			"max": 6
+		},
+		"doubleWide": true,
+		"fightValue": 369,
+		"aiValue": 437,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h7SanPetrify": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"val": 30,
+				"addInfo": {
+					"kind": "petrify"
+				},
+				"stacking": "h7San_petrify",
+				"icon": "h7/abilities/h7SanPetrify",
+				"description": "{Petrifying Aura}\n30% to petrify adjacent foes each round."
+			},
+			"cast_h7AbSanPetrify": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbSanPetrify",
+				"val": 0,
+				"icon": "h7/abilities/h7SanStatic",
+				"description": "{Static Petrification}\nOnce: Air damage and petrifies the target"
+			},
+			"casts_h7AbSanPetrify": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbSanPetrify": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/NagaBather/battle.json",
+			"map": "h7/sanctuary/NagaBather/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/NagaBather/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/NagaBather/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuaryNagaBather_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuaryNagaBather_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 33,
+					"upperY": -96,
+					"middleX": 75,
+					"middleY": -91,
+					"lowerX": 89,
+					"lowerY": -74
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/H7ArrowProjectile_s85.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/medusa_attacklaunchmelee.ogg",
+			"shoot": "h7/creature_arcane_archer_attack_ranged.ogg",
+			"defend": "h7/medusa_defend.ogg",
+			"wince": "h7/medusa_hit.ogg",
+			"killed": "h7/medusa_die.ogg",
+			"move": "h7/medusa_move_ground1.ogg"
+		},
+		"shots": 21,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7SanctuarySawaonna": {
+		"name": {
+			"singular": "Water Maiden",
+			"plural": "Water Maidens"
+		},
+		"description": "The Water Maiden are originally water spirits, firmly linked to the aspect of water. They lived in harmony with the Naga for centuries and eventually took on a material form of flesh and bone.",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 305
+		},
+		"speed": 7,
+		"hitPoints": 33,
+		"attack": 9,
+		"defense": 8,
+		"damage": {
+			"min": 5,
+			"max": 7
+		},
+		"doubleWide": false,
+		"fightValue": 461,
+		"aiValue": 528,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY",
+				"description": "{No Melee Penalty}\nDeals full damage in melee."
+			},
+			"h7InfSupport": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "support"
+				},
+				"stacking": "h7Inf_support",
+				"icon": "h7/abilities/h7InfSupport",
+				"description": "{Military Support}\nWar machines deal extra damage each round."
+			},
+			"h7InfSupportMark": {
+				"type": "H7_INF_SUPPORT_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"h7SanUnluck": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"val": 2,
+				"addInfo": {
+					"kind": "unluck",
+					"turns": 2
+				},
+				"stacking": "h7San_unluck",
+				"icon": "h7/abilities/h7SanUnluck",
+				"description": "{Misfortune}\nWounded foes get -2 Luck for 2 rounds."
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/Sawaonna/battle.json",
+			"map": "h7/sanctuary/Sawaonna/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/Sawaonna/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/Sawaonna/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuarySawaonna_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuarySawaonna_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 39,
+					"upperY": -55,
+					"middleX": 39,
+					"middleY": -54,
+					"lowerX": 23,
+					"lowerY": -46
+				},
+				"attackClimaxFrame": 5,
+				"projectile": "h7/projectiles/A_Projectile_Water_Bullet_s85.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/mermaid_attacklaunchmelee.ogg",
+			"shoot": "h7/mermaid_attacklaunchranged.ogg",
+			"defend": "h7/mermaid_defend.ogg",
+			"wince": "h7/mermaid_hit.ogg",
+			"killed": "h7/mermaid_die.ogg",
+			"move": "h7/mermaid_move1.ogg"
+		},
+		"shots": 15,
+		"upgrades": [
+			"h7SanctuaryMizuonna"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7SanctuaryMizuonna": {
+		"name": {
+			"singular": "Mizu-Onna",
+			"plural": "Mizu-Onna"
+		},
+		"description": "The most honorable and powerful aspects of the water spirits are called Mizu-Onna. They are said to be the daughters of water itself, and to master the forces of water, snow and ice as a warrior masters his blade.",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 400
+		},
+		"speed": 8,
+		"hitPoints": 36,
+		"attack": 10,
+		"defense": 10,
+		"damage": {
+			"min": 6,
+			"max": 8
+		},
+		"doubleWide": false,
+		"fightValue": 552,
+		"aiValue": 683,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY",
+				"description": "{No Melee Penalty}\nDeals full damage in melee."
+			},
+			"fullRange": {
+				"type": "NO_DISTANCE_PENALTY",
+				"description": "{Full Range}\nNo ranged distance penalty."
+			},
+			"h7InfSupport": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "support"
+				},
+				"stacking": "h7Inf_support",
+				"icon": "h7/abilities/h7InfSupport",
+				"description": "{Military Support}\nWar machines deal extra damage each round."
+			},
+			"h7InfSupportMark": {
+				"type": "H7_INF_SUPPORT_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"h7SanUnluck": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"val": 2,
+				"addInfo": {
+					"kind": "unluck",
+					"turns": 2
+				},
+				"stacking": "h7San_unluck",
+				"icon": "h7/abilities/h7SanUnluck",
+				"description": "{Misfortune}\nWounded foes get -2 Luck for 2 rounds."
+			},
+			"h7SanSea": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTraitB",
+				"val": 15,
+				"addInfo": {
+					"kind": "sea"
+				},
+				"stacking": "h7San_sea",
+				"icon": "h7/abilities/h7SanSea",
+				"description": "{Restless Sea}\nAfter acting, adjacent allies deal +15% damage."
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/Mizuonna/battle.json",
+			"map": "h7/sanctuary/Mizuonna/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/Mizuonna/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/Mizuonna/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuaryMizuonna_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuaryMizuonna_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 39,
+					"upperY": -55,
+					"middleX": 39,
+					"middleY": -54,
+					"lowerX": 23,
+					"lowerY": -47
+				},
+				"attackClimaxFrame": 5,
+				"projectile": "h7/projectiles/A_Projectile_Water_Bullet_s85.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/mermaid_attacklaunchmelee.ogg",
+			"shoot": "h7/mermaid_attacklaunchranged.ogg",
+			"defend": "h7/mermaid_defend.ogg",
+			"wince": "h7/mermaid_hit.ogg",
+			"killed": "h7/mermaid_die.ogg",
+			"move": "h7/mermaid_move1.ogg"
+		},
+		"shots": 15,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h7SanctuaryOceanGuard": {
+		"name": {
+			"singular": "Ocean Guard",
+			"plural": "Ocean Guards"
+		},
+		"description": "For centuries, legends about an unknown Merfolk race, whose representatives come to the aid of ships in trouble, repel attacks of pirates and monsters, and then return back to the sea, have been passed in the taverns from one sailor to another. Although such stories are generally considered nothing more than mere tales, there is written evidence that in the past one of the Sea Elf crews managed to develop close ties with the so-called Ocean Guards. The latest rumor is that Guards have been seen in the ranks of Shanria troops, however, due to the philosophy of the children of Shalassa, who prefer not to contact the outside world unless absolutely necessary, it is not possible to shed light on the origins of their mysterious allies.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 470
+		},
+		"speed": 7,
+		"hitPoints": 50,
+		"attack": 5,
+		"defense": 9,
+		"damage": {
+			"min": 7,
+			"max": 11
+		},
+		"doubleWide": false,
+		"fightValue": 560,
+		"aiValue": 623,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"cast_h7AbSanGuard": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbSanGuard",
+				"val": 0,
+				"icon": "h7/abilities/h7SanGuard",
+				"description": "{Guardian}\nTakes attack damage for allies; 3-round cooldown"
+			},
+			"casts_h7AbSanGuard": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbSanGuard": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7SanGuardian": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"hidden": true,
+				"description": "~",
+				"stacking": "h7San_guardian",
+				"addInfo": {
+					"kind": "guardian"
+				}
+			},
+			"h7SanManeuver": {
+				"type": "H7_SAN_MANEUVER_H7C",
+				"icon": "h7/abilities/h7SanManeuver",
+				"description": "{Tactical Maneuver}\nCan move after a skill or Strike then Move."
+			},
+			"h7MobilePhase": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7MobilePhase",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7SanSeamless": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTraitB",
+				"val": 20,
+				"addInfo": {
+					"kind": "seamless",
+					"need": 10
+				},
+				"stacking": "h7San_seamless",
+				"icon": "h7/abilities/h7SanSeamless",
+				"description": "{Seamless Support}\nHero Defense 10+: +20% HP, guard also buffs"
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/OceanGuard/battle.json",
+			"map": "h7/sanctuary/OceanGuard/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/OceanGuard/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/OceanGuard/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuaryOceanGuard_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuaryOceanGuard_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_sea_elf_pirate_attack.ogg",
+			"defend": "h7/creature_sea_elf_pirate_defend.ogg",
+			"wince": "h7/creature_sea_elf_pirate_hit.ogg",
+			"killed": "h7/creature_sea_elf_pirate_die.ogg",
+			"move": "h7/creature_sea_elf_pirate_move.ogg"
+		},
+		"upgrades": [
+			"h7SanctuaryDepthGuard"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7SanctuaryDepthGuard": {
+		"name": {
+			"singular": "Depth Guard",
+			"plural": "Depth Guards"
+		},
+		"description": "With rare exceptions, the Depth Guards do not care about the problems of land dwellers, because all their efforts are aimed at holding back the unimaginable horrors that lurk in the darkest corners of the vast ocean. If at least one of those creatures managed to rise to the surface, then all common sea monsters that terrify sailors would seem like harmless kittens in comparison. To confront such formidable opponents, the Guards put on enchanted coral armor made by the best craftsmen of their people and fearlessly plunge into the abyss, where sunlight can not reach.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 610
+		},
+		"speed": 7,
+		"hitPoints": 58,
+		"attack": 8,
+		"defense": 16,
+		"damage": {
+			"min": 10,
+			"max": 13
+		},
+		"doubleWide": false,
+		"fightValue": 819,
+		"aiValue": 911,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"cast_h7AbSanGuard": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbSanGuard",
+				"val": 0,
+				"icon": "h7/abilities/h7SanGuard",
+				"description": "{Guardian}\nTakes attack damage for allies; 3-round cooldown"
+			},
+			"casts_h7AbSanGuard": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbSanGuard": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7SanGuardian": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"hidden": true,
+				"description": "~",
+				"stacking": "h7San_guardian",
+				"addInfo": {
+					"kind": "guardian"
+				}
+			},
+			"h7SanManeuver": {
+				"type": "H7_SAN_MANEUVER_H7C",
+				"icon": "h7/abilities/h7SanManeuver",
+				"description": "{Tactical Maneuver}\nCan move after a skill or Strike then Move."
+			},
+			"h7MobilePhase": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7MobilePhase",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7SanSeamless": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTraitB",
+				"val": 20,
+				"addInfo": {
+					"kind": "seamless",
+					"need": 10
+				},
+				"stacking": "h7San_seamless",
+				"icon": "h7/abilities/h7SanSeamless",
+				"description": "{Seamless Support}\nHero Defense 10+: +20% HP, guard also buffs"
+			},
+			"h7SanProbubble": {
+				"type": "H7_SAN_PROBUBBLE_H7C",
+				"icon": "h7/abilities/h7SanBubble",
+				"description": "{Protective Bubble}\nAllies it guards get a Bubble when hit."
+			},
+			"h7SanLv": {
+				"type": "H7_SAN_LV_H7C",
+				"val": 1,
+				"hidden": true,
+				"propagator": "HERO",
+				"stacking": "h7SanLv",
+				"updater": {
+					"type": "TIMES_HERO_LEVEL",
+					"stepSize": 1
+				}
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/DepthGuard/battle.json",
+			"map": "h7/sanctuary/DepthGuard/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/DepthGuard/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/DepthGuard/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuaryDepthGuard_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuaryDepthGuard_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_sea_elf_pirate_attack.ogg",
+			"defend": "h7/creature_sea_elf_pirate_defend.ogg",
+			"wince": "h7/creature_sea_elf_pirate_hit.ogg",
+			"killed": "h7/creature_sea_elf_pirate_die.ogg",
+			"move": "h7/creature_sea_elf_pirate_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7SanctuarySpiritMonkey": {
+		"name": {
+			"singular": "Prophet Yoseikan",
+			"plural": "Prophets Yoseikan"
+		},
+		"description": "Nobody knows whether Masaru were the result of experiments by Wizards from House Chimera or they were created by the magic of Dragon Nexus. These ape Beastmen found shelter in the eastern lands of Ashan - mainly on the islands of the Jade Ocean, judging by the fact that their culture strongly resembles that of Nagas. Agile and fast by nature, they are proficient with their warstaves, unleashing a series of quick strikes that are nearly impossible to dodge. Even an unarmed Masaru is a formidable fighter, capable of incapacitating an opponent by hitting certain points on his body.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 470
+		},
+		"speed": 6,
+		"hitPoints": 50,
+		"attack": 18,
+		"defense": 9,
+		"damage": {
+			"min": 10,
+			"max": 12
+		},
+		"doubleWide": true,
+		"fightValue": 775,
+		"aiValue": 863,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"noRetaliation": {
+				"type": "BLOCKS_RETALIATION",
+				"description": "{No Retaliation}\nIts targets cannot retaliate."
+			},
+			"h7SanMaster": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTraitB",
+				"val": 20,
+				"addInfo": {
+					"kind": "comboMaster",
+					"need": 10
+				},
+				"stacking": "h7San_comboMaster",
+				"icon": "h7/abilities/h7SanMaster",
+				"description": "{Master of Combos}\nHero Knowledge 10+: +20% HP."
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/Monkey/battle.json",
+			"map": "h7/sanctuary/Monkey/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/Monkey/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/Monkey/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuarySpiritMonkey_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuarySpiritMonkey_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_rakshasa_attack.ogg",
+			"defend": "h7/creature_rakshasa_basic_defend.ogg",
+			"wince": "h7/creature_rakshasa_hit.ogg",
+			"killed": "h7/creature_rakshasa_basic_die.ogg",
+			"move": "h7/creature_battle_bear_move_01.ogg"
+		},
+		"upgrades": [
+			"h7SanctuaryMonkeyKing"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7SanctuaryMonkeyKing": {
+		"name": {
+			"singular": "Saru No",
+			"plural": "Saru No"
+		},
+		"description": "In time, those few Masaru tribes that settled in the mountains of Dragon Causeway, were able to adapt to the harsh conditions and became much stronger and sturdier. To survive, they had to raid the settlements of Shanria and plunder its inhabitants until Naga culture took root in their society. Now, mountain Masaru are better known not as cruel Oni demons, but as noble warriors. Although Saru No rely more on strength than agility during the battle dance, they never forget that their heavy, metal-bound warstaves must serve to protect innocents.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 610
+		},
+		"speed": 6,
+		"hitPoints": 59,
+		"attack": 21,
+		"defense": 11,
+		"damage": {
+			"min": 10,
+			"max": 12
+		},
+		"doubleWide": true,
+		"fightValue": 911,
+		"aiValue": 1014,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"noRetaliation": {
+				"type": "BLOCKS_RETALIATION",
+				"description": "{No Retaliation}\nIts targets cannot retaliate."
+			},
+			"h7SanCombo": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "combo",
+					"min": 7,
+					"max": 8,
+					"min2": 5,
+					"max2": 6,
+					"heal": 4
+				},
+				"stacking": "h7San_combo",
+				"icon": "h7/abilities/h7SanCombo",
+				"description": "{Combo Strike}\n2nd hit on a foe +7-8 per unit, 3rd +5-6."
+			},
+			"h7SanMaster": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTraitB",
+				"val": 20,
+				"addInfo": {
+					"kind": "comboMaster",
+					"need": 10
+				},
+				"stacking": "h7San_comboMaster",
+				"icon": "h7/abilities/h7SanMaster",
+				"description": "{Master of Combos}\nHero Knowledge 10+: +20% HP, better combo"
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/MonkeyKing/battle.json",
+			"map": "h7/sanctuary/MonkeyKing/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/MonkeyKing/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/MonkeyKing/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuaryMonkeyKing_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuaryMonkeyKing_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_rakshasa_attack.ogg",
+			"defend": "h7/creature_rakshasa_basic_defend.ogg",
+			"wince": "h7/creature_rakshasa_hit.ogg",
+			"killed": "h7/creature_rakshasa_basic_die.ogg",
+			"move": "h7/creature_battle_bear_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7SanctuaryRonin": {
+		"name": {
+			"singular": "Ronin",
+			"plural": "Ronin"
+		},
+		"description": "The rebellion of Oshiro the Accursed was the first link in a chain of events that shook Hashima to its core, when influential daimyos began to oppose the Eternal Empress, challenging her right to lead the Naga. In the end, many rebels who managed to avoid execution went into self-imposed exile and were publicly declared to be Ronins who tarnished their honor. Deprived of all lands and privileges, the renegades were forced to go on a long journey, until they finally reached Shanria, where they got the opportunity to start a new life as shugos - leaders of small provinces.",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 900
+		},
+		"speed": 6,
+		"hitPoints": 72,
+		"attack": 10,
+		"defense": 15,
+		"damage": {
+			"min": 15,
+			"max": 19
+		},
+		"doubleWide": true,
+		"fightValue": 1248,
+		"aiValue": 1474,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7SanBlades": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"val": 20,
+				"addInfo": {
+					"kind": "blades",
+					"min": 6,
+					"max": 8
+				},
+				"stacking": "h7San_blades",
+				"icon": "h7/abilities/h7SanBlades",
+				"description": "{Thousand Blades}\nLucky hits mark prey: 3× 20% for 6-8 Air per unit"
+			},
+			"h7SanSamurai": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTraitB",
+				"val": 10,
+				"addInfo": {
+					"kind": "samurai",
+					"max": 50
+				},
+				"stacking": "h7San_samurai",
+				"icon": "h7/abilities/h7SanSamurai",
+				"description": "{Warrior's Resolve}\n+10% damage per loss (max 50%), more Luck."
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/Ronin/battle.json",
+			"map": "h7/sanctuary/Ronin/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/Ronin/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/Ronin/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuaryRonin_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuaryRonin_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_black_guard_attack.ogg",
+			"defend": "h7/creature_black_guard_defend.ogg",
+			"wince": "h7/creature_black_guard_hit.ogg",
+			"killed": "h7/creature_black_guard_die.ogg",
+			"move": "h7/creature_black_guard_move_01.ogg"
+		},
+		"upgrades": [
+			"h7SanctuaryDaimyo"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		]
+	},
+	"h7SanctuaryDaimyo": {
+		"name": {
+			"singular": "Daimyo",
+			"plural": "Daimyo"
+		},
+		"description": "While most shugos prefer to care for the small territories bestowed upon them and train recruits, some of them still manage to partially regain their former influence. To earn the trust of the inhabitants of Shanria, who relentlessly guard their independence and wary about the infiltration of spies from Hashima, one must possess not only martial skills or wisdom, but also a purity of mind. Only such Nagas get the opportunity to become Daimyos and devote themselves entirely to the service of Shanria and its people. Spending evenings in meditation sessions, they renounce thoughts of worldly fuss and strive to find inner peace.",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 1170
+		},
+		"speed": 9,
+		"hitPoints": 83,
+		"attack": 12,
+		"defense": 16,
+		"damage": {
+			"min": 18,
+			"max": 23
+		},
+		"doubleWide": true,
+		"fightValue": 1765,
+		"aiValue": 2083,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7SanBlades": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"val": 20,
+				"addInfo": {
+					"kind": "blades",
+					"min": 6,
+					"max": 8
+				},
+				"stacking": "h7San_blades",
+				"icon": "h7/abilities/h7SanBlades",
+				"description": "{Thousand Blades}\nLucky hits mark prey: 3× 20% for 6-8 Air per unit"
+			},
+			"h7SanSamurai": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTraitB",
+				"val": 10,
+				"addInfo": {
+					"kind": "samurai",
+					"max": 50
+				},
+				"stacking": "h7San_samurai",
+				"icon": "h7/abilities/h7SanSamurai",
+				"description": "{Warrior's Resolve}\n+10% damage per loss (max 50%), more Luck."
+			},
+			"sweep": {
+				"type": "THREE_HEADED_ATTACK",
+				"description": "{Whirling Death}\nAlso hits adjacent foes beside the target."
+			},
+			"h7SanMeditate": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTraitC",
+				"val": 10,
+				"addInfo": {
+					"kind": "meditate",
+					"luck": 3
+				},
+				"stacking": "h7San_meditate",
+				"icon": "h7/abilities/h7SanMeditate",
+				"description": "{Meditation}\nWaiting: next attack +10% damage, +3 Luck."
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/Daimyo/battle.json",
+			"map": "h7/sanctuary/Daimyo/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/Daimyo/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/Daimyo/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuaryDaimyo_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuaryDaimyo_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_black_guard_attack.ogg",
+			"defend": "h7/creature_black_guard_defend.ogg",
+			"wince": "h7/creature_black_guard_hit.ogg",
+			"killed": "h7/creature_black_guard_die.ogg",
+			"move": "h7/creature_black_guard_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			}
+		]
+	},
+	"h7SanctuaryUnagi": {
+		"name": {
+			"singular": "Unagi",
+			"plural": "Unagi"
+		},
+		"description": "When news of the sudden attacks and the disappearance of civilians started to come from the lakeside Shanria villages, worried daimyos sent several armed squads there to clarify the situation. The interviewed villagers claimed to have been the victims of the insidious ningyos - river monsters from local legends, so the Naga scouts decided to explore the network of underground rivers and lakes under the Dragon Causeway. There they were attacked by mysterious creatures and were able to avoid death only thanks to the timely appearance of the Ocean Guards who lived in that area. Some time passed before the Naga managed to establish contact with the \"lesser horrors of the deep\", but to this day the inhabitants of Shanria are wary of these unpredictable underwater creatures, whose long dresses hide toothy eels that serve as their lower limbs.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 2590,
+			"mercury": 1
+		},
+		"speed": 10,
+		"hitPoints": 241,
+		"attack": 14,
+		"defense": 27,
+		"damage": {
+			"min": 32,
+			"max": 40
+		},
+		"doubleWide": true,
+		"fightValue": 4005,
+		"aiValue": 5218,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"teleports": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"cast_h7AbSanRavage": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbSanRavage",
+				"val": 0,
+				"icon": "h7/abilities/h7SanRavage",
+				"description": "{Ravage}\nTwice: Water damage to a foe and 2 rows behind"
+			},
+			"casts_h7AbSanRavage": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbSanRavage": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7SanResolve": {
+				"type": "H7_SAN_RESOLVE_H7C",
+				"val": 30,
+				"icon": "h7/abilities/h7SanResolve",
+				"description": "{Determination}\n+30% damage when any ally's morale fails."
+			},
+			"h7SanResolveT": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"hidden": true,
+				"description": "~",
+				"stacking": "h7San_resolve",
+				"addInfo": {
+					"kind": "resolve"
+				}
+			},
+			"h7WarfareGuard": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareGuard",
+				"hidden": true,
+				"description": "~",
+				"addInfo": {
+					"faction": "sanctuary",
+					"army": "h7SanctuarySharkWarrior,h7NeutralKappa,h7SanctuaryNagaFisher,h7SanctuarySawaonna,h7SanctuaryOceanGuard,h7SanctuaryRonin"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/Unagi/battle.json",
+			"map": "h7/sanctuary/Unagi/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/Unagi/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/Unagi/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuaryUnagi_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuaryUnagi_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_kraken_attack.ogg",
+			"defend": "h7/creature_kraken_defend.ogg",
+			"wince": "h7/creature_kraken_hit.ogg",
+			"killed": "h7/creature_kraken_die.ogg",
+			"move": "h7/creature_kraken_move_01.ogg",
+			"startMoving": "h7/h7ab_dive_start.ogg",
+			"endMoving": "h7/h7ab_dive_end.ogg"
+		},
+		"upgrades": [
+			"h7SanctuaryDenkiUnagi"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERAL_DAMAGE_PREMY",
+					"icon": "h7/abilities/h7InfDestruction",
+					"description": "{Power of Ruin}\nDeals more damage"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					3,
+					5,
+					8,
+					10
+				]
+			}
+		]
+	},
+	"h7SanctuaryDenkiUnagi": {
+		"name": {
+			"singular": "Denki Unagi",
+			"plural": "Denki Unagi"
+		},
+		"description": "Officially, Unagi are considered to be the Mermaids, whose bodies and minds were distorted under the influence of the blood of the Dragon God of Chaos seeped into the water. Although, there exist some unusual theories, such as the one where the eels consists the main body, and the humanoid form serves only as a bait for careless victims. Cunning and vindictive by nature, they feel no remorse for their actions on the battlefield, drawing strength even from the fear and disgust of their own allies. If the wounded Denki Unagi do not have the opportunity to take revenge on the offenders for the wounds they received, then they vent their rage on everyone around them, not caring about who is friend and who is foe.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 3365,
+			"mercury": 2,
+			"crystal": 1
+		},
+		"speed": 10,
+		"hitPoints": 241,
+		"attack": 18,
+		"defense": 27,
+		"damage": {
+			"min": 38,
+			"max": 45
+		},
+		"doubleWide": true,
+		"fightValue": 4606,
+		"aiValue": 6000,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"teleports": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"cast_h7AbSanRavage": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbSanRavage",
+				"val": 0,
+				"icon": "h7/abilities/h7SanRavage",
+				"description": "{Ravage}\nTwice: Water damage to a foe and 2 rows behind"
+			},
+			"casts_h7AbSanRavage": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbSanRavage": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7SanResolve": {
+				"type": "H7_SAN_RESOLVE_H7C",
+				"val": 30,
+				"icon": "h7/abilities/h7SanResolve",
+				"description": "{Determination}\n+30% damage when any ally's morale fails."
+			},
+			"h7SanResolveT": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"hidden": true,
+				"description": "~",
+				"stacking": "h7San_resolve",
+				"addInfo": {
+					"kind": "resolve"
+				}
+			},
+			"h7SanGrudge": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTraitB",
+				"val": 15,
+				"addInfo": {
+					"kind": "grudge"
+				},
+				"stacking": "h7San_grudge",
+				"icon": "h7/abilities/h7SanGrudge",
+				"description": "{Grudge}\nAfter a loss, hits cause 15 Air per unit around."
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/DenkiUnagi/battle.json",
+			"map": "h7/sanctuary/DenkiUnagi/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/DenkiUnagi/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/DenkiUnagi/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7SanctuaryDenkiUnagi_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7SanctuaryDenkiUnagi_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_kraken_attack.ogg",
+			"defend": "h7/creature_kraken_defend.ogg",
+			"wince": "h7/creature_kraken_hit.ogg",
+			"killed": "h7/creature_kraken_die.ogg",
+			"move": "h7/creature_kraken_move_01.ogg",
+			"startMoving": "h7/h7ab_dive_start.ogg",
+			"endMoving": "h7/h7ab_dive_end.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERAL_DAMAGE_PREMY",
+					"icon": "h7/abilities/h7InfDestruction",
+					"description": "{Power of Ruin}\nDeals more damage"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					3,
+					5,
+					8,
+					10,
+					10
+				]
+			}
+		]
+	},
+	"h7NeutralBushi": {
+		"name": {
+			"singular": "Bushi Jinja",
+			"plural": "Bushi Jinja"
+		},
+		"description": "Part of the population of the coastal cities in Hashima consists of the members of other races who are very interested in various aspects of the mysterious Naga culture. After the exile, the rebellious daimyos were followed by many devoted vassals, among whom were foreign warriors who once chose the path of the sword. In Shanria, they had to adapt to the new conditions, and develop a fighting style using two swords, which would allow them to withstand the onslaught of several opponents at once. According to rumors, some of these swordsmen have become so skilled that their blades are capable of creating real storms that sweep away everything in their path.",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 1635,
+			"wood": 2
+		},
+		"speed": 8,
+		"hitPoints": 126,
+		"attack": 24,
+		"defense": 18,
+		"damage": {
+			"min": 24,
+			"max": 29
+		},
+		"doubleWide": true,
+		"fightValue": 1940,
+		"aiValue": 2291,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY",
+				"description": "{No Melee Penalty}\nDeals full damage in melee."
+			},
+			"h7SanWave": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "wave",
+					"min": 6,
+					"max": 8
+				},
+				"stacking": "h7San_wave",
+				"icon": "h7/abilities/h7SanWave",
+				"description": "{Blade Wave}\nShots deal 6-8 Air per unit to others in line."
+			},
+			"h7SanArt": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTraitB",
+				"val": 20,
+				"addInfo": {
+					"kind": "art"
+				},
+				"stacking": "h7San_art",
+				"icon": "h7/abilities/h7SanArt",
+				"description": "{Art of War}\n+20% to all stats per adjacent foe each round."
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/Bushi/battle.json",
+			"map": "h7/sanctuary/Bushi/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/Bushi/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/Bushi/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7NeutralBushi_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7NeutralBushi_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 103,
+					"upperY": -92,
+					"middleX": 103,
+					"middleY": -74,
+					"lowerX": 43,
+					"lowerY": -54
+				},
+				"attackClimaxFrame": 8,
+				"projectile": "h7/projectiles/h7SanWave.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_swordbearer_attack_01.ogg",
+			"shoot": "h7/spell_gust_of_wind_impact.ogg",
+			"defend": "h7/creature_swordbearer_defend_01.ogg",
+			"wince": "h7/creature_swordbearer_hit_01.ogg",
+			"killed": "h7/creature_swordbearer_die_01.ogg",
+			"move": "h7/creature_defender_move_01.ogg"
+		},
+		"shots": 20,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h7NeutralSeaGod": {
+		"name": {
+			"singular": "Umi no Kami",
+			"plural": "Umi no Kami"
+		},
+		"description": "Many settlements and cities of Shanria were founded on the site of the Shantiri ruins. Exploring the dilapidated temples and shrines of an ancient civilization, the Naga found miraculously preserved descriptions of the rituals that were performed by the priesthood of the past to praise the Dragon God of Water. One of those rituals made it possible to open the way to the underwater lands located in the Spirit World and summon greater water spirits of Shalassa. Materialized in the form in which they were accustomed to be seen by the people of the Shantiri Empire, the mighty Umi no Kami command the swift water streams which bring cleansing from corruption.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 2830,
+			"mercury": 4
+		},
+		"speed": 17,
+		"hitPoints": 284,
+		"attack": 24,
+		"defense": 21,
+		"damage": {
+			"min": 40,
+			"max": 55
+		},
+		"doubleWide": true,
+		"fightValue": 5380,
+		"aiValue": 7009,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"h7SanPure": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "pure"
+				},
+				"stacking": "h7San_pure",
+				"icon": "h7/abilities/h7SanPure",
+				"description": "{Purity}\nIts attacks remove beneficial spells."
+			},
+			"cast_h7AbSanTorrent": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbSanTorrent",
+				"val": 0,
+				"icon": "h7/abilities/h7SanTorrent",
+				"description": "{Cleansing Torrent}\nOnce: cleanses allies, hits adjacent foes"
+			},
+			"casts_h7AbSanTorrent": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbSanTorrent": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7SanMatchless": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTraitB",
+				"val": 20,
+				"addInfo": {
+					"kind": "matchless"
+				},
+				"stacking": "h7San_matchless",
+				"icon": "h7/abilities/h7SanMatchless",
+				"description": "{Matchless}\nTop creature below 10% HP: +20% to all stats."
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/SeaGod/battle.json",
+			"map": "h7/sanctuary/SeaGod/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/sanctuary/SeaGod/map/atkL.png",
+			"mapAttackFromRight": "h7/sanctuary/SeaGod/map/atkR.png",
+			"iconLarge": "h7/sanctuary/icons/h7NeutralSeaGod_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7NeutralSeaGod_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_water_elemental_attack.ogg",
+			"defend": "h7/creature_water_elemental_defend.ogg",
+			"wince": "h7/creature_water_elemental_hit.ogg",
+			"killed": "h7/creature_water_elemental_die.ogg",
+			"move": "h7/creature_water_elemental_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		]
+	}
+}

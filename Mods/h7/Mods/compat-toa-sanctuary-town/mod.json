@@ -1,0 +1,23 @@
+{
+	"name": "Heroes VII Memorial: Sanctuary",
+	"description": "Takes effect when the Sanctuary town of Tears of Ashan is enabled: the Heroes VII Sanctuary creatures belong to that faction, the exchanges swap them with the town's creatures, and Samurai and Monks receive Sanctuary warfare units at the Memorial Blacksmith.",
+	"chinese": {
+		"name": "英雄无敌7纪念版：瀛洲",
+		"description": "开着亚山之泪的瀛洲时生效：英雄无敌7的瀛洲兵归入瀛洲种族，换兵所能和瀛洲城的兵互换，武士和僧侣能在纪念铁匠铺领到瀛洲的军备单位。"
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"depends": [
+		"tears-of-ashan.toa-sanctuary-town"
+	],
+	"creatures": [
+		"config/compat/creatures.json"
+	],
+	"objects": [
+		"config/compat/objects.json"
+	]
+}

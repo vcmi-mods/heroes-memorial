@@ -44,6 +44,7 @@
 ---                                      (stacking "h5Src|<full name of the source creature>"), otherwise its own id
 ---     M.sourceShortKey(unit)           as above, without the mod prefix
 
+local Schools = require("heroes-memorial:lib/memorialSchools")
 local M = {}
 local Proxy = require("lib/kadAiProxy")   -- Round 344: precise bonus removal (mark-fix)
 
@@ -259,8 +260,8 @@ function M.immuneToSpell(unit, spellName, tags)
 	if tags.mind and unit:hasBonuses({ type = "MIND_IMMUNITY" }) then return true end
 	if tags.living and not M.isLivingH5(unit) then return true end
 	if tags.school then
-		if unit:hasBonuses({ type = "SPELL_SCHOOL_IMMUNITY", subtype = tags.school }) then return true end
-		if unit:hasBonuses({ type = "NEGATIVE_EFFECTS_IMMUNITY", subtype = tags.school }) then return true end
+		if Schools.has(unit, "SPELL_SCHOOL_IMMUNITY", tags.school) then return true end
+		if Schools.has(unit, "NEGATIVE_EFFECTS_IMMUNITY", tags.school) then return true end
 	end
 	if tags.negative and unit:hasBonuses({ type = "NEGATIVE_EFFECTS_IMMUNITY", subtype = "any" }) then return true end
 	return false

@@ -11,10 +11,10 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	local amount = (self.per or 3) * unit:getCount()
 	for _, u in ipairs(L.around(battle, unit, function(u) return L.real(u) end)) do
 		if battle:isHostile(unit, u) then
-			local a = math.floor(amount * (100 - L.schoolReduction(u, "01lightSchool")) / 100)
+			local a = math.floor(amount * (100 - L.schoolReduction(u, "lightSchool")) / 100)
 			if a > 0 then L.hit(server, battle, u, a, self.animation, self.sound) end
 		else
-			server:healUnit(battle, u, amount, ENUM.HealLevel.heal, ENUM.HealPower.oneBattle)
+			server:healUnit(battle, u, amount, ENUM.HealLevel.heal, ENUM.HealPower.permanent)
 		end
 	end
 	if server:describeChanges() then server:refreshBattleUnits(battle) end

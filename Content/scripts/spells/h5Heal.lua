@@ -62,6 +62,8 @@ function Script:apply(mechanics, server, target)
 			end
 			local amount, level = self:getHealAmount(mechanics, unit, server), self:getHealLevel()
 			if level == ENUM.HealLevel.resurrect then amount, level = C.reviveHeal(unit, amount) end
+			-- The engine does not apply heal + oneBattle: plain healing is permanent
+			if level == ENUM.HealLevel.heal and power == ENUM.HealPower.oneBattle then power = ENUM.HealPower.permanent end
 			local healed, resurrected = 0, 0
 			if amount > 0 then healed, resurrected = server:healUnit(battle, unit, amount, level, power) end
 			if (self.hpReduce or 0) > 0 and (healed > 0 or resurrected > 0) and unit:isAlive() then
@@ -149,7 +151,9 @@ function Script:getHealthChange(mechanics, spellTarget)
 				if level == ENUM.HealLevel.resurrect then amount, level = C.reviveHeal(unit, amount) end
 				if amount > 0 then
 					local copy = unit:copy()
-					local healed, resurrected = copy:heal(amount, level, self:getHealPower())
+					local power = self:getHealPower()
+					if level == ENUM.HealLevel.heal and power == ENUM.HealPower.oneBattle then power = ENUM.HealPower.permanent end
+					local healed, resurrected = copy:heal(amount, level, power)
 					out.hpDelta = out.hpDelta + healed
 					if resurrected > 0 then
 						out.unitsDelta = out.unitsDelta + resurrected

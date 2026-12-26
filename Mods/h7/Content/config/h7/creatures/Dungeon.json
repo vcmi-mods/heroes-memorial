@@ -2281,7 +2281,7 @@
 			},
 			"immDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "02darkSchool",
+				"subtype": "darkSchool",
 				"val": 50,
 				"description": "{Darkness Immunity}\nImmune to Dark curses; half Dark damage."
 			},
@@ -2555,7 +2555,7 @@
 			},
 			"heartDark": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "02darkSchool",
+				"subtype": "darkSchool",
 				"val": -25,
 				"stacking": "h7HeartDark",
 				"propagator": "BATTLE_WIDE",
@@ -2572,7 +2572,7 @@
 			},
 			"immDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "02darkSchool",
+				"subtype": "darkSchool",
 				"val": 50,
 				"description": "{Darkness Immunity}\nImmune to Dark curses; half Dark damage."
 			},
@@ -3012,7 +3012,7 @@
 			},
 			"immDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "02darkSchool",
+				"subtype": "darkSchool",
 				"val": 50,
 				"description": "{Darkness Immunity}\nImmune to Dark curses; half Dark damage."
 			},

@@ -16,29 +16,30 @@ M.MARK = "H7_AURA_MARK_H7C"
 
 local D = ENUM.BonusDuration
 
---- Candidates: negative status spells of the core, the dependency chain (tears-of-ashan / highlands-town) and this mod's H7 spells.
+--- Candidates: negative status spells of the core, Tears of Ashan (when installed), Highlands Town and this mod's H7 spells.
 --- Negativity, damage and school are checked again at runtime.
 M.CANDIDATES = {
 	-- Core
 	"slow", "curse", "weakness", "sorrow", "misfortune", "blind", "berserk", "hypnotize", "forgetfulness", "disruptingRay",
-	-- Dependency chain
-	"tears-of-ashan:agingTOA", "tears-of-ashan:diseaseTOA", "tears-of-ashan:forbearance",
+	-- Other mods (skipped when not installed)
+	"tears-of-ashan:agingTOA", "tears-of-ashan:diseaseTOA", "tears-of-ashan:poisonTOA", "tears-of-ashan:forbearance",
 	"highlands-town.04modern:iceFrozen",
 	-- H7 spells (this mod's spell batches, ids h7<English name>)
 	"h7Entangle", "h7Blizzard", "h7Despair", "h7Weakness", "h7Purge", "h7Agony", "h7WaspSwarm", "h7PoisonSpray",
 	"h7PoisonCloud", "h7HauntingPlague", "h7TimeControl", "h7TimeStasis", "h7FogShroud", "h7LightningBurst", "h7Frenzy",
 	"h7SunBeam", "h7FrostBolt", "h7CircleOfWinter", "h7Implosion",
+	"h7Curse", "h7HealingFreeze", "h7Infection", "h7PurifyingMud", "h7Torment", "h7IceSpear",
 }
 
 --- The 8 former Prime spells (now in the four schools: Air Time Control/Fortune, Water Teleport/Dispel, Earth Implosion/Time Stasis, Fire Summon Elemental/Soul Fire)
 M.PRIME = { "h7TimeControl", "h7Fortune", "h7Teleport", "h7DispelMagic", "h7Implosion", "h7SummonElemental",
-	"h7TimeStasis", "h7SoulConflagration" }
+	"h7TimeStasis", "h7SoulConflagration", "h7Infection" }
 
 --- Slowing spells (blocked in advance by Unfettered): core Slow is already written as SPELL_IMMUNITY in the creature JSON; the rest are added here
 M.SLOWS = { "slow", "h7Entangle", "h7Blizzard", "the-great-expansion:anchor", "tarnum.tarnumdriter:tBlizzard",
 	"tidesofwar:mdtBind", "ruins-town:rn_seaweedGrapple" }
 
-local SCHOOL_ALIAS = { light = "01lightSchool", dark = "02darkSchool", darkness = "02darkSchool" }
+local SCHOOL_ALIAS = { light = "lightSchool", dark = "darkSchool", darkness = "darkSchool", ["01lightSchool"] = "lightSchool", ["02darkSchool"] = "darkSchool" }
 
 local cache = {}
 
@@ -86,12 +87,15 @@ local function schoolKeys(spell)
 	for _, sc in ipairs(list) do
 		local k = nil
 		pcall(function() k = sc:getJsonKey() end)
-		if k then table.insert(out, short(k)) end
+		if k then
+			k = short(k)
+			table.insert(out, SCHOOL_ALIAS[k] or k)
+		end
 	end
 	return out
 end
 
---- school: fire / water / earth / air / light / dark / 01lightSchool / 02darkSchool; "any" = any school
+--- school: fire / water / earth / air / light / dark (the schools of this mod or of Tears of Ashan); "any" = any school
 function M.inSchool(spell, school)
 	local keys = schoolKeys(spell)
 	if school == "any" then return #keys > 0 end

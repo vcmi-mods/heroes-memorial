@@ -22,12 +22,12 @@
 						"MYSTERY"
 					]
 				},
-				"description": "{H7 Memorial Advanced Exchange}\n\nAn exchange in memory of H7: swaps creatures of the seven original towns (Castle, Rampart, Tower, Necropolis, Dungeon, Stronghold, Fortress) with H7 creatures of the same faction and level (levels 1-7; H7 Fortress pairs with Fortress). Basic creatures swap for basic creatures; upgraded creatures of the same line (original upgrades, H7 upgrades, and upgrades from the Tides of War and Third Upgrades mods) can be swapped freely among one another; both level 7 Champions pair with the original level 7 creature. Shrunk and Downgraded troops (any level) can be restored to their original form here. Free, with unlimited visits; you pay the difference only when exchanging into the more expensive Tides of War or Third Upgrades forms (or from them into a more expensive form), in batches by count. Only one creature type is exchanged at a time; to exchange another, press Space to visit again.",
+				"description": "{H7 Memorial Advanced Exchange}\n\nAn exchange in memory of H7: swaps creatures of the eight original towns (Castle, Rampart, Tower, Inferno, Necropolis, Dungeon, Stronghold, Fortress) and of the Sanctuary (when that town of Tears of Ashan is enabled) with H7 creatures of the same faction and level (levels 1-7; H7 Fortress pairs with Fortress). Basic creatures swap for basic creatures; upgraded creatures of the same line (original upgrades, H7 upgrades, and upgrades from the Tides of War and Third Upgrades mods) can be swapped freely among one another; both level 7 Champions pair with the original level 7 creature. Shrunk and Downgraded troops (any level) can be restored to their original form here. Free, with unlimited visits; you pay the difference only when exchanging into the more expensive Tides of War or Third Upgrades forms (or from them into a more expensive form), in batches by count. Only one creature type is exchanged at a time; to exchange another, press Space to visit again.",
 				"visitMode": "unlimited",
 				"selectMode": "selectPlayer",
 				"canRefuse": true,
-				"onSelectMessage": "{H7 Memorial Advanced Exchange}\n\nPick an icon: each icon shows the creature you will get, and all matching troops in your army will be exchanged into it. Only one creature type is exchanged at a time; to exchange another, press Space to visit again. You can exchange creatures of the seven original towns with level 1-7 H7 creatures of the same faction (basic for basic, and upgraded creatures freely among one another; both level 7 Champions pair with the original level 7), and Shrunk and Downgraded troops can be restored to their original form. Free, with unlimited visits; exchanging into the more expensive Tides of War or Third Upgrades forms costs the difference per creature.",
-				"onEmptyMessage": "{H7 Memorial Advanced Exchange}\n\nYou have no troops that can be exchanged here: this place only swaps creatures of the seven original towns with level 1-7 H7 creatures of the same faction, and restores Shrunk and Downgraded troops to their original form (any level).",
+				"onSelectMessage": "{H7 Memorial Advanced Exchange}\n\nPick an icon: each icon shows the creature you will get, and all matching troops in your army will be exchanged into it. Only one creature type is exchanged at a time; to exchange another, press Space to visit again. You can exchange creatures of the nine towns with level 1-7 H7 creatures of the same faction (basic for basic, and upgraded creatures freely among one another; both level 7 Champions pair with the original level 7), and Shrunk and Downgraded troops can be restored to their original form. Free, with unlimited visits; exchanging into the more expensive Tides of War or Third Upgrades forms costs the difference per creature.",
+				"onEmptyMessage": "{H7 Memorial Advanced Exchange}\n\nYou have no troops that can be exchanged here: this place only swaps creatures of the nine towns with level 1-7 H7 creatures of the same faction, and restores Shrunk and Downgraded troops to their original form (any level).",
 				"rewards": [
 					{
 						"limiter": {
@@ -3360,6 +3360,510 @@
 							"heroes-memorial.h7:h7FortressArdentDragon": "heroes-memorial.h7:h7FortressEinherjar"
 						},
 						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:imp",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:imp": "heroes-memorial.h7:h7InfernoHornedDemon"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoHornedDemon",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoHornedDemon": "core:imp"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:familiar",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:familiar": "heroes-memorial.h7:h7InfernoSupervisorDemon"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoSupervisorDemon",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoSupervisorDemon": "core:familiar"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:gog",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:gog": "heroes-memorial.h7:h7NeutralLilim"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7NeutralLilim",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7NeutralLilim": "core:gog"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:magog",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:magog": "heroes-memorial.h7:h7InfernoLilim"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoLilim",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoLilim": "core:magog"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:hellHound",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:hellHound": "heroes-memorial.h7:h7InfernoHellHound"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoHellHound",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoHellHound": "core:hellHound"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:cerberus",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:cerberus": "heroes-memorial.h7:h7InfernoCerberus"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoCerberus",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoCerberus": "core:cerberus"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:demon",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:demon": "heroes-memorial.h7:h7InfernoHellSpider"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoHellSpider",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoHellSpider": "core:demon"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:hornedDemon",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:hornedDemon": "heroes-memorial.h7:h7InfernoAbyssalTarantula"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoAbyssalTarantula",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoAbyssalTarantula": "core:hornedDemon"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:pitFiend",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:pitFiend": "heroes-memorial.h7:h7NeutralJuggernaut"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7NeutralJuggernaut",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7NeutralJuggernaut": "core:pitFiend"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:pitLord",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:pitLord": "heroes-memorial.h7:h7InfernoRavager"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoRavager",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoRavager": "core:pitLord"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:efreet",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:efreet": "heroes-memorial.h7:h7NeutralEfreet"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7NeutralEfreet",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7NeutralEfreet": "core:efreet"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:efreetSultan",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:efreetSultan": "heroes-memorial.h7:h7InfernoEfreetSultan"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoEfreetSultan",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoEfreetSultan": "core:efreetSultan"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:devil",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:devil": "heroes-memorial.h7:h7InfernoDevil"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoDevil",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoDevil": "core:devil"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:devil",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:devil": "heroes-memorial.h7:h7InfernoChaosSpawn"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoChaosSpawn",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoChaosSpawn": "core:devil"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:archDevil",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:archDevil": "heroes-memorial.h7:h7InfernoArchDevil"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:archDevil",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:archDevil": "heroes-memorial.h7:h7InfernoMagog"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoArchDevil",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoArchDevil": "core:archDevil"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoArchDevil",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoArchDevil": "heroes-memorial.h7:h7InfernoMagog"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoMagog",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoMagog": "core:archDevil"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoMagog",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoMagog": "heroes-memorial.h7:h7InfernoArchDevil"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7SanctuaryDepthGuard",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7SanctuaryDepthGuard": "heroes-memorial.h7:h7SanctuaryMonkeyKing"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7SanctuaryMonkeyKing",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7SanctuaryMonkeyKing": "heroes-memorial.h7:h7SanctuaryDepthGuard"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
 					}
 				],
 				"templates": {
@@ -3402,12 +3906,12 @@
 						"MYSTERY"
 					]
 				},
-				"description": "{H7 Memorial Intermediate Exchange}\n\nAn exchange in memory of H7: swaps creatures of the seven original towns (Castle, Rampart, Tower, Necropolis, Dungeon, Stronghold, Fortress) with H7 creatures of the same faction and level (levels 1-5; H7 Fortress pairs with Fortress). Basic creatures swap for basic creatures; upgraded creatures of the same line (original upgrades, H7 upgrades, and upgrades from the Tides of War and Third Upgrades mods) can be swapped freely among one another; Shrunk and Downgraded troops (levels 1-5 and level 8+) can be restored to their original form here. Free, with unlimited visits; you pay the difference only when exchanging into the more expensive Tides of War or Third Upgrades forms (or from them into a more expensive form), in batches by count. Only one creature type is exchanged at a time; to exchange another, press Space to visit again.",
+				"description": "{H7 Memorial Intermediate Exchange}\n\nAn exchange in memory of H7: swaps creatures of the eight original towns (Castle, Rampart, Tower, Inferno, Necropolis, Dungeon, Stronghold, Fortress) and of the Sanctuary (when that town of Tears of Ashan is enabled) with H7 creatures of the same faction and level (levels 1-5; H7 Fortress pairs with Fortress). Basic creatures swap for basic creatures; upgraded creatures of the same line (original upgrades, H7 upgrades, and upgrades from the Tides of War and Third Upgrades mods) can be swapped freely among one another; Shrunk and Downgraded troops (levels 1-5 and level 8+) can be restored to their original form here. Free, with unlimited visits; you pay the difference only when exchanging into the more expensive Tides of War or Third Upgrades forms (or from them into a more expensive form), in batches by count. Only one creature type is exchanged at a time; to exchange another, press Space to visit again.",
 				"visitMode": "unlimited",
 				"selectMode": "selectPlayer",
 				"canRefuse": true,
-				"onSelectMessage": "{H7 Memorial Intermediate Exchange}\n\nPick an icon: each icon shows the creature you will get, and all matching troops in your army will be exchanged into it. Only one creature type is exchanged at a time; to exchange another, press Space to visit again. You can exchange creatures of the seven original towns with level 1-5 H7 creatures of the same faction (basic for basic, and upgraded creatures freely among one another), and Shrunk and Downgraded troops can be restored to their original form. Free, with unlimited visits; exchanging into the more expensive Tides of War or Third Upgrades forms costs the difference per creature.",
-				"onEmptyMessage": "{H7 Memorial Intermediate Exchange}\n\nYou have no troops that can be exchanged here: this place only swaps creatures of the seven original towns with level 1-5 H7 creatures of the same faction, and restores Shrunk and Downgraded troops to their original form (levels 1-5 and level 8+).",
+				"onSelectMessage": "{H7 Memorial Intermediate Exchange}\n\nPick an icon: each icon shows the creature you will get, and all matching troops in your army will be exchanged into it. Only one creature type is exchanged at a time; to exchange another, press Space to visit again. You can exchange creatures of the nine towns with level 1-5 H7 creatures of the same faction (basic for basic, and upgraded creatures freely among one another), and Shrunk and Downgraded troops can be restored to their original form. Free, with unlimited visits; exchanging into the more expensive Tides of War or Third Upgrades forms costs the difference per creature.",
+				"onEmptyMessage": "{H7 Memorial Intermediate Exchange}\n\nYou have no troops that can be exchanged here: this place only swaps creatures of the nine towns with level 1-5 H7 creatures of the same faction, and restores Shrunk and Downgraded troops to their original form (levels 1-5 and level 8+).",
 				"rewards": [
 					{
 						"limiter": {
@@ -5368,6 +5872,314 @@
 							"heroes-memorial.h7:h7FortressMagmaElemental": "core:mightyGorgon"
 						},
 						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:imp",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:imp": "heroes-memorial.h7:h7InfernoHornedDemon"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoHornedDemon",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoHornedDemon": "core:imp"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:familiar",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:familiar": "heroes-memorial.h7:h7InfernoSupervisorDemon"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoSupervisorDemon",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoSupervisorDemon": "core:familiar"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:gog",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:gog": "heroes-memorial.h7:h7NeutralLilim"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7NeutralLilim",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7NeutralLilim": "core:gog"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:magog",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:magog": "heroes-memorial.h7:h7InfernoLilim"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoLilim",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoLilim": "core:magog"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:hellHound",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:hellHound": "heroes-memorial.h7:h7InfernoHellHound"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoHellHound",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoHellHound": "core:hellHound"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:cerberus",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:cerberus": "heroes-memorial.h7:h7InfernoCerberus"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoCerberus",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoCerberus": "core:cerberus"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:demon",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:demon": "heroes-memorial.h7:h7InfernoHellSpider"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoHellSpider",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoHellSpider": "core:demon"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:hornedDemon",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:hornedDemon": "heroes-memorial.h7:h7InfernoAbyssalTarantula"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoAbyssalTarantula",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoAbyssalTarantula": "core:hornedDemon"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:pitFiend",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:pitFiend": "heroes-memorial.h7:h7NeutralJuggernaut"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7NeutralJuggernaut",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7NeutralJuggernaut": "core:pitFiend"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:pitLord",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:pitLord": "heroes-memorial.h7:h7InfernoRavager"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoRavager",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoRavager": "core:pitLord"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7SanctuaryDepthGuard",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7SanctuaryDepthGuard": "heroes-memorial.h7:h7SanctuaryMonkeyKing"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7SanctuaryMonkeyKing",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7SanctuaryMonkeyKing": "heroes-memorial.h7:h7SanctuaryDepthGuard"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapMid.swap"
 					}
 				],
 				"templates": {
@@ -5410,12 +6222,12 @@
 						"MYSTERY"
 					]
 				},
-				"description": "{H7 Memorial Basic Exchange}\n\nAn exchange in memory of H7: swaps creatures of the seven original towns (Castle, Rampart, Tower, Necropolis, Dungeon, Stronghold, Fortress) with H7 creatures of the same faction and level (levels 1-3; H7 Fortress pairs with Fortress). Basic creatures swap for basic creatures; upgraded creatures of the same line (original upgrades, H7 upgrades, and upgrades from the Tides of War and Third Upgrades mods) can be swapped freely among one another; Shrunk and Downgraded troops (levels 1-3) can be restored to their original form here. Free, with unlimited visits; you pay the difference only when exchanging into the more expensive Tides of War or Third Upgrades forms (or from them into a more expensive form), in batches by count. Only one creature type is exchanged at a time; to exchange another, press Space to visit again.",
+				"description": "{H7 Memorial Basic Exchange}\n\nAn exchange in memory of H7: swaps creatures of the eight original towns (Castle, Rampart, Tower, Inferno, Necropolis, Dungeon, Stronghold, Fortress) and of the Sanctuary (when that town of Tears of Ashan is enabled) with H7 creatures of the same faction and level (levels 1-3; H7 Fortress pairs with Fortress). Basic creatures swap for basic creatures; upgraded creatures of the same line (original upgrades, H7 upgrades, and upgrades from the Tides of War and Third Upgrades mods) can be swapped freely among one another; Shrunk and Downgraded troops (levels 1-3) can be restored to their original form here. Free, with unlimited visits; you pay the difference only when exchanging into the more expensive Tides of War or Third Upgrades forms (or from them into a more expensive form), in batches by count. Only one creature type is exchanged at a time; to exchange another, press Space to visit again.",
 				"visitMode": "unlimited",
 				"selectMode": "selectPlayer",
 				"canRefuse": true,
-				"onSelectMessage": "{H7 Memorial Basic Exchange}\n\nPick an icon: each icon shows the creature you will get, and all matching troops in your army will be exchanged into it. Only one creature type is exchanged at a time; to exchange another, press Space to visit again. You can exchange creatures of the seven original towns with level 1-3 H7 creatures of the same faction (basic for basic, and upgraded creatures freely among one another), and Shrunk and Downgraded troops can be restored to their original form. Free, with unlimited visits; exchanging into the more expensive Tides of War or Third Upgrades forms costs the difference per creature.",
-				"onEmptyMessage": "{H7 Memorial Basic Exchange}\n\nYou have no troops that can be exchanged here: this place only swaps creatures of the seven original towns with level 1-3 H7 creatures of the same faction, and restores Shrunk and Downgraded troops to their original form (levels 1-3).",
+				"onSelectMessage": "{H7 Memorial Basic Exchange}\n\nPick an icon: each icon shows the creature you will get, and all matching troops in your army will be exchanged into it. Only one creature type is exchanged at a time; to exchange another, press Space to visit again. You can exchange creatures of the nine towns with level 1-3 H7 creatures of the same faction (basic for basic, and upgraded creatures freely among one another), and Shrunk and Downgraded troops can be restored to their original form. Free, with unlimited visits; exchanging into the more expensive Tides of War or Third Upgrades forms costs the difference per creature.",
+				"onEmptyMessage": "{H7 Memorial Basic Exchange}\n\nYou have no troops that can be exchanged here: this place only swaps creatures of the nine towns with level 1-3 H7 creatures of the same faction, and restores Shrunk and Downgraded troops to their original form (levels 1-3).",
 				"rewards": [
 					{
 						"limiter": {
@@ -6590,6 +7402,174 @@
 						},
 						"changeCreatures": {
 							"heroes-memorial.h7:h7FortressBlackbear": "core:fireDragonFly"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:imp",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:imp": "heroes-memorial.h7:h7InfernoHornedDemon"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoHornedDemon",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoHornedDemon": "core:imp"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:familiar",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:familiar": "heroes-memorial.h7:h7InfernoSupervisorDemon"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoSupervisorDemon",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoSupervisorDemon": "core:familiar"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:gog",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:gog": "heroes-memorial.h7:h7NeutralLilim"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7NeutralLilim",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7NeutralLilim": "core:gog"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:magog",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:magog": "heroes-memorial.h7:h7InfernoLilim"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoLilim",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoLilim": "core:magog"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:hellHound",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:hellHound": "heroes-memorial.h7:h7InfernoHellHound"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoHellHound",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoHellHound": "core:hellHound"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "core:cerberus",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"core:cerberus": "heroes-memorial.h7:h7InfernoCerberus"
+						},
+						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+					},
+					{
+						"limiter": {
+							"creatures": [
+								{
+									"type": "heroes-memorial.h7:h7InfernoCerberus",
+									"amount": 1
+								}
+							]
+						},
+						"changeCreatures": {
+							"heroes-memorial.h7:h7InfernoCerberus": "core:cerberus"
 						},
 						"message": "@heroes-memorial.h7.memorial.swapLow.swap"
 					}

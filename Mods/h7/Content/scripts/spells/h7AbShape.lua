@@ -65,6 +65,20 @@ function Script:areaHexes(battle, center)
 	return out
 end
 
+--- 3x2: the target hex, the hexes left and right of it and the three adjacent hexes in the row below (the row above at the lower edge)
+function Script.blockHexes(hex)
+	local out = { hex }
+	local function put(h) if h ~= nil and h:isValid() then out[#out + 1] = h end end
+	put(hex:copyToWest())
+	put(hex:copyToEast())
+	local left, right
+	if hex:getY() >= 10 then left, right = hex:copyToNorthWest(), hex:copyToNorthEast()
+	else left, right = hex:copyToSouthWest(), hex:copyToSouthEast() end
+	put(left)
+	put(right)
+	if right ~= nil and right:isValid() then put(right:copyToEast()) end
+	return out
+end
 local function aimHex(aimPoint, spellTarget)
 	local d = (spellTarget and spellTarget[1]) or (aimPoint and aimPoint[1])
 	if d == nil then return nil end
@@ -80,6 +94,7 @@ function Script:hexesFor(mechanics, hex)
 		if caster == nil then return { hex } end
 		return Script.lineHexes(battle, caster:getPosition(), hex)
 	end
+	if self.mode == "block" then return Script.blockHexes(hex) end
 	return self:areaHexes(battle, hex)
 end
 
@@ -100,7 +115,7 @@ function Script:transformTarget(mechanics, aimPoint, spellTarget)
 			local ok = true
 			if caster ~= nil then
 				if u:unitID() == caster:unitID() then ok = false end
-				if self.mode == "line" and not L.isEnemyOf(caster, u) then ok = false end
+				if (self.mode == "line" or self.enemies) and not L.isEnemyOf(caster, u) then ok = false end
 			end
 			if ok then out[#out + 1] = { unit = u, hex = u:getPosition() } end
 		end

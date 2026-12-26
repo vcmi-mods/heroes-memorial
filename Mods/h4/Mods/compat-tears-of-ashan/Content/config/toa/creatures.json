@@ -1,0 +1,66 @@
+// Moves the memorial content to the schools, marker and skills of Tears of Ashan (generated)
+{
+	"heroes-memorial.h4:h4Crusader": {
+		"abilities": {
+			"deathWard": {
+				"addInfo": {
+					"school": "tears-of-ashan:02darkSchool"
+				}
+			}
+		}
+	},
+	"heroes-memorial.h4:h4Monk": {
+		"abilities": {
+			"deathWard": {
+				"addInfo": {
+					"school": "tears-of-ashan:02darkSchool"
+				}
+			}
+		}
+	},
+	"heroes-memorial.h4:h4Imp": {
+		"abilities": {
+			"demonic": {
+				"type": "tears-of-ashan:DEMONIC"
+			},
+			"lightVulnerability": {
+				"subtype": "tears-of-ashan:spellSchool.01lightSchool"
+			}
+		}
+	},
+	"heroes-memorial.h4:h4Cerberus": {
+		"abilities": {
+			"demonic": {
+				"type": "tears-of-ashan:DEMONIC"
+			},
+			"lightVulnerability": {
+				"subtype": "tears-of-ashan:spellSchool.01lightSchool"
+			}
+		}
+	},
+	"heroes-memorial.h4:h4Archdevil": {
+		"abilities": {
+			"demonic": {
+				"type": "tears-of-ashan:DEMONIC"
+			},
+			"lightVulnerability": {
+				"subtype": "tears-of-ashan:spellSchool.01lightSchool"
+			},
+			"lifeWard": {
+				"addInfo": {
+					"school": "tears-of-ashan:01lightSchool"
+				}
+			}
+		}
+	},
+	"heroes-memorial.h4:h4IceDemon": {
+		"abilities": {
+			"demonic": {
+				"type": "tears-of-ashan:DEMONIC"
+			},
+			"lightVulnerability": {
+				"subtype": "tears-of-ashan:spellSchool.01lightSchool"
+			}
+		}
+	}
+}

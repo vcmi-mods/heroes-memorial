@@ -1,0 +1,73 @@
+{
+	"name": "Heroes VI Memorial: Tears of Ashan",
+	"description": "Takes effect when Tears of Ashan is installed: Heroes VI spells, creatures and Magic Academies use its Light and Dark schools, skills and demon marker; Heroes VI Gating and Blood Rage follow its Gating and Blood Rage skills.",
+	"chinese": {
+		"name": "英雄无敌6纪念版：亚山之泪",
+		"description": "装了亚山之泪时生效：英雄无敌6的魔法、兵种和魔法学院改用它的光暗学派、技能和恶魔标记；英雄无敌6的异界门和血怒按它的异界之门、血怒技能分级。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"depends": [
+		"tears-of-ashan"
+	],
+	"creatures": [
+		"config/toa/creatures.json"
+	],
+	"spells": [
+		"config/toa/spells.json"
+	],
+	"artifacts": [
+		"config/toa/artifacts.json"
+	],
+	"objects": [
+		"config/toa/objects.json"
+	],
+	"settings": {
+		"bonuses": {
+			"perHero": {
+				"h6MemorialRage": {
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "heroes-memorial:MEMORIAL_NEVER"
+						}
+					]
+				},
+				"h6MemorialRageCharge": {
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "heroes-memorial:MEMORIAL_NEVER"
+						}
+					]
+				},
+				"h6MemorialGate": {
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "heroes-memorial:MEMORIAL_NEVER"
+						}
+					]
+				},
+				"h6MemorialGateCharge": {
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "heroes-memorial:MEMORIAL_NEVER"
+						}
+					]
+				}
+			}
+		}
+	},
+	"skills": [
+		"config/toa/skills_racial.json"
+	]
+}

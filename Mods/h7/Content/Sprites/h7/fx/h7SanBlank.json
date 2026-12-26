@@ -1,0 +1,11 @@
+{
+	"basepath": "h7/fx/h7SanBlank/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"00.png"
+			]
+		}
+	]
+}

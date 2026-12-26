@@ -1,0 +1,31 @@
+// Light and Darkness Elementals of Tears of Ashan in the Heroes V Elemental Conflux
+{
+	"core:creatureGeneratorSpecial": {
+		"types": {
+			"elementalConfluxH5": {
+				"creatures": {
+					"appendItems": [
+						[
+							"tears-of-ashan:lightElementalAU"
+						],
+						[
+							"tears-of-ashan:darkElementalAU"
+						]
+					]
+				},
+				"guards": {
+					"appendItems": [
+						{
+							"amount": 2,
+							"type": "tears-of-ashan:lightElementalAU"
+						},
+						{
+							"amount": 2,
+							"type": "tears-of-ashan:darkElementalAU"
+						}
+					]
+				}
+			}
+		}
+	}
+}

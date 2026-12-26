@@ -1,11 +1,47 @@
 {
-	"h7creaturesRumor0" : {
-		"text" : "That H7 Time Stasis is like inviting a troop off the field for tea: nobody can touch it this round, and next round it's back where it was—only it's missed everything it should've done this round."
+	"h7creaturesRumor0": {
+		"text": "That H7 Time Stasis is like inviting a troop off the field for tea: nobody can touch it this round, and next round it's back where it was—only it's missed everything it should've done this round."
 	},
-	"h7creaturesRumor1" : {
-		"text" : "That Wasp Swarm holds a grudge: stinging one troop isn't enough, so it turns to the troop's comrades and goes for the ones that haven't been stung yet."
+	"h7creaturesRumor1": {
+		"text": "That Wasp Swarm holds a grudge: stinging one troop isn't enough, so it turns to the troop's comrades and goes for the ones that haven't been stung yet."
 	},
-	"h7creaturesRumor2" : {
-		"text" : "A Tornado doesn't care who's friend or foe. Anyone caught in it who survives gets flung off to some random spot nearby."
+	"h7creaturesRumor2": {
+		"text": "A Tornado doesn't care who's friend or foe. Anyone caught in it who survives gets flung off to some random spot nearby."
+	},
+	"h7creaturesRumor3": {
+		"text": "There's something wicked about a wound from a Horned Demon's claws. For two rounds no salve will close it, and healing magic does no better."
+	},
+	"h7creaturesRumor4": {
+		"text": "If a Seductress shoots down a whole troop, say your prayers before her next shot. It's always a lucky one."
+	},
+	"h7creaturesRumor5": {
+		"text": "If a Hell Spider's web lands on you, stay well away from the Abyssal Tarantulas. You struggle in the web, and they grow fat on it."
+	},
+	"h7creaturesRumor6": {
+		"text": "An Arch Devil has a long memory. It remembers everyone who ever cut it, and it settles all the accounts at once."
+	},
+	"h7creaturesRumor7": {
+		"text": "Don't cheer too soon when the Magogs fall. The more of them die, the harder their hero's spells hit."
+	},
+	"h7creaturesRumor8": {
+		"text": "Somebody saw a giant worm burst up through a battlefield. The demons beside it healed, the men beside it roasted, and once the battle was over it was gone."
+	},
+	"h7creaturesRumor9": {
+		"text": "Don't let the Shark Warriors draw blood in a fight by the sea. Once the smell spreads, the Wanizame behind them get hungry, and livelier by the minute."
+	},
+	"h7creaturesRumor10": {
+		"text": "They say you should never look a Naga Yokujin in the eye. A mate of mine did, and he stood there like a statue for a good long while."
+	},
+	"h7creaturesRumor11": {
+		"text": "When an Ocean Guard stands beside them, every blow you strike lands on him. Lure him away first, or let your spells do the talking."
+	},
+	"h7creaturesRumor12": {
+		"text": "The Saru No fights in sets: the first blow tickles, the second one hurts, and the third is bad news for everybody around you."
+	},
+	"h7creaturesRumor13": {
+		"text": "A Daimyo likes to close his eyes before a fight. If you see him sitting still, put an arrow in him quickly, before he finishes that breath."
+	},
+	"h7creaturesRumor14": {
+		"text": "Don't be glad when somebody in the Unagi's army loses heart. Those two dragons bite all the harder when their own side wavers."
 	}
 }

@@ -1,0 +1,26 @@
+{
+	"name": "Heroes VII Memorial: Tears of Ashan",
+	"description": "Takes effect when Tears of Ashan is installed: Heroes VII spells, creatures and Magic Academies use its Light and Dark schools, skills and demon marker; its Gatekeepers receive Inferno warfare units at the Memorial Blacksmith.",
+	"chinese": {
+		"name": "英雄无敌7纪念版：亚山之泪",
+		"description": "装了亚山之泪时生效：英雄无敌7的魔法、兵种和魔法学院改用它的光暗学派、技能和恶魔标记；它的守门人英雄能在纪念铁匠铺领到地狱的军备单位。"
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"depends": [
+		"tears-of-ashan"
+	],
+	"creatures": [
+		"config/toa/creatures.json"
+	],
+	"spells": [
+		"config/toa/spells.json"
+	],
+	"objects": [
+		"config/toa/objects.json"
+	]
+}

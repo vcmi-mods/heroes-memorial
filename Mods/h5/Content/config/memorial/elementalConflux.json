@@ -4,7 +4,7 @@
 			"elementalConfluxH5": {
 				"name": "Elemental Conflux H5",
 				"kingdomOverviewImage": "icons/kingdomOverview/object-pack-elemental-conflux-h567/elementalConfluxH5",
-				"bannedForRandomDwelling": true,
+				"bannedForRandomDwelling": false,
 				"creatures": [
 					[
 						"heroes-memorial.h5:h5NeutralsAirElemental"
@@ -17,12 +17,6 @@
 					],
 					[
 						"heroes-memorial.h5:h5NeutralsEarthElemental"
-					],
-					[
-						"tears-of-ashan:lightElementalAU"
-					],
-					[
-						"tears-of-ashan:darkElementalAU"
 					]
 				],
 				"guards": [
@@ -41,14 +35,6 @@
 					{
 						"amount": 3,
 						"type": "heroes-memorial.h5:h5NeutralsEarthElemental"
-					},
-					{
-						"amount": 2,
-						"type": "tears-of-ashan:lightElementalAU"
-					},
-					{
-						"amount": 2,
-						"type": "tears-of-ashan:darkElementalAU"
 					}
 				],
 				"sounds": {
@@ -59,13 +45,15 @@
 				"templates": {
 					"default": {
 						"animation": "objects/elementalConflux/elementalConfluxH5.json",
+						// Footprint kept within 2x2 (was VVVV/VBBB/VBAB)
 						"mask": [
 							"VVVV",
-							"VBBB",
-							"VBAB"
+							"VVBB",
+							"VVAB"
 						]
 					}
-				}
+				},
+				"rmg" : { "value" : 21484, "rarity" : 40 }
 			}
 		}
 	}

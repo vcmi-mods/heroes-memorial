@@ -32,7 +32,7 @@
 		],
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -70,7 +70,7 @@
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			}
@@ -275,7 +275,7 @@
 		},
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -313,7 +313,7 @@
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -534,7 +534,7 @@
 		"shots": 24,
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -593,7 +593,7 @@
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			}
@@ -821,7 +821,7 @@
 		"shots": 24,
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -880,7 +880,7 @@
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -1566,7 +1566,7 @@
 		],
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -1584,7 +1584,7 @@
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -1827,7 +1827,7 @@
 		},
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -1845,7 +1845,7 @@
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -2663,7 +2663,7 @@
 		],
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -2689,7 +2689,7 @@
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -2932,7 +2932,7 @@
 		},
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -2958,7 +2958,7 @@
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -3205,7 +3205,7 @@
 		],
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -3234,7 +3234,7 @@
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -3491,7 +3491,7 @@
 		"shots": 12,
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -3520,7 +3520,7 @@
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},

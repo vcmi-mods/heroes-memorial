@@ -15,7 +15,7 @@ function Script:onBeforeAttacked(server, battle, unit, other, payload)
 	if payload.isCounter or other == nil or not other:isAlive() or not unit:isAlive() then return end
 	if not battle:isHostile(unit, other) or L.markValue(unit, USED) then return end
 	L.setMark(server, battle, unit, USED, 1)
-	local amount = math.floor((self.per or 20) * unit:getCount() * (100 - L.schoolReduction(other, "02darkSchool")) / 100)
+	local amount = math.floor((self.per or 20) * unit:getCount() * (100 - L.schoolReduction(other, "darkSchool")) / 100)
 	amount = math.min(amount, other:getAvailableHealth() - 1)
 	if amount <= 0 then return end
 	local dealt = L.hit(server, battle, other, amount, self.animation, self.sound)

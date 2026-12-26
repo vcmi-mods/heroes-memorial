@@ -1227,6 +1227,9 @@
 				},
 				"radius": {
 					"type": "number"
+				},
+				"enemies": {
+					"type": "boolean"
 				}
 			},
 			"additionalProperties": false
@@ -1266,7 +1269,9 @@
 		"patches": [],
 		"schema": {
 			"properties": {
-				"hoverText": {"type": "string"},
+				"hoverText": {
+					"type": "string"
+				},
 				"type": {},
 				"indirect": {},
 				"optional": {},
@@ -1294,7 +1299,9 @@
 			},
 			"additionalProperties": false
 		},
-		"stringRegistrations": [ "hoverText" ]
+		"stringRegistrations": [
+			"hoverText"
+		]
 	},
 	"h47Dive": {
 		"implements": "spellEffect",
@@ -2223,8 +2230,12 @@
 		"schema": {
 			"type": "object",
 			"properties": {
-				"group": { "type": "number" },
-				"bonus": { "type": "number" },
+				"group": {
+					"type": "number"
+				},
+				"bonus": {
+					"type": "number"
+				},
 				"center": {
 					"type": "number"
 				},
@@ -2259,7 +2270,9 @@
 		"schema": {
 			"type": "object",
 			"properties": {
-				"level": { "type": "number" },
+				"level": {
+					"type": "number"
+				},
 				"dmg": {
 					"type": "number"
 				},
@@ -2282,7 +2295,9 @@
 		"schema": {
 			"type": "object",
 			"properties": {
-				"bonus": { "type": "number" },
+				"bonus": {
+					"type": "number"
+				},
 				"side": {
 					"type": "number"
 				},
@@ -2963,7 +2978,9 @@
 		"schema": {
 			"type": "object",
 			"properties": {
-				"attachLevel": { "type": "number" },
+				"attachLevel": {
+					"type": "number"
+				},
 				"icon": {
 					"type": "string"
 				}
@@ -3108,7 +3125,9 @@
 		"schema": {
 			"type": "object",
 			"properties": {
-				"group": { "type": "number" },
+				"group": {
+					"type": "number"
+				},
 				"count": {
 					"type": "number"
 				}
@@ -3159,7 +3178,12 @@
 				"sound": {
 					"type": "string"
 				},
-				"immune" : { "type" : "array", "items" : { "type" : "string" } }
+				"immune": {
+					"type": "array",
+					"items": {
+						"type": "string"
+					}
+				}
 			},
 			"additionalProperties": false
 		},
@@ -3493,20 +3517,32 @@
 		"script": "combat/h7MobilePhase",
 		"patches": [],
 		"priority": 0,
-		"schema": { "type": "object", "properties": {}, "additionalProperties": false },
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
 		"description": "{Mobile Shooter}\nRound marker for Shoot then Move\nand Move then Shoot (hidden)"
 	},
 	"h7ShootThenMoveAction": {
 		"implements": "battleAction",
 		"script": "battleAction/h7ShootThenMove",
 		"patches": [],
-		"schema": { "type": "object", "properties": {}, "additionalProperties": false }
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		}
 	},
 	"h7MoveThenShootAction": {
 		"implements": "battleAction",
 		"script": "battleAction/h7MoveThenShoot",
 		"patches": [],
-		"schema": { "type": "object", "properties": {}, "additionalProperties": false }
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		}
 	},
 	"core:meleeAttackAction": {
 		"patches": {
@@ -3521,6 +3557,518 @@
 	"core:moveAction": {
 		"patches": {
 			"append": "battleAction/h7MobilePatchMove"
+		}
+	},
+	"h7InfTrait": {
+		"implements": "battleEvent",
+		"script": "combat/h7InfTrait",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"claw",
+						"kiss",
+						"predator",
+						"support",
+						"supportHit",
+						"enrage",
+						"pact",
+						"sear",
+						"venge",
+						"empower",
+						"convert"
+					]
+				},
+				"need": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"heal": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	// The same script under a second name: two abilities of one creature need different subtypes, otherwise only one is listed
+	"h7InfTraitB": {
+		"implements": "battleEvent",
+		"script": "combat/h7InfTrait",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"claw",
+						"kiss",
+						"predator",
+						"support",
+						"supportHit",
+						"enrage",
+						"pact",
+						"sear",
+						"venge",
+						"empower",
+						"convert"
+					]
+				},
+				"need": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"heal": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7InfState": {
+		"implements": "battleEvent",
+		"script": "combat/h7InfState",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"noheal",
+						"burn",
+						"web"
+					]
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7InfWorm": {
+		"implements": "battleEvent",
+		"script": "combat/h7InfWorm",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Abyssal Vitality}\nHeals adjacent allies, burns adjacent foes."
+	},
+	"h7InfSkill": {
+		"implements": "spellEffect",
+		"script": "spells/h7InfSkill",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"kind": {
+					"type": "string"
+				},
+				"val": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"radius": {
+					"type": "number"
+				},
+				"burn": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h7InfRevive": {
+		"implements": "spellEffect",
+		"script": "spells/h7InfRevive",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"mode": {
+					"type": "string"
+				},
+				"per": {
+					"type": "number"
+				},
+				"cut": {
+					"type": "number"
+				},
+				"animation": {
+					"type": "string"
+				},
+				"sound": {
+					"type": "string"
+				},
+				"log": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h7InfGuild": {
+		"implements": "spellEffect",
+		"script": "spells/h7InfGuild",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"ignoreImmunity": {
+					"type": "boolean"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"base": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"per": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"push": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"chance": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"turns": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"pct": {
+					"type": "number"
+				},
+				"living": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h7InfWormSummon": {
+		"implements": "spellEffect",
+		"script": "spells/h7InfWormSummon",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {}
+			},
+			"additionalProperties": false
+		}
+	},
+	"core:heal": {
+		"patches": {
+			"appendItems": [
+				"patches/h7InfHeal"
+			]
+		}
+	},
+	"h7SanTrait": {
+		"implements": "battleEvent",
+		"script": "combat/h7SanTrait",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"bleed",
+						"petrify",
+						"unluck",
+						"sea",
+						"guardian",
+						"seamless",
+						"combo",
+						"comboMaster",
+						"blades",
+						"samurai",
+						"resolve",
+						"grudge",
+						"wave",
+						"art",
+						"pure",
+						"meditate",
+						"anemone",
+						"matchless"
+					]
+				},
+				"need": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"heal": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"min2": {
+					"type": "number"
+				},
+				"max2": {
+					"type": "number"
+				},
+				"luck": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7SanTraitB": {
+		"implements": "battleEvent",
+		"script": "combat/h7SanTrait",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"bleed",
+						"petrify",
+						"unluck",
+						"sea",
+						"guardian",
+						"seamless",
+						"combo",
+						"comboMaster",
+						"blades",
+						"samurai",
+						"resolve",
+						"grudge",
+						"wave",
+						"art",
+						"pure",
+						"meditate",
+						"anemone",
+						"matchless"
+					]
+				},
+				"need": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"heal": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"min2": {
+					"type": "number"
+				},
+				"max2": {
+					"type": "number"
+				},
+				"luck": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7SanTraitC": {
+		"implements": "battleEvent",
+		"script": "combat/h7SanTrait",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"bleed",
+						"petrify",
+						"unluck",
+						"sea",
+						"guardian",
+						"seamless",
+						"combo",
+						"comboMaster",
+						"blades",
+						"samurai",
+						"resolve",
+						"grudge",
+						"wave",
+						"art",
+						"pure",
+						"meditate",
+						"anemone",
+						"matchless"
+					]
+				},
+				"need": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"heal": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"min2": {
+					"type": "number"
+				},
+				"max2": {
+					"type": "number"
+				},
+				"luck": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7SanState": {
+		"implements": "battleEvent",
+		"script": "combat/h7SanState",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"bubble",
+						"guarded",
+						"bleed",
+						"judged",
+						"morale"
+					]
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7SanGlory": {
+		"implements": "battleEvent",
+		"script": "combat/h7SanGlory",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Glory of the Sanctuary}\n75% per round for a Bubble; bonus damage with it."
+	},
+	"h7SanSkill": {
+		"implements": "spellEffect",
+		"script": "spells/h7SanSkill",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"kind": {
+					"type": "string"
+				},
+				"val": {
+					"type": "number"
+				},
+				"range": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"morale": {
+					"type": "number"
+				},
+				"defence": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h7StrikeThenMoveAction": {
+		"implements": "battleAction",
+		"script": "battleAction/h7StrikeThenMove",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
 		}
 	}
 }

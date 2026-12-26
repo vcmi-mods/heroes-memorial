@@ -885,5 +885,123 @@
 			"cast": "h7/warfare/Namtaru_Ability2Start.ogg"
 		},
 		"canCastWithoutSkip": true
+	},
+	"h7wfHellBreath": {
+		"type": "ability",
+		"name": "Hell Breath",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7wfHellBreath/Book",
+			"iconScroll": "h7/spells/h7wfHellBreath/Scroll",
+			"iconScenarioBonus": "h7/spells/h7wfHellBreath/Scenario",
+			"iconEffect": "h7/spells/h7wfHellBreath/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"shape": {
+						"type": "h7AbShape",
+						"mode": "area",
+						"enemies": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Hell Breath}\n\nThe shot hits all foes on the target hex and the ring around it."
+			},
+			"basic": {
+				"description": "{Hell Breath}\n\nThe shot hits all foes on the target hex and the ring around it."
+			},
+			"advanced": {
+				"description": "{Hell Breath}\n\nThe shot hits all foes on the target hex and the ring around it."
+			},
+			"expert": {
+				"description": "{Hell Breath}\n\nThe shot hits all foes on the target hex and the ring around it."
+			}
+		},
+		"animation": {
+			"hit": [
+				{
+					"defName": "h7/fx/sfFireBall"
+				}
+			]
+		}
+	},
+	"h7wfProfane": {
+		"type": "ability",
+		"name": "Blasphemy",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true,
+			"nonMagical": true
+		},
+		"sounds": {
+			"cast": "h7/inferno/Akuma_cast"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7wfProfane/Book",
+			"iconScroll": "h7/spells/h7wfProfane/Scroll",
+			"iconScenarioBonus": "h7/spells/h7wfProfane/Scenario",
+			"iconEffect": "h7/spells/h7wfProfane/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7InfSkill",
+						"kind": "profane"
+					}
+				}
+			},
+			"none": {
+				"description": "{Blasphemy}\n\nThe Akuma blasphemes a foe for 2 rounds: Morale -1 (-2 at level 4-5), +5% Fire damage taken (+10% from level 3)."
+			},
+			"basic": {
+				"description": "{Blasphemy}\n\nThe Akuma blasphemes a foe for 2 rounds: Morale -1 (-2 at level 4-5), +5% Fire damage taken (+10% from level 3)."
+			},
+			"advanced": {
+				"description": "{Blasphemy}\n\nThe Akuma blasphemes a foe for 2 rounds: Morale -1 (-2 at level 4-5), +5% Fire damage taken (+10% from level 3)."
+			},
+			"expert": {
+				"description": "{Blasphemy}\n\nThe Akuma blasphemes a foe for 2 rounds: Morale -1 (-2 at level 4-5), +5% Fire damage taken (+10% from level 3)."
+			}
+		}
 	}
 }

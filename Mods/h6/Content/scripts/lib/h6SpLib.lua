@@ -1,6 +1,7 @@
 --- H6 memorial hero spells: helpers shared by the scripts (not registered as a script; required by spells/h6Sp* and combat/h6Sp*).
 --- Values: base and per are 4 numbers (none/basic/advanced/expert); value = base[level] + per[level] x Spell Power.
 local L = require("combat/h6Lib")
+local Schools = require("heroes-memorial:lib/memorialSchools")
 local Proxy = require("lib/kadAiProxy")
 local M = {}
 
@@ -49,13 +50,12 @@ function M.dispelBySign(server, battle, unit, bonusType, sign, keep)
 	for k in pairs(keys) do M.removeSpell(server, battle, unit, k) end
 end
 
---- Evil stacks (Heal and Mass Heal deal Light damage to them): undead, demons (Tears of Ashan DEMONIC; H6 Inferno creatures by id), H5 orcs (H5_DEMON_RAGED_H5C), H6 Stronghold creatures
+--- Evil stacks (Heal and Mass Heal deal Light damage to them): undead, demons (demon marker; H6 Inferno creatures by id), H5 orcs (H5_DEMON_RAGED_H5C), H6 Stronghold creatures
 function M.evil(u)
 	if u:hasBonuses({ type = "UNDEAD" }) then return true end
-	for _, t in ipairs({ "tears-of-ashan:DEMONIC", "H5_DEMON_RAGED_H5C" }) do
-		local ok, r = pcall(function() return u:hasBonuses({ type = t }) end)
-		if ok and r then return true end
-	end
+	if Schools.demonic(u) then return true end
+	local ok, r = pcall(function() return u:hasBonuses({ type = "H5_DEMON_RAGED_H5C" }) end)
+	if ok and r then return true end
 	local key = u:getCreature():getJsonKey()
 	return string.find(key, "h6Stronghold", 1, true) ~= nil or string.find(key, "h6Inferno", 1, true) ~= nil
 end

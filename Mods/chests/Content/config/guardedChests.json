@@ -2508,7 +2508,7 @@
 							},
 							{
 								"type": "heroes-memorial.h7:h7NeutralLilim",
-								"amount": 1
+								"amount": 12
 							}
 						]
 					},
@@ -9154,7 +9154,7 @@
 							},
 							{
 								"type": "heroes-memorial.h7:h7NeutralLilim",
-								"amount": 1
+								"amount": 12
 							}
 						]
 					},

@@ -1,0 +1,28 @@
+{
+	"name": "Heroes IV-VII Memorial: Tears of Ashan",
+	"description": "Takes effect when Tears of Ashan is installed: its Light and Dark Magic skills and spell schools are used, and the memorial's own two skills and schools are hidden.",
+	"chinese": {
+		"name": "英雄无敌4～7纪念版：亚山之泪",
+		"description": "装了亚山之泪时生效：改用它的光明魔法、黑暗魔法技能和学派，隐藏纪念版自带的两个技能和学派。"
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"depends": [
+		"tears-of-ashan"
+	],
+	"skills": [
+		"config/toa/skills.json"
+	],
+	"spellSchools": {
+		"heroes-memorial:lightSchool": {
+			"schoolBookmark": ""
+		},
+		"heroes-memorial:darkSchool": {
+			"schoolBookmark": ""
+		}
+	}
+}

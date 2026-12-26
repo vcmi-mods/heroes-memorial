@@ -1,5 +1,6 @@
 local Base = require("battleEvent/battleEvent")
 local L = require("heroes-memorial.h4:combat/h4StatusLib")
+local Schools = require("heroes-memorial:lib/memorialSchools")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
@@ -70,10 +71,12 @@ function Script:onBattleStart(server, battle, unit, other, payload)
 	if self.mode == "schoolWard" and unit:isAlive() then
 		-- School resistance (death ward of Crusaders and Monks, life ward of Demons, round 587): attached only at battle start with source other,
 		-- so the Tears of Ashan Light/Dark Magic skills do not treat them as light/dark creatures because of a "creature's own school reduction"
-		server:addUnitBonus(battle, unit, {
-			type = "SPELL_DAMAGE_REDUCTION", subtype = "spellSchool." .. self.school, val = self.val or 50, hidden = true,
-			duration = "ONE_BATTLE", sourceType = "OTHER", stacking = "h4SchoolWard" .. self.school
-		}, false)
+		for _, id in ipairs(Schools.ids("spellSchool." .. self.school)) do
+			server:addUnitBonus(battle, unit, {
+				type = "SPELL_DAMAGE_REDUCTION", subtype = id, val = self.val or 50, hidden = true,
+				duration = "ONE_BATTLE", sourceType = "OTHER", stacking = "h4SchoolWard" .. self.school
+			}, false)
+		end
 		return
 	end
 	if self.mode == "incap" then L.ensureTracker(server, battle, unit) end
@@ -723,6 +726,7 @@ local function schoolKey(name)
 	name = tostring(name or "")
 	name = string.gsub(name, "^.*:", "")
 	name = string.gsub(name, "^spellSchool%.", "")
+	name = string.gsub(name, "^%d+", "") -- 01lightSchool of Tears of Ashan = lightSchool
 	return name
 end
 

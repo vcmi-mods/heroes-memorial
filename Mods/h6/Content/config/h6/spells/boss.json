@@ -1186,7 +1186,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -1339,7 +1339,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -1781,7 +1781,7 @@
 						"type": "h6AreaStatus",
 						"center": "target",
 						"per": 100,
-						"school": "02darkSchool",
+						"school": "darkSchool",
 						"logIndex": 15,
 						"key": "h6AbShrivellingBreath",
 						"animation": "h6/boss/fx/breath",

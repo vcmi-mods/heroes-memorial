@@ -1,0 +1,67 @@
+{
+ "images": [
+  {
+   "group": 0,
+   "frame": 0,
+   "defFile": "h7/warfare/projectiles/h7wfFireCannonShot_siege.def",
+   "defGroup": 0,
+   "defFrame": 0
+  },
+  {
+   "group": 0,
+   "frame": 1,
+   "defFile": "h7/warfare/projectiles/h7wfFireCannonShot_siege.def",
+   "defGroup": 0,
+   "defFrame": 1
+  },
+  {
+   "group": 0,
+   "frame": 2,
+   "defFile": "h7/warfare/projectiles/h7wfFireCannonShot_siege.def",
+   "defGroup": 0,
+   "defFrame": 2
+  },
+  {
+   "group": 0,
+   "frame": 3,
+   "defFile": "h7/warfare/projectiles/h7wfFireCannonShot_siege.def",
+   "defGroup": 0,
+   "defFrame": 3
+  },
+  {
+   "group": 0,
+   "frame": 4,
+   "defFile": "h7/warfare/projectiles/h7wfFireCannonShot_siege.def",
+   "defGroup": 0,
+   "defFrame": 4
+  },
+  {
+   "group": 0,
+   "frame": 5,
+   "defFile": "h7/warfare/projectiles/h7wfFireCannonShot_siege.def",
+   "defGroup": 0,
+   "defFrame": 5
+  },
+  {
+   "group": 0,
+   "frame": 6,
+   "defFile": "h7/warfare/projectiles/h7wfFireCannonShot_siege.def",
+   "defGroup": 0,
+   "defFrame": 6
+  },
+  {
+   "group": 0,
+   "frame": 7,
+   "defFile": "h7/warfare/projectiles/h7wfFireCannonShot_siege.def",
+   "defGroup": 0,
+   "defFrame": 7
+  },
+  {
+   "group": 0,
+   "frame": 8,
+   "defFile": "h7/warfare/projectiles/h7wfFireCannonShot_siege.def",
+   "defGroup": 0,
+   "defFrame": 8
+  }
+ ]
+}

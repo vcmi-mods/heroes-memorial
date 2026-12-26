@@ -48,7 +48,7 @@ function Script:onBattleSetup(server, battle, unit, other, payload)
 		end
 	end
 	if #shown > 0 then
-		server:showBattleAnimation(battle, shown, ANIM, "", 1.0)
+		server:showBattleAnimation(battle, shown, ANIM, "", 1.0, true)
 		server:refreshBattleUnits(battle)
 	end
 	for _, O in ipairs(failed) do

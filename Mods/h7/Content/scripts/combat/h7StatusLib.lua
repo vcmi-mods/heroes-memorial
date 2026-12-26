@@ -99,10 +99,11 @@ function M.canHit(battle, unit, t)
 	return true
 end
 
+local Schools = require("heroes-memorial:lib/memorialSchools")
 local SCHOOL = {
 	earth = { "earth" }, fire = { "fire" }, water = { "water" }, air = { "air" },
-	dark = { "tears-of-ashan:02darkSchool", "02darkSchool" },
-	light = { "tears-of-ashan:01lightSchool", "01lightSchool" },
+	dark = Schools.ids("darkSchool"),
+	light = Schools.ids("lightSchool"),
 }
 
 local function has(t, typeName, subtype)
@@ -196,12 +197,13 @@ end
 -- ---- Display bonuses -------------------------------------------------------------------------------
 
 --- Custom bonuses for display (the type has its own icon and description; the value fills ${val}). turns = nil means the whole battle; extra is an additional end condition (added to nTurns)
-function M.setShow(server, battle, unit, typeName, val, turns, key, src, extra)
+function M.setShow(server, battle, unit, typeName, val, turns, key, src, extra, spell)
 	M.removeByStacking(server, battle, unit, typeName, key)
 	local d = {
 		type = typeName, val = val, stacking = key,
 		sourceType = ENUM.BonusSource.other, sourceID = src or unit:getCreature():getJsonKey()
 	}
+	if spell then d.sourceType, d.sourceSecondaryID = ENUM.BonusSource.spellEffect, 0 end
 	if turns then d.duration = D.nTurns + (extra or 0); d.turns = turns else d.duration = D.oneBattle end
 	server:addUnitBonus(battle, unit, d, false)
 end
@@ -225,6 +227,7 @@ end
 --- After it ends, it cannot be incapacitated again for 2 rounds (H7 Immune to Incapacitation).
 --- opt: fragile = true ends on damage (Mesmerize, Petrification); acting = true the target is acting (an attacker hit by a counterattack);
 ---      showType bonus type for display; anim / sound / logN
+---      spell = spell json id: put on by a spell, recorded as a spell effect and can be dispelled (without it: a creature ability, cannot be dispelled)
 function M.incapacitate(server, battle, src, target, opt)
 	opt = opt or {}
 	if not target:isAlive() or target:isGhost() or target:isInvincible() then return false end
@@ -239,15 +242,16 @@ function M.incapacitate(server, battle, src, target, opt)
 		server:addUnitBonus(battle, target, {
 			type = typeName, val = 0, hidden = true,
 			duration = D.nTurns + extra, turns = turns,
-			sourceType = ENUM.BonusSource.other, sourceID = key, stacking = "h7Incap"
+			sourceType = opt.spell and ENUM.BonusSource.spellEffect or ENUM.BonusSource.other, sourceID = opt.spell or key,
+			sourceSecondaryID = opt.spell and 0 or nil, stacking = "h7Incap"
 		}, false)
 	end
 	add("NOT_ACTIVE")
 	add("NO_RETALIATION")
-	M.setShow(server, battle, target, opt.showType or "H7_INCAP_H7C", turns, turns, "h7Incap", key, extra)
+	M.setShow(server, battle, target, opt.showType or "H7_INCAP_H7C", turns, turns, "h7Incap", opt.spell or key, extra, opt.spell)
 	M.setMark(server, battle, target, "h7IncapImmune", 1, turns + 2)
 
-	server:showBattleAnimation(battle, { { unit = target } }, opt.anim or "h7/fx/h7Incap", opt.sound or "PARALYZE", 1.0, true)
+	if server:describeChanges() then server:showBattleAnimation(battle, { { unit = target } }, opt.anim or "h7/fx/h7Incap", opt.sound or "PARALYZE", 1.0, true) end
 	server:refreshBattleUnits(battle)
 	M.log(server, battle, opt.logN or 1, { M.name(target) }, {})
 	return true
@@ -304,9 +308,13 @@ function M.tickDots(server, battle, unit)
 				else hurt = require("combat/h7AttackLib").schoolDamage(unit, amount, K.school) end
 			end
 			if hurt > 0 and not unit:isInvincible() then
-				server:showBattleAnimation(battle, { { unit = unit } }, K.anim, "", 1.0, true)
+				-- No animation during AI simulation; take the name before the damage
+				if server:describeChanges() then
+					server:showBattleAnimation(battle, { { unit = unit } }, K.anim, "", 1.0, true)
+				end
+				local name = M.name(unit)
 				local dealt, killed = server:damageUnit(battle, unit, hurt)
-				M.log(server, battle, K.logN, { M.name(unit) }, { dealt })
+				M.log(server, battle, K.logN, { name }, { dealt })
 				BattleLog.creaturesPerish(server, battle, unit, killed)
 			end
 			left = left - 1
@@ -391,7 +399,7 @@ function M.randomDebuff(server, battle, src, target)
 		return sourceIs(b, pick.spell)
 	end):size() > 0
 	if not applied then return false end
-	server:showBattleAnimation(battle, { { unit = target } }, pick.anim, pick.sound, 1.0, true)
+	if server:describeChanges() then server:showBattleAnimation(battle, { { unit = target } }, pick.anim, pick.sound, 1.0, true) end
 	server:refreshBattleUnits(battle)
 	M.log(server, battle, 6, { M.name(target), spell:getNameTextID() }, {})
 	return true
