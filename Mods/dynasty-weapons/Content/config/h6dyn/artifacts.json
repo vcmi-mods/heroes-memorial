@@ -1061,7 +1061,7 @@
 			"h6dyn_L3": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"val": 40,
-				"subtype": "01lightSchool"
+				"subtype": "lightSchool"
 			}
 		}
 	},
@@ -1097,7 +1097,7 @@
 			"h6dyn_L3": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"val": 40,
-				"subtype": "01lightSchool"
+				"subtype": "lightSchool"
 			},
 			"h6dyn_L4": {
 				"type": "LUCK",
@@ -1137,7 +1137,7 @@
 			"h6dyn_L3": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"val": 40,
-				"subtype": "01lightSchool"
+				"subtype": "lightSchool"
 			},
 			"h6dyn_L4": {
 				"type": "LUCK",
@@ -3707,7 +3707,7 @@
 			"h6dyn_L1": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "01lightSchool"
+				"subtype": "lightSchool"
 			}
 		}
 	},
@@ -3732,7 +3732,7 @@
 			"h6dyn_L1": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "01lightSchool"
+				"subtype": "lightSchool"
 			},
 			"h6dyn_L2": {
 				"type": "MORALE",
@@ -3761,7 +3761,7 @@
 			"h6dyn_L1": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "01lightSchool"
+				"subtype": "lightSchool"
 			},
 			"h6dyn_L2": {
 				"type": "MORALE",
@@ -3796,7 +3796,7 @@
 			"h6dyn_L1": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "01lightSchool"
+				"subtype": "lightSchool"
 			},
 			"h6dyn_L2": {
 				"type": "MORALE",
@@ -3836,7 +3836,7 @@
 			"h6dyn_L1": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "01lightSchool"
+				"subtype": "lightSchool"
 			},
 			"h6dyn_L2": {
 				"type": "MORALE",
@@ -3876,7 +3876,7 @@
 			"h6dyn_L1": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "02darkSchool"
+				"subtype": "darkSchool"
 			}
 		}
 	},
@@ -3901,7 +3901,7 @@
 			"h6dyn_L1": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "02darkSchool"
+				"subtype": "darkSchool"
 			},
 			"h6dyn_L2": {
 				"type": "STACKS_SPEED",
@@ -3930,7 +3930,7 @@
 			"h6dyn_L1": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "02darkSchool"
+				"subtype": "darkSchool"
 			},
 			"h6dyn_L2": {
 				"type": "STACKS_SPEED",
@@ -3963,7 +3963,7 @@
 			"h6dyn_L1": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "02darkSchool"
+				"subtype": "darkSchool"
 			},
 			"h6dyn_L2": {
 				"type": "STACKS_SPEED",
@@ -4001,7 +4001,7 @@
 			"h6dyn_L1": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "02darkSchool"
+				"subtype": "darkSchool"
 			},
 			"h6dyn_L2": {
 				"type": "STACKS_SPEED",
@@ -6074,7 +6074,7 @@
 			"h6dyn_L3": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "02darkSchool"
+				"subtype": "darkSchool"
 			}
 		}
 	},
@@ -6114,7 +6114,7 @@
 			"h6dyn_L3": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "02darkSchool"
+				"subtype": "darkSchool"
 			},
 			"h6dyn_L4": {
 				"type": "SPELL_AFTER_ATTACK",
@@ -6163,7 +6163,7 @@
 			"h6dyn_L3": {
 				"type": "SPELL_DAMAGE",
 				"val": 10,
-				"subtype": "02darkSchool"
+				"subtype": "darkSchool"
 			},
 			"h6dyn_L4": {
 				"type": "SPELL_AFTER_ATTACK",

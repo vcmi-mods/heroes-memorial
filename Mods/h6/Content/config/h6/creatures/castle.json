@@ -2000,7 +2000,7 @@
 			},
 			"shadowWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": -25,
 				"icon": "h6/abilities/ab_Vulnerable_to_Shadow_Magic",
 				"description": "{Dark Weakness}\nDark Magic damage taken +25%"
@@ -2172,7 +2172,7 @@
 			{
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "spellSchool.01lightSchool",
+					"subtype": "spellSchool.lightSchool",
 					"description": "{Body of Light}\nReduced Light Magic damage taken"
 				},
 				"values": [
@@ -2227,7 +2227,7 @@
 			},
 			"shadowWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": -25,
 				"icon": "h6/abilities/ab_Vulnerable_to_Shadow_Magic",
 				"description": "{Dark Weakness}\nDark Magic damage taken +25%"
@@ -2450,7 +2450,7 @@
 			{
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "spellSchool.01lightSchool",
+					"subtype": "spellSchool.lightSchool",
 					"description": "{Body of Light}\nReduced Light Magic damage taken"
 				},
 				"values": [

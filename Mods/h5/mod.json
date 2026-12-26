@@ -8,15 +8,14 @@
 		],
 		"description": "英雄无敌5的兵种（带原版能力和狂暴之血）加入对应的 VCMI 城镇，另有英雄无敌5魔法，以及纪念魔法学院、换兵所和纪念圣殿。"
 	},
-	"version": "0.1.3",
+	"version": "0.1.4",
 	"author": "yche2990",
 	"modType": "Creatures",
 	"compatibility": {
 		"min": "1.8.0"
 	},
 	"depends": [
-		"highlands-town.04modern",
-		"tears-of-ashan"
+		"highlands-town.04modern"
 	],
 	"creatures": [
 		"config/h5/creatures/bastille.json",
@@ -34,14 +33,10 @@
 		"config/h5/spells/creatureSpells.json",
 		"config/h5/spells/triggers.json",
 		"config/h5/spells/frag_B2_area.json",
-		"config/h5/spells/frag_C_active.json",
-		"config/h5/spells/frag_D_gateDesc.json"
+		"config/h5/spells/frag_C_active.json"
 	],
 	"scripts": [
 		"config/h5/scripts.json"
-	],
-	"skills": [
-		"config/h5/skills.json"
 	],
 	"bonuses": [
 		"config/h5/bonuses.json"
@@ -52,6 +47,21 @@
 	],
 	"settings": {
 		"bonuses": {
+			"perHero": {
+				"h5MemorialRage": {
+					"type": "heroes-memorial.h5:H5_RAGE_SKILL_H5C",
+					"val": 2,
+					"valueType": "AT_LEAST",
+					"hidden": true,
+					"limiters": [
+						"CREATURES_ONLY",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "heroes-memorial.h5:H5_DEMON_RAGED_H5C"
+						}
+					]
+				}
+			},
 			"global": {
 				"h5ElemTerrain_lava": {
 					"type": "MEMORIAL_ELEMENTAL_TERRAIN",

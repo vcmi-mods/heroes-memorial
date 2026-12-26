@@ -1044,7 +1044,7 @@
 		},
 		"abilities": {
 			"demonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
 			},
 			"fireResistance": {
@@ -1054,7 +1054,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -1793,7 +1793,7 @@
 		},
 		"abilities": {
 			"demonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
 			},
 			"fireResistance": {
@@ -1803,7 +1803,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -2025,7 +2025,7 @@
 		},
 		"abilities": {
 			"demonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
 			},
 			"fireResistance": {
@@ -2035,7 +2035,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -2305,7 +2305,7 @@
 				"type": "SHOOTER"
 			},
 			"demonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
 			},
 			"fireResistance": {
@@ -2315,7 +2315,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},

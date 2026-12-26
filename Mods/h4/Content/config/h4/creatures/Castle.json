@@ -913,7 +913,7 @@
 				"val": 50,
 				"addInfo": {
 					"mode": "schoolWard",
-					"school": "02darkSchool"
+					"school": "darkSchool"
 				},
 				"description": "{Death Protection}\nHalf damage from Dark magic",
 				"icon": "h4/abilities/deathWard"
@@ -1141,7 +1141,7 @@
 				"val": 50,
 				"addInfo": {
 					"mode": "schoolWard",
-					"school": "02darkSchool"
+					"school": "darkSchool"
 				},
 				"description": "{Death Protection}\nHalf damage from Dark magic",
 				"icon": "h4/abilities/deathWard"

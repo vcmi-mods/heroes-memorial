@@ -120,12 +120,12 @@
 			},
 			"school_light": {
 				"type": "SPELL_DAMAGE",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": 100
 			},
 			"prot_dark": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 50,
 				"propagator": "BATTLE_WIDE",
 				"stacking": "h4DivineProtdark"
@@ -149,7 +149,7 @@
 				"addInfo": {
 					"mode": "divineGuard",
 					"schools": [
-						"01lightSchool"
+						"lightSchool"
 					]
 				}
 			}
@@ -426,12 +426,12 @@
 			},
 			"school_dark": {
 				"type": "SPELL_DAMAGE",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 100
 			},
 			"prot_light": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": 50,
 				"propagator": "BATTLE_WIDE",
 				"stacking": "h4DivineProtlight"
@@ -455,7 +455,7 @@
 				"addInfo": {
 					"mode": "divineGuard",
 					"schools": [
-						"02darkSchool"
+						"darkSchool"
 					]
 				}
 			}
@@ -604,7 +604,7 @@
 			},
 			"prot_light": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": 50,
 				"propagator": "BATTLE_WIDE",
 				"stacking": "h4DivineProtlight"
@@ -755,7 +755,7 @@
 			},
 			"prot_dark": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 50,
 				"propagator": "BATTLE_WIDE",
 				"stacking": "h4DivineProtdark"

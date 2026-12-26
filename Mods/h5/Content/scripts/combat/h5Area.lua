@@ -1,6 +1,7 @@
 --- H5 creatures: small helpers shared by area ability scripts (hex distance, lines, fans, normal attack damage, marks, trigger chance).
 --- Only used via require("heroes-memorial.h5:combat/h5Area"), not registered as a script.
 
+local Schools = require("heroes-memorial:lib/memorialSchools")
 local M = {}
 local Proxy = require("lib/kadAiProxy")   -- Round 344: precise bonus removal (mark-fix)
 
@@ -223,7 +224,7 @@ function M.has(unit, bonusType)
 end
 
 function M.isDemon(unit)
-	return M.has(unit, "tears-of-ashan:DEMONIC") or M.has(unit, "DEMONIC")
+	return Schools.demonic(unit)
 end
 
 function M.isUndead(unit)

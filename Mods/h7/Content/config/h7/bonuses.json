@@ -2,7 +2,9 @@
 	// Mobile shooter (two battle actions, Shoot then Move and Move then Shoot, see battleActions.json)
 	"H7_MOBILE_SHOOTER_H7C": {
 		"creatureNature": false,
-		"graphics": { "icon": "h7/abilities/h7MobileShooter" },
+		"graphics": {
+			"icon": "h7/abilities/h7MobileShooter"
+		},
 		"description": "{Mobile Shooter}\nTwo buttons in the action panel:\nShoot then Move, Move then Shoot.",
 		"valueDescriptions": {
 			"1": "Move then Shoot cannot end next to an enemy.",
@@ -674,6 +676,308 @@
 		"description": "{Sky Wrath}\nBlood Rage +2 at battle start,\nand +2 each time a stack is wiped out."
 	},
 	"H7_RUNE_AURA_H7C": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_LOG_INF_H7C": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s are cursed and cannot be healed for %d rounds.",
+			"2": "%s cannot be healed; %d HP of healing is lost.",
+			"3": "Last Kiss: %s strike a lucky blow.",
+			"4": "%s give a Last Kiss; their next attack will be lucky.",
+			"5": "%s are empowered by the hero: +%d percent HP.",
+			"6": "%s restore %d HP to nearby allies.",
+			"7": "Military Support: %s hit %s for %d extra damage.",
+			"8": "%s are enraged: all allies gain +%d Defense.",
+			"9": "%s set %s on fire for %d rounds.",
+			"10": "Fallen %s grant the hero +%d Power.",
+			"11": "Abyssal Conversion: %s add to %s: +%d.",
+			"12": "%s feast: %d HP restored, %d raised.",
+			"13": "%s hunt down %s for %d damage.",
+			"14": "%s burn for %d Fire damage.",
+			"15": "Hellish Ruin: %s take %d Fire damage.",
+			"16": "Fire Nova: %s take %d Fire damage.",
+			"17": "Vengeance: %s take %d Fire damage.",
+			"18": "Lava Wave: %s take %d Fire damage.",
+			"19": "%s heal the army: %d HP restored, %d raised.",
+			"20": "%s are caught in an Infernal Web for %d rounds.",
+			"21": "%s blaspheme %s: Morale -%d, +%d percent Fire damage.",
+			"22": "%s rise in flames: maximum HP -%d percent.",
+			"23": "%s burst from the ground with %d HP of molten armor.",
+			"24": "%s are infected; healing is halved, rounds left: %d.",
+			"25": "%s's wounds are frozen shut: no healing, rounds left: %d."
+		}
+	},
+	"H7_INF_NOHEAL_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7InfClaw"
+		},
+		"description": "{Unhealable}\nHealing and raising received -${val}%."
+	},
+	"H7_INF_KISS_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7InfKiss"
+		},
+		"description": "{Last Kiss}\nThe next attack is a lucky strike."
+	},
+	"H7_INF_SECRET_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7InfPact"
+		},
+		"description": "{Hero's Inspiration}\n+${val}% HP; extra power active."
+	},
+	"H7_INF_RAGE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7InfEnrage"
+		},
+		"description": "{Enrage!}\n+${val} Defense."
+	},
+	"H7_INF_BURN_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7InfSear"
+		},
+		"description": "{Burning}\nTakes ${val} Fire damage after acting."
+	},
+	"H7_INF_WEB_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7InfWeb"
+		},
+		"description": "{Infernal Web}\n-${val}% Attack and Defense, -1 Speed."
+	},
+	"H7_INF_SCORCHED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7InfRevive"
+		},
+		"description": "{Burning Revival}\nMaximum HP -${val}% until combat ends."
+	},
+	"H7_INF_PROFANE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7wfProfane"
+		},
+		"description": "{Blasphemy}\nLower Morale, +${val}% Fire damage taken."
+	},
+	"H7_INF_SHIELD_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7InfWorm"
+		},
+		"description": "{Molten Armor}\n${val} extra HP, fades after 3 rounds."
+	},
+	"H7_INF_FROZEN_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7InfFrozen"
+		},
+		"description": "{Frozen}\nCannot act; next hit +30% and thaws."
+	},
+	"H7_INF_FEAST_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7InfFeast"
+		},
+		"description": "{Feast}\nHeals ${val} HP after each webbed foe acts."
+	},
+	"H7_INF_PREDATOR_H7C": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_INF_SUPPORT_H7C": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_INF_EMPOWER_H7C": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_LOG_SAN_H7C": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s bleed for %d damage.",
+			"2": "%s gain a Bubble that blocks up to %d damage.",
+			"3": "%s's Bubble blocks %d damage.",
+			"4": "%s take the blow for %s: %d damage.",
+			"5": "%s petrify %s, who will lose their next action.",
+			"6": "Juggling Strike: %s hit %s for %d extra damage.",
+			"7": "Rotating Staff: %s hit %s for %d extra damage.",
+			"8": "%s's combo heals adjacent allies for %d HP.",
+			"9": "%s mark their prey: %s.",
+			"10": "Thousand Blades: %s cut %s for %d Air damage.",
+			"11": "%s lose heart, but %s grow determined: +%d percent damage.",
+			"12": "Grudge: %s deal to %s: %d Air damage.",
+			"13": "Blade Wave: %s cut %s for %d Air damage.",
+			"14": "Purity: %s strip the beneficial spells from %s.",
+			"15": "Matchless: %s gain +%d percent to all stats.",
+			"16": "Art of War: %s gain +%d percent to all stats.",
+			"17": "%s are empowered by the hero: +%d percent HP.",
+			"18": "%s feast: %d HP restored, %d raised.",
+			"19": "Static Petrification: %s hit %s for %d Air damage.",
+			"20": "%s guard adjacent allied stacks: %d.",
+			"21": "Ravage: %s hit %s for %d Water damage.",
+			"22": "Cleansing Torrent: %s hit %s for %d damage.",
+			"23": "%s cleanse harmful spells from allies: %d.",
+			"24": "Glory of the Sanctuary: %s hit %s for %d extra damage.",
+			"25": "Warrior's Resolve: %s gain +%d percent damage, +%d Luck.",
+			"26": "%s meditate: next attack +%d percent damage, +%d Luck.",
+			"27": "%s's song heals the army for %d HP.",
+			"28": "%s bring misfortune to %s: -%d Luck.",
+			"29": "Cast Static Petrification on %s",
+			"30": "Ravage %s and the 2 rows behind"
+		}
+	},
+	"H7_SAN_BUBBLE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanBubble"
+		},
+		"description": "{Bubble}\nBlocks up to ${val} of the next damage, then pops."
+	},
+	"H7_SAN_BLEED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanBleed"
+		},
+		"description": "{Bleeding}\nTakes ${val} damage at the start of each round."
+	},
+	"H7_SAN_UNLUCK_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanUnluck"
+		},
+		"description": "{Misfortune}\n-${val} Luck."
+	},
+	"H7_SAN_SEA_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanSea"
+		},
+		"description": "{Restless Sea}\n+${val}% damage."
+	},
+	"H7_SAN_GUARD_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanGuard"
+		},
+		"description": "{Guardian}\nTaking attack damage for adjacent allies."
+	},
+	"H7_SAN_GUARDED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanGuard"
+		},
+		"description": "{Guarded}\nAttack damage goes to the guardian."
+	},
+	"H7_SAN_SEAMLESS_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanSeamless"
+		},
+		"description": "{Seamless Support}\n+${val}% HP; guarding also buffs allies.",
+		"hidden": true
+	},
+	"H7_SAN_COMBO_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanCombo"
+		},
+		"description": "{Combo ${val}}\nTakes extra damage from the same Saru No."
+	},
+	"H7_SAN_COMBOMASTER_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanMaster"
+		},
+		"description": "{Master of Combos}\n+${val}% HP.",
+		"hidden": true
+	},
+	"H7_SAN_PREY_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanBlades"
+		},
+		"description": "{Prey}\nMay take Thousand Blades damage when hit."
+	},
+	"H7_SAN_SAMURAI_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanSamurai"
+		},
+		"description": "{Warrior's Resolve}\n+${val}% damage."
+	},
+	"H7_SAN_RESOLVE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanResolve"
+		},
+		"description": "{Determination}\n+${val}% damage when any ally's morale fails."
+	},
+	"H7_SAN_RESOLVED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanResolve"
+		},
+		"description": "{Determined}\n+${val}% damage until the end of the round."
+	},
+	"H7_SAN_GRUDGE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanGrudge"
+		},
+		"description": "{Grudge}\nWhen hurt, deals ${val} Air per unit to foes around."
+	},
+	"H7_SAN_ART_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanArt"
+		},
+		"description": "{Art of War}\n+${val}% to all stats until the round ends."
+	},
+	"H7_SAN_MATCHLESS_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanMatchless"
+		},
+		"description": "{Matchless}\n+${val}% to all stats until the round ends."
+	},
+	"H7_SAN_MEDITATE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanMeditate"
+		},
+		"description": "{Meditation}\nNext attack: +${val}% damage, +3 Luck."
+	},
+	"H7_SAN_JUDGE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanGlory"
+		},
+		"description": "{Glory of the Sanctuary}\nTakes extra damage from foes with a Bubble."
+	},
+	"H7_SAN_MANEUVER_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanManeuver"
+		},
+		"description": "{Tactical Maneuver}\nCan move after a skill or Strike then Move."
+	},
+	"H7_SAN_PROBUBBLE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7SanBubble"
+		},
+		"description": "{Protective Bubble}\nAllies it guards get a Bubble when hit."
+	},
+	"H7_SAN_LV_H7C": {
 		"hidden": true,
 		"creatureNature": false
 	}

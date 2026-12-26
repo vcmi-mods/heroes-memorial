@@ -18,7 +18,7 @@ Script.__index = Script
 ---   stun, Sniper's Arrow, intimidation, Bear Claw sweep (-20) and cowardly fleeing, being frightened (-100) notify this script by attaching H5_RAGE_EVENT_H5C from those scripts.
 ---   Rage gained while berserk (attacking the nearest stack) is doubled. Bad morale -80 has no event to hook, not done.
 --- Levels: 200/500/1000 points for level 1/2/3, levels drop again when rage falls; each level's rewards add up and differ per creature (data table).
---- The maximum level depends on the hero's Blood Rage skill: Basic level 1, Advanced level 2, Expert level 3 (in the original only Barbarians have this skill).
+--- Without Tears of Ashan every hero counts as Advanced (level 2; perHero bonus in mod.json). With it, the maximum level depends on the hero's Blood Rage skill: Basic level 1, Advanced level 2, Expert level 3 (in the original only Barbarians have this skill).
 ---   The skill level is read from H5_RAGE_SKILL_H5C (the mark this mod adds to Tears of Ashan's "Blood Rage" skill); if absent, from the Tears of Ashan skill's own
 ---   RAGE_LEVEL_COUNTER cap (5/10/15 -> 1/2/3). Stacks of a hero without the skill (or without a hero) gain no rage.
 --- Rage absorbs damage: when attacked, 50%/55%/60% of the damage is absorbed by skill level, each point absorbed costing 1200/health per creature rage,

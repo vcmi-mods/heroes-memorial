@@ -191,7 +191,7 @@
 							},
 							"prot": {
 								"type": "SPELL_DAMAGE_REDUCTION",
-								"subtype": "spellSchool.02darkSchool",
+								"subtype": "spellSchool.darkSchool",
 								"val": 50,
 								"duration": "N_TURNS"
 							}

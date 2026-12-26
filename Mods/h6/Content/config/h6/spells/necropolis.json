@@ -104,7 +104,7 @@
 						"bonus": {
 							"darkWeak": {
 								"type": "SPELL_DAMAGE_REDUCTION",
-								"subtype": "spellSchool.02darkSchool",
+								"subtype": "spellSchool.darkSchool",
 								"val": -15,
 								"duration": "N_TURNS",
 								"turns": 2

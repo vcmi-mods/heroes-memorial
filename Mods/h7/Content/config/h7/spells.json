@@ -5350,7 +5350,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 1,
 		"power": 0,
@@ -5451,7 +5451,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 1,
 		"power": 0,
@@ -5594,7 +5594,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 2,
 		"power": 0,
@@ -5663,25 +5663,49 @@
 			"none": {
 				"cost": 30,
 				"power": 1000,
-				"battleEffects": { "attach": { "eventParameters": { "attachLevel": 0 } } },
+				"battleEffects": {
+					"attach": {
+						"eventParameters": {
+							"attachLevel": 0
+						}
+					}
+				},
 				"description": "{Celestial Armor (H7)}\n\nThe target ally gains Celestial Armor: damage it takes is absorbed by the armor first, which vanishes after absorbing a set total or after 3 rounds. Attacks (melee, ranged, retaliation) and actively cast damage spells are all absorbed.\n\nTotal absorbed: 15 + 7×Spell Power."
 			},
 			"basic": {
 				"cost": 30,
 				"power": 1000,
-				"battleEffects": { "attach": { "eventParameters": { "attachLevel": 1 } } },
+				"battleEffects": {
+					"attach": {
+						"eventParameters": {
+							"attachLevel": 1
+						}
+					}
+				},
 				"description": "{Basic Celestial Armor (H7)}\n\nThe target ally gains Celestial Armor: damage it takes is absorbed by the armor first, which vanishes after absorbing a set total or after 3 rounds. Attacks (melee, ranged, retaliation) and actively cast damage spells are all absorbed.\n\nTotal absorbed: 22 + 9×Spell Power."
 			},
 			"advanced": {
 				"cost": 30,
 				"power": 1000,
-				"battleEffects": { "attach": { "eventParameters": { "attachLevel": 2 } } },
+				"battleEffects": {
+					"attach": {
+						"eventParameters": {
+							"attachLevel": 2
+						}
+					}
+				},
 				"description": "{Advanced Celestial Armor (H7)}\n\nThe target ally gains Celestial Armor: damage it takes is absorbed by the armor first, which vanishes after absorbing a set total or after 3 rounds. Attacks (melee, ranged, retaliation) and actively cast damage spells are all absorbed.\n\nTotal absorbed: 32 + 11×Spell Power."
 			},
 			"expert": {
 				"cost": 30,
 				"power": 1000,
-				"battleEffects": { "attach": { "eventParameters": { "attachLevel": 3 } } },
+				"battleEffects": {
+					"attach": {
+						"eventParameters": {
+							"attachLevel": 3
+						}
+					}
+				},
 				"description": "{Expert Celestial Armor (H7)}\n\nThe target ally gains Celestial Armor: damage it takes is absorbed by the armor first, which vanishes after absorbing a set total or after 3 rounds. Attacks (melee, ranged, retaliation) and actively cast damage spells are all absorbed.\n\nTotal absorbed: 54 + 14×Spell Power.\nExpert (including Light Understanding II): affects the target and all allies within 1 hex (the 3×3 area in H7).",
 				"range": "0,1",
 				"targetModifier": {
@@ -5698,7 +5722,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 2,
 		"power": 0,
@@ -5776,7 +5800,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -5873,7 +5897,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -5963,7 +5987,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -6077,7 +6101,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -6158,7 +6182,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 1,
 		"power": 0,
@@ -6265,7 +6289,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 1,
 		"power": 0,
@@ -6373,7 +6397,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 2,
 		"power": 0,
@@ -6514,7 +6538,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 2,
 		"power": 0,
@@ -6619,7 +6643,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -6716,7 +6740,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -6802,7 +6826,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -6879,7 +6903,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -6958,7 +6982,11 @@
 		}
 	},
 	"h7FogShroud": {
-		"targetCondition" : { "noneOf" : { "bonus.SIEGE_WEAPON" : "absolute" } },   // control effects do not work on war machines
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
 		"type": "combat",
 		"name": "Fog Shroud (H7)",
 		"school": {
@@ -8765,6 +8793,1750 @@
 				"cost": 0,
 				"power": 0,
 				"description": "{Chill (H7)}\n\nSpeed -3 for 3 rounds."
+			}
+		}
+	},
+	"h7AbInfNova": {
+		"type": "ability",
+		"name": "Fire Nova",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"sounds": {
+			"cast": "h7/h7ab_nova_hit"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbInfNova/Book",
+			"iconScroll": "h7/spells/h7AbInfNova/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbInfNova/Scenario",
+			"iconEffect": "h7/spells/h7AbInfNova/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7InfSkill",
+						"kind": "nova",
+						"min": 3,
+						"max": 4,
+						"radius": 2,
+						"burn": 2,
+						"turns": 2
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbInfNova",
+						"uses": 1,
+						"notInMelee": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Fire Nova}\n\nOnce per combat: all units within 2 hexes of the chosen hex (4×4 in H7), friend or foe, take 3-4 Fire damage per Lilim and burn for 2 rounds (2 Fire damage per Lilim after each of their actions). Cannot be used in melee."
+			},
+			"basic": {
+				"description": "{Fire Nova}\n\nOnce per combat: all units within 2 hexes of the chosen hex (4×4 in H7), friend or foe, take 3-4 Fire damage per Lilim and burn for 2 rounds (2 Fire damage per Lilim after each of their actions). Cannot be used in melee."
+			},
+			"advanced": {
+				"description": "{Fire Nova}\n\nOnce per combat: all units within 2 hexes of the chosen hex (4×4 in H7), friend or foe, take 3-4 Fire damage per Lilim and burn for 2 rounds (2 Fire damage per Lilim after each of their actions). Cannot be used in melee."
+			},
+			"expert": {
+				"description": "{Fire Nova}\n\nOnce per combat: all units within 2 hexes of the chosen hex (4×4 in H7), friend or foe, take 3-4 Fire damage per Lilim and burn for 2 rounds (2 Fire damage per Lilim after each of their actions). Cannot be used in melee."
+			}
+		}
+	},
+	"h7AbInfWeb": {
+		"type": "ability",
+		"name": "Infernal Web",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/inferno/Tarantula_cast"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbInfWeb/Book",
+			"iconScroll": "h7/spells/h7AbInfWeb/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbInfWeb/Scenario",
+			"iconEffect": "h7/spells/h7AbInfWeb/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7InfSkill",
+						"kind": "web",
+						"turns": 2
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbInfWeb",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Infernal Web}\n\nOnce per combat: foes in a 2×2 area get -30% Attack and Defense and -1 Speed for 2 rounds; constructs are not affected. Does not end the turn."
+			},
+			"basic": {
+				"description": "{Infernal Web}\n\nOnce per combat: foes in a 2×2 area get -30% Attack and Defense and -1 Speed for 2 rounds; constructs are not affected. Does not end the turn."
+			},
+			"advanced": {
+				"description": "{Infernal Web}\n\nOnce per combat: foes in a 2×2 area get -30% Attack and Defense and -1 Speed for 2 rounds; constructs are not affected. Does not end the turn."
+			},
+			"expert": {
+				"description": "{Infernal Web}\n\nOnce per combat: foes in a 2×2 area get -30% Attack and Defense and -1 Speed for 2 rounds; constructs are not affected. Does not end the turn."
+			}
+		},
+		"canCastWithoutSkip": true
+	},
+	"h7AbInfHeal": {
+		"type": "ability",
+		"name": "Infernal Healing",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/inferno/EfreetSultan_cast"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbInfHeal/Book",
+			"iconScroll": "h7/spells/h7AbInfHeal/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbInfHeal/Scenario",
+			"iconEffect": "h7/spells/h7AbInfHeal/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7InfSkill",
+						"kind": "heal",
+						"val": 4
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbInfHeal",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Infernal Healing}\n\nOnce per combat: all allied stacks (except war machines and constructs) recover 4 HP per caster; can raise the dead (permanently)."
+			},
+			"basic": {
+				"description": "{Infernal Healing}\n\nOnce per combat: all allied stacks (except war machines and constructs) recover 4 HP per caster; can raise the dead (permanently)."
+			},
+			"advanced": {
+				"description": "{Infernal Healing}\n\nOnce per combat: all allied stacks (except war machines and constructs) recover 4 HP per caster; can raise the dead (permanently)."
+			},
+			"expert": {
+				"description": "{Infernal Healing}\n\nOnce per combat: all allied stacks (except war machines and constructs) recover 4 HP per caster; can raise the dead (permanently)."
+			}
+		}
+	},
+	"h7AbInfVenge": {
+		"type": "ability",
+		"name": "Vengeance",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/inferno/ArchDevil_cast"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbInfVenge/Book",
+			"iconScroll": "h7/spells/h7AbInfVenge/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbInfVenge/Scenario",
+			"iconEffect": "h7/spells/h7AbInfVenge/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7InfSkill",
+						"kind": "venge",
+						"val": 30
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbInfVenge",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Vengeance}\n\nOnce per combat: every foe that has damaged it in this combat takes 30 Fire damage per Arch Devil."
+			},
+			"basic": {
+				"description": "{Vengeance}\n\nOnce per combat: every foe that has damaged it in this combat takes 30 Fire damage per Arch Devil."
+			},
+			"advanced": {
+				"description": "{Vengeance}\n\nOnce per combat: every foe that has damaged it in this combat takes 30 Fire damage per Arch Devil."
+			},
+			"expert": {
+				"description": "{Vengeance}\n\nOnce per combat: every foe that has damaged it in this combat takes 30 Fire damage per Arch Devil."
+			}
+		}
+	},
+	"h7AbInfLava": {
+		"type": "ability",
+		"name": "Lava Wave",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/inferno/Hunter_cast"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbInfLava/Book",
+			"iconScroll": "h7/spells/h7AbInfLava/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbInfLava/Scenario",
+			"iconEffect": "h7/spells/h7AbInfLava/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7InfSkill",
+						"kind": "lava",
+						"val": 28
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbInfLava",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Lava Wave}\n\nOnce per combat: foes in an area 4 hexes wide and 5 hexes long in front of it take 28 Fire damage per Ruthless Hunter."
+			},
+			"basic": {
+				"description": "{Lava Wave}\n\nOnce per combat: foes in an area 4 hexes wide and 5 hexes long in front of it take 28 Fire damage per Ruthless Hunter."
+			},
+			"advanced": {
+				"description": "{Lava Wave}\n\nOnce per combat: foes in an area 4 hexes wide and 5 hexes long in front of it take 28 Fire damage per Ruthless Hunter."
+			},
+			"expert": {
+				"description": "{Lava Wave}\n\nOnce per combat: foes in an area 4 hexes wide and 5 hexes long in front of it take 28 Fire damage per Ruthless Hunter."
+			}
+		}
+	},
+	"h7AbInfRevive": {
+		"type": "ability",
+		"name": "Burning Revival",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "CREATURE",
+		"flags": {
+			"special": true,
+			"positive": true,
+			"rising": true
+		},
+		"sounds": {
+			"cast": "h7/inferno/Hunter_cast"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbInfRevive/Book",
+			"iconScroll": "h7/spells/h7AbInfRevive/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbInfRevive/Scenario",
+			"iconEffect": "h7/spells/h7AbInfRevive/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7InfRevive",
+						"mode": "resurrect",
+						"per": 45,
+						"cut": 50,
+						"animation": "h7/fx/h7InfHeal",
+						"log": 1
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbInfRevive",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Burning Revival}\n\nOnce per combat: one other allied stack (alive or dead, corpse not covered) recovers 45 HP per Ruthless Hunter and can be raised (permanently), but its maximum HP is halved until the end of combat. No effect on undead, constructs or war machines."
+			},
+			"basic": {
+				"description": "{Burning Revival}\n\nOnce per combat: one other allied stack (alive or dead, corpse not covered) recovers 45 HP per Ruthless Hunter and can be raised (permanently), but its maximum HP is halved until the end of combat. No effect on undead, constructs or war machines."
+			},
+			"advanced": {
+				"description": "{Burning Revival}\n\nOnce per combat: one other allied stack (alive or dead, corpse not covered) recovers 45 HP per Ruthless Hunter and can be raised (permanently), but its maximum HP is halved until the end of combat. No effect on undead, constructs or war machines."
+			},
+			"expert": {
+				"description": "{Burning Revival}\n\nOnce per combat: one other allied stack (alive or dead, corpse not covered) recovers 45 HP per Ruthless Hunter and can be raised (permanently), but its maximum HP is halved until the end of combat. No effect on undead, constructs or war machines."
+			}
+		}
+	},
+	"h7AbInfGhostCharge": {
+		"type": "ability",
+		"name": "Ghostly Charge",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "CREATURE",
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"sounds": {
+			"cast": "h7/inferno/Nosferatu_cast"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbInfGhostCharge/Book",
+			"iconScroll": "h7/spells/h7AbInfGhostCharge/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbInfGhostCharge/Scenario",
+			"iconEffect": "h7/spells/h7AbInfGhostCharge/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"charge": {
+						"hoverText": "Charge the %s",
+						"type": "h7AbCharge",
+						"mode": "ghost",
+						"log": 3,
+						"bonuses": [
+							{
+								"type": "ATTACKS_ALL_ADJACENT",
+								"val": 0,
+								"duration": "nTurns",
+								"turns": 1,
+								"stacking": "h7InfGhost",
+								"hidden": true
+							},
+							{
+								"type": "UNLIMITED_RETALIATIONS",
+								"val": 0,
+								"duration": "nTurns",
+								"turns": 1,
+								"stacking": "h7InfGhost",
+								"hidden": true
+							}
+						]
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbInfGhostCharge",
+						"uses": 1,
+						"noRoot": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Ghostly Charge}\n\nOnce per combat: charge next to a foe at any distance; it cannot move again this turn. Its following attack hits all adjacent foes, and it retaliates without limit until the end of the round. (Does not end the turn: pick the attack target yourself after the charge.)"
+			},
+			"basic": {
+				"description": "{Ghostly Charge}\n\nOnce per combat: charge next to a foe at any distance; it cannot move again this turn. Its following attack hits all adjacent foes, and it retaliates without limit until the end of the round. (Does not end the turn: pick the attack target yourself after the charge.)"
+			},
+			"advanced": {
+				"description": "{Ghostly Charge}\n\nOnce per combat: charge next to a foe at any distance; it cannot move again this turn. Its following attack hits all adjacent foes, and it retaliates without limit until the end of the round. (Does not end the turn: pick the attack target yourself after the charge.)"
+			},
+			"expert": {
+				"description": "{Ghostly Charge}\n\nOnce per combat: charge next to a foe at any distance; it cannot move again this turn. Its following attack hits all adjacent foes, and it retaliates without limit until the end of the round. (Does not end the turn: pick the attack target yourself after the charge.)"
+			}
+		},
+		"canCastWithoutSkip": true
+	},
+	"h7AbInfFireball": {
+		"type": "ability",
+		"name": "Fireball",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbInfFireball/Book",
+			"iconScroll": "h7/spells/h7AbInfFireball/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbInfFireball/Scenario",
+			"iconEffect": "h7/spells/h7AbInfFireball/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"shape": {
+						"type": "h7AbShape",
+						"mode": "block",
+						"enemies": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Fireball}\n\nThe shot hits all foes in a 3×2 area around the point of impact."
+			},
+			"basic": {
+				"description": "{Fireball}\n\nThe shot hits all foes in a 3×2 area around the point of impact."
+			},
+			"advanced": {
+				"description": "{Fireball}\n\nThe shot hits all foes in a 3×2 area around the point of impact."
+			},
+			"expert": {
+				"description": "{Fireball}\n\nThe shot hits all foes in a 3×2 area around the point of impact."
+			}
+		},
+		"animation": {
+			"hit": [
+				{
+					"defName": "h7/fx/sfFireBall"
+				}
+			]
+		}
+	},
+	"h7SummonAbyssalWorm": {
+		"type": "combat",
+		"name": "Summon Abyssal Worm (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false
+		},
+		"level": 4,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/sf_summon_elemental.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7SummonAbyssalWorm/Book",
+			"iconScroll": "h7/spells/h7SummonAbyssalWorm/Scroll",
+			"iconScenarioBonus": "h7/spells/h7SummonAbyssalWorm/Scenario",
+			"iconEffect": "h7/spells/h7SummonAbyssalWorm/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"summon": {
+						"type": "h7InfWormSummon"
+					}
+				}
+			},
+			"none": {
+				"description": "{Summon Abyssal Worm (H7)}\n\nOnce per combat: summons an Abyssal Worm to fight for you; it leaves after combat.\nAttack damage 10 × hero level (then Attack and Defense apply); at round start it heals adjacent allies for 68 HP each, and after acting it deals 15 × hero level Fire damage to adjacent foes.\nExtra health 20 + 35 × hero level fades after 3 rounds, leaving 1 HP. Teleports; immune to Fire.",
+				"cost": 20,
+				"power": 1000
+			},
+			"basic": {
+				"description": "{Summon Abyssal Worm (H7)}\n\nOnce per combat: summons an Abyssal Worm to fight for you; it leaves after combat.\nAttack damage 10 × hero level (then Attack and Defense apply); at round start it heals adjacent allies for 68 HP each, and after acting it deals 15 × hero level Fire damage to adjacent foes.\nExtra health 20 + 35 × hero level fades after 3 rounds, leaving 1 HP. Teleports; immune to Fire.",
+				"cost": 20,
+				"power": 1000
+			},
+			"advanced": {
+				"description": "{Summon Abyssal Worm (H7)}\n\nOnce per combat: summons an Abyssal Worm to fight for you; it leaves after combat.\nAttack damage 10 × hero level (then Attack and Defense apply); at round start it heals adjacent allies for 68 HP each, and after acting it deals 15 × hero level Fire damage to adjacent foes.\nExtra health 20 + 35 × hero level fades after 3 rounds, leaving 1 HP. Teleports; immune to Fire.",
+				"cost": 20,
+				"power": 1000
+			},
+			"expert": {
+				"description": "{Summon Abyssal Worm (H7)}\n\nOnce per combat: summons an Abyssal Worm to fight for you; it leaves after combat.\nAttack damage 10 × hero level (then Attack and Defense apply); at round start it heals adjacent allies for 68 HP each, and after acting it deals 15 × hero level Fire damage to adjacent foes.\nExtra health 20 + 35 × hero level fades after 3 rounds, leaving 1 HP. Teleports; immune to Fire.",
+				"cost": 20,
+				"power": 1000
+			}
+		}
+	},
+	"h7HealingBreeze": {
+		"type": "combat",
+		"name": "Healing Breeze (H7)",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 2,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7HealingBreeze/Book",
+			"iconScroll": "h7/spells/h7HealingBreeze/Scroll",
+			"iconScenarioBonus": "h7/spells/h7HealingBreeze/Scenario",
+			"iconEffect": "h7/spells/h7HealingBreeze/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/slHeal"
+			]
+		},
+		"sounds": {
+			"cast": "h7/spell_heal_01.ogg"
+		},
+		"targetType": "CREATURE",
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7InfGuild",
+						"kind": "breeze",
+						"base": [
+							0,
+							0,
+							0,
+							0
+						],
+						"per": [
+							17,
+							17,
+							17,
+							17
+						],
+						"push": [
+							1,
+							2,
+							3,
+							4
+						]
+					}
+				}
+			},
+			"none": {
+				"cost": 25,
+				"power": 1000,
+				"description": "{Healing Breeze (H7)}\n\nHeals a living allied stack, raising the dead (permanently), and pushes it up to 1 hex toward the enemy. No effect on undead and constructs.\n\nHealing: 17 × Power"
+			},
+			"basic": {
+				"cost": 25,
+				"power": 1000,
+				"description": "{Basic Healing Breeze (H7)}\n\nHeals a living allied stack, raising the dead (permanently), and pushes it up to 2 hexes toward the enemy. No effect on undead and constructs.\n\nHealing: 17 × Power"
+			},
+			"advanced": {
+				"cost": 25,
+				"power": 1000,
+				"description": "{Advanced Healing Breeze (H7)}\n\nHeals a living allied stack, raising the dead (permanently), and pushes it up to 3 hexes toward the enemy. No effect on undead and constructs.\n\nHealing: 17 × Power"
+			},
+			"expert": {
+				"cost": 25,
+				"power": 1000,
+				"description": "{Expert Healing Breeze (H7)}\n\nHeals a living allied stack, raising the dead (permanently), and pushes it up to 4 hexes toward the enemy. No effect on undead and constructs.\n\nHealing: 17 × Power"
+			}
+		}
+	},
+	"h7PurifyingMud": {
+		"type": "combat",
+		"name": "Purifying Mud (H7)",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"negative": true,
+			"damage": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7PurifyingMud/Book",
+			"iconScroll": "h7/spells/h7PurifyingMud/Scroll",
+			"iconScenarioBonus": "h7/spells/h7PurifyingMud/Scenario",
+			"iconEffect": "h7/spells/h7PurifyingMud/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/h7eStoneSpikes"
+			]
+		},
+		"sounds": {
+			"cast": "h7/spell_purge.ogg"
+		},
+		"targetType": "CREATURE",
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"directDamage": {
+						"type": "heroes-memorial:h5Damage",
+						"base": [
+							40,
+							60,
+							75,
+							140
+						],
+						"perPower": [
+							10,
+							9,
+							12,
+							16
+						]
+					},
+					"dispel": {
+						"type": "h7DispelRandom",
+						"count": [
+							1,
+							1,
+							1,
+							2
+						],
+						"dispelPositive": true,
+						"optional": true
+					}
+				}
+			},
+			"none": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Purifying Mud (H7)}\n\nDeals Earth damage to a foe and removes 1 random beneficial spell from it.\n\nDamage: 40 + 10 × Power"
+			},
+			"basic": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Basic Purifying Mud (H7)}\n\nDeals Earth damage to a foe and removes 1 random beneficial spell from it.\n\nDamage: 60 + 9 × Power"
+			},
+			"advanced": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Advanced Purifying Mud (H7)}\n\nDeals Earth damage to a foe and removes 1 random beneficial spell from it.\n\nDamage: 75 + 12 × Power"
+			},
+			"expert": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Expert Purifying Mud (H7)}\n\nDeals Earth damage to a foe and removes 2 random beneficial spells from it.\n\nDamage: 140 + 16 × Power"
+			}
+		}
+	},
+	"h7Torment": {
+		"type": "combat",
+		"name": "Torment (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false
+		},
+		"level": 2,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"negative": true,
+			"damage": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7Torment/Book",
+			"iconScroll": "h7/spells/h7Torment/Scroll",
+			"iconScenarioBonus": "h7/spells/h7Torment/Scenario",
+			"iconEffect": "h7/spells/h7Torment/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/slAgony"
+			]
+		},
+		"sounds": {
+			"cast": "h7/sf_firebolt.ogg"
+		},
+		"targetType": "CREATURE",
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"directDamage": {
+						"type": "heroes-memorial:h5Damage",
+						"base": [
+							6.5,
+							7.5,
+							10,
+							11.5
+						],
+						"perPower": [
+							2,
+							3,
+							3,
+							4
+						]
+					},
+					"luck": {
+						"type": "core:timed",
+						"optional": true,
+						"bonus": {
+							"h7TormentLuck": {
+								"type": "NO_LUCK",
+								"val": 0,
+								"duration": "N_TURNS",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"none": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Torment (H7)}\n\nDeals Fire damage to a foe and torments it: no good or bad luck for 2 rounds.\n\nDamage: 6.5 + 2 × Power"
+			},
+			"basic": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Basic Torment (H7)}\n\nDeals Fire damage to a foe and torments it: no good or bad luck for 2 rounds.\n\nDamage: 7.5 + 3 × Power"
+			},
+			"advanced": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Advanced Torment (H7)}\n\nDeals Fire damage to a foe and torments it: no good or bad luck for 2 rounds.\n\nDamage: 10 + 3 × Power"
+			},
+			"expert": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Expert Torment (H7)}\n\nDeals Fire damage to a foe and torments it: Luck -2 for 4 rounds.\n\nDamage: 11.5 + 4 × Power",
+				"battleEffects": {
+					"luck": {
+						"type": "core:timed",
+						"optional": true,
+						"bonus": {
+							"h7TormentLuck": {
+								"type": "LUCK",
+								"val": -2,
+								"duration": "N_TURNS",
+								"turns": 4
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"h7HealingFreeze": {
+		"type": "combat",
+		"name": "Healing Freeze (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true
+		},
+		"level": 2,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"negative": true,
+			"damage": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7HealingFreeze/Book",
+			"iconScroll": "h7/spells/h7HealingFreeze/Scroll",
+			"iconScenarioBonus": "h7/spells/h7HealingFreeze/Scenario",
+			"iconEffect": "h7/spells/h7HealingFreeze/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/swFrostBoltImpact"
+			]
+		},
+		"sounds": {
+			"cast": "h7/spell_icebolt_hit_01.ogg"
+		},
+		"targetType": "CREATURE",
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"directDamage": {
+						"type": "heroes-memorial:h5Damage",
+						"base": [
+							1,
+							1,
+							1,
+							1
+						],
+						"perPower": [
+							16,
+							16,
+							16,
+							16
+						]
+					},
+					"noheal": {
+						"type": "h7InfGuild",
+						"kind": "noheal",
+						"pct": 100,
+						"turns": [
+							2,
+							2,
+							2,
+							2
+						],
+						"living": true,
+						"optional": true
+					}
+				}
+			},
+			"none": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Healing Freeze (H7)}\n\nDeals Water damage to a foe; it cannot be healed or raised for 2 rounds (constructs only take the damage).\n\nDamage: 1 + 16 × Power"
+			},
+			"basic": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Basic Healing Freeze (H7)}\n\nDeals Water damage to a foe; it cannot be healed or raised for 2 rounds (constructs only take the damage).\n\nDamage: 1 + 16 × Power"
+			},
+			"advanced": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Advanced Healing Freeze (H7)}\n\nDeals Water damage to a foe; it cannot be healed or raised for 2 rounds (constructs only take the damage).\n\nDamage: 1 + 16 × Power"
+			},
+			"expert": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Expert Healing Freeze (H7)}\n\nDeals Water damage to a foe; it cannot be healed or raised for 2 rounds (constructs only take the damage).\n\nDamage: 1 + 16 × Power\nExpert: affects all foes within 2 hexes of the target (4×4 in H7).",
+				"range": "0-2"
+			}
+		}
+	},
+	"h7IceSpear": {
+		"type": "combat",
+		"name": "Ice Spear (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"indifferent": true,
+			"damage": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7IceSpear/Book",
+			"iconScroll": "h7/spells/h7IceSpear/Scroll",
+			"iconScenarioBonus": "h7/spells/h7IceSpear/Scenario",
+			"iconEffect": "h7/spells/h7IceSpear/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/swIceStrikeImpact"
+			]
+		},
+		"sounds": {
+			"cast": "h7/spell_icebolt_hit_01.ogg"
+		},
+		"targetType": "LOCATION",
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"lance": {
+						"type": "h7InfGuild",
+						"kind": "lance",
+						"base": [
+							40,
+							56,
+							80,
+							160
+						],
+						"per": [
+							3,
+							5,
+							7,
+							11
+						],
+						"chance": [
+							30,
+							30,
+							30,
+							60
+						]
+					}
+				}
+			},
+			"none": {
+				"cost": 20,
+				"power": 1000,
+				"description": "{Ice Spear (H7)}\n\nAn ice spear pierces the chosen hex and the two behind it, dealing Water damage to every unit in line, friend or foe. Foes have a 30% chance to freeze: they lose 1 action and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds.\n\nDamage: 40 + 3 × Power"
+			},
+			"basic": {
+				"cost": 20,
+				"power": 1000,
+				"description": "{Basic Ice Spear (H7)}\n\nAn ice spear pierces the chosen hex and the two behind it, dealing Water damage to every unit in line, friend or foe. Foes have a 30% chance to freeze: they lose 1 action and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds.\n\nDamage: 56 + 5 × Power"
+			},
+			"advanced": {
+				"cost": 20,
+				"power": 1000,
+				"description": "{Advanced Ice Spear (H7)}\n\nAn ice spear pierces the chosen hex and the two behind it, dealing Water damage to every unit in line, friend or foe. Foes have a 30% chance to freeze: they lose 1 action and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds.\n\nDamage: 80 + 7 × Power"
+			},
+			"expert": {
+				"cost": 20,
+				"power": 1000,
+				"description": "{Expert Ice Spear (H7)}\n\nAn ice spear pierces the chosen hex and the two behind it, dealing Water damage to every unit in line, friend or foe. Foes have a 60% chance to freeze: they lose 1 action and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds.\n\nDamage: 160 + 11 × Power"
+			}
+		}
+	},
+	"h7Bless": {
+		"type": "combat",
+		"name": "Bless (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false,
+			"lightSchool": true
+		},
+		"level": 2,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7Bless/Book",
+			"iconScroll": "h7/spells/h7Bless/Scroll",
+			"iconScenarioBonus": "h7/spells/h7Bless/Scenario",
+			"iconEffect": "h7/spells/h7Bless/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/slCelestialArmor"
+			]
+		},
+		"sounds": {
+			"cast": "h7/spell_heal_01.ogg"
+		},
+		"targetType": "CREATURE",
+		"targetCondition": {
+			"noneOf": {
+				"bonus.UNDEAD": "absolute",
+				"bonus.NON_LIVING": "absolute",
+				"bonus.MECHANICAL": "absolute",
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"damage": {
+								"type": "ALWAYS_MAXIMUM_DAMAGE",
+								"val": 0,
+								"duration": "N_TURNS",
+								"turns": 3
+							}
+						}
+					}
+				}
+			},
+			"none": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Bless (H7)}\n\nThe target ally always deals maximum damage for 3 rounds. No effect on undead and constructs."
+			},
+			"basic": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Basic Bless (H7)}\n\nThe target ally always deals maximum damage for 3 rounds. No effect on undead and constructs."
+			},
+			"advanced": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Advanced Bless (H7)}\n\nThe target ally always deals maximum damage for 3 rounds. No effect on undead and constructs."
+			},
+			"expert": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Expert Bless (H7)}\n\nThe target ally always deals maximum damage for 3 rounds. No effect on undead and constructs."
+			}
+		},
+		"counters": {
+			"h7Curse": true,
+			"curse": true
+		}
+	},
+	"h7Curse": {
+		"type": "combat",
+		"name": "Curse (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false,
+			"darkSchool": true
+		},
+		"level": 2,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7Curse/Book",
+			"iconScroll": "h7/spells/h7Curse/Scroll",
+			"iconScenarioBonus": "h7/spells/h7Curse/Scenario",
+			"iconEffect": "h7/spells/h7Curse/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/slDespair"
+			]
+		},
+		"sounds": {
+			"cast": "h7/spell_weakness_impact.ogg"
+		},
+		"targetType": "CREATURE",
+		"targetCondition": {
+			"noneOf": {
+				"bonus.UNDEAD": "absolute",
+				"bonus.NON_LIVING": "absolute",
+				"bonus.MECHANICAL": "absolute",
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"damage": {
+								"type": "ALWAYS_MINIMUM_DAMAGE",
+								"val": 0,
+								"duration": "N_TURNS",
+								"turns": 3
+							}
+						}
+					}
+				}
+			},
+			"none": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Curse (H7)}\n\nThe target foe always deals minimum damage for 3 rounds. No effect on undead and constructs."
+			},
+			"basic": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Basic Curse (H7)}\n\nThe target foe always deals minimum damage for 3 rounds. No effect on undead and constructs."
+			},
+			"advanced": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Advanced Curse (H7)}\n\nThe target foe always deals minimum damage for 3 rounds. No effect on undead and constructs."
+			},
+			"expert": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Expert Curse (H7)}\n\nThe target foe always deals minimum damage for 3 rounds. No effect on undead and constructs."
+			}
+		},
+		"counters": {
+			"h7Bless": true,
+			"bless": true
+		}
+	},
+	"h7AnimateDead": {
+		"type": "combat",
+		"name": "Animate Dead (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false,
+			"darkSchool": true
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"positive": true,
+			"rising": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AnimateDead/Book",
+			"iconScroll": "h7/spells/h7AnimateDead/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AnimateDead/Scenario",
+			"iconEffect": "h7/spells/h7AnimateDead/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/slResurrection"
+			]
+		},
+		"sounds": {
+			"cast": "h7/spell_heal_01.ogg"
+		},
+		"targetType": "CREATURE",
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7InfGuild",
+						"kind": "animate",
+						"base": [
+							15,
+							20,
+							30,
+							60
+						],
+						"per": [
+							5,
+							7,
+							15,
+							25
+						]
+					}
+				}
+			},
+			"none": {
+				"cost": 30,
+				"power": 1000,
+				"description": "{Animate Dead (H7)}\n\nHeals and raises an allied undead stack (alive or dead, permanently).\n\nHealing: 15 + 5 × Power"
+			},
+			"basic": {
+				"cost": 30,
+				"power": 1000,
+				"description": "{Basic Animate Dead (H7)}\n\nHeals and raises an allied undead stack (alive or dead, permanently).\n\nHealing: 20 + 7 × Power"
+			},
+			"advanced": {
+				"cost": 30,
+				"power": 1000,
+				"description": "{Advanced Animate Dead (H7)}\n\nHeals and raises an allied undead stack (alive or dead, permanently).\n\nHealing: 30 + 15 × Power"
+			},
+			"expert": {
+				"cost": 30,
+				"power": 1000,
+				"description": "{Expert Animate Dead (H7)}\n\nHeals and raises an allied undead stack (alive or dead, permanently).\n\nHealing: 60 + 25 × Power"
+			}
+		}
+	},
+	"h7Infection": {
+		"type": "combat",
+		"name": "Infection (H7)",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"negative": true,
+			"damage": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7Infection/Book",
+			"iconScroll": "h7/spells/h7Infection/Scroll",
+			"iconScenarioBonus": "h7/spells/h7Infection/Scenario",
+			"iconEffect": "h7/spells/h7Infection/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/h7ePoisonSprayTick"
+			]
+		},
+		"sounds": {
+			"cast": "h7/spell_purge.ogg"
+		},
+		"targetType": "CREATURE",
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"directDamage": {
+						"type": "heroes-memorial:h5Damage",
+						"base": [
+							40,
+							60,
+							75,
+							140
+						],
+						"perPower": [
+							10,
+							9,
+							12,
+							16
+						]
+					},
+					"infect": {
+						"type": "h7InfGuild",
+						"kind": "noheal",
+						"pct": 50,
+						"turns": [
+							1,
+							1,
+							2,
+							3
+						],
+						"optional": true
+					}
+				}
+			},
+			"none": {
+				"cost": 10,
+				"power": 1000,
+				"description": "{Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 1 round. A Prime spell in H7.\n\nDamage: 40 + 10 × Power"
+			},
+			"basic": {
+				"cost": 10,
+				"power": 1000,
+				"description": "{Basic Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 1 round. A Prime spell in H7.\n\nDamage: 60 + 9 × Power"
+			},
+			"advanced": {
+				"cost": 10,
+				"power": 1000,
+				"description": "{Advanced Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 2 rounds. A Prime spell in H7.\n\nDamage: 75 + 12 × Power"
+			},
+			"expert": {
+				"cost": 10,
+				"power": 1000,
+				"description": "{Expert Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 3 rounds. A Prime spell in H7.\n\nDamage: 140 + 16 × Power"
+			}
+		}
+	},
+	"h7AbSanFeast": {
+		"type": "ability",
+		"name": "Feast",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_regeneration_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbSanFeast/Book",
+			"iconScroll": "h7/spells/h7AbSanFeast/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbSanFeast/Scenario",
+			"iconEffect": "h7/spells/h7AbSanFeast/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7SanSkill",
+						"kind": "feast",
+						"val": 10
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbSanFeast",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Feast}\n\nOnce per combat: recovers 10% of its total HP for every bleeding enemy stack; can raise the dead. At least one foe must be bleeding."
+			},
+			"basic": {
+				"description": "{Feast}\n\nOnce per combat: recovers 10% of its total HP for every bleeding enemy stack; can raise the dead. At least one foe must be bleeding."
+			},
+			"advanced": {
+				"description": "{Feast}\n\nOnce per combat: recovers 10% of its total HP for every bleeding enemy stack; can raise the dead. At least one foe must be bleeding."
+			},
+			"expert": {
+				"description": "{Feast}\n\nOnce per combat: recovers 10% of its total HP for every bleeding enemy stack; can raise the dead. At least one foe must be bleeding."
+			}
+		}
+	},
+	"h7AbSanPetrify": {
+		"type": "ability",
+		"name": "Static Petrification",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_static_discharge_01.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbSanPetrify/Book",
+			"iconScroll": "h7/spells/h7AbSanPetrify/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbSanPetrify/Scenario",
+			"iconEffect": "h7/spells/h7AbSanPetrify/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7SanSkill",
+						"kind": "petrify"
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbSanPetrify",
+						"uses": 1,
+						"notInMelee": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Static Petrification}\n\nOnce per combat: deals the Air damage of one normal shot to a foe and petrifies it: it loses its next action and cannot retaliate, then is immune for 2 rounds. No effect on constructs. Cannot be used in melee."
+			},
+			"basic": {
+				"description": "{Static Petrification}\n\nOnce per combat: deals the Air damage of one normal shot to a foe and petrifies it: it loses its next action and cannot retaliate, then is immune for 2 rounds. No effect on constructs. Cannot be used in melee."
+			},
+			"advanced": {
+				"description": "{Static Petrification}\n\nOnce per combat: deals the Air damage of one normal shot to a foe and petrifies it: it loses its next action and cannot retaliate, then is immune for 2 rounds. No effect on constructs. Cannot be used in melee."
+			},
+			"expert": {
+				"description": "{Static Petrification}\n\nOnce per combat: deals the Air damage of one normal shot to a foe and petrifies it: it loses its next action and cannot retaliate, then is immune for 2 rounds. No effect on constructs. Cannot be used in melee."
+			}
+		}
+	},
+	"h7AbSanGuard": {
+		"type": "ability",
+		"name": "Guardian",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_celestial_armor_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbSanGuard/Book",
+			"iconScroll": "h7/spells/h7AbSanGuard/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbSanGuard/Scenario",
+			"iconEffect": "h7/spells/h7AbSanGuard/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7SanSkill",
+						"kind": "guard",
+						"turns": 3,
+						"morale": 3,
+						"defence": 10
+					}
+				}
+			},
+			"none": {
+				"description": "{Guardian}\n\nAll attack damage taken by adjacent allies goes to this stack instead (not spell damage) until the end of its next action. Recharges in 3 rounds. Does not end the turn.\nWith a hero of 10+ Defense, guarded allies also get +3 Morale and +10 Defense. Allies guarded by Depth Guards get a Bubble when hit."
+			},
+			"basic": {
+				"description": "{Guardian}\n\nAll attack damage taken by adjacent allies goes to this stack instead (not spell damage) until the end of its next action. Recharges in 3 rounds. Does not end the turn.\nWith a hero of 10+ Defense, guarded allies also get +3 Morale and +10 Defense. Allies guarded by Depth Guards get a Bubble when hit."
+			},
+			"advanced": {
+				"description": "{Guardian}\n\nAll attack damage taken by adjacent allies goes to this stack instead (not spell damage) until the end of its next action. Recharges in 3 rounds. Does not end the turn.\nWith a hero of 10+ Defense, guarded allies also get +3 Morale and +10 Defense. Allies guarded by Depth Guards get a Bubble when hit."
+			},
+			"expert": {
+				"description": "{Guardian}\n\nAll attack damage taken by adjacent allies goes to this stack instead (not spell damage) until the end of its next action. Recharges in 3 rounds. Does not end the turn.\nWith a hero of 10+ Defense, guarded allies also get +3 Morale and +10 Defense. Allies guarded by Depth Guards get a Bubble when hit."
+			}
+		},
+		"canCastWithoutSkip": true
+	},
+	"h7AbSanRavage": {
+		"type": "ability",
+		"name": "Ravage",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_tsunami_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbSanRavage/Book",
+			"iconScroll": "h7/spells/h7AbSanRavage/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbSanRavage/Scenario",
+			"iconEffect": "h7/spells/h7AbSanRavage/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7SanSkill",
+						"kind": "ravage",
+						"range": 6
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbSanRavage",
+						"uses": 2
+					}
+				}
+			},
+			"none": {
+				"description": "{Ravage}\n\nTwice per combat: a foe within 6 hexes and all foes in the two widening rows behind it each take the Water damage of one normal attack."
+			},
+			"basic": {
+				"description": "{Ravage}\n\nTwice per combat: a foe within 6 hexes and all foes in the two widening rows behind it each take the Water damage of one normal attack."
+			},
+			"advanced": {
+				"description": "{Ravage}\n\nTwice per combat: a foe within 6 hexes and all foes in the two widening rows behind it each take the Water damage of one normal attack."
+			},
+			"expert": {
+				"description": "{Ravage}\n\nTwice per combat: a foe within 6 hexes and all foes in the two widening rows behind it each take the Water damage of one normal attack."
+			}
+		}
+	},
+	"h7AbSanTorrent": {
+		"type": "ability",
+		"name": "Cleansing Torrent",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"sounds": {
+			"cast": "h7/spell_liquid_membrane_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbSanTorrent/Book",
+			"iconScroll": "h7/spells/h7AbSanTorrent/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbSanTorrent/Scenario",
+			"iconEffect": "h7/spells/h7AbSanTorrent/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7SanSkill",
+						"kind": "torrent"
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbSanTorrent",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Cleansing Torrent}\n\nOnce per combat: removes harmful spells from itself and adjacent allies, then deals the damage of one normal attack to every adjacent foe."
+			},
+			"basic": {
+				"description": "{Cleansing Torrent}\n\nOnce per combat: removes harmful spells from itself and adjacent allies, then deals the damage of one normal attack to every adjacent foe."
+			},
+			"advanced": {
+				"description": "{Cleansing Torrent}\n\nOnce per combat: removes harmful spells from itself and adjacent allies, then deals the damage of one normal attack to every adjacent foe."
+			},
+			"expert": {
+				"description": "{Cleansing Torrent}\n\nOnce per combat: removes harmful spells from itself and adjacent allies, then deals the damage of one normal attack to every adjacent foe."
+			}
+		}
+	},
+	"h7SanHud": {
+		"type": "ability",
+		"name": "Sanctuary Display",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"animation": {},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconEffect": "h7/abilities/h7SanBubble"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Sanctuary Display}\n\nInternal battlefield marker (lasting Bubbles, animation order). Cannot be cast."
+			},
+			"basic": {
+				"description": "{Sanctuary Display}\n\nInternal battlefield marker (lasting Bubbles, animation order). Cannot be cast."
+			},
+			"advanced": {
+				"description": "{Sanctuary Display}\n\nInternal battlefield marker (lasting Bubbles, animation order). Cannot be cast."
+			},
+			"expert": {
+				"description": "{Sanctuary Display}\n\nInternal battlefield marker (lasting Bubbles, animation order). Cannot be cast."
 			}
 		}
 	}

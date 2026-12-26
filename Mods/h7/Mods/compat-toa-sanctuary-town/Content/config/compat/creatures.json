@@ -1,0 +1,57 @@
+// The Heroes VII Sanctuary creatures join the Sanctuary faction
+{
+	"heroes-memorial.h7:h7SanctuarySharkWarrior": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuaryWanizame": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuaryKappaShoya": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuaryNagaFisher": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuaryNagaBather": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuarySawaonna": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuaryMizuonna": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuaryOceanGuard": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuaryDepthGuard": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuarySpiritMonkey": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuaryMonkeyKing": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuaryRonin": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuaryDaimyo": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuaryUnagi": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7SanctuaryDenkiUnagi": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7NeutralBushi": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7NeutralSeaGod": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	},
+	"heroes-memorial.h7:h7NeutralKappa": {
+		"faction": "tears-of-ashan.toa-sanctuary-town:sanctuary"
+	}
+}

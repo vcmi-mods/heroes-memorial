@@ -107,7 +107,7 @@
 						"perCaster": 2,
 						"permanent": false,
 						"requireAny": [
-							"tears-of-ashan:DEMONIC"
+							"heroes-memorial:MEMORIAL_DEMONIC"
 						]
 					}
 				}

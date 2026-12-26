@@ -37,8 +37,7 @@
     "stand_11.png",
     "stand_12.png"
    ],
-   "generateShadow": 1,
-   "generateOverlay": 1
+   "generateShadow": 1
   },
   {
    "group": 1,
@@ -54,8 +53,7 @@
     "mouseon_09.png",
     "mouseon_10.png"
    ],
-   "generateShadow": 1,
-   "generateOverlay": 1
+   "generateShadow": 1
   },
   {
    "group": 3,

@@ -8,15 +8,14 @@
 		],
 		"description": "英雄无敌7的兵种、魔法和符文，军备单位和纪念铁匠铺，以及纪念魔法学院、换兵所和纪念圣殿。"
 	},
-	"version": "0.1.3",
+	"version": "0.1.4",
 	"author": "yche2990",
 	"modType": "Creatures",
 	"compatibility": {
 		"min": "1.8.0"
 	},
 	"depends": [
-		"highlands-town.04modern",
-		"tears-of-ashan"
+		"highlands-town.04modern"
 	],
 	"creatures": [
 		"config/h7/creatures/Haven.json",
@@ -26,6 +25,8 @@
 		"config/h7/creatures/Fortress.json",
 		"config/h7/creatures/Stronghold.json",
 		"config/h7/creatures/Sylvan.json",
+		"config/h7/creatures/Inferno.json",
+		"config/h7/creatures/Sanctuary.json",
 		"config/h7/creatures/Neutral.json",
 		"config/h7/creatures/Warfare.json",
 		"config/h7/creatures/WarfareCreatures.json"
@@ -40,6 +41,9 @@
 	],
 	"skills": [
 		"config/h7/warfareSkills.json"
+	],
+	"battleActions": [
+		"config/h7/battleActions.json"
 	],
 	"bonuses": [
 		"config/h7/bonuses.json",

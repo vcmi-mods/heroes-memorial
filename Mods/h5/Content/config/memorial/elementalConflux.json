@@ -17,12 +17,6 @@
 					],
 					[
 						"heroes-memorial.h5:h5NeutralsEarthElemental"
-					],
-					[
-						"tears-of-ashan:lightElementalAU"
-					],
-					[
-						"tears-of-ashan:darkElementalAU"
 					]
 				],
 				"guards": [
@@ -41,14 +35,6 @@
 					{
 						"amount": 3,
 						"type": "heroes-memorial.h5:h5NeutralsEarthElemental"
-					},
-					{
-						"amount": 2,
-						"type": "tears-of-ashan:lightElementalAU"
-					},
-					{
-						"amount": 2,
-						"type": "tears-of-ashan:darkElementalAU"
 					}
 				],
 				"sounds": {

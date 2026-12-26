@@ -78,10 +78,11 @@ function M.canHit(battle, unit, t)
 	return true
 end
 
+local Schools = require("heroes-memorial:lib/memorialSchools")
 local SCHOOL = {
 	earth = { "earth" }, fire = { "fire" }, water = { "water" }, air = { "air" },
-	dark = { "tears-of-ashan:02darkSchool", "02darkSchool" },
-	light = { "tears-of-ashan:01lightSchool", "01lightSchool" },
+	dark = Schools.ids("darkSchool"),
+	light = Schools.ids("lightSchool"),
 }
 
 local function has(t, typeName, subtype)

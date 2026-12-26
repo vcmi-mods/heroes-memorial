@@ -111,7 +111,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -274,7 +274,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -389,7 +389,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -527,7 +527,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -760,7 +760,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -872,7 +872,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -985,7 +985,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -1069,7 +1069,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -1171,7 +1171,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -1835,7 +1835,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -2071,7 +2071,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -2528,7 +2528,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -2640,7 +2640,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -2753,7 +2753,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -2881,7 +2881,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 0,
 		"power": 0,
@@ -3204,7 +3204,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 0,
 		"power": 0,

@@ -1,0 +1,20 @@
+{
+	"images": [
+		{
+			"frame": 0,
+			"file": "memorial/schools/lightFrame0.png"
+		},
+		{
+			"frame": 1,
+			"file": "memorial/schools/lightFrame1.png"
+		},
+		{
+			"frame": 2,
+			"file": "memorial/schools/lightFrame2.png"
+		},
+		{
+			"frame": 3,
+			"file": "memorial/schools/lightFrame3.png"
+		}
+	]
+}

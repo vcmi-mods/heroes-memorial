@@ -21,5 +21,17 @@
 			"icon": "h7/abilities/btnMoveThenShoot",
 			"tooltip": "Move then Shoot: move to a hex with no adjacent enemy, then shoot once this turn"
 		}
+	},
+	// Tactical Maneuver of the Sanctuary (Ocean Guard, Depth Guard; trigger bonus H7_SAN_MANEUVER_H7C): can still move after a melee attack; the turn marks are those of the Mobile Shooter
+	"h7StrikeThenMove": {
+		"script": "h7StrikeThenMoveAction",
+		"trigger": { "type": "H7_SAN_MANEUVER_H7C" },
+		"priority": 3,
+		"turnStatus": "keep",
+		"button": {
+			"order": 42,
+			"icon": "h7/abilities/btnStrikeThenMove",
+			"tooltip": "Strike then Move: attack an enemy in melee, then move once more this turn"
+		}
 	}
 }

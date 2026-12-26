@@ -334,6 +334,18 @@
 							{
 								"type": "CREATURE_TYPE_LIMITER",
 								"creature": "h7WarfareDwarvenBallista"
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "h7WarfareBreeder"
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "h7WarfareBreeder5"
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "h7WarfareAnemone"
 							}
 						]
 					]
@@ -381,8 +393,134 @@
 							{
 								"type": "CREATURE_TYPE_LIMITER",
 								"creature": "h7WarfareDwarvenBallista"
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "h7WarfareBreeder"
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "h7WarfareBreeder5"
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "h7WarfareAnemone"
 							}
 						]
+					]
+				},
+				"h7WarfareBreederCtrl": {
+					"type": "MANUAL_CONTROL",
+					"subtype": "h7WarfareBreeder",
+					"val": 100,
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfareBreederChance": {
+					"type": "BONUS_DAMAGE_CHANCE",
+					"subtype": "h7WarfareBreeder",
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfareBreederPower": {
+					"type": "BONUS_DAMAGE_PERCENTAGE",
+					"subtype": "h7WarfareBreeder",
+					"val": 100,
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfareBreederAttack": {
+					"type": "ADDITIONAL_ATTACK",
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareBreeder"
+						}
+					]
+				},
+				"h7WarfareBreederCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"propagator": "ARMY",
+					"valueType": "AT_MOST",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareBreeder"
+						}
+					]
+				},
+				"h7WarfareBreeder5Ctrl": {
+					"type": "MANUAL_CONTROL",
+					"subtype": "h7WarfareBreeder5",
+					"val": 100,
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfareBreeder5Chance": {
+					"type": "BONUS_DAMAGE_CHANCE",
+					"subtype": "h7WarfareBreeder5",
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfareBreeder5Power": {
+					"type": "BONUS_DAMAGE_PERCENTAGE",
+					"subtype": "h7WarfareBreeder5",
+					"val": 100,
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfareBreeder5Attack": {
+					"type": "ADDITIONAL_ATTACK",
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareBreeder5"
+						}
+					]
+				},
+				"h7WarfareBreeder5Cap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"propagator": "ARMY",
+					"valueType": "AT_MOST",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareBreeder5"
+						}
+					]
+				},
+				"h7WarfareAnemoneCtrl": {
+					"type": "MANUAL_CONTROL",
+					"subtype": "h7WarfareAnemone",
+					"val": 100,
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfareAnemoneChance": {
+					"type": "BONUS_DAMAGE_CHANCE",
+					"subtype": "h7WarfareAnemone",
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfareAnemonePower": {
+					"type": "BONUS_DAMAGE_PERCENTAGE",
+					"subtype": "h7WarfareAnemone",
+					"val": 100,
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfareAnemoneAttack": {
+					"type": "ADDITIONAL_ATTACK",
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareAnemone"
+						}
+					]
+				},
+				"h7WarfareAnemoneCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"propagator": "ARMY",
+					"valueType": "AT_MOST",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareAnemone"
+						}
 					]
 				}
 			}
@@ -461,6 +599,36 @@
 				},
 				"h7WarfareDwarvenBallistaCap": {
 					"val": 40
+				},
+				"h7WarfareBreederChance": {
+					"val": 50
+				},
+				"h7WarfareBreederAttack": {
+					"val": 0,
+					"hidden": true
+				},
+				"h7WarfareBreederCap": {
+					"val": 40
+				},
+				"h7WarfareBreeder5Chance": {
+					"val": 50
+				},
+				"h7WarfareBreeder5Attack": {
+					"val": 0,
+					"hidden": true
+				},
+				"h7WarfareBreeder5Cap": {
+					"val": 40
+				},
+				"h7WarfareAnemoneChance": {
+					"val": 50
+				},
+				"h7WarfareAnemoneAttack": {
+					"val": 0,
+					"hidden": true
+				},
+				"h7WarfareAnemoneCap": {
+					"val": 40
 				}
 			}
 		},
@@ -530,6 +698,33 @@
 					"val": 1
 				},
 				"h7WarfareDwarvenBallistaCap": {
+					"val": 40
+				},
+				"h7WarfareBreederChance": {
+					"val": 75
+				},
+				"h7WarfareBreederAttack": {
+					"val": 1
+				},
+				"h7WarfareBreederCap": {
+					"val": 40
+				},
+				"h7WarfareBreeder5Chance": {
+					"val": 75
+				},
+				"h7WarfareBreeder5Attack": {
+					"val": 1
+				},
+				"h7WarfareBreeder5Cap": {
+					"val": 40
+				},
+				"h7WarfareAnemoneChance": {
+					"val": 75
+				},
+				"h7WarfareAnemoneAttack": {
+					"val": 1
+				},
+				"h7WarfareAnemoneCap": {
 					"val": 40
 				}
 			}
@@ -685,6 +880,69 @@
 				},
 				"h7WarfareDwarvenBallistaCap": {
 					"val": 40
+				},
+				"h7WarfareBreederChance": {
+					"val": 100
+				},
+				"h7WarfareBreederPower": {
+					"val": 150
+				},
+				"h7WarfareBreederNoDist": {
+					"type": "NO_DISTANCE_PENALTY",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareBreeder"
+						}
+					]
+				},
+				"h7WarfareBreederAttack": {
+					"val": 1
+				},
+				"h7WarfareBreederCap": {
+					"val": 40
+				},
+				"h7WarfareBreeder5Chance": {
+					"val": 100
+				},
+				"h7WarfareBreeder5Power": {
+					"val": 150
+				},
+				"h7WarfareBreeder5NoDist": {
+					"type": "NO_DISTANCE_PENALTY",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareBreeder5"
+						}
+					]
+				},
+				"h7WarfareBreeder5Attack": {
+					"val": 1
+				},
+				"h7WarfareBreeder5Cap": {
+					"val": 40
+				},
+				"h7WarfareAnemoneChance": {
+					"val": 100
+				},
+				"h7WarfareAnemonePower": {
+					"val": 150
+				},
+				"h7WarfareAnemoneNoDist": {
+					"type": "NO_DISTANCE_PENALTY",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareAnemone"
+						}
+					]
+				},
+				"h7WarfareAnemoneAttack": {
+					"val": 1
+				},
+				"h7WarfareAnemoneCap": {
+					"val": 40
 				}
 			}
 		}
@@ -774,6 +1032,17 @@
 							"creature": "h7WarfareHealingSister5"
 						}
 					]
+				},
+				"h7WarfareAkumaCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"propagator": "ARMY",
+					"valueType": "AT_MOST",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareAkuma"
+						}
+					]
 				}
 			}
 		},
@@ -798,6 +1067,9 @@
 					"val": 40
 				},
 				"h7WarfareHealingSister5Cap": {
+					"val": 40
+				},
+				"h7WarfareAkumaCap": {
 					"val": 40
 				}
 			}
@@ -824,6 +1096,9 @@
 				},
 				"h7WarfareHealingSister5Cap": {
 					"val": 40
+				},
+				"h7WarfareAkumaCap": {
+					"val": 40
 				}
 			}
 		},
@@ -848,6 +1123,9 @@
 					"val": 40
 				},
 				"h7WarfareHealingSister5Cap": {
+					"val": 40
+				},
+				"h7WarfareAkumaCap": {
 					"val": 40
 				}
 			}
@@ -1026,6 +1304,50 @@
 							"creature": "h7WarfareFireCannon5"
 						}
 					]
+				},
+				"h7WarfareHellfireBloaterCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"propagator": "ARMY",
+					"valueType": "AT_MOST",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareHellfireBloater"
+						}
+					]
+				},
+				"h7WarfareHellfireBloater5Cap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"propagator": "ARMY",
+					"valueType": "AT_MOST",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareHellfireBloater5"
+						}
+					]
+				},
+				"h7WarfareSeaSerpentCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"propagator": "ARMY",
+					"valueType": "AT_MOST",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareSeaSerpent"
+						}
+					]
+				},
+				"h7WarfareSeaSerpent5Cap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"propagator": "ARMY",
+					"valueType": "AT_MOST",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareSeaSerpent5"
+						}
+					]
 				}
 			}
 		},
@@ -1074,6 +1396,18 @@
 					"val": 40
 				},
 				"h7WarfareFireCannon5Cap": {
+					"val": 40
+				},
+				"h7WarfareHellfireBloaterCap": {
+					"val": 40
+				},
+				"h7WarfareHellfireBloater5Cap": {
+					"val": 40
+				},
+				"h7WarfareSeaSerpentCap": {
+					"val": 40
+				},
+				"h7WarfareSeaSerpent5Cap": {
 					"val": 40
 				}
 			}
@@ -1124,6 +1458,18 @@
 				},
 				"h7WarfareFireCannon5Cap": {
 					"val": 40
+				},
+				"h7WarfareHellfireBloaterCap": {
+					"val": 40
+				},
+				"h7WarfareHellfireBloater5Cap": {
+					"val": 40
+				},
+				"h7WarfareSeaSerpentCap": {
+					"val": 40
+				},
+				"h7WarfareSeaSerpent5Cap": {
+					"val": 40
 				}
 			}
 		},
@@ -1172,6 +1518,18 @@
 					"val": 40
 				},
 				"h7WarfareFireCannon5Cap": {
+					"val": 40
+				},
+				"h7WarfareHellfireBloaterCap": {
+					"val": 40
+				},
+				"h7WarfareHellfireBloater5Cap": {
+					"val": 40
+				},
+				"h7WarfareSeaSerpentCap": {
+					"val": 40
+				},
+				"h7WarfareSeaSerpent5Cap": {
 					"val": 40
 				}
 			}

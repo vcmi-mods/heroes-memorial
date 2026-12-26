@@ -36,7 +36,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -292,7 +292,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -515,7 +515,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -765,7 +765,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -976,7 +976,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -1182,7 +1182,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -1386,7 +1386,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -1637,7 +1637,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -1877,7 +1877,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -2103,7 +2103,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -2352,7 +2352,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -2583,7 +2583,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -2786,7 +2786,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -2995,7 +2995,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -3271,7 +3271,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
@@ -3501,7 +3501,7 @@
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},

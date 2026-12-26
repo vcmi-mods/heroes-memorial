@@ -49,7 +49,7 @@ function Script:apply(mechanics, server, target)
 	local u = target[1] and target[1].unit
 	if u == nil or not u:isAlive() then return end
 	local total, agony, h6 = dots(u)
-	local d = S.spellDamage(mechanics, u, math.floor(total * S.pick(mechanics, self.pct) / 100), "02darkSchool")
+	local d = S.spellDamage(mechanics, u, math.floor(total * S.pick(mechanics, self.pct) / 100), "darkSchool")
 	if Proxy.trial(server) then Proxy.damage(server, battle, u, d, { negative = true }); return end
 	if agony:size() > 0 then Proxy.removeExact(server, battle, u, agony) end
 	if h6:size() > 0 then Proxy.removeExact(server, battle, u, h6) end
@@ -76,7 +76,7 @@ function Script:getHealthChange(mechanics, spellTarget)
 		local u = first and first.unit
 		if u == nil or not u:isAlive() then return zero end
 		local total = dots(u)
-		local d = math.floor(S.spellDamage(mechanics, u, math.floor(total * S.pick(mechanics, self.pct) / 100), "02darkSchool") or 0)
+		local d = math.floor(S.spellDamage(mechanics, u, math.floor(total * S.pick(mechanics, self.pct) / 100), "darkSchool") or 0)
 		if d <= 0 then return zero end
 		local copy = u:copy()
 		local hp, cnt = copy:getAvailableHealth(), copy:getCount()

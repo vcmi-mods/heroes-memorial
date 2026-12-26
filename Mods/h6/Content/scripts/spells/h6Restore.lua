@@ -1,5 +1,6 @@
 local Base = require("spells/unitEffect")
 local L = require("combat/h6Lib")
+local Schools = require("heroes-memorial:lib/memorialSchools")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
@@ -73,9 +74,7 @@ end
 
 local function lightReduction(u)
 	local r = u:getBonusesValue({ type = "SPELL_DAMAGE_REDUCTION", subtype = "spellSchool.any" })
-	local ok, l = pcall(function() return u:getBonusesValue({ type = "SPELL_DAMAGE_REDUCTION", subtype = "spellSchool.01lightSchool" }) end)
-	if ok and l then r = r + l end
-	return math.min(r, 100)
+	return math.min(r + Schools.sum(u, "SPELL_DAMAGE_REDUCTION", "lightSchool"), 100)
 end
 
 function Script:apply(mechanics, server, target)

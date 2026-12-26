@@ -1,0 +1,4239 @@
+{
+	"h7InfernoHornedDemon": {
+		"name": {
+			"singular": "Horned Demon",
+			"plural": "Horned Demons"
+		},
+		"description": "Once called the Tormentors - Servants of the Demon Overlord of Pain – Ur-Traggal. However, when Kha-Beleth took over Sheogh, many Lords of Hell did not accept his reign. For this purpose, the new Demon Sovereign has created a force to suppress any rebellion. He had created them from the former minions of pain. Today, they are called the Horned Demons, by the many and wide horns growing out from different parts of their body. Strong, fast and deadly precise.",
+		"faction": "inferno",
+		"level": 1,
+		"cost": {
+			"gold": 45
+		},
+		"speed": 5,
+		"hitPoints": 6,
+		"attack": 5,
+		"defense": 1,
+		"damage": {
+			"min": 2,
+			"max": 2
+		},
+		"doubleWide": false,
+		"fightValue": 71,
+		"aiValue": 72,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"h7InfClaw": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "claw",
+					"turns": 2
+				},
+				"stacking": "h7Inf_claw",
+				"icon": "h7/abilities/h7InfClaw",
+				"description": "{Cursed Claws}\nWounded living foes can't heal for 2 rounds."
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/HornedDemon/battle.json",
+			"map": "h7/inferno/HornedDemon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/HornedDemon/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/HornedDemon/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7InfernoHornedDemon_large.png",
+			"iconSmall": "h7/inferno/icons/h7InfernoHornedDemon_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/inferno/HornedDemon_attack",
+			"defend": "h7/inferno/HornedDemon_wince",
+			"wince": "h7/inferno/HornedDemon_wince",
+			"killed": "h7/inferno/HornedDemon_killed",
+			"move": "h7/inferno/HornedDemon_move"
+		},
+		"upgrades": [
+			"h7InfernoSupervisorDemon"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		]
+	},
+	"h7InfernoSupervisorDemon": {
+		"name": {
+			"singular": "Horned Overseer",
+			"plural": "Horned Overseers"
+		},
+		"description": "As they go, the Imps and the lesser demons give their way, frightened by their flaming long horns that are armored like hedgehogs. They keep order in Sheogh and remind who rules hell now. Nothing escapes the attention of the Overseers, and all attempts at rebellion are immediately destroyed by them. They also act as guards in prisons, cities and important places. Although they do not use any tactics in combat, they can be safely called demon soldiers.",
+		"faction": "inferno",
+		"level": 1,
+		"cost": {
+			"gold": 60
+		},
+		"speed": 6,
+		"hitPoints": 7,
+		"attack": 5,
+		"defense": 1,
+		"damage": {
+			"min": 2,
+			"max": 3
+		},
+		"doubleWide": false,
+		"fightValue": 86,
+		"aiValue": 87,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"hidden": true,
+				"description": "~",
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"h7InfClaw": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "claw",
+					"turns": 2
+				},
+				"stacking": "h7Inf_claw",
+				"icon": "h7/abilities/h7InfClaw",
+				"description": "{Cursed Claws}\nWounded living foes can't heal for 2 rounds."
+			},
+			"h7InfArdent": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": -25,
+				"stacking": "h7InfArdent",
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"allOf",
+					{
+						"type": "UNIT_ADJACENT",
+						"creature": "h7InfernoSupervisorDemon"
+					},
+					"OPPOSITE_SIDE"
+				],
+				"description": "{Ardent Aura}\nAdjacent foes take +25% Fire damage."
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Supervisor/battle.json",
+			"map": "h7/inferno/Supervisor/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/Supervisor/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/Supervisor/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7InfernoSupervisorDemon_large.png",
+			"iconSmall": "h7/inferno/icons/h7InfernoSupervisorDemon_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/inferno/Supervisor_attack",
+			"defend": "h7/inferno/Supervisor_wince",
+			"wince": "h7/inferno/Supervisor_wince",
+			"killed": "h7/inferno/Supervisor_killed",
+			"move": "h7/inferno/Supervisor_move"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		]
+	},
+	"h7InfernoLilim": {
+		"name": {
+			"singular": "Lilim",
+			"plural": "Lilims"
+		},
+		"description": "A Lilim sees a battle as a prelude to a passionate death, and one might find her kissing a fallen foe as the last glimmer of light leaves their enamoured eyes.",
+		"faction": "inferno",
+		"level": 2,
+		"cost": {
+			"gold": 160
+		},
+		"speed": 5,
+		"hitPoints": 13,
+		"attack": 16,
+		"defense": 4,
+		"damage": {
+			"min": 4,
+			"max": 6
+		},
+		"doubleWide": false,
+		"fightValue": 244,
+		"aiValue": 295,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"flying": {
+				"type": "FLYING"
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"h7InfKiss": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "kiss"
+				},
+				"stacking": "h7Inf_kiss",
+				"icon": "h7/abilities/h7InfKiss",
+				"description": "{Last Kiss}\nAfter a lethal shot, its next attack is lucky."
+			},
+			"rangedRetaliation": {
+				"type": "RANGED_RETALIATION",
+				"description": "{Ranged Retaliation}\nRetaliates against ranged attacks."
+			},
+			"fireNova": {
+				"type": "SPELL_LIKE_ATTACK",
+				"subtype": "h7AbFireNovaArea",
+				"val": 0,
+				"icon": "h7/abilities/h7FireNova",
+				"description": "{Nova}\nIts shot hits all units in 3×3 (friend or foe)."
+			},
+			"cast_h7AbInfNova": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbInfNova",
+				"val": 0,
+				"icon": "h7/abilities/h7InfNova",
+				"description": "{Fire Nova}\nOnce: burns all units in 4×4; not in melee"
+			},
+			"casts_h7AbInfNova": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbInfNova": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/Lilim/battle.json",
+			"map": "h7/Lilim/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/Lilim/map/atkL.png",
+			"mapAttackFromRight": "h7/Lilim/map/atkR.png",
+			"iconLarge": "h7/Lilim/iconLarge.png",
+			"iconSmall": "h7/Lilim/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 27,
+					"upperY": -53,
+					"middleX": 34,
+					"middleY": -43,
+					"lowerX": 9,
+					"lowerY": -34
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/H7CabirProjectile_s85.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/succubus_attacklaunchmelee.ogg",
+			"shoot": "h7/succubus_attacklaunchranged.ogg",
+			"defend": "h7/succubus_defend.ogg",
+			"wince": "h7/succubus_hit.ogg",
+			"killed": "h7/succubus_die.ogg",
+			"move": "h7/succubus_flyloop1.ogg",
+			"startMoving": "h7/succubus_flystart.ogg",
+			"endMoving": "h7/succubus_flyend.ogg"
+		},
+		"shots": 19,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7InfernoHellHound": {
+		"name": {
+			"singular": "Hell Hound",
+			"plural": "Hell Hounds"
+		},
+		"description": "Chaos devours everything. The best example of this is the mighty wild hounds that have been captured by demons and exposed to Urgash's magic. Their uncontrolled power has made these beasts larger and more dangerous than ordinary dogs. Their only purpose is to tear apart all living things.",
+		"faction": "inferno",
+		"level": 3,
+		"cost": {
+			"gold": 230
+		},
+		"speed": 7,
+		"hitPoints": 19,
+		"attack": 8,
+		"defense": 4,
+		"damage": {
+			"min": 3,
+			"max": 4
+		},
+		"doubleWide": true,
+		"fightValue": 198,
+		"aiValue": 234,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"noRetaliation": {
+				"type": "BLOCKS_RETALIATION",
+				"description": "{No Retaliation}\nIts targets cannot retaliate."
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/HellHound/battle.json",
+			"map": "h7/inferno/HellHound/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/HellHound/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/HellHound/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7InfernoHellHound_large.png",
+			"iconSmall": "h7/inferno/icons/h7InfernoHellHound_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/inferno/HellHound_attack",
+			"defend": "h7/inferno/HellHound_wince",
+			"wince": "h7/inferno/HellHound_wince",
+			"killed": "h7/inferno/HellHound_killed",
+			"move": "h7/creature_direwolf_move.ogg"
+		},
+		"upgrades": [
+			"h7InfernoCerberus"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7InfernoCerberus": {
+		"name": {
+			"singular": "Cerberus",
+			"plural": "Cerberi"
+		},
+		"description": "Servants of the ever-hungry Ur-Vomoch, The Demon Overlord of Voracity. Each of Cerberus' maws is hungry and each one devours all living things. And they like the children of the dragon gods the most.",
+		"faction": "inferno",
+		"level": 3,
+		"cost": {
+			"gold": 305
+		},
+		"speed": 8,
+		"hitPoints": 23,
+		"attack": 12,
+		"defense": 6,
+		"damage": {
+			"min": 4,
+			"max": 4
+		},
+		"doubleWide": true,
+		"fightValue": 262,
+		"aiValue": 311,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"noRetaliation": {
+				"type": "BLOCKS_RETALIATION",
+				"description": "{No Retaliation}\nIts targets cannot retaliate."
+			},
+			"threeHeads": {
+				"type": "THREE_HEADED_ATTACK",
+				"description": "{Three-Headed Attack}\nAlso hits adjacent foes beside the target."
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Cerberus/battle.json",
+			"map": "h7/inferno/Cerberus/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/Cerberus/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/Cerberus/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7InfernoCerberus_large.png",
+			"iconSmall": "h7/inferno/icons/h7InfernoCerberus_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/inferno/Cerberus_attack",
+			"defend": "h7/inferno/Cerberus_wince",
+			"wince": "h7/inferno/Cerberus_wince",
+			"killed": "h7/inferno/Cerberus_killed",
+			"move": "h7/creature_direwolf_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7InfernoHellSpider": {
+		"name": {
+			"singular": "Hell Spider",
+			"plural": "Hell Spiders"
+		},
+		"description": "Born of the unholy rituals of Blackskull's shamans, these creatures, like their creators, are corrupted by the dragon blood of Urgash. What flows in their veins instead of poison is the destructive flame of Chaos, which they unleash on their unwary opponents from ambush. Leaving no chance for their victims to recover, the Infernal Arachnoids cover them with a tough spider's web and wait patiently for their prey to expend all their strength in a vain attempt to free themselves. When hunting, some Blackskull goblins ride giant spiders, not realizing that in an emergency, they can easily become the dinner of their mounts.",
+		"faction": "inferno",
+		"level": 4,
+		"cost": {
+			"gold": 305
+		},
+		"speed": 8,
+		"hitPoints": 43,
+		"attack": 7,
+		"defense": 11,
+		"damage": {
+			"min": 3,
+			"max": 9
+		},
+		"doubleWide": false,
+		"fightValue": 539,
+		"aiValue": 617,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY",
+				"description": "{No Melee Penalty}\nDeals full damage in melee."
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"cast_h7AbInfWeb": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbInfWeb",
+				"val": 0,
+				"icon": "h7/abilities/h7InfWeb",
+				"description": "{Infernal Web}\nOnce: 2×2 foes, -30% Att/Def, -1 Spd, 2 rounds"
+			},
+			"casts_h7AbInfWeb": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbInfWeb": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7InfPredator": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 10,
+				"addInfo": {
+					"kind": "predator",
+					"need": 10
+				},
+				"stacking": "h7Inf_predator",
+				"icon": "h7/abilities/h7InfPredator",
+				"description": "{Predator}\nHero Power 10+: +10% HP, shoots webbed foes"
+			},
+			"h7InfPredatorMark": {
+				"type": "H7_INF_PREDATOR_H7C",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/HellSpider/battle.json",
+			"map": "h7/inferno/HellSpider/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/HellSpider/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/HellSpider/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7InfernoHellSpider_large.png",
+			"iconSmall": "h7/inferno/icons/h7InfernoHellSpider_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 5,
+					"upperY": -36,
+					"middleX": 10,
+					"middleY": -33,
+					"lowerX": 4,
+					"lowerY": -30
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/h7InfSpit.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/inferno/HellSpider_shoot",
+			"shoot": "h7/inferno/HellSpider_shoot",
+			"defend": "h7/inferno/HellSpider_wince",
+			"wince": "h7/inferno/HellSpider_wince",
+			"killed": "h7/inferno/HellSpider_killed",
+			"move": "h7/inferno/HellSpider_move"
+		},
+		"shots": 15,
+		"upgrades": [
+			"h7InfernoAbyssalTarantula"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7InfernoAbyssalTarantula": {
+		"name": {
+			"singular": "Abyssal Tarantula",
+			"plural": "Abyssal Tarantulas"
+		},
+		"description": "When flames start to burst through fissures in chitinous carapaces of Hell Spiders, the Blackskull Orcs willingly place them in the service of Demons. In this case, delay is like death, because soon spiders will turn into uncontrollable bloodthirsty predators, seeking to satisfy their insatiable hunger at any cost. While the spider personally absorbs the next prey, it also slowly drains vital juices from other captives through the web threads, filled with the corrupting Chaos energies. Empty dried corpses are all that remains of the poor victims at the end of the meal.",
+		"faction": "inferno",
+		"level": 4,
+		"cost": {
+			"gold": 400
+		},
+		"speed": 9,
+		"hitPoints": 52,
+		"attack": 7,
+		"defense": 12,
+		"damage": {
+			"min": 5,
+			"max": 10
+		},
+		"doubleWide": false,
+		"fightValue": 680,
+		"aiValue": 779,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"cast_h7AbInfWeb": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbInfWeb",
+				"val": 0,
+				"icon": "h7/abilities/h7InfWeb",
+				"description": "{Infernal Web}\nOnce: 2×2 foes, -30% Att/Def, -1 Spd, 2 rounds"
+			},
+			"casts_h7AbInfWeb": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbInfWeb": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7InfPredator": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 10,
+				"addInfo": {
+					"kind": "predator",
+					"need": 10
+				},
+				"stacking": "h7Inf_predator",
+				"icon": "h7/abilities/h7InfPredator",
+				"description": "{Predator}\nHero Power 10+: +10% HP, shoots webbed foes"
+			},
+			"h7InfPredatorMark": {
+				"type": "H7_INF_PREDATOR_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"h7InfFeast": {
+				"type": "H7_INF_FEAST_H7C",
+				"val": 95,
+				"icon": "h7/abilities/h7InfFeast",
+				"description": "{Feast}\nHeals 95 HP after each webbed foe acts."
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Tarantula/battle.json",
+			"map": "h7/inferno/Tarantula/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/Tarantula/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/Tarantula/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7InfernoAbyssalTarantula_large.png",
+			"iconSmall": "h7/inferno/icons/h7InfernoAbyssalTarantula_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 15,
+					"upperY": -38,
+					"middleX": 21,
+					"middleY": -34,
+					"lowerX": 13,
+					"lowerY": -30
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/h7InfSpit.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/inferno/Tarantula_shoot",
+			"shoot": "h7/inferno/Tarantula_shoot",
+			"defend": "h7/inferno/Tarantula_wince",
+			"wince": "h7/inferno/Tarantula_wince",
+			"killed": "h7/inferno/Tarantula_killed",
+			"move": "h7/inferno/Tarantula_move"
+		},
+		"shots": 15,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7InfernoRavager": {
+		"name": {
+			"singular": "Ravager",
+			"plural": "Ravagers"
+		},
+		"description": "Only few know the difference between the Rampager and the Ravager, because only few after meeting them are still alive. But those who have met them and can still speak, prefer to remain silent about them.",
+		"faction": "inferno",
+		"level": 5,
+		"cost": {
+			"gold": 610
+		},
+		"speed": 7,
+		"hitPoints": 61,
+		"attack": 19,
+		"defense": 14,
+		"damage": {
+			"min": 13,
+			"max": 17
+		},
+		"doubleWide": true,
+		"fightValue": 1117,
+		"aiValue": 1342,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"charge": {
+				"type": "JOUSTING",
+				"val": 10,
+				"description": "{Charge}\n+2 Attack for damage per hex (+4 at max rank).",
+				"stacking": "h7InfernoRavagerExpJousting"
+			},
+			"unfettered": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "slow",
+				"description": "{Unfettered}\nImmune to all slowing effects."
+			},
+			"h7Unfettered": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7Unfettered",
+				"val": 0,
+				"hidden": true,
+				"description": "~"
+			},
+			"h7InfSupport": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "support"
+				},
+				"stacking": "h7Inf_support",
+				"icon": "h7/abilities/h7InfSupport",
+				"description": "{Military Support}\nWar machines deal bonus damage once a round."
+			},
+			"h7InfSupportMark": {
+				"type": "H7_INF_SUPPORT_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"h7InfEnrage": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTraitB",
+				"val": 8,
+				"addInfo": {
+					"kind": "enrage",
+					"turns": 2
+				},
+				"stacking": "h7Inf_enrage",
+				"icon": "h7/abilities/h7InfEnrage",
+				"description": "{Enrage!}\nWhen hurt, all allies gain +8 Defense, 2 rounds"
+			}
+		},
+		"graphics": {
+			"animation": "h7/Juggernaut/battle.json",
+			"map": "h7/Juggernaut/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/Juggernaut/map/atkL.png",
+			"mapAttackFromRight": "h7/Juggernaut/map/atkR.png",
+			"iconLarge": "h7/Juggernaut/iconLarge.png",
+			"iconSmall": "h7/Juggernaut/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/juggernaut_attacklaunchmelee.ogg",
+			"defend": "h7/juggernaut_defend.ogg",
+			"wince": "h7/juggernaut_hit.ogg",
+			"killed": "h7/juggernaut_die.ogg",
+			"move": "h7/inferno/Juggernaut_move"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"stacking": "h7InfernoRavagerExpJousting"
+				},
+				"values": [
+					10,
+					10,
+					12,
+					12,
+					14,
+					14,
+					16,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7InfernoEfreetSultan": {
+		"name": {
+			"singular": "Ifrit Sultan",
+			"plural": "Ifrit Sultans"
+		},
+		"description": "Everything has its equivalent in chaos. While the Ifrits were once children of Asha, the Ifrit Sultans were born of pure chaos. They are its quintessence and represent all its aspects: Hate, Destruction, Proliferation, Voracity, Pain and Madness.",
+		"faction": "inferno",
+		"level": 6,
+		"cost": {
+			"gold": 1170
+		},
+		"speed": 9,
+		"hitPoints": 101,
+		"attack": 20,
+		"defense": 13,
+		"damage": {
+			"min": 18,
+			"max": 22
+		},
+		"doubleWide": false,
+		"fightValue": 1940,
+		"aiValue": 2474,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"flying": {
+				"type": "FLYING"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY",
+				"description": "{No Melee Penalty}\nDeals full damage in melee."
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"immFire": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50,
+				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+			},
+			"h7SchoolImmunity_fire": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "fire"
+				},
+				"stacking": "h7SchoolImmunity_fire",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7ChaosShield": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7ChaosShield",
+				"icon": "h7/abilities/h7ChaosShield",
+				"description": "{Chaos Shield}\nMelee attackers/retaliators get a random curse"
+			},
+			"cast_h7AbInfHeal": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbInfHeal",
+				"val": 0,
+				"icon": "h7/abilities/h7InfHeal",
+				"description": "{Infernal Healing}\nOnce: heals all allies 4 HP each; can raise"
+			},
+			"casts_h7AbInfHeal": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbInfHeal": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7InfPact": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 20,
+				"addInfo": {
+					"kind": "pact",
+					"need": 10,
+					"heal": 3
+				},
+				"stacking": "h7Inf_pact",
+				"icon": "h7/abilities/h7InfPact",
+				"description": "{Infernal Pact}\nHero Attack 10+: +20% HP, shots heal allies"
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/EfreetSultan/battle.json",
+			"map": "h7/inferno/EfreetSultan/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/EfreetSultan/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/EfreetSultan/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7InfernoEfreetSultan_large.png",
+			"iconSmall": "h7/inferno/icons/h7InfernoEfreetSultan_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 29,
+					"upperY": -67,
+					"middleX": 38,
+					"middleY": -56,
+					"lowerX": 10,
+					"lowerY": -45
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/H7FireElementalProjectile.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/inferno/EfreetSultan_attack",
+			"shoot": "h7/inferno/EfreetSultan_shoot",
+			"defend": "h7/inferno/EfreetSultan_defend",
+			"wince": "h7/inferno/EfreetSultan_wince",
+			"killed": "h7/inferno/EfreetSultan_killed",
+			"move": "h7/inferno/EfreetSultan_move"
+		},
+		"shots": 20,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7InfernoDevil": {
+		"name": {
+			"singular": "Devil",
+			"plural": "Devils"
+		},
+		"description": "Private army of the Demon Sovereign himself. Kha-Beleth created devils by exposing the most powerful and devoted demons to the magic of chaos. This is how he created the most dangerous creatures of hell. Thanks to teleportation, the Devils can appear anywhere on the battlefield in the blink of an eye, wreaking destruction and fear. And only the Demon Sovereign himself can control them.",
+		"faction": "inferno",
+		"level": 7,
+		"cost": {
+			"gold": 2590,
+			"crystal": 1
+		},
+		"speed": 17,
+		"hitPoints": 202,
+		"attack": 17,
+		"defense": 21,
+		"damage": {
+			"min": 38,
+			"max": 42
+		},
+		"doubleWide": true,
+		"fightValue": 3756,
+		"aiValue": 4894,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"teleports": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"h7InfSear": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 8,
+				"addInfo": {
+					"kind": "sear",
+					"turns": 3
+				},
+				"stacking": "h7Inf_sear",
+				"icon": "h7/abilities/h7InfSear",
+				"description": "{Searing Strike}\nLuck-based chance to burn: 3 rounds, 8 each."
+			},
+			"h7WarfareGuard": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareGuard",
+				"hidden": true,
+				"description": "~",
+				"addInfo": {
+					"faction": "inferno",
+					"army": "h7InfernoHornedDemon,h7NeutralLilim,h7InfernoHellHound,h7InfernoHellSpider,h7NeutralJuggernaut,h7NeutralEfreet"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Devil/battle.json",
+			"map": "h7/inferno/Devil/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/Devil/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/Devil/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7InfernoDevil_large.png",
+			"iconSmall": "h7/inferno/icons/h7InfernoDevil_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/inferno/Devil_attack",
+			"defend": "h7/inferno/Devil_wince",
+			"wince": "h7/inferno/Devil_wince",
+			"killed": "h7/inferno/Devil_killed",
+			"move": "h7/inferno/Devil_move",
+			"startMoving": "h7/inferno/Devil_startMoving",
+			"endMoving": "h7/inferno/Devil_endMoving"
+		},
+		"upgrades": [
+			"h7InfernoArchDevil"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERAL_DAMAGE_PREMY",
+					"icon": "h7/abilities/h7InfDestruction",
+					"description": "{Power of Ruin}\nDeals more damage"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					3,
+					5,
+					8,
+					10
+				]
+			}
+		]
+	},
+	"h7InfernoArchDevil": {
+		"name": {
+			"singular": "Arch Devil",
+			"plural": "Arch Devils"
+		},
+		"description": "The strongest demons in Sheogh. Even the Demon Lords fear them. Only Kha-Beleth is more powerful than them. They said that they cannot be killed, and even if it is possible, they are so powerful that, they are not reborn as weak demons but again as Arch-devils.",
+		"faction": "inferno",
+		"level": 7,
+		"cost": {
+			"gold": 3365,
+			"crystal": 2,
+			"mercury": 1
+		},
+		"speed": 18,
+		"hitPoints": 238,
+		"attack": 20,
+		"defense": 21,
+		"damage": {
+			"min": 42,
+			"max": 50
+		},
+		"doubleWide": true,
+		"fightValue": 4589,
+		"aiValue": 6457,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"teleports": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"h7InfSear": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 8,
+				"addInfo": {
+					"kind": "sear",
+					"turns": 3
+				},
+				"stacking": "h7Inf_sear",
+				"icon": "h7/abilities/h7InfSear",
+				"description": "{Searing Strike}\nLuck-based chance to burn: 3 rounds, 8 each."
+			},
+			"sweep": {
+				"type": "THREE_HEADED_ATTACK",
+				"description": "{Demonic Strike}\nSweeps adjacent foes in front of it."
+			},
+			"sweepWide": {
+				"type": "MULTIHEX_ENEMY_ATTACK",
+				"addInfo": [
+					"L",
+					"R"
+				],
+				"hidden": true
+			},
+			"h7InfVenge": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "venge"
+				},
+				"stacking": "h7Inf_venge",
+				"hidden": true,
+				"description": "~"
+			},
+			"cast_h7AbInfVenge": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbInfVenge",
+				"val": 0,
+				"icon": "h7/abilities/h7InfVenge",
+				"description": "{Vengeance}\nOnce: 30 Fire each to all foes that hurt it"
+			},
+			"casts_h7AbInfVenge": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbInfVenge": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7SanctumTwin": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanctumTwin",
+				"hidden": true,
+				"description": "~",
+				"addInfo": {
+					"twin": "h7InfernoMagog",
+					"army": "h7InfernoSupervisorDemon,h7InfernoLilim,h7InfernoCerberus,h7InfernoAbyssalTarantula,h7InfernoRavager,h7InfernoEfreetSultan"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/ArchDevil/battle.json",
+			"map": "h7/inferno/ArchDevil/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/ArchDevil/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/ArchDevil/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7InfernoArchDevil_large.png",
+			"iconSmall": "h7/inferno/icons/h7InfernoArchDevil_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/inferno/ArchDevil_attack",
+			"defend": "h7/inferno/ArchDevil_wince",
+			"wince": "h7/inferno/ArchDevil_wince",
+			"killed": "h7/inferno/ArchDevil_killed",
+			"move": "h7/inferno/ArchDevil_move",
+			"startMoving": "h7/inferno/ArchDevil_startMoving",
+			"endMoving": "h7/inferno/ArchDevil_endMoving"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERAL_DAMAGE_PREMY",
+					"icon": "h7/abilities/h7InfDestruction",
+					"description": "{Power of Ruin}\nDeals more damage"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					3,
+					5,
+					8,
+					10
+				]
+			}
+		]
+	},
+	"h7InfernoChaosSpawn": {
+		"name": {
+			"singular": "Child of Chaos",
+			"plural": "Children of Chaos"
+		},
+		"description": "To become a Child of Chaos, you must sell your soul to Urgash, and then transform it with his magic. In this way, you lose your body and become the embodiment of chaos magic. Children of Chaos can bend reality, cause destruction, teleport anywhere and summon demons. They are often surrounded by living levitating spheres of materialized chaos magic.",
+		"faction": "inferno",
+		"level": 7,
+		"cost": {
+			"gold": 2590,
+			"sulfur": 1
+		},
+		"speed": 9,
+		"hitPoints": 184,
+		"attack": 19,
+		"defense": 11,
+		"damage": {
+			"min": 28,
+			"max": 40
+		},
+		"doubleWide": true,
+		"fightValue": 3514,
+		"aiValue": 4578,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY",
+				"description": "{No Melee Penalty}\nDeals full damage in melee."
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"immFire": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50,
+				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+			},
+			"h7SchoolImmunity_fire": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "fire"
+				},
+				"stacking": "h7SchoolImmunity_fire",
+				"hidden": true,
+				"description": "~"
+			},
+			"fireball": {
+				"type": "SPELL_LIKE_ATTACK",
+				"subtype": "h7AbInfFireball",
+				"val": 0,
+				"icon": "h7/abilities/h7InfFireball",
+				"description": "{Fireball}\nIts shot hits all foes in a 3×2 area."
+			},
+			"h7WarfareGuard": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareGuard",
+				"hidden": true,
+				"description": "~",
+				"addInfo": {
+					"faction": "inferno",
+					"army": "h7InfernoHornedDemon,h7NeutralLilim,h7InfernoHellHound,h7InfernoHellSpider,h7NeutralJuggernaut,h7NeutralEfreet"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/ChaosSpawn/battle.json",
+			"map": "h7/inferno/ChaosSpawn/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/ChaosSpawn/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/ChaosSpawn/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7InfernoChaosSpawn_large.png",
+			"iconSmall": "h7/inferno/icons/h7InfernoChaosSpawn_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 82,
+					"upperY": -86,
+					"middleX": 91,
+					"middleY": -67,
+					"lowerX": 69,
+					"lowerY": -62
+				},
+				"attackClimaxFrame": 5,
+				"projectile": "h7/projectiles/H7CabirProjectile_s85.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/inferno/ChaosSpawn_attack",
+			"shoot": "h7/inferno/ChaosSpawn_shoot",
+			"defend": "h7/inferno/ChaosSpawn_wince",
+			"wince": "h7/inferno/ChaosSpawn_wince",
+			"killed": "h7/inferno/ChaosSpawn_killed",
+			"move": "h7/inferno/ChaosSpawn_move"
+		},
+		"shots": 24,
+		"upgrades": [
+			"h7InfernoMagog"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7InfernoMagog": {
+		"name": {
+			"singular": "Magog",
+			"plural": "Magogs"
+		},
+		"description": "Only the highest servants of the demon god have the honor of becoming Magogs. Devoured and brought back to life by Urgash, they become doers of his will. Magogs have their minds connected to each other and to the dragon god of chaos himself. They hear his thoughts and follow direct orders. This is his private army of puppet chaos magicians.",
+		"faction": "inferno",
+		"level": 7,
+		"cost": {
+			"gold": 3365,
+			"sulfur": 2,
+			"crystal": 1
+		},
+		"speed": 10,
+		"hitPoints": 198,
+		"attack": 20,
+		"defense": 13,
+		"damage": {
+			"min": 35,
+			"max": 45
+		},
+		"doubleWide": true,
+		"fightValue": 4123,
+		"aiValue": 5800,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY",
+				"description": "{No Melee Penalty}\nDeals full damage in melee."
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"immFire": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50,
+				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+			},
+			"h7SchoolImmunity_fire": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "fire"
+				},
+				"stacking": "h7SchoolImmunity_fire",
+				"hidden": true,
+				"description": "~"
+			},
+			"fireball": {
+				"type": "SPELL_LIKE_ATTACK",
+				"subtype": "h7AbInfFireball",
+				"val": 0,
+				"icon": "h7/abilities/h7InfFireball",
+				"description": "{Fireball}\nIts shot hits all foes in a 3×2 area."
+			},
+			"h7InfEmpower": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "empower",
+					"max": 10
+				},
+				"stacking": "h7Inf_empower",
+				"icon": "h7/abilities/h7InfEmpower",
+				"description": "{Fiery Empowerment}\n+1 hero Power per loss, up to +10."
+			},
+			"h7SanctumTwin": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanctumTwin",
+				"hidden": true,
+				"description": "~",
+				"addInfo": {
+					"twin": "h7InfernoArchDevil",
+					"army": "h7InfernoSupervisorDemon,h7InfernoLilim,h7InfernoCerberus,h7InfernoAbyssalTarantula,h7InfernoRavager,h7InfernoEfreetSultan"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Magog/battle.json",
+			"map": "h7/inferno/Magog/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/Magog/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/Magog/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7InfernoMagog_large.png",
+			"iconSmall": "h7/inferno/icons/h7InfernoMagog_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 83,
+					"upperY": -88,
+					"middleX": 93,
+					"middleY": -68,
+					"lowerX": 69,
+					"lowerY": -62
+				},
+				"attackClimaxFrame": 5,
+				"projectile": "h7/projectiles/H7CabirProjectile.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/inferno/Magog_attack",
+			"shoot": "h7/inferno/Magog_shoot",
+			"defend": "h7/inferno/Magog_wince",
+			"wince": "h7/inferno/Magog_wince",
+			"killed": "h7/inferno/Magog_killed",
+			"move": "h7/inferno/Magog_move"
+		},
+		"shots": 24,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralNosferatu": {
+		"name": {
+			"singular": "Nosferatu",
+			"plural": "Nosferatu"
+		},
+		"description": "Hatred's thralls are the former servants of Ur-Hekal, the Demon Overlord of Hate. They served him as spies or partisan units. With their slender build and powerful wings, they were perfect for this. Bitter and deadly. They also use the most dangerous type of chaos magic - Abyss magic.",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 1635,
+			"ore": 2
+		},
+		"speed": 9,
+		"hitPoints": 126,
+		"attack": 24,
+		"defense": 18,
+		"damage": {
+			"min": 20,
+			"max": 24
+		},
+		"doubleWide": true,
+		"fightValue": 1940,
+		"aiValue": 2291,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"firstStrike": {
+				"type": "FIRST_STRIKE",
+				"description": "{First Strike}\nRetaliates before the enemy attack."
+			},
+			"h7InfConvert": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "convert"
+				},
+				"stacking": "h7Inf_convert",
+				"icon": "h7/abilities/h7InfConvert",
+				"description": "{Abyssal Conversion}\nEach kill adds 1 to your Horned Demon stacks"
+			},
+			"cast_h7AbInfGhostCharge": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbInfGhostCharge",
+				"val": 0,
+				"icon": "h7/abilities/h7InfGhostCharge",
+				"description": "{Ghostly Charge}\nOnce: charge any distance, hit all around"
+			},
+			"casts_h7AbInfGhostCharge": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbInfGhostCharge": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Nosferatu/battle.json",
+			"map": "h7/inferno/Nosferatu/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/Nosferatu/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/Nosferatu/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7NeutralNosferatu_large.png",
+			"iconSmall": "h7/inferno/icons/h7NeutralNosferatu_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/inferno/Nosferatu_attack",
+			"defend": "h7/inferno/Nosferatu_defend",
+			"wince": "h7/inferno/Nosferatu_wince",
+			"killed": "h7/inferno/Nosferatu_killed",
+			"move": "h7/inferno/Nosferatu_move",
+			"startMoving": "h7/inferno/Nosferatu_startMoving"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h7NeutralRuthlessHunter": {
+		"name": {
+			"singular": "Ruthless Hunter",
+			"plural": "Ruthless Hunters"
+		},
+		"description": "Not so many Archdevils are able to impress the Demon Sovereign enough to earn the right of becoming the vigilant guards of Ur-Hekal. Marked by Urgash for their deeds, they leave Sheogh only at the their master's command and even the powerful commanders of Chaos armies tremble in fear in their presence. Chasteners feel no pity for their enemies, incinerating entire armies with waves of hellfire, but the lives of allies are also of little value to them. Each Demon that falls in battle will go through the painful cycle of rebirth as many times as it takes to successfully complete the next phase of Kha-Beleth's grandiose plan.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 2830,
+			"mercury": 4
+		},
+		"speed": 17,
+		"hitPoints": 270,
+		"attack": 24,
+		"defense": 18,
+		"damage": {
+			"min": 55,
+			"max": 58
+		},
+		"doubleWide": true,
+		"fightValue": 5517,
+		"aiValue": 7187,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"cast_h7AbInfLava": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbInfLava",
+				"val": 0,
+				"icon": "h7/abilities/h7InfLava",
+				"description": "{Lava Wave}\nOnce: 28 Fire each to foes in 4×5 ahead"
+			},
+			"casts_h7AbInfLava": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbInfLava": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"cast_h7AbInfRevive": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbInfRevive",
+				"val": 0,
+				"icon": "h7/abilities/h7InfRevive",
+				"description": "{Burning Revival}\nOnce: revive 45 HP each; max HP halved"
+			},
+			"casts_h7AbInfRevive": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbInfRevive": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Hunter/battle.json",
+			"map": "h7/inferno/Hunter/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/Hunter/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/Hunter/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7NeutralRuthlessHunter_large.png",
+			"iconSmall": "h7/inferno/icons/h7NeutralRuthlessHunter_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/inferno/Hunter_attack",
+			"defend": "h7/inferno/Hunter_wince",
+			"wince": "h7/inferno/Hunter_wince",
+			"killed": "h7/inferno/Hunter_killed",
+			"move": "h7/inferno/Hunter_move",
+			"startMoving": "h7/inferno/Hunter_startMoving",
+			"endMoving": "h7/inferno/Hunter_endMoving"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		]
+	},
+	"h7InfernoAbyssalWorm": {
+		"name": {
+			"singular": "Abyssal Worm",
+			"plural": "Abyssal Worms"
+		},
+		"description": "In the deepest pits of Urgash's prison, eyeless worms dwell in the molten rock. Only those who have mastered Demonology can call them: they burst from the ground, nourish nearby demons with magma and burn any foe that comes close.\n\nSummoned by \"Summon Abyssal Worm\", the Inferno ultimate skill of the H7 Memorial Shrine; it leaves after combat.",
+		"faction": "inferno",
+		"special": true,
+		"excludeFromRandomization": true,
+		"level": 7,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 5,
+		"hitPoints": 1,
+		"attack": 5,
+		"defense": 5,
+		"damage": {
+			"min": 10,
+			"max": 10
+		},
+		"doubleWide": true,
+		"fightValue": 500,
+		"aiValue": 650,
+		"growth": 0,
+		"abilities": {
+			"teleports": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"immFire": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50,
+				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+			},
+			"h7SchoolImmunity_fire": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "fire"
+				},
+				"stacking": "h7SchoolImmunity_fire",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7InfWorm": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfWorm",
+				"val": 68,
+				"icon": "h7/abilities/h7InfWorm",
+				"description": "{Abyssal Vitality}\nHeals adjacent allies, burns adjacent foes."
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Worm/battle.json",
+			"map": "h7/inferno/Worm/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/inferno/Worm/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/Worm/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7InfernoAbyssalWorm_large.png",
+			"iconSmall": "h7/inferno/icons/h7InfernoAbyssalWorm_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/inferno/Worm_attack",
+			"defend": "h7/inferno/Worm_wince",
+			"wince": "h7/inferno/Worm_wince",
+			"killed": "h7/inferno/Worm_killed",
+			"startMoving": "h7/inferno/Worm_startMoving",
+			"endMoving": "h7/inferno/Worm_endMoving"
+		}
+	}
+}

@@ -32,7 +32,7 @@
 		},
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -107,7 +107,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"hidden": true
 			},
@@ -267,7 +267,7 @@
 		},
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -342,7 +342,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"hidden": true
 			},
@@ -449,7 +449,7 @@
 		},
 		"abilities": {
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -524,7 +524,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"hidden": true
 			},
@@ -928,7 +928,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Undead",
 				"description": "{Undead}\nWater spell damage -20%\nLight spell damage +20%"
@@ -1557,7 +1557,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Undead",
 				"description": "{Undead}\nWater spell damage -20%\nLight spell damage +20%"
@@ -2090,7 +2090,7 @@
 			},
 			"lightImmune": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"hidden": true
 			}
 		},
@@ -2239,7 +2239,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Undead",
 				"description": "{Undead}\nWater spell damage -20%\nLight spell damage +20%"

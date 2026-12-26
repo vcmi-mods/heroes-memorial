@@ -18,11 +18,13 @@ function Script:onBeforeAttacked(server, battle, unit, other, payload)
 	if other == nil or not unit:isAlive() or not battle:isHostile(unit, other) then return end
 	if left(unit) <= 0 then return end
 	L.removeByStacking(server, battle, unit, "GENERAL_DAMAGE_REDUCTION", TAG)
+	local shown = other:getBonuses({ type = "NO_LUCK" }):filter(function(b) return b:getStacking() == TAG end):size() > 0
 	L.removeByStacking(server, battle, other, "NO_LUCK", TAG)
 	L.addBonus(server, battle, unit, { type = "GENERAL_DAMAGE_REDUCTION", subtype = "damageTypeAll", val = -100, hidden = true,
 		duration = ENUM.BonusDuration.nTurns, turns = 1, stacking = TAG, sourceType = ENUM.BonusSource.other }, false)
 	L.addBonus(server, battle, other, { type = "NO_LUCK", val = 0, hidden = true, duration = ENUM.BonusDuration.nTurns, turns = 1,
 		stacking = TAG, sourceType = ENUM.BonusSource.other }, false)
+	if not shown and server:describeChanges() then server:showBattleAnimation(battle, { { unit = other } }, "C09SPA0", "GOODLUCK", 1.0, true) end
 	L.log(server, battle, "H6_MM_STATUS_H6C", 1, { L.name(unit) }, {})
 end
 

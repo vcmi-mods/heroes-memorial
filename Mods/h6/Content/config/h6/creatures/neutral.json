@@ -1299,7 +1299,7 @@
 			},
 			"affinity": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": 50,
 				"stacking": "h6NeutralLightElementalExpSchool",
 				"icon": "h6/abilities/ab_Elemental_Affinity",
@@ -1307,7 +1307,7 @@
 			},
 			"affinityImmune": {
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"hidden": true
 			},
 			"affinityHate0": {
@@ -1549,7 +1549,7 @@
 			{
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "spellSchool.01lightSchool",
+					"subtype": "spellSchool.lightSchool",
 					"stacking": "h6NeutralLightElementalExpSchool"
 				},
 				"values": [
@@ -1622,7 +1622,7 @@
 			},
 			"affinity": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 50,
 				"stacking": "h6NeutralDarknessElementalExpSchool",
 				"icon": "h6/abilities/ab_Elemental_Affinity",
@@ -1630,7 +1630,7 @@
 			},
 			"affinityImmune": {
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"hidden": true
 			},
 			"affinityHate0": {
@@ -1813,7 +1813,7 @@
 			{
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "spellSchool.02darkSchool",
+					"subtype": "spellSchool.darkSchool",
 					"stacking": "h6NeutralDarknessElementalExpSchool"
 				},
 				"values": [
@@ -2576,7 +2576,7 @@
 			},
 			"deathWard": {
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"icon": "h6/abilities/ab_Death_Ward",
 				"description": "{Death Ward}\nImmune to Dark curses,\n-10% spell damage taken"
 			},
@@ -2854,7 +2854,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -25,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nTakes 25% more damage from Light spells"

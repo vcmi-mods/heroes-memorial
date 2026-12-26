@@ -17,7 +17,7 @@ M.LEVEL = "h7WfLevel" -- On G: level
 M.PREFIX = "h7Warfare" -- Creature id = h7Warfare + the short name in the table below
 
 -- Faction ids (the smithy records them on the hero by hero class: stacking h7WfFaction, value 1-7)
-M.FACTIONS = { "castle", "tower", "necropolis", "stronghold", "rampart", "dungeon", "bastille" }
+M.FACTIONS = { "castle", "tower", "necropolis", "stronghold", "rampart", "dungeon", "bastille", "inferno", "sanctuary" }
 
 -- Original machine -> slot
 M.SLOT_OF = { ballista = "ballista", firstAidTent = "tent", catapult = "catapult", ammoCart = "cart" }
@@ -33,11 +33,14 @@ M.UNITS = {
 	rampart = { ballista = "SylvanBallista", tent = "MotherTreant", catapult = "GreaterEarthElemental" },
 	dungeon = { ballista = "ShadowLurker", tent = "Faceless", catapult = "CaveWyvern" },
 	bastille = { ballista = "DwarvenBallista", tent = "Runestone", catapult = "FireCannon" },
+	inferno = { ballista = "Breeder", tent = "Akuma", catapult = "HellfireBloater" },
+	sanctuary = { ballista = "Anemone", catapult = "SeaSerpent" },
 }
 -- Those replaced by another creature at level 5 (the Sister resurrects at level 5, siege units get 1 more shot); other level 5 effects are decided by the skill scripts by level
 M.LV5 = { HealingSister = "HealingSister5", HavenCatapult = "HavenCatapult5", GreatPyramid = "GreatPyramid5",
 	SpittingSpider = "SpittingSpider5", TamedCyclops = "TamedCyclops5", GreaterEarthElemental = "GreaterEarthElemental5",
-	CaveWyvern = "CaveWyvern5", FireCannon = "FireCannon5" }
+	CaveWyvern = "CaveWyvern5", FireCannon = "FireCannon5",
+	Breeder = "Breeder5", HellfireBloater = "HellfireBloater5", SeaSerpent = "SeaSerpent5" }
 
 -- Differences of levels 3-5 from level 2 (creature config): health, Attack, Defense, minimum / maximum damage per creature (section 7 of the data sheet)
 M.DELTA = {
@@ -46,6 +49,11 @@ M.DELTA = {
 	DwarvenBallista = { [3] = { hp = 84, att = 8, def = 15, dmin = 0, dmax = 1 }, [4] = { hp = 167, att = 16, def = 22, dmin = 0, dmax = 1 }, [5] = { hp = 334, att = 25, def = 36, dmin = 1, dmax = 2 } },
 	SmallPyramid = { [3] = { hp = 83, att = 8, def = 7, dmin = 1, dmax = 1 }, [4] = { hp = 167, att = 16, def = 15, dmin = 1, dmax = 1 }, [5] = { hp = 333, att = 25, def = 22, dmin = 2, dmax = 3 } },
 	ShadowLurker = { [3] = { hp = 83, att = 17, def = 7, dmin = 0, dmax = 1 }, [4] = { hp = 166, att = 25, def = 15, dmin = 0, dmax = 1 }, [5] = { hp = 291, att = 33, def = 22, dmin = 1, dmax = 2 } },
+	Breeder = { [3] = { hp = 84, att = 17, def = 7, dmin = 0, dmax = 1 }, [4] = { hp = 167, att = 25, def = 15, dmin = 0, dmax = 1 }, [5] = { hp = 292, att = 50, def = 22, dmin = 0, dmax = 1 } },
+	Akuma = { [3] = { hp = 25, att = 0, def = 0 }, [4] = { hp = 50, att = 0, def = 0 }, [5] = { hp = 75, att = 0, def = 0 } },
+	HellfireBloater = { [3] = { hp = 666, att = 0, def = 10 }, [4] = { hp = 1666, att = 0, def = 20 }, [5] = { hp = 3666, att = 0, def = 30 } },
+	Anemone = { [3] = { hp = 83, att = 8, def = 8, dmin = 0, dmax = 1 }, [4] = { hp = 83, att = 16, def = 15, dmin = 0, dmax = 1 }, [5] = { hp = 166, att = 41, def = 22, dmin = 0, dmax = 1 } },
+	SeaSerpent = { [3] = { hp = 466, att = 0, def = 7 }, [4] = { hp = 933, att = 0, def = 15 }, [5] = { hp = 2333, att = 0, def = 23 } },
 	HealingSister = { [3] = { hp = 25, att = 0, def = 0 }, [4] = { hp = 50, att = 0, def = 0 }, [5] = { hp = 75, att = 0, def = 0 } },
 	HealingTent = { [3] = { hp = 25, att = 0, def = 0 }, [4] = { hp = 50, att = 0, def = 0 }, [5] = { hp = 100, att = 0, def = 0 } },
 	MotherTreant = { [3] = { hp = 25, att = 0, def = 0 }, [4] = { hp = 50, att = 0, def = 0 }, [5] = { hp = 75, att = 0, def = 0 } },
@@ -78,11 +86,14 @@ M.SKILL = {
 	cloakBurst = 135,                                         -- Level 5: if the cloak is still there at the end of the round, it explodes on the surrounding enemies
 	runeHeal = { [2] = 11, [3] = 13, [4] = 15, [5] = 38 },   -- Runestone: allies in the first three columns
 	darkTouch = { [2] = 1, [3] = 1, [4] = 1, [5] = 2 },      -- Namtaru Touch of Darkness: extra Dark damage per creature per hit (not scaled)
+	profaneMorale = { [2] = 1, [3] = 1, [4] = 2, [5] = 2 },   -- Akuma, Profanity: Morale lowered
+	profaneFire = { [2] = 5, [3] = 10, [4] = 10, [5] = 10 },  -- Akuma, Profanity: Fire damage taken +%
+	anemone = { [2] = 15, [3] = 23, [4] = 38, [5] = 38 },    -- Anemone, Song of Healing: at the end of each action, all friendly stacks
 	harrowPct = 40, harrowTurns = 2,                          -- Shadow Lurker Terrifying Visions
 }
 
 -- Ranged ones: damage as the original Ballista x (hero Attack + K), K see M.ballistaK (5 with the HotA balance in the pack)
-M.RANGED = { HavenBallista = true, SylvanBallista = true, DwarvenBallista = true, SmallPyramid = true, ShadowLurker = true,
+M.RANGED = { HavenBallista = true, SylvanBallista = true, DwarvenBallista = true, SmallPyramid = true, ShadowLurker = true, Breeder = true, Anemone = true,
 	Namtaru = true, Dreamwalker = true }
 
 function M.bare(key)
@@ -234,13 +245,20 @@ function M.hideImmune(server, battle, O)
 	server:addUnitBonus(battle, O, { type = "LEVEL_SPELL_IMMUNITY", val = 5, addInfo = 1, hidden = true,
 		duration = ENUM.BonusDuration.oneBattle, sourceType = ENUM.BonusSource.other, stacking = M.HIDE_IMMUNE,
 		valueType = ENUM.BonusValueType.additiveValue }, false)
+	-- 2026-12-25: for units whose shots work like spells (SPELL_LIKE_ATTACK, e.g. Titans) the engine collects targets by hex and ignores the ghost flag; such a shot is non-magical, level 0,
+	-- so the spell immunity above does not stop it: the hidden machine is hit too, its hit animation never ends and the battle freezes. The engine only skips invincible units here, hence the extra hidden invincibility
+	server:addUnitBonus(battle, O, { type = "INVINCIBLE", val = 0, hidden = true,
+		duration = ENUM.BonusDuration.oneBattle, sourceType = ENUM.BonusSource.other, stacking = M.HIDE_IMMUNE,
+		valueType = ENUM.BonusValueType.additiveValue }, false)
 end
 
 function M.unhide(server, battle, O)
-	local ok, list = pcall(function()
-		return O:getBonuses({ type = "LEVEL_SPELL_IMMUNITY" }):filter(function(b) return b:getStacking() == M.HIDE_IMMUNE end)
-	end)
-	if ok and list ~= nil and list:size() > 0 then server:removeUnitBonuses(battle, O, list) end
+	for _, ty in ipairs({ "LEVEL_SPELL_IMMUNITY", "INVINCIBLE" }) do
+		local ok, list = pcall(function()
+			return O:getBonuses({ type = ty }):filter(function(b) return b:getStacking() == M.HIDE_IMMUNE end)
+		end)
+		if ok and list ~= nil and list:size() > 0 then server:removeUnitBonuses(battle, O, list) end
+	end
 	local st = O:copy(); st:setGhost(false); server:changeUnit(battle, st, 0)
 end
 

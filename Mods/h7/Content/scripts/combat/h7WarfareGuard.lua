@@ -58,7 +58,7 @@ function Script:onBattleSetup(server, battle, unit, other, payload)
 		end
 	end
 	if #shown > 0 then
-		server:showBattleAnimation(battle, shown, "h7/fx/h7wfDeploy", "", 1.0)
+		server:showBattleAnimation(battle, shown, "h7/fx/h7wfDeploy", "", 1.0, true)
 		server:refreshBattleUnits(battle)
 	end
 end
