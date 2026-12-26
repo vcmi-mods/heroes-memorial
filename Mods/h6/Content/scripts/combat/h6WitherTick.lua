@@ -16,7 +16,7 @@ function Script:onRoundStart(server, battle, unit)
 	local base = 0
 	for i = 1, list:size() do base = math.max(base, list:getBonus(i):getVal()) end
 	local pct = L.markValue(unit, "h6WitherPct") or 15
-	local amount = math.floor(base * pct / 100 * (100 - L.schoolReduction(unit, "02darkSchool")) / 100)
+	local amount = math.floor(base * pct / 100 * (100 - L.schoolReduction(unit, "darkSchool")) / 100)
 	if pct < (L.markValue(unit, "h6WitherMax") or self.max or 20) then L.setMark(server, battle, unit, "h6WitherPct", pct + 1) end
 	if amount <= 0 then return end
 	local dealt, killed = L.hit(server, battle, unit, amount, self.animation, self.sound)

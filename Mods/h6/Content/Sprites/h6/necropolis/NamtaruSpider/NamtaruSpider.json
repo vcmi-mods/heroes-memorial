@@ -26,8 +26,7 @@
 				"01_04.png",
 				"01_05.png"
 			],
-			"generateShadow": 1,
-			"generateOverlay": 1
+			"generateShadow": 1
 		},
 		{
 			"group": 2,
@@ -43,8 +42,7 @@
 				"02_08.png",
 				"02_09.png"
 			],
-			"generateShadow": 1,
-			"generateOverlay": 1
+			"generateShadow": 1
 		},
 		{
 			"group": 3,

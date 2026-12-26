@@ -23,14 +23,14 @@
 						"TEMPLE"
 					]
 				},
-				"description": "{H7 Memorial Shrine}\n\nA shrine in memory of H7, guarded by a full army of level 1-7 creatures from one H7 faction (one stack of each of the two Champions). After defeating the guards, a hero whose army contains upgraded level 1-7 creatures of one H7 faction (one stack per level; either Champion upgrade at level 7) can permanently master that faction's ultimate skill here. Each player can do this only once.\n\nHaven: {Victorious Streak} — During extra actions gained from high Morale, troops deal +50% damage.\nAcademy: {Magic Amplification} — The hero's spell effects (damage, healing) +1% × hero level.\nNecropolis: {Eternal Servitude} — After each attack, if the stack is not wiped out, Bone Soldiers and Skeleton Hoplites (and the original Skeletons and Skeleton Warriors) raise 40% of the stack's dead.\nDungeon: {Coordination} — If a troop's first melee attack each round is not retaliated against, it immediately attacks the same target again for free (once per round).\nStronghold: {Father Sky's Fury} — H7 Memorial Blood Rage (native to H7 Stronghold creatures): +2 Blood Rage at the start of combat; +2 Blood Rage whenever any stack on the battlefield is wiped out.\nSylvan: {Nature's Luck} — Each of your attacks on an enemy stack that your side has already attacked at least 2 times (from the 3rd on) is always a lucky strike (+100% damage, no Luck roll).\nFortress: {Rune of Scattering} — When your side makes a melee attack on an enemy inside your H7 Rune Stone aura, 50% of that damage is also split evenly among all other enemies inside your Rune Stone auras.",
+				"description": "{H7 Memorial Shrine}\n\nA shrine in memory of H7, guarded by a full army of level 1-7 creatures from one H7 faction (one stack per level; level 7 is one of the two Champions). After defeating the guards, a hero whose army contains upgraded level 1-7 creatures of one H7 faction (one stack per level; either Champion upgrade at level 7; for the Sanctuary, either Depth Guard or Saru No at level 5, and only Denki Unagi at level 7) can permanently master that faction's ultimate skill here. Each player can do this only once.\n\nHaven: {Victorious Streak} — During extra actions gained from high Morale, troops deal +50% damage.\nAcademy: {Magic Amplification} — The hero's spell effects (damage, healing) +1% × hero level.\nNecropolis: {Eternal Servitude} — After each attack, if the stack is not wiped out, Bone Soldiers and Skeleton Hoplites (and the original Skeletons and Skeleton Warriors) raise 40% of the stack's dead.\nDungeon: {Coordination} — If a troop's first melee attack each round is not retaliated against, it immediately attacks the same target again for free (once per round).\nStronghold: {Father Sky's Fury} — H7 Memorial Blood Rage (native to H7 Stronghold creatures): +2 Blood Rage at the start of combat; +2 Blood Rage whenever any stack on the battlefield is wiped out.\nSylvan: {Nature's Luck} — Each of your attacks on an enemy stack that your side has already attacked at least 2 times (from the 3rd on) is always a lucky strike (+100% damage, no Luck roll).\nFortress: {Rune of Scattering} — When your side makes a melee attack on an enemy inside your H7 Rune Stone aura, 50% of that damage is also split evenly among all other enemies inside your Rune Stone auras.\nInferno: {Summon Abyssal Worm} — Once per battle the hero can cast (20 mana, no spellbook needed) a summons for an Abyssal Worm: its attacks deal 10 × hero level damage, it heals adjacent allies at the start of each round and burns adjacent foes after acting; its extra health fades after 3 rounds.\nSanctuary: {Glory of the Sanctuary} — At the start of each round every stack has a 75% chance to gain a Bubble that blocks up to 8 × hero level + 1 of one hit; a stack with a Bubble that is the first to hit an enemy stack in a round deals extra damage (2 per creature, 7 at level 4-6, 18 at level 7+).",
 				"visitMode": "playerGlobal",
 				"selectMode": "selectFirst",
 				"canRefuse": true,
-				"onEmptyMessage": "{H7 Memorial Shrine}\n\nOnly a hero whose army contains upgraded level 1-7 creatures of a single H7 faction (one stack per level; either Champion upgrade at level 7) can master an ultimate skill here.\n\nHaven: {Victorious Streak} — During extra actions gained from high Morale, troops deal +50% damage.\nAcademy: {Magic Amplification} — The hero's spell effects (damage, healing) +1% × hero level.\nNecropolis: {Eternal Servitude} — After each attack, if the stack is not wiped out, Bone Soldiers and Skeleton Hoplites (and the original Skeletons and Skeleton Warriors) raise 40% of the stack's dead.\nDungeon: {Coordination} — If a troop's first melee attack each round is not retaliated against, it immediately attacks the same target again for free (once per round).\nStronghold: {Father Sky's Fury} — H7 Memorial Blood Rage (native to H7 Stronghold creatures): +2 Blood Rage at the start of combat; +2 Blood Rage whenever any stack on the battlefield is wiped out.\nSylvan: {Nature's Luck} — Each of your attacks on an enemy stack that your side has already attacked at least 2 times (from the 3rd on) is always a lucky strike (+100% damage, no Luck roll).\nFortress: {Rune of Scattering} — When your side makes a melee attack on an enemy inside your H7 Rune Stone aura, 50% of that damage is also split evenly among all other enemies inside your Rune Stone auras.",
+				"onEmptyMessage": "{H7 Memorial Shrine}\n\nOnly a hero whose army contains upgraded level 1-7 creatures of a single H7 faction (one stack per level; either Champion upgrade at level 7; for the Sanctuary, either Depth Guard or Saru No at level 5, and only Denki Unagi at level 7) can master an ultimate skill here.\n\nHaven: {Victorious Streak} — During extra actions gained from high Morale, troops deal +50% damage.\nAcademy: {Magic Amplification} — The hero's spell effects (damage, healing) +1% × hero level.\nNecropolis: {Eternal Servitude} — After each attack, if the stack is not wiped out, Bone Soldiers and Skeleton Hoplites (and the original Skeletons and Skeleton Warriors) raise 40% of the stack's dead.\nDungeon: {Coordination} — If a troop's first melee attack each round is not retaliated against, it immediately attacks the same target again for free (once per round).\nStronghold: {Father Sky's Fury} — H7 Memorial Blood Rage (native to H7 Stronghold creatures): +2 Blood Rage at the start of combat; +2 Blood Rage whenever any stack on the battlefield is wiped out.\nSylvan: {Nature's Luck} — Each of your attacks on an enemy stack that your side has already attacked at least 2 times (from the 3rd on) is always a lucky strike (+100% damage, no Luck roll).\nFortress: {Rune of Scattering} — When your side makes a melee attack on an enemy inside your H7 Rune Stone aura, 50% of that damage is also split evenly among all other enemies inside your Rune Stone auras.\nInferno: {Summon Abyssal Worm} — Once per battle the hero can cast (20 mana, no spellbook needed) a summons for an Abyssal Worm: its attacks deal 10 × hero level damage, it heals adjacent allies at the start of each round and burns adjacent foes after acting; its extra health fades after 3 rounds.\nSanctuary: {Glory of the Sanctuary} — At the start of each round every stack has a 75% chance to gain a Bubble that blocks up to 8 × hero level + 1 of one hit; a stack with a Bubble that is the first to hit an enemy stack in a round deals extra damage (2 per creature, 7 at level 4-6, 18 at level 7+).",
 				"onVisitedMessage": "{H7 Memorial Shrine}\n\nYou have already mastered an ultimate skill at the H7 Memorial Shrine; each player can do this only once.",
 				"guardsLayout": "creatureBankWide",
-				"onGuardedMessage": "{H7 Memorial Shrine}\n\nAn army of one H7 faction guards the shrine: one full stack of each level 1-6 and one of each of the two Champions. After defeating the guards, a hero whose army contains upgraded level 1-7 creatures of a single H7 faction can master an ultimate skill here.\n\nWill you attack?",
+				"onGuardedMessage": "{H7 Memorial Shrine}\n\nAn army of one H7 faction guards the shrine: one full stack of each level 1-7, level 7 being one of the two Champions. After defeating the guards, a hero whose army contains upgraded level 1-7 creatures of a single H7 faction can master an ultimate skill here.\n\nWill you attack?",
 				"rewards": [
 					{
 						// Victorious Streak
@@ -937,7 +937,7 @@
 						"appearChance": {
 							"dice": 1,
 							"min": 0,
-							"max": 14
+							"max": 11
 						},
 						// Guards only
 						"limiter": {
@@ -977,8 +977,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 14,
-							"max": 29
+							"min": 11,
+							"max": 22
 						},
 						// Guards only
 						"limiter": {
@@ -1018,8 +1018,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 29,
-							"max": 43
+							"min": 22,
+							"max": 33
 						},
 						// Guards only
 						"limiter": {
@@ -1059,8 +1059,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 43,
-							"max": 57
+							"min": 33,
+							"max": 44
 						},
 						// Guards only
 						"limiter": {
@@ -1100,8 +1100,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 57,
-							"max": 71
+							"min": 44,
+							"max": 56
 						},
 						// Guards only
 						"limiter": {
@@ -1141,8 +1141,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 71,
-							"max": 86
+							"min": 56,
+							"max": 67
 						},
 						// Guards only
 						"limiter": {
@@ -1182,8 +1182,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 86,
-							"max": 100
+							"min": 67,
+							"max": 78
 						},
 						// Guards only
 						"limiter": {
@@ -1217,6 +1217,339 @@
 							{
 								"type": "heroes-memorial.h7:h7FortressArdentDragon",
 								"amount": 105
+							}
+						]
+					},
+					{
+						"limiter": {
+							"allOf": [
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7InfernoSupervisorDemon",
+													"amount": 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7InfernoLilim",
+													"amount": 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7InfernoCerberus",
+													"amount": 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7InfernoAbyssalTarantula",
+													"amount": 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7InfernoRavager",
+													"amount": 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7InfernoEfreetSultan",
+													"amount": 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7InfernoArchDevil",
+													"amount": 1
+												}
+											]
+										},
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7InfernoMagog",
+													"amount": 1
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						"bonuses": [
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7SummonAbyssalWorm",
+								"addInfo": true,
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSanctum_inferno_0"
+							},
+							{
+								"type": "heroes-memorial.h7:H7_ULTIMATE_H7C",
+								"val": 1,
+								"icon": "h7/abilities/h7SummonAbyssalWorm",
+								"description": "{Summon Abyssal Worm}\nOnce per battle, summons an Abyssal Worm.",
+								"limiters": [
+									"CREATURES_ONLY"
+								],
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSanctum_inferno_ultimate"
+							}
+						],
+						"message": "{H7 Memorial Shrine}\n\nYour army has gathered upgraded level 1-7 creatures of the H7 Inferno faction. Do you want your hero to permanently master the Inferno ultimate skill?\n\n{Summon Abyssal Worm}\nOnce per battle the hero can cast (20 mana, no spellbook needed) a summons for an Abyssal Worm: its attacks deal 10 × hero level damage, it heals adjacent allies at the start of each round and burns adjacent foes after acting; its extra health fades after 3 rounds.\n\nEach player can master an ultimate skill at the H7 Memorial Shrine only once."
+					},
+					{
+						"appearChance": {
+							"dice": 1,
+							"min": 78,
+							"max": 89
+						},
+						"limiter": {
+							"heroLevel": 999
+						},
+						"guards": [
+							{
+								"type": "heroes-memorial.h7:h7InfernoSupervisorDemon",
+								"amount": 1520
+							},
+							{
+								"type": "heroes-memorial.h7:h7InfernoLilim",
+								"amount": 855
+							},
+							{
+								"type": "heroes-memorial.h7:h7InfernoCerberus",
+								"amount": 570
+							},
+							{
+								"type": "heroes-memorial.h7:h7InfernoAbyssalTarantula",
+								"amount": 380
+							},
+							{
+								"type": "heroes-memorial.h7:h7InfernoRavager",
+								"amount": 285
+							},
+							{
+								"type": "heroes-memorial.h7:h7InfernoEfreetSultan",
+								"amount": 190
+							},
+							{
+								"type": "heroes-memorial.h7:h7InfernoArchDevil",
+								"amount": 95
+							}
+						]
+					},
+					{
+						"limiter": {
+							"allOf": [
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7SanctuaryWanizame",
+													"amount": 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7SanctuaryKappaShoya",
+													"amount": 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7SanctuaryNagaBather",
+													"amount": 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7SanctuaryMizuonna",
+													"amount": 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7SanctuaryDepthGuard",
+													"amount": 1
+												}
+											]
+										},
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7SanctuaryMonkeyKing",
+													"amount": 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7SanctuaryDaimyo",
+													"amount": 1
+												}
+											]
+										}
+									]
+								},
+								{
+									"anyOf": [
+										{
+											"creatures": [
+												{
+													"type": "heroes-memorial.h7:h7SanctuaryDenkiUnagi",
+													"amount": 1
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						"bonuses": [
+							{
+								"type": "BATTLE_EVENT_TRIGGER",
+								"subtype": "heroes-memorial.h7:h7SanGlory",
+								"icon": "h7/abilities/h7SanGlory",
+								"val": 75,
+								"limiters": [
+									"CREATURES_ONLY"
+								],
+								"hidden": true,
+								"description": "{Glory of the Sanctuary}\n75% per round for a Bubble; bonus damage with it.",
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSanctum_sanctuary_0"
+							},
+							{
+								"type": "heroes-memorial.h7:H7_ULTIMATE_H7C",
+								"val": 1,
+								"icon": "h7/abilities/h7SanGlory",
+								"description": "{Glory of the Sanctuary}\n75% per round for a Bubble; bonus damage with it.",
+								"limiters": [
+									"CREATURES_ONLY"
+								],
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSanctum_sanctuary_ultimate"
+							},
+							{
+								"type": "heroes-memorial.h7:H7_SAN_LV_H7C",
+								"val": 1,
+								"updater": "TIMES_HERO_LEVEL",
+								"hidden": true,
+								"duration": "PERMANENT",
+								"stacking": "h7SanLv"
+							}
+						],
+						"message": "{H7 Memorial Shrine}\n\nYour army has gathered upgraded level 1-7 creatures of the H7 Sanctuary faction. Do you want your hero to permanently master the Sanctuary ultimate skill?\n\n{Glory of the Sanctuary}\nAt the start of each round every stack has a 75% chance to gain a Bubble that blocks up to 8 × hero level + 1 of one hit; a stack with a Bubble that is the first to hit an enemy stack in a round deals extra damage (2 per creature, 7 at level 4-6, 18 at level 7+).\n\nEach player can master an ultimate skill at the H7 Memorial Shrine only once."
+					},
+					{
+						"appearChance": {
+							"dice": 1,
+							"min": 89,
+							"max": 100
+						},
+						"limiter": {
+							"heroLevel": 999
+						},
+						"guards": [
+							{
+								"type": "heroes-memorial.h7:h7SanctuaryWanizame",
+								"amount": 1946
+							},
+							{
+								"type": "heroes-memorial.h7:h7SanctuaryKappaShoya",
+								"amount": 1112
+							},
+							{
+								"type": "heroes-memorial.h7:h7SanctuaryNagaBather",
+								"amount": 834
+							},
+							{
+								"type": "heroes-memorial.h7:h7SanctuaryMizuonna",
+								"amount": 556
+							},
+							{
+								"type": "heroes-memorial.h7:h7SanctuaryDepthGuard",
+								"amount": 417
+							},
+							{
+								"type": "heroes-memorial.h7:h7SanctuaryDaimyo",
+								"amount": 278
+							},
+							{
+								"type": "heroes-memorial.h7:h7SanctuaryDenkiUnagi",
+								"amount": 139
 							}
 						]
 					}

@@ -4275,7 +4275,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 2,
 		"power": 0,
@@ -4367,7 +4367,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 2,
 		"power": 0,
@@ -4479,7 +4479,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 2,
 		"power": 0,
@@ -4575,7 +4575,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -4672,7 +4672,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -4768,7 +4768,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -4853,7 +4853,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -4946,7 +4946,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -5033,7 +5033,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -5136,7 +5136,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -5239,7 +5239,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 2,
 		"power": 0,
@@ -5348,7 +5348,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 2,
 		"power": 0,
@@ -5455,7 +5455,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 2,
 		"power": 0,
@@ -5567,7 +5567,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 2,
 		"power": 0,
@@ -5692,7 +5692,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -5795,7 +5795,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -5904,7 +5904,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -6011,7 +6011,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -6123,7 +6123,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -6253,7 +6253,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 3,
 		"power": 0,
@@ -6328,7 +6328,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -6435,7 +6435,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -6522,7 +6522,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -6750,7 +6750,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -6846,7 +6846,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -6933,7 +6933,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 5,
 		"power": 0,
@@ -7032,7 +7032,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"01lightSchool": true
+			"lightSchool": true
 		},
 		"level": 5,
 		"power": 0,
@@ -7076,7 +7076,7 @@
 							33
 						],
 						"dmgWho": "evilEnemy",
-						"school": "01lightSchool",
+						"school": "lightSchool",
 						"healBase": [
 							125,
 							125,
@@ -7341,7 +7341,7 @@
 							18
 						],
 						"exclude": [
-							"tears-of-ashan:DEMONIC"
+							"heroes-memorial:MEMORIAL_DEMONIC"
 						]
 					},
 					"3walls": {
@@ -7391,7 +7391,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 5,
 		"power": 0,
@@ -7475,7 +7475,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 5,
 		"power": 0,
@@ -7519,7 +7519,7 @@
 							33
 						],
 						"dmgWho": "living",
-						"school": "02darkSchool",
+						"school": "darkSchool",
 						"healFromDamage": 50,
 						"healWho": "undead",
 						"animation": "h6/spellfx/cls_curse_netherworld"
@@ -8012,7 +8012,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 5,
 		"power": 0,
@@ -8105,7 +8105,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 4,
 		"power": 0,
@@ -8219,7 +8219,7 @@
 			"earth": false,
 			"fire": false,
 			"water": false,
-			"02darkSchool": true
+			"darkSchool": true
 		},
 		"level": 4,
 		"power": 0,

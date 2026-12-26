@@ -183,7 +183,7 @@
 			},
 			"light": {
 				"type": "SPELL_DAMAGE",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": 30,
 				"valueType": "BASE_NUMBER"
 			}
@@ -482,7 +482,7 @@
 			},
 			"h7ArtGriffinsMantle_light": {
 				"type": "SPELL_DAMAGE",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": 30,
 				"valueType": "BASE_NUMBER"
 			},

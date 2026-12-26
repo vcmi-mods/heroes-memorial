@@ -1,19 +1,116 @@
 {
- "basepath": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental/",
- "sequences": [
+ "images": [
   {
    "group": 0,
-   "frames": [
-    "a+90_11.png",
-    "a+60_11.png",
-    "a+45_11.png",
-    "a+30_11.png",
-    "a+00_11.png",
-    "a-30_11.png",
-    "a-45_11.png",
-    "a-60_11.png",
-    "a-90_11.png"
-   ]
+   "frame": 0,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 0
+  },
+  {
+   "group": 0,
+   "frame": 1,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 1
+  },
+  {
+   "group": 0,
+   "frame": 2,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 2
+  },
+  {
+   "group": 0,
+   "frame": 3,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 3
+  },
+  {
+   "group": 0,
+   "frame": 4,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 4
+  },
+  {
+   "group": 0,
+   "frame": 5,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 5
+  },
+  {
+   "group": 0,
+   "frame": 6,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 6
+  },
+  {
+   "group": 0,
+   "frame": 7,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 7
+  },
+  {
+   "group": 0,
+   "frame": 8,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 8
+  },
+  {
+   "group": 0,
+   "frame": 9,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 9
+  },
+  {
+   "group": 0,
+   "frame": 10,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 10
+  },
+  {
+   "group": 0,
+   "frame": 11,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 11
+  },
+  {
+   "group": 0,
+   "frame": 12,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 12
+  },
+  {
+   "group": 0,
+   "frame": 13,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 13
+  },
+  {
+   "group": 0,
+   "frame": 14,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 14
+  },
+  {
+   "group": 0,
+   "frame": 15,
+   "defFile": "h7/warfare/projectiles/A_Projectile_Sylvan_GreaterEarthElemental_siege.def",
+   "defGroup": 0,
+   "defFrame": 15
   }
  ]
 }

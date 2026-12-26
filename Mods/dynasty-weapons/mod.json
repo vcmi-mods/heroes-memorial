@@ -8,15 +8,12 @@
 		],
 		"description": "英雄无敌6的王朝武器，每件五级、带原版能力，在王朝武器匠领取和升级。"
 	},
-	"version": "0.1.3",
+	"version": "0.1.4",
 	"author": "yche2990",
 	"modType": "Artifacts",
 	"compatibility": {
 		"min": "1.8.0"
 	},
-	"depends": [
-		"tears-of-ashan"
-	],
 	"spells": [
 		"config/h6dyn/spells.json"
 	],

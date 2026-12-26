@@ -718,7 +718,7 @@
 			},
 			"immDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "02darkSchool",
+				"subtype": "darkSchool",
 				"val": 50,
 				"description": "{Darkness Immunity}\nImmune to Dark curses; half Dark damage."
 			},
@@ -728,7 +728,7 @@
 			},
 			"vulnLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"description": "{Light Vulnerability}\nTakes 25% more Light damage."
 			},
@@ -1151,31 +1151,47 @@
 			"plural": "Ifrits"
 		},
 		"description": "Ifrits are the chaotic counterpart of the Djinn, though no one knows whether these magical creatures share the same origin. At least some Ifrits are believed to have once been foolish, ambitious mages who tried to bind a Djinn's essence inside their own bodies. Unable to control their new power, they were consumed by it and reborn as chaos spirits.",
-		"faction": "neutral",
+		"faction": "inferno",
 		"level": 6,
 		"cost": {
-			"gold": 2040,
-			"crystal": 1
+			"gold": 900
 		},
 		"speed": 9,
-		"hitPoints": 120,
-		"attack": 20,
+		"hitPoints": 84,
+		"attack": 17,
 		"defense": 11,
 		"damage": {
-			"min": 15,
-			"max": 24
+			"min": 16,
+			"max": 20
 		},
 		"doubleWide": false,
-		"fightValue": 2048,
-		"aiValue": 2419,
+		"fightValue": 1607,
+		"aiValue": 2049,
 		"growth": 2,
 		"advMapAmount": {
 			"min": 2,
 			"max": 6
 		},
 		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
 			"flying": {
 				"type": "FLYING"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY",
+				"description": "{No Melee Penalty}\nDeals full damage in melee."
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
 			},
 			"immFire": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1199,32 +1215,89 @@
 				"subtype": "h7ChaosShield",
 				"icon": "h7/abilities/h7ChaosShield",
 				"description": "{Chaos Shield}\nMelee attackers/retaliators get a random curse"
+			},
+			"cast_h7AbInfHeal": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbInfHeal",
+				"val": 0,
+				"icon": "h7/abilities/h7InfHeal",
+				"description": "{Infernal Healing}\nOnce: heals all allies 4 HP each; can raise"
+			},
+			"casts_h7AbInfHeal": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbInfHeal": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7InfPact": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 20,
+				"addInfo": {
+					"kind": "pact",
+					"need": 10,
+					"heal": 3
+				},
+				"stacking": "h7Inf_pact",
+				"icon": "h7/abilities/h7InfPact",
+				"description": "{Infernal Pact}\nHero Attack 10+: +20% HP, shots heal allies"
 			}
 		},
 		"graphics": {
-			"animation": "h7/Efreet/battle.json",
-			"map": "h7/Efreet/map.json",
+			"animation": "h7/inferno/Efreet/battle.json",
+			"map": "h7/inferno/Efreet/map.json",
 			"mapMask": [
 				"VV",
 				"VA"
 			],
-			"mapAttackFromLeft": "h7/Efreet/map/atkL.png",
-			"mapAttackFromRight": "h7/Efreet/map/atkR.png",
-			"iconLarge": "h7/Efreet/iconLarge.png",
-			"iconSmall": "h7/Efreet/iconSmall.png",
+			"mapAttackFromLeft": "h7/inferno/Efreet/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/Efreet/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7NeutralEfreet_large.png",
+			"iconSmall": "h7/inferno/icons/h7NeutralEfreet_small.png",
 			"animationTime": {
 				"walk": 1,
 				"attack": 1,
 				"idle": 10
 			},
-			"timeBetweenFidgets": 1
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 30,
+					"upperY": -68,
+					"middleX": 38,
+					"middleY": -56,
+					"lowerX": 10,
+					"lowerY": -46
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/H7FireElementalProjectile_s85.json"
+			}
 		},
 		"sound": {
-			"defend": "h7/creature_solmyr_defend.ogg",
-			"wince": "h7/creature_solmyr_hit.ogg",
-			"killed": "h7/creature_solmyr_die.ogg",
-			"attack": "h7/creature_solmyr_attack_critical.ogg"
+			"attack": "h7/inferno/Efreet_attack",
+			"shoot": "h7/inferno/Efreet_shoot",
+			"defend": "h7/inferno/Efreet_defend",
+			"wince": "h7/inferno/Efreet_wince",
+			"killed": "h7/inferno/Efreet_killed",
+			"move": "h7/inferno/Efreet_move"
 		},
+		"shots": 20,
+		"upgrades": [
+			"h7InfernoEfreetSultan"
+		],
 		"stackExperience": [
 			{
 				"bonus": {
@@ -1331,6 +1404,24 @@
 					1,
 					1,
 					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
 				]
 			},
 			{
@@ -1940,13 +2031,13 @@
 			},
 			"immLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": 50,
 				"description": "{Light Immunity}\nImmune to Light curses; half Light damage."
 			},
 			"vulnDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "02darkSchool",
+				"subtype": "darkSchool",
 				"val": -25,
 				"description": "{Darkness Vulnerability}\nTakes 25% more Dark damage."
 			},
@@ -2593,22 +2684,22 @@
 			"plural": "Rampagers"
 		},
 		"description": "Rampagers are servants of the Demon Lord of Destruction. They are easy to recognize by their huge horns and basalt-covered fists and feet. They charge madly (sometimes even blindly) into enemy ranks, impaling foes on their horns, crushing them with their huge arms or trampling them to pulp.",
-		"faction": "neutral",
+		"faction": "inferno",
 		"level": 5,
 		"cost": {
-			"gold": 345
+			"gold": 470
 		},
 		"speed": 7,
-		"hitPoints": 32,
+		"hitPoints": 50,
 		"attack": 13,
-		"defense": 9,
+		"defense": 6,
 		"damage": {
-			"min": 10,
-			"max": 14
+			"min": 12,
+			"max": 15
 		},
 		"doubleWide": true,
-		"fightValue": 627,
-		"aiValue": 698,
+		"fightValue": 758,
+		"aiValue": 843,
 		"growth": 3,
 		"advMapAmount": {
 			"min": 2,
@@ -2616,24 +2707,24 @@
 		},
 		"abilities": {
 			"demonic": {
-				"type": "tears-of-ashan:DEMONIC",
-				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "fire",
-				"val": 25
+				"val": 50
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
 			"charge": {
 				"type": "JOUSTING",
 				"val": 10,
-				"description": "{Charge}\n+2 Attack per hex traveled before attacking.",
+				"description": "{Charge}\n+2 Attack for damage per hex (+4 at max rank).",
 				"stacking": "h7NeutralJuggernautExpJousting"
 			},
 			"unfettered": {
@@ -2647,19 +2738,35 @@
 				"val": 0,
 				"hidden": true,
 				"description": "~"
+			},
+			"h7InfSupport": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "support"
+				},
+				"stacking": "h7Inf_support",
+				"icon": "h7/abilities/h7InfSupport",
+				"description": "{Military Support}\nWar machines deal bonus damage once a round."
+			},
+			"h7InfSupportMark": {
+				"type": "H7_INF_SUPPORT_H7C",
+				"val": 1,
+				"hidden": true
 			}
 		},
 		"graphics": {
-			"animation": "h7/Juggernaut/battle.json",
-			"map": "h7/Juggernaut/map.json",
+			"animation": "h7/inferno/Juggernaut/battle.json",
+			"map": "h7/inferno/Juggernaut/map.json",
 			"mapMask": [
 				"VV",
 				"VA"
 			],
-			"mapAttackFromLeft": "h7/Juggernaut/map/atkL.png",
-			"mapAttackFromRight": "h7/Juggernaut/map/atkR.png",
-			"iconLarge": "h7/Juggernaut/iconLarge.png",
-			"iconSmall": "h7/Juggernaut/iconSmall.png",
+			"mapAttackFromLeft": "h7/inferno/Juggernaut/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/Juggernaut/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7NeutralJuggernaut_large.png",
+			"iconSmall": "h7/inferno/icons/h7NeutralJuggernaut_small.png",
 			"animationTime": {
 				"walk": 1,
 				"attack": 1,
@@ -2668,11 +2775,15 @@
 			"timeBetweenFidgets": 1
 		},
 		"sound": {
-			"attack": "h7/juggernaut_attacklaunchmelee.ogg",
-			"defend": "h7/juggernaut_defend.ogg",
-			"wince": "h7/juggernaut_hit.ogg",
-			"killed": "h7/juggernaut_die.ogg"
+			"attack": "h7/inferno/Juggernaut_attack",
+			"defend": "h7/inferno/Juggernaut_defend",
+			"wince": "h7/inferno/Juggernaut_wince",
+			"killed": "h7/inferno/Juggernaut_killed",
+			"move": "h7/inferno/Juggernaut_move"
 		},
+		"upgrades": [
+			"h7InfernoRavager"
+		],
 		"stackExperience": [
 			{
 				"bonus": {
@@ -2819,6 +2930,7 @@
 			}
 		]
 	},
+	// Kappa: changed from a level 1 neutral to the level 2 basic creature of the Sanctuary, as in 7.5
 	"h7NeutralKappa": {
 		"name": {
 			"singular": "Kappa",
@@ -2826,22 +2938,22 @@
 		},
 		"description": "Though mocked as the offspring of toads and turtles, Kappas are actually water spirits of rivers and lakes; their appearance comes from their covenant with the Naga theocracy.",
 		"faction": "neutral",
-		"level": 1,
+		"level": 2,
 		"cost": {
-			"gold": 35
+			"gold": 120
 		},
 		"speed": 4,
-		"hitPoints": 8,
-		"attack": 3,
-		"defense": 5,
+		"hitPoints": 17,
+		"attack": 6,
+		"defense": 7,
 		"damage": {
 			"min": 2,
 			"max": 2
 		},
 		"doubleWide": false,
-		"fightValue": 66,
-		"aiValue": 67,
-		"growth": 15,
+		"fightValue": 142,
+		"aiValue": 159,
+		"growth": 8,
 		"advMapAmount": {
 			"min": 2,
 			"max": 6
@@ -2853,11 +2965,11 @@
 				"val": 50,
 				"description": "{Water Resistance}\nTakes half damage from Water."
 			},
-			"vulnAir": {
+			"vulnEarth": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "air",
+				"subtype": "earth",
 				"val": -25,
-				"description": "{Air Vulnerability}\nTakes 25% more Air damage."
+				"description": "{Earth Vulnerability}\nTakes 25% more Earth damage."
 			}
 		},
 		"graphics": {
@@ -2885,6 +2997,9 @@
 			"killed": "h7/kappa_die.ogg",
 			"move": "h7/kappa_walk_earth1.ogg"
 		},
+		"upgrades": [
+			"h7SanctuaryKappaShoya"
+		],
 		"stackExperience": [
 			{
 				"bonus": {
@@ -2895,13 +3010,13 @@
 					0,
 					1,
 					1,
-					1,
-					1,
 					2,
 					2,
 					2,
-					2,
-					3
+					3,
+					3,
+					3,
+					4
 				]
 			},
 			{
@@ -2913,13 +3028,13 @@
 					1,
 					1,
 					1,
-					1,
-					2,
-					2,
 					2,
 					2,
 					3,
-					3
+					3,
+					3,
+					4,
+					4
 				]
 			},
 			{
@@ -2930,14 +3045,14 @@
 				"values": [
 					0,
 					0,
-					0,
-					1,
 					1,
 					1,
 					1,
 					2,
 					2,
-					2
+					3,
+					3,
+					3
 				]
 			},
 			{
@@ -2947,15 +3062,15 @@
 				},
 				"values": [
 					0,
-					0,
-					1,
 					1,
 					1,
 					1,
 					2,
 					2,
 					2,
-					2
+					3,
+					3,
+					4
 				]
 			},
 			{
@@ -2990,7 +3105,7 @@
 					1,
 					1,
 					1,
-					1
+					2
 				]
 			},
 			{
@@ -3009,6 +3124,24 @@
 					true,
 					true,
 					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
 				]
 			}
 		]
@@ -3321,13 +3454,13 @@
 			},
 			"immLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": 50,
 				"description": "{Light Immunity}\nImmune to Light curses; half Light damage."
 			},
 			"vulnDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "02darkSchool",
+				"subtype": "darkSchool",
 				"val": -25,
 				"description": "{Darkness Vulnerability}\nTakes 25% more Dark damage."
 			},
@@ -3530,23 +3663,23 @@
 			"plural": "Seductresses"
 		},
 		"description": "Some of Asha's children (humans, elves, dwarves and so on) pledge themselves to Urgash and the demon lords of Sheogh. After death, the men are reborn as incubi and the women as Succubi. Because of their origins, they usually serve as spies, infiltrators and diplomats, so they are skilled at illusion, charm and shapeshifting. The Seductress sees battle as a passionate prelude to death. She is often seen kissing dying enemies, the light slowly fading from their eyes while a trace of infatuation lingers.",
-		"faction": "neutral",
-		"level": 6,
+		"faction": "inferno",
+		"level": 2,
 		"cost": {
-			"gold": 1045
+			"gold": 120
 		},
-		"speed": 8,
-		"hitPoints": 72,
-		"attack": 18,
-		"defense": 11,
+		"speed": 5,
+		"hitPoints": 11,
+		"attack": 9,
+		"defense": 2,
 		"damage": {
-			"min": 11,
-			"max": 14
+			"min": 2,
+			"max": 4
 		},
 		"doubleWide": false,
-		"fightValue": 1845,
-		"aiValue": 2178,
-		"growth": 2,
+		"fightValue": 159,
+		"aiValue": 178,
+		"growth": 8,
 		"advMapAmount": {
 			"min": 2,
 			"max": 6
@@ -3556,39 +3689,47 @@
 				"type": "SHOOTER"
 			},
 			"demonic": {
-				"type": "tears-of-ashan:DEMONIC",
-				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "fire",
-				"val": 25
+				"val": 50
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "01lightSchool",
+				"subtype": "lightSchool",
 				"val": -25,
 				"hidden": true
 			},
-			"fireNova": {
-				"type": "SPELL_LIKE_ATTACK",
-				"subtype": "h7AbFireNovaArea",
+			"h7InfKiss": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
 				"val": 0,
-				"icon": "h7/abilities/h7FireNova",
-				"description": "{Nova}\nShots hit all units in 3×3 area (allies too)."
+				"addInfo": {
+					"kind": "kiss"
+				},
+				"stacking": "h7Inf_kiss",
+				"icon": "h7/abilities/h7InfKiss",
+				"description": "{Last Kiss}\nAfter a lethal shot, its next attack is lucky."
+			},
+			"rangedRetaliation": {
+				"type": "RANGED_RETALIATION",
+				"description": "{Ranged Retaliation}\nRetaliates against ranged attacks."
 			}
 		},
 		"graphics": {
-			"animation": "h7/Lilim/battle.json",
-			"map": "h7/Lilim/map.json",
+			"animation": "h7/inferno/Succubus/battle.json",
+			"map": "h7/inferno/Succubus/map.json",
 			"mapMask": [
 				"VV",
 				"VA"
 			],
-			"mapAttackFromLeft": "h7/Lilim/map/atkL.png",
-			"mapAttackFromRight": "h7/Lilim/map/atkR.png",
-			"iconLarge": "h7/Lilim/iconLarge.png",
-			"iconSmall": "h7/Lilim/iconSmall.png",
+			"mapAttackFromLeft": "h7/inferno/Succubus/map/atkL.png",
+			"mapAttackFromRight": "h7/inferno/Succubus/map/atkR.png",
+			"iconLarge": "h7/inferno/icons/h7NeutralLilim_large.png",
+			"iconSmall": "h7/inferno/icons/h7NeutralLilim_small.png",
 			"animationTime": {
 				"walk": 1,
 				"attack": 1,
@@ -3608,28 +3749,31 @@
 					-90
 				],
 				"offset": {
-					"upperX": 27,
-					"upperY": -53,
-					"middleX": 34,
-					"middleY": -43,
-					"lowerX": 9,
-					"lowerY": -34
+					"upperX": 29,
+					"upperY": -47,
+					"middleX": 35,
+					"middleY": -38,
+					"lowerX": 11,
+					"lowerY": -30
 				},
 				"attackClimaxFrame": 7,
 				"projectile": "h7/projectiles/H7CabirProjectile_s85.json"
 			}
 		},
 		"sound": {
-			"attack": "h7/succubus_attacklaunchmelee.ogg",
-			"shoot": "h7/succubus_attacklaunchranged.ogg",
-			"defend": "h7/succubus_defend.ogg",
-			"wince": "h7/succubus_hit.ogg",
-			"killed": "h7/succubus_die.ogg",
-			"move": "h7/succubus_flyloop1.ogg",
-			"startMoving": "h7/succubus_flystart.ogg",
-			"endMoving": "h7/succubus_flyend.ogg"
+			"attack": "h7/inferno/Succubus_attack",
+			"shoot": "h7/inferno/Succubus_shoot",
+			"defend": "h7/inferno/Succubus_defend",
+			"wince": "h7/inferno/Succubus_wince",
+			"killed": "h7/inferno/Succubus_killed",
+			"move": "h7/inferno/Succubus_move",
+			"startMoving": "h7/inferno/Succubus_startMoving",
+			"endMoving": "h7/inferno/Succubus_endMoving"
 		},
-		"shots": 20,
+		"shots": 19,
+		"upgrades": [
+			"h7InfernoLilim"
+		],
 		"stackExperience": [
 			{
 				"bonus": {
@@ -3637,16 +3781,16 @@
 					"subtype": "attack"
 				},
 				"values": [
+					0,
+					1,
 					1,
 					2,
+					2,
+					2,
 					3,
-					4,
-					4,
-					5,
-					6,
-					7,
-					8,
-					9
+					3,
+					3,
+					4
 				]
 			},
 			{
@@ -3656,15 +3800,15 @@
 				},
 				"values": [
 					1,
+					1,
+					1,
 					2,
 					2,
 					3,
+					3,
+					3,
 					4,
-					5,
-					6,
-					7,
-					8,
-					9
+					4
 				]
 			},
 			{
@@ -3674,15 +3818,15 @@
 				},
 				"values": [
 					0,
+					0,
+					1,
+					1,
 					1,
 					2,
+					2,
 					3,
-					4,
-					5,
-					5,
-					6,
-					7,
-					8
+					3,
+					3
 				]
 			},
 			{
@@ -3691,16 +3835,16 @@
 					"subtype": "creatureDamageMax"
 				},
 				"values": [
+					0,
+					1,
+					1,
 					1,
 					2,
+					2,
+					2,
 					3,
-					4,
-					5,
-					6,
-					7,
-					8,
-					8,
-					9
+					3,
+					4
 				]
 			},
 			{
@@ -3741,7 +3885,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
 				},
 				"values": [
 					false,
@@ -3759,7 +3903,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
 				},
 				"values": [
 					false,
@@ -4831,7 +4975,7 @@
 			},
 			"resDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "02darkSchool",
+				"subtype": "darkSchool",
 				"val": 50,
 				"description": "{Darkness Resistance}\nTakes half damage from Dark."
 			},

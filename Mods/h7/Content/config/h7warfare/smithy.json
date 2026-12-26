@@ -348,7 +348,9 @@
 										"core:overlord",
 										"core:warlock",
 										"highlands-town.04modern:bwarlord",
-										"highlands-town.04modern:bpyromancer"
+										"highlands-town.04modern:bpyromancer",
+										"core:demoniac",
+										"core:heretic"
 									]
 								}
 							],
@@ -370,13 +372,13 @@
 								}
 							]
 						},
-						"message": "{H7 Memorial Blacksmith}\nOnly heroes of the seven H7 factions (Haven, Academy, Necropolis, Stronghold, Sylvan, Dungeon, Fortress) can swap in their own faction's warfare units, and your hero belongs to none of these seven."
+						"message": "{H7 Memorial Blacksmith}\nOnly heroes of the nine H7 factions (Haven, Academy, Necropolis, Stronghold, Sylvan, Dungeon, Fortress, Inferno, Sanctuary) can swap in their own faction's warfare units, and your hero belongs to none of these nine."
 					},
 					{
 						"appearChance": {
 							"dice": 1,
 							"min": 0,
-							"max": 13
+							"max": 11
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -415,8 +417,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 13,
-							"max": 28
+							"min": 11,
+							"max": 22
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -455,8 +457,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 28,
-							"max": 42
+							"min": 22,
+							"max": 33
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -495,8 +497,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 42,
-							"max": 56
+							"min": 33,
+							"max": 44
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -535,8 +537,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 56,
-							"max": 70
+							"min": 44,
+							"max": 56
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -575,8 +577,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 70,
-							"max": 85
+							"min": 56,
+							"max": 67
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -615,8 +617,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 85,
-							"max": 100
+							"min": 67,
+							"max": 78
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -648,6 +650,153 @@
 							},
 							{
 								"type": "heroes-memorial.h7:h7FortressFireGiant",
+								"amount": 4
+							}
+						]
+					},
+					{
+						"limiter": {
+							"heroClasses": [
+								"core:demoniac",
+								"core:heretic"
+							],
+							"anyOf": [
+								{
+									"secondary": {
+										"artillery": 1
+									}
+								},
+								{
+									"secondary": {
+										"ballistics": 1
+									}
+								},
+								{
+									"secondary": {
+										"firstAid": 1
+									}
+								}
+							]
+						},
+						"bonuses": [
+							{
+								"type": "heroes-memorial.h7:H7_WARFARE_MARK_H7C",
+								"stacking": "h7WfFaction",
+								"val": 8,
+								"duration": "PERMANENT",
+								"hidden": true
+							}
+						],
+						"message": "{H7 Memorial Blacksmith}\nYour hero is of the Inferno: at the start of combat you switch to the Inferno's H7 Warfare Units — Breeder (Ballista slot), Akuma (Tent slot), Hellfire Bloater (Catapult slot)."
+					},
+					{
+						"appearChance": {
+							"dice": 1,
+							"min": 78,
+							"max": 89
+						},
+						"limiter": {
+							"heroLevel": 999
+						},
+						"guards": [
+							{
+								"type": "heroes-memorial.h7:h7InfernoHornedDemon",
+								"amount": 54
+							},
+							{
+								"type": "heroes-memorial.h7:h7NeutralLilim",
+								"amount": 30
+							},
+							{
+								"type": "heroes-memorial.h7:h7InfernoHellHound",
+								"amount": 23
+							},
+							{
+								"type": "heroes-memorial.h7:h7InfernoHellSpider",
+								"amount": 13
+							},
+							{
+								"type": "heroes-memorial.h7:h7NeutralJuggernaut",
+								"amount": 10
+							},
+							{
+								"type": "heroes-memorial.h7:h7NeutralEfreet",
+								"amount": 7
+							},
+							{
+								"type": "heroes-memorial.h7:h7InfernoDevil",
+								"amount": 4
+							}
+						]
+					},
+					{
+						"limiter": {
+							"heroLevel": 999,
+							"anyOf": [
+								{
+									"secondary": {
+										"artillery": 1
+									}
+								},
+								{
+									"secondary": {
+										"ballistics": 1
+									}
+								},
+								{
+									"secondary": {
+										"firstAid": 1
+									}
+								}
+							]
+						},
+						"bonuses": [
+							{
+								"type": "heroes-memorial.h7:H7_WARFARE_MARK_H7C",
+								"stacking": "h7WfFaction",
+								"val": 9,
+								"duration": "PERMANENT",
+								"hidden": true
+							}
+						],
+						"message": "{H7 Memorial Blacksmith}\nYour hero is of the Sanctuary: at the start of combat you switch to the Sanctuary's H7 Warfare Units — Anemone (Ballista slot), Sea Serpent (Catapult slot) (the Ammo Cart and First Aid Tent slots keep the original machines)."
+					},
+					{
+						"appearChance": {
+							"dice": 1,
+							"min": 89,
+							"max": 100
+						},
+						"limiter": {
+							"heroLevel": 999
+						},
+						"guards": [
+							{
+								"type": "heroes-memorial.h7:h7SanctuarySharkWarrior",
+								"amount": 56
+							},
+							{
+								"type": "heroes-memorial.h7:h7NeutralKappa",
+								"amount": 32
+							},
+							{
+								"type": "heroes-memorial.h7:h7SanctuaryNagaFisher",
+								"amount": 24
+							},
+							{
+								"type": "heroes-memorial.h7:h7SanctuarySawaonna",
+								"amount": 16
+							},
+							{
+								"type": "heroes-memorial.h7:h7SanctuaryOceanGuard",
+								"amount": 12
+							},
+							{
+								"type": "heroes-memorial.h7:h7SanctuaryRonin",
+								"amount": 8
+							},
+							{
+								"type": "heroes-memorial.h7:h7SanctuaryUnagi",
 								"amount": 4
 							}
 						]

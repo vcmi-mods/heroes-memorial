@@ -2221,7 +2221,7 @@
 					"lowerY": -65
 				},
 				"attackClimaxFrame": 6,
-				"projectile": "h7/projectiles/H7FireElementalProjectile_s85.json"
+				"projectile": "h7/warfare/projectiles/h7wfFireCannonShot.json"
 			}
 		},
 		"sound": {
@@ -2306,13 +2306,736 @@
 					"lowerY": -65
 				},
 				"attackClimaxFrame": 6,
-				"projectile": "h7/projectiles/H7FireElementalProjectile_s85.json"
+				"projectile": "h7/warfare/projectiles/h7wfFireCannonShot.json"
 			}
 		},
 		"sound": {
 			"shoot": "h7/warfare/building_fire_cannon_attack.ogg",
 			"wince": "h7/warfare/building_fire_cannon_hit.ogg",
 			"killed": "h7/warfare/building_fire_cannon_die.ogg"
+		}
+	},
+	"h7WarfareBreeder": {
+		"name": {
+			"singular": "Breeder",
+			"plural": "Breeders"
+		},
+		"description": "The Breeder of the Inferno, which spits burning missiles.\n\nH7 Warfare Unit: when an Inferno hero has received the Ballista slot token at the H7 Memorial Blacksmith and knows Artillery, it replaces the standard Ballista at the start of combat (level: Basic Artillery 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together; the Undead King's Reaper Arts count as all three). At level 5 its shots become Hell Breath and hit all foes in a 3×3 area. If it dies, the standard Ballista is lost too.",
+		"faction": "neutral",
+		"special": true,
+		"excludeFromRandomization": true,
+		"level": 5,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 5,
+		"hitPoints": 333,
+		"attack": 8,
+		"defense": 14,
+		"damage": {
+			"min": 3,
+			"max": 4
+		},
+		"doubleWide": true,
+		"fightValue": 650,
+		"aiValue": 600,
+		"growth": 0,
+		"abilities": {
+			"siegeWeapon": {
+				"type": "SIEGE_WEAPON"
+			},
+			"h7WarfareLink": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareLink",
+				"hidden": true,
+				"description": "~"
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"cpuControlled": {
+				"type": "CPU_CONTROLLED",
+				"hidden": true
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"description": "{War Machine}\nWar machines cannot retaliate."
+			},
+			"noRangedRetaliation": {
+				"type": "BLOCKS_RANGED_RETALIATION",
+				"hidden": true
+			},
+			"h7wfBallistaK": {
+				"type": "heroes-memorial.h7:H7_WARFARE_MARK_H7C",
+				"stacking": "h7WfBallistaK",
+				"val": 5,
+				"valueType": "BASE_NUMBER",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Breeder/battle.json",
+			"iconLarge": "h7/inferno/icons/h7WarfareBreeder_large.png",
+			"iconSmall": "h7/inferno/icons/h7WarfareBreeder_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 54,
+					"upperY": -52,
+					"middleX": 65,
+					"middleY": -43,
+					"lowerX": 45,
+					"lowerY": -35
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/H7FireElementalProjectile.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/inferno/Breeder_attack",
+			"wince": "h7/warfare/building_spitting_spider_hit.ogg",
+			"killed": "h7/warfare/building_spitting_spider_die.ogg",
+			"shoot": "h7/inferno/Breeder_attack"
+		},
+		"shots": 24
+	},
+	"h7WarfareBreeder5": {
+		"name": {
+			"singular": "Breeder",
+			"plural": "Breeders"
+		},
+		"description": "The Breeder of the Inferno, which spits burning missiles.\n\nH7 Warfare Unit: when an Inferno hero has received the Ballista slot token at the H7 Memorial Blacksmith and knows Artillery, it replaces the standard Ballista at the start of combat (level: Basic Artillery 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together; the Undead King's Reaper Arts count as all three). At level 5 its shots become Hell Breath and hit all foes in a 3×3 area. If it dies, the standard Ballista is lost too.",
+		"faction": "neutral",
+		"special": true,
+		"excludeFromRandomization": true,
+		"level": 5,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 5,
+		"hitPoints": 333,
+		"attack": 8,
+		"defense": 14,
+		"damage": {
+			"min": 3,
+			"max": 4
+		},
+		"doubleWide": true,
+		"fightValue": 650,
+		"aiValue": 600,
+		"growth": 0,
+		"abilities": {
+			"siegeWeapon": {
+				"type": "SIEGE_WEAPON"
+			},
+			"h7WarfareLink": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareLink",
+				"hidden": true,
+				"description": "~"
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"cpuControlled": {
+				"type": "CPU_CONTROLLED",
+				"hidden": true
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"description": "{War Machine}\nWar machines cannot retaliate."
+			},
+			"noRangedRetaliation": {
+				"type": "BLOCKS_RANGED_RETALIATION",
+				"hidden": true
+			},
+			"h7wfBallistaK": {
+				"type": "heroes-memorial.h7:H7_WARFARE_MARK_H7C",
+				"stacking": "h7WfBallistaK",
+				"val": 5,
+				"valueType": "BASE_NUMBER",
+				"hidden": true
+			},
+			"hellBreath": {
+				"type": "SPELL_LIKE_ATTACK",
+				"subtype": "h7wfHellBreath",
+				"val": 0,
+				"icon": "h7/abilities/h7wfHellBreath",
+				"description": "{Hell Breath}\nIts shot hits all foes in a 3×3 area."
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Breeder/battle.json",
+			"iconLarge": "h7/inferno/icons/h7WarfareBreeder_large.png",
+			"iconSmall": "h7/inferno/icons/h7WarfareBreeder_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 54,
+					"upperY": -52,
+					"middleX": 65,
+					"middleY": -43,
+					"lowerX": 45,
+					"lowerY": -35
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/H7FireElementalProjectile.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/inferno/Breeder_attack",
+			"wince": "h7/warfare/building_spitting_spider_hit.ogg",
+			"killed": "h7/warfare/building_spitting_spider_die.ogg",
+			"shoot": "h7/inferno/Breeder_attack"
+		},
+		"shots": 24
+	},
+	"h7WarfareAkuma": {
+		"name": {
+			"singular": "Akuma",
+			"plural": "Akuma"
+		},
+		"description": "The Akuma of the Inferno, whose blasphemies break the enemy's spirit.\n\nH7 Warfare Unit: when an Inferno hero has received the First Aid Tent slot token at the H7 Memorial Blacksmith and knows First Aid, it replaces the standard First Aid Tent at the start of combat (level: Basic First Aid 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together; the Undead King's Reaper Arts count as all three). It does not heal, so the hero has no tent healing while it serves. If it dies, the standard First Aid Tent is lost too.",
+		"faction": "neutral",
+		"special": true,
+		"excludeFromRandomization": true,
+		"level": 0,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 5,
+		"hitPoints": 100,
+		"attack": 0,
+		"defense": 0,
+		"damage": {
+			"min": 0,
+			"max": 0
+		},
+		"doubleWide": false,
+		"fightValue": 10,
+		"aiValue": 300,
+		"growth": 0,
+		"abilities": {
+			"siegeWeapon": {
+				"type": "SIEGE_WEAPON"
+			},
+			"h7WarfareLink": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareLink",
+				"hidden": true,
+				"description": "~"
+			},
+			"cast": {
+				"type": "SPELLCASTER",
+				"subtype": "heroes-memorial.h7:h7wfProfane",
+				"val": 0,
+				"icon": "h7/abilities/h7wfProfane",
+				"description": "{Blasphemy}\n2 rounds: Morale -1/1/2/2, Fire +5/10/10/10%."
+			},
+			"casts": {
+				"type": "CASTS",
+				"val": 999,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Akuma/battle.json",
+			"iconLarge": "h7/inferno/icons/h7WarfareAkuma_large.png",
+			"iconSmall": "h7/inferno/icons/h7WarfareAkuma_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"defend": "h7/inferno/Akuma_wince",
+			"wince": "h7/inferno/Akuma_wince",
+			"killed": "h7/inferno/Akuma_killed"
+		}
+	},
+	"h7WarfareHellfireBloater": {
+		"name": {
+			"singular": "Hellfire Bloater",
+			"plural": "Hellfire Bloaters"
+		},
+		"description": "The Hellfire Bloater, whose acid breath eats away at fortifications.\n\nH7 Warfare Unit: when an Inferno hero has received the Catapult slot token at the H7 Memorial Blacksmith and knows Engineering, it replaces the standard Catapult in sieges (level: Basic Engineering 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together; the Undead King's Reaper Arts count as all three). At level 5 it fires one extra shot per round. A Catapult is never lost when destroyed.",
+		"faction": "neutral",
+		"special": true,
+		"excludeFromRandomization": true,
+		"level": 0,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 0,
+		"hitPoints": 1667,
+		"attack": 10,
+		"defense": 19,
+		"damage": {
+			"min": 0,
+			"max": 0
+		},
+		"doubleWide": true,
+		"fightValue": 10,
+		"aiValue": 500,
+		"growth": 0,
+		"abilities": {
+			"siegeWeapon": {
+				"type": "SIEGE_WEAPON"
+			},
+			"h7WarfareLink": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareLink",
+				"hidden": true,
+				"description": "~"
+			},
+			"noDistancePenalty": {
+				"type": "NO_DISTANCE_PENALTY",
+				"hidden": true
+			},
+			"siegeMachine": {
+				"type": "CATAPULT",
+				"subtype": "catapultShot",
+				"description": "{Siege}\nAttacks fortifications only; auto-fires on Defend."
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Bloater/battle.json",
+			"iconLarge": "h7/inferno/icons/h7WarfareHellfireBloater_large.png",
+			"iconSmall": "h7/inferno/icons/h7WarfareHellfireBloater_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 68,
+					"upperY": -58,
+					"middleX": 71,
+					"middleY": -51,
+					"lowerX": 50,
+					"lowerY": -46
+				},
+				"attackClimaxFrame": 4,
+				"projectile": "h7/projectiles/h7InfBile.json"
+			}
+		},
+		"sound": {
+			"shoot": "h7/warfare/building_cave_wyvern_attack.ogg",
+			"wince": "h7/warfare/building_cave_wyvern_hit.ogg",
+			"killed": "h7/warfare/building_cave_wyvern_die.ogg"
+		}
+	},
+	"h7WarfareHellfireBloater5": {
+		"name": {
+			"singular": "Hellfire Bloater",
+			"plural": "Hellfire Bloaters"
+		},
+		"description": "The Hellfire Bloater, whose acid breath eats away at fortifications.\n\nH7 Warfare Unit: when an Inferno hero has received the Catapult slot token at the H7 Memorial Blacksmith and knows Engineering, it replaces the standard Catapult in sieges (level: Basic Engineering 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together; the Undead King's Reaper Arts count as all three). At level 5 it fires one extra shot per round. A Catapult is never lost when destroyed.",
+		"faction": "neutral",
+		"special": true,
+		"excludeFromRandomization": true,
+		"level": 0,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 0,
+		"hitPoints": 1667,
+		"attack": 10,
+		"defense": 19,
+		"damage": {
+			"min": 0,
+			"max": 0
+		},
+		"doubleWide": true,
+		"fightValue": 10,
+		"aiValue": 500,
+		"growth": 0,
+		"abilities": {
+			"siegeWeapon": {
+				"type": "SIEGE_WEAPON"
+			},
+			"h7WarfareLink": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareLink",
+				"hidden": true,
+				"description": "~"
+			},
+			"noDistancePenalty": {
+				"type": "NO_DISTANCE_PENALTY",
+				"hidden": true
+			},
+			"siegeMachine": {
+				"type": "CATAPULT",
+				"subtype": "heroes-memorial.h7:h7wfCatapultShot5",
+				"description": "{Siege}\nAttacks fortifications only; auto-fires on Defend."
+			}
+		},
+		"graphics": {
+			"animation": "h7/inferno/Bloater/battle.json",
+			"iconLarge": "h7/inferno/icons/h7WarfareHellfireBloater_large.png",
+			"iconSmall": "h7/inferno/icons/h7WarfareHellfireBloater_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 68,
+					"upperY": -58,
+					"middleX": 71,
+					"middleY": -51,
+					"lowerX": 50,
+					"lowerY": -46
+				},
+				"attackClimaxFrame": 4,
+				"projectile": "h7/projectiles/h7InfBile.json"
+			}
+		},
+		"sound": {
+			"shoot": "h7/warfare/building_cave_wyvern_attack.ogg",
+			"wince": "h7/warfare/building_cave_wyvern_hit.ogg",
+			"killed": "h7/warfare/building_cave_wyvern_die.ogg"
+		}
+	},
+	"h7WarfareAnemone": {
+		"name": {
+			"singular": "Anemone",
+			"plural": "Anemones"
+		},
+		"description": "During the time of the Shantiri Empire, priests often turned to the inhabitants of the Spirit World for help, among which were Anemones - the manifestations of the healing aspect of Shalassa. They accompanied the healers in their noble endeavor to save human lives and relieved the suffering of the wounded with their melodious songs and graceful dances. Given the opportunity to visit Ashan after hundreds of years of peaceful sleep, these noble spirits quickly resumed their usual duties, but times have changed, and now they have to use the power of water not only for healing.\n\nH7 Warfare Unit: when a Sanctuary hero has received the Ballista slot token at the H7 Memorial Blacksmith and knows Artillery, it replaces the standard Ballista at the start of combat (level: Basic Artillery 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together; the Undead King's Reaper Arts count as all three). After each action it heals all allies (except war machines and constructs) by 15, 23, 38 or 38 HP at level 2-5. If it dies, the standard Ballista is lost too.",
+		"faction": "neutral",
+		"special": true,
+		"excludeFromRandomization": true,
+		"level": 5,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 3,
+		"hitPoints": 292,
+		"attack": 17,
+		"defense": 21,
+		"damage": {
+			"min": 3,
+			"max": 4
+		},
+		"doubleWide": true,
+		"fightValue": 650,
+		"aiValue": 600,
+		"growth": 0,
+		"abilities": {
+			"siegeWeapon": {
+				"type": "SIEGE_WEAPON"
+			},
+			"h7WarfareLink": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareLink",
+				"hidden": true,
+				"description": "~"
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"cpuControlled": {
+				"type": "CPU_CONTROLLED",
+				"hidden": true
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"description": "{War Machine}\nWar machines cannot retaliate."
+			},
+			"noRangedRetaliation": {
+				"type": "BLOCKS_RANGED_RETALIATION",
+				"hidden": true
+			},
+			"h7wfBallistaK": {
+				"type": "heroes-memorial.h7:H7_WARFARE_MARK_H7C",
+				"stacking": "h7WfBallistaK",
+				"val": 5,
+				"valueType": "BASE_NUMBER",
+				"hidden": true
+			},
+			"h7SanSong": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "anemone"
+				},
+				"stacking": "h7San_anemone",
+				"icon": "h7/abilities/h7SanSong",
+				"description": "{Healing Song}\nAfter acting, heals allies by 15/23/38/38."
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/Anemone/battle.json",
+			"iconLarge": "h7/sanctuary/icons/h7WarfareAnemone_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7WarfareAnemone_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 73,
+					"upperY": -73,
+					"middleX": 57,
+					"middleY": -55,
+					"lowerX": 45,
+					"lowerY": -75
+				},
+				"attackClimaxFrame": 5,
+				"projectile": "h7/projectiles/A_Projectile_Water_Bullet.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_water_elemental_attack.ogg",
+			"shoot": "h7/creature_water_elemental_attack_ranged.ogg",
+			"wince": "h7/mermaid_hit.ogg",
+			"killed": "h7/mermaid_die.ogg"
+		},
+		"shots": 24
+	},
+	"h7WarfareSeaSerpent": {
+		"name": {
+			"singular": "Sea Serpent",
+			"plural": "Sea Serpents"
+		},
+		"description": "Rising above the battlefield, this fearsome monster instills genuine terror in the enemies of Shanria, but by the standards of Merfolks, it is only a child of a true lord of the deep. The Sea Serpents that live in the oceans of Thallan are so huge that they can easily swallow an entire ship without even noticing it. For some unknown reason, they sometimes leave their eggs near the settlements of Unagi, who consider such event as the greatest favor, and take care of the little serpents until they grow up enough to be set free.\n\nH7 Warfare Unit: when a Sanctuary hero has received the Catapult slot token at the H7 Memorial Blacksmith and knows Engineering, it replaces the standard Catapult in sieges (level: Basic Engineering 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together; the Undead King's Reaper Arts count as all three). At level 5 it fires one extra shot per round. A Catapult is never lost when destroyed.",
+		"faction": "neutral",
+		"special": true,
+		"excludeFromRandomization": true,
+		"level": 0,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 0,
+		"hitPoints": 1167,
+		"attack": 10,
+		"defense": 16,
+		"damage": {
+			"min": 0,
+			"max": 0
+		},
+		"doubleWide": true,
+		"fightValue": 10,
+		"aiValue": 500,
+		"growth": 0,
+		"abilities": {
+			"siegeWeapon": {
+				"type": "SIEGE_WEAPON"
+			},
+			"h7WarfareLink": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareLink",
+				"hidden": true,
+				"description": "~"
+			},
+			"noDistancePenalty": {
+				"type": "NO_DISTANCE_PENALTY",
+				"hidden": true
+			},
+			"siegeMachine": {
+				"type": "CATAPULT",
+				"subtype": "catapultShot",
+				"description": "{Siege}\nAttacks fortifications only; auto-fires on Defend."
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/SeaSerpent/battle.json",
+			"iconLarge": "h7/sanctuary/icons/h7WarfareSeaSerpent_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7WarfareSeaSerpent_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 82,
+					"upperY": -117,
+					"middleX": 114,
+					"middleY": -92,
+					"lowerX": 61,
+					"lowerY": -65
+				},
+				"attackClimaxFrame": 6,
+				"projectile": "h7/projectiles/h7SanSpout.json"
+			}
+		},
+		"sound": {
+			"shoot": "h7/creature_water_elemental_attack_ranged.ogg",
+			"wince": "h7/creature_kraken_hit.ogg",
+			"killed": "h7/creature_kraken_die.ogg"
+		}
+	},
+	"h7WarfareSeaSerpent5": {
+		"name": {
+			"singular": "Sea Serpent",
+			"plural": "Sea Serpents"
+		},
+		"description": "Rising above the battlefield, this fearsome monster instills genuine terror in the enemies of Shanria, but by the standards of Merfolks, it is only a child of a true lord of the deep. The Sea Serpents that live in the oceans of Thallan are so huge that they can easily swallow an entire ship without even noticing it. For some unknown reason, they sometimes leave their eggs near the settlements of Unagi, who consider such event as the greatest favor, and take care of the little serpents until they grow up enough to be set free.\n\nH7 Warfare Unit: when a Sanctuary hero has received the Catapult slot token at the H7 Memorial Blacksmith and knows Engineering, it replaces the standard Catapult in sieges (level: Basic Engineering 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together; the Undead King's Reaper Arts count as all three). At level 5 it fires one extra shot per round. A Catapult is never lost when destroyed.",
+		"faction": "neutral",
+		"special": true,
+		"excludeFromRandomization": true,
+		"level": 0,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 0,
+		"hitPoints": 1167,
+		"attack": 10,
+		"defense": 16,
+		"damage": {
+			"min": 0,
+			"max": 0
+		},
+		"doubleWide": true,
+		"fightValue": 10,
+		"aiValue": 500,
+		"growth": 0,
+		"abilities": {
+			"siegeWeapon": {
+				"type": "SIEGE_WEAPON"
+			},
+			"h7WarfareLink": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareLink",
+				"hidden": true,
+				"description": "~"
+			},
+			"noDistancePenalty": {
+				"type": "NO_DISTANCE_PENALTY",
+				"hidden": true
+			},
+			"siegeMachine": {
+				"type": "CATAPULT",
+				"subtype": "heroes-memorial.h7:h7wfCatapultShot5",
+				"description": "{Siege}\nAttacks fortifications only; auto-fires on Defend."
+			}
+		},
+		"graphics": {
+			"animation": "h7/sanctuary/SeaSerpent/battle.json",
+			"iconLarge": "h7/sanctuary/icons/h7WarfareSeaSerpent_large.png",
+			"iconSmall": "h7/sanctuary/icons/h7WarfareSeaSerpent_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 82,
+					"upperY": -117,
+					"middleX": 114,
+					"middleY": -92,
+					"lowerX": 61,
+					"lowerY": -65
+				},
+				"attackClimaxFrame": 6,
+				"projectile": "h7/projectiles/h7SanSpout.json"
+			}
+		},
+		"sound": {
+			"shoot": "h7/creature_water_elemental_attack_ranged.ogg",
+			"wince": "h7/creature_kraken_hit.ogg",
+			"killed": "h7/creature_kraken_die.ogg"
 		}
 	}
 }

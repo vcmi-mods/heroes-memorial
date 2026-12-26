@@ -13,7 +13,7 @@ function Script:apply(mechanics, server, target)
 	local main = target[1] and target[1].unit
 	if caster == nil or not caster:isAlive() or main == nil then return end
 	local raw = L.attackDamage(server, caster, main, self.pct or 100, false)
-	local dealt = L.hit(server, battle, main, math.floor(raw * (100 - L.schoolReduction(main, "02darkSchool")) / 100), self.animation, self.sound) or 0
+	local dealt = L.hit(server, battle, main, math.floor(raw * (100 - L.schoolReduction(main, "darkSchool")) / 100), self.animation, self.sound) or 0
 	if main:isAlive() then
 		L.removeByStacking(server, battle, main, "H6_CURSED_H6C", "h6SpectralCurse")
 		server:addUnitBonus(battle, main, { type = "H6_CURSED_H6C", val = caster:unitID() + 1, duration = ENUM.BonusDuration.nTurns,

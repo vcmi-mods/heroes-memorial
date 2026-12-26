@@ -1110,12 +1110,12 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:lightMagic": 1
+								"heroes-memorial:memorialLightMagic": 1
 							},
 							"noneOf": [
 								{
 									"secondary": {
-										"tears-of-ashan:lightMagic": 2
+										"heroes-memorial:memorialLightMagic": 2
 									}
 								}
 							]
@@ -1244,12 +1244,12 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:lightMagic": 2
+								"heroes-memorial:memorialLightMagic": 2
 							},
 							"noneOf": [
 								{
 									"secondary": {
-										"tears-of-ashan:lightMagic": 3
+										"heroes-memorial:memorialLightMagic": 3
 									}
 								}
 							]
@@ -1378,7 +1378,7 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:lightMagic": 3
+								"heroes-memorial:memorialLightMagic": 3
 							}
 						},
 						"bonuses": [
@@ -1505,12 +1505,12 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:darkMagic": 1
+								"heroes-memorial:memorialDarkMagic": 1
 							},
 							"noneOf": [
 								{
 									"secondary": {
-										"tears-of-ashan:darkMagic": 2
+										"heroes-memorial:memorialDarkMagic": 2
 									}
 								}
 							]
@@ -1611,12 +1611,12 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:darkMagic": 2
+								"heroes-memorial:memorialDarkMagic": 2
 							},
 							"noneOf": [
 								{
 									"secondary": {
-										"tears-of-ashan:darkMagic": 3
+										"heroes-memorial:memorialDarkMagic": 3
 									}
 								}
 							]
@@ -1717,7 +1717,7 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:darkMagic": 3
+								"heroes-memorial:memorialDarkMagic": 3
 							}
 						},
 						"bonuses": [
@@ -2553,12 +2553,12 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:lightMagic": 1
+								"heroes-memorial:memorialLightMagic": 1
 							},
 							"noneOf": [
 								{
 									"secondary": {
-										"tears-of-ashan:lightMagic": 2
+										"heroes-memorial:memorialLightMagic": 2
 									}
 								}
 							]
@@ -2617,12 +2617,12 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:lightMagic": 2
+								"heroes-memorial:memorialLightMagic": 2
 							},
 							"noneOf": [
 								{
 									"secondary": {
-										"tears-of-ashan:lightMagic": 3
+										"heroes-memorial:memorialLightMagic": 3
 									}
 								}
 							]
@@ -2681,7 +2681,7 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:lightMagic": 3
+								"heroes-memorial:memorialLightMagic": 3
 							}
 						},
 						"bonuses": [
@@ -2738,12 +2738,12 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:darkMagic": 1
+								"heroes-memorial:memorialDarkMagic": 1
 							},
 							"noneOf": [
 								{
 									"secondary": {
-										"tears-of-ashan:darkMagic": 2
+										"heroes-memorial:memorialDarkMagic": 2
 									}
 								}
 							]
@@ -2816,12 +2816,12 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:darkMagic": 2
+								"heroes-memorial:memorialDarkMagic": 2
 							},
 							"noneOf": [
 								{
 									"secondary": {
-										"tears-of-ashan:darkMagic": 3
+										"heroes-memorial:memorialDarkMagic": 3
 									}
 								}
 							]
@@ -2894,7 +2894,7 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:darkMagic": 3
+								"heroes-memorial:memorialDarkMagic": 3
 							}
 						},
 						"bonuses": [
@@ -3447,12 +3447,12 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:lightMagic": 2
+								"heroes-memorial:memorialLightMagic": 2
 							},
 							"noneOf": [
 								{
 									"secondary": {
-										"tears-of-ashan:lightMagic": 3
+										"heroes-memorial:memorialLightMagic": 3
 									}
 								}
 							]
@@ -3518,7 +3518,7 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:lightMagic": 3
+								"heroes-memorial:memorialLightMagic": 3
 							}
 						},
 						"bonuses": [
@@ -3603,12 +3603,12 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:darkMagic": 2
+								"heroes-memorial:memorialDarkMagic": 2
 							},
 							"noneOf": [
 								{
 									"secondary": {
-										"tears-of-ashan:darkMagic": 3
+										"heroes-memorial:memorialDarkMagic": 3
 									}
 								}
 							]
@@ -3660,7 +3660,7 @@
 								}
 							],
 							"secondary": {
-								"tears-of-ashan:darkMagic": 3
+								"heroes-memorial:memorialDarkMagic": 3
 							}
 						},
 						"bonuses": [

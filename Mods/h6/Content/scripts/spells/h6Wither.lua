@@ -48,7 +48,7 @@ function Script:apply(mechanics, server, target)
 	local main = target[1] and target[1].unit
 	if caster == nil or not caster:isAlive() or main == nil then return end
 	local raw = L.attackDamage(server, caster, main, self.pct or 100, false)
-	local amount = math.floor(raw * (100 - L.schoolReduction(main, "02darkSchool")) / 100)
+	local amount = math.floor(raw * (100 - L.schoolReduction(main, "darkSchool")) / 100)
 	local dealt = L.hit(server, battle, main, amount, self.animation, self.sound) or 0
 	if main:isAlive() and dealt > 0 then
 		local tag = "h6Wither" .. tostring(caster:getSide())
@@ -107,7 +107,7 @@ function Script:getHealthChange(mechanics, spellTarget)
 		local main = first and first.unit
 		if caster == nil or not caster:isAlive() or main == nil then return zero end
 		local raw = hcMeanAttack(caster, main, self.pct or 100, false)
-		local d, killed = hcHit(main, math.floor(raw * (100 - L.schoolReduction(main, "02darkSchool")) / 100))
+		local d, killed = hcHit(main, math.floor(raw * (100 - L.schoolReduction(main, "darkSchool")) / 100))
 		return { hpDelta = -d, unitsDelta = -killed }
 	end)
 	if ok and result then return result end

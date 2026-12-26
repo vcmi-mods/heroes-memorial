@@ -1,0 +1,51 @@
+// Moves the memorial content to the schools, marker and skills of Tears of Ashan (generated)
+{
+	"heroes-memorial.h4:h4HolyCrown": {
+		"bonuses": {
+			"school_light": {
+				"subtype": "tears-of-ashan:spellSchool.01lightSchool"
+			},
+			"prot_dark": {
+				"subtype": "tears-of-ashan:spellSchool.02darkSchool"
+			},
+			"guard": {
+				"addInfo": {
+					"schools": [
+						"tears-of-ashan:01lightSchool"
+					]
+				}
+			}
+		}
+	},
+	"heroes-memorial.h4:h4VampiricAmulet": {
+		"bonuses": {
+			"school_dark": {
+				"subtype": "tears-of-ashan:spellSchool.02darkSchool"
+			},
+			"prot_light": {
+				"subtype": "tears-of-ashan:spellSchool.01lightSchool"
+			},
+			"guard": {
+				"addInfo": {
+					"schools": [
+						"tears-of-ashan:02darkSchool"
+					]
+				}
+			}
+		}
+	},
+	"heroes-memorial.h4:h4RodOfChaos": {
+		"bonuses": {
+			"prot_light": {
+				"subtype": "tears-of-ashan:spellSchool.01lightSchool"
+			}
+		}
+	},
+	"heroes-memorial.h4:h4OrbOfSummoning": {
+		"bonuses": {
+			"prot_dark": {
+				"subtype": "tears-of-ashan:spellSchool.02darkSchool"
+			}
+		}
+	}
+}

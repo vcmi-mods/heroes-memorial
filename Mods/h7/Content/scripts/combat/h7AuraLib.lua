@@ -11,6 +11,7 @@
 local Proxy = require("lib/kadAiProxy")   -- Round 352: precise bonus removal (removal ignores the stacking group, see removeExact)
 local Imm = require("heroes-memorial.h7:combat/h7ImmuneLib")
 
+local Schools = require("heroes-memorial:lib/memorialSchools")
 local M = {}
 
 M.MOD = "heroes-memorial.h7"
@@ -154,7 +155,11 @@ M.KINDS = {
 	},
 	h7HeartOfDarkness = {
 		self = true, show = "H7_AURA_HEARTDARK_H7C",
-		eff = function(v) return { { type = "SPELL_DAMAGE_REDUCTION", subtype = "tears-of-ashan:spellSchool.01lightSchool", val = v } } end
+		eff = function(v)
+			local out = {}
+			for _, id in ipairs(Schools.ids("lightSchool")) do table.insert(out, { type = "SPELL_DAMAGE_REDUCTION", subtype = id, val = v }) end
+			return out
+		end
 	},
 	h7SHIELDING = {
 		self = false, show = "H7_AURA_SHIELD_H7C",

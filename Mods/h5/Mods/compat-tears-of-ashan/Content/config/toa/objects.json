@@ -1,0 +1,267 @@
+// Moves the memorial content to the schools, marker and skills of Tears of Ashan (generated)
+{
+	"heroes-memorial.h5:h5MemorialMagicHigh": {
+		"types": {
+			"h5MemorialMagicHigh": {
+				"rewards": {
+					"modify@13": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialLightMagic": 0,
+								"tears-of-ashan:lightMagic": 1
+							},
+							"noneOf": {
+								"modify@1": {
+									"secondary": {
+										"heroes-memorial:memorialLightMagic": 0,
+										"tears-of-ashan:lightMagic": 2
+									}
+								}
+							}
+						}
+					},
+					"modify@14": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialLightMagic": 0,
+								"tears-of-ashan:lightMagic": 2
+							},
+							"noneOf": {
+								"modify@1": {
+									"secondary": {
+										"heroes-memorial:memorialLightMagic": 0,
+										"tears-of-ashan:lightMagic": 3
+									}
+								}
+							}
+						}
+					},
+					"modify@15": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialLightMagic": 0,
+								"tears-of-ashan:lightMagic": 3
+							}
+						}
+					},
+					"modify@16": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialDarkMagic": 0,
+								"tears-of-ashan:darkMagic": 1
+							},
+							"noneOf": {
+								"modify@1": {
+									"secondary": {
+										"heroes-memorial:memorialDarkMagic": 0,
+										"tears-of-ashan:darkMagic": 2
+									}
+								}
+							}
+						}
+					},
+					"modify@17": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialDarkMagic": 0,
+								"tears-of-ashan:darkMagic": 2
+							},
+							"noneOf": {
+								"modify@1": {
+									"secondary": {
+										"heroes-memorial:memorialDarkMagic": 0,
+										"tears-of-ashan:darkMagic": 3
+									}
+								}
+							}
+						}
+					},
+					"modify@18": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialDarkMagic": 0,
+								"tears-of-ashan:darkMagic": 3
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"heroes-memorial.h5:h5MemorialMagicMid": {
+		"types": {
+			"h5MemorialMagicMid": {
+				"rewards": {
+					"modify@13": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialLightMagic": 0,
+								"tears-of-ashan:lightMagic": 1
+							},
+							"noneOf": {
+								"modify@1": {
+									"secondary": {
+										"heroes-memorial:memorialLightMagic": 0,
+										"tears-of-ashan:lightMagic": 2
+									}
+								}
+							}
+						}
+					},
+					"modify@14": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialLightMagic": 0,
+								"tears-of-ashan:lightMagic": 2
+							},
+							"noneOf": {
+								"modify@1": {
+									"secondary": {
+										"heroes-memorial:memorialLightMagic": 0,
+										"tears-of-ashan:lightMagic": 3
+									}
+								}
+							}
+						}
+					},
+					"modify@15": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialLightMagic": 0,
+								"tears-of-ashan:lightMagic": 3
+							}
+						}
+					},
+					"modify@16": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialDarkMagic": 0,
+								"tears-of-ashan:darkMagic": 1
+							},
+							"noneOf": {
+								"modify@1": {
+									"secondary": {
+										"heroes-memorial:memorialDarkMagic": 0,
+										"tears-of-ashan:darkMagic": 2
+									}
+								}
+							}
+						}
+					},
+					"modify@17": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialDarkMagic": 0,
+								"tears-of-ashan:darkMagic": 2
+							},
+							"noneOf": {
+								"modify@1": {
+									"secondary": {
+										"heroes-memorial:memorialDarkMagic": 0,
+										"tears-of-ashan:darkMagic": 3
+									}
+								}
+							}
+						}
+					},
+					"modify@18": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialDarkMagic": 0,
+								"tears-of-ashan:darkMagic": 3
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"heroes-memorial.h5:h5MemorialMagicLow": {
+		"types": {
+			"h5MemorialMagicLow": {
+				"rewards": {
+					"modify@13": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialLightMagic": 0,
+								"tears-of-ashan:lightMagic": 1
+							},
+							"noneOf": {
+								"modify@1": {
+									"secondary": {
+										"heroes-memorial:memorialLightMagic": 0,
+										"tears-of-ashan:lightMagic": 2
+									}
+								}
+							}
+						}
+					},
+					"modify@14": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialLightMagic": 0,
+								"tears-of-ashan:lightMagic": 2
+							},
+							"noneOf": {
+								"modify@1": {
+									"secondary": {
+										"heroes-memorial:memorialLightMagic": 0,
+										"tears-of-ashan:lightMagic": 3
+									}
+								}
+							}
+						}
+					},
+					"modify@15": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialLightMagic": 0,
+								"tears-of-ashan:lightMagic": 3
+							}
+						}
+					},
+					"modify@16": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialDarkMagic": 0,
+								"tears-of-ashan:darkMagic": 1
+							},
+							"noneOf": {
+								"modify@1": {
+									"secondary": {
+										"heroes-memorial:memorialDarkMagic": 0,
+										"tears-of-ashan:darkMagic": 2
+									}
+								}
+							}
+						}
+					},
+					"modify@17": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialDarkMagic": 0,
+								"tears-of-ashan:darkMagic": 2
+							},
+							"noneOf": {
+								"modify@1": {
+									"secondary": {
+										"heroes-memorial:memorialDarkMagic": 0,
+										"tears-of-ashan:darkMagic": 3
+									}
+								}
+							}
+						}
+					},
+					"modify@18": {
+						"limiter": {
+							"secondary": {
+								"heroes-memorial:memorialDarkMagic": 0,
+								"tears-of-ashan:darkMagic": 3
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

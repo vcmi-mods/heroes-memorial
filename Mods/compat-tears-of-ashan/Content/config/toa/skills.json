@@ -1,0 +1,13 @@
+// Not offered to heroes: Tears of Ashan has its own Light Magic and Dark Magic
+{
+	"heroes-memorial:memorialLightMagic": {
+		"tags": {
+			"special": true
+		}
+	},
+	"heroes-memorial:memorialDarkMagic": {
+		"tags": {
+			"special": true
+		}
+	}
+}

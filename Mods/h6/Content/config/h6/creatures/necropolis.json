@@ -58,7 +58,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -314,7 +314,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -584,7 +584,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -813,7 +813,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -1094,7 +1094,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -1360,7 +1360,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -1634,7 +1634,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -1894,7 +1894,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -2227,7 +2227,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -2503,7 +2503,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -2776,7 +2776,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -3009,7 +3009,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -3331,7 +3331,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -3628,7 +3628,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -3921,7 +3921,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -4228,7 +4228,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"

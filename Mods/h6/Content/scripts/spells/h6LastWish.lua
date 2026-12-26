@@ -50,7 +50,7 @@ function Script:apply(mechanics, server, target)
 	local total, n = 0, 0
 	for _, u in pairs(hit) do
 		n = n + 1
-		local a = math.floor((self.per or 1250) * (100 - L.schoolReduction(u, "01lightSchool")) / 100)
+		local a = math.floor((self.per or 1250) * (100 - L.schoolReduction(u, "lightSchool")) / 100)
 		total = total + (L.hit(server, battle, u, a, self.animation, self.sound) or 0)
 	end
 	if not Proxy.trial(server) then server:removeUnit(battle, corpse) end   -- Round 419: the AI simulation does not remove corpses on the imaginary battlefield

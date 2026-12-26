@@ -1,0 +1,29 @@
+{
+	"name": "Heroes IV Memorial: Tears of Ashan",
+	"description": "Takes effect when Tears of Ashan is installed: Heroes IV spells, creatures and Magic Schools use its Light and Dark schools, skills and demon marker.",
+	"chinese": {
+		"name": "英雄无敌4纪念版：亚山之泪",
+		"description": "装了亚山之泪时生效：英雄无敌4的魔法、兵种和魔法学院改用它的光暗学派、技能和恶魔标记。"
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"depends": [
+		"tears-of-ashan"
+	],
+	"creatures": [
+		"config/toa/creatures.json"
+	],
+	"spells": [
+		"config/toa/spells.json"
+	],
+	"artifacts": [
+		"config/toa/artifacts.json"
+	],
+	"objects": [
+		"config/toa/objects.json"
+	]
+}

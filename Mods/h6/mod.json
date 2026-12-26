@@ -8,14 +8,13 @@
 		],
 		"description": "英雄无敌6的兵种、首领和首领宝屋、英雄魔法和兵种技能、种族能力异界之门和血怒，以及纪念魔法学院、换兵所和纪念圣殿。需要同时开启英雄无敌7纪念版子 mod（共用移动射手机制）。"
 	},
-	"version": "0.1.3",
+	"version": "0.1.4",
 	"author": "yche2990",
 	"modType": "Creatures",
 	"compatibility": {
 		"min": "1.8.0"
 	},
 	"depends": [
-		"tears-of-ashan",
 		"heroes-memorial.h7"
 	],
 	"creatures": [
@@ -55,9 +54,6 @@
 		"config/h6/scripts_racial.json",
 		"config/h6/scripts_integ.json",
 		"config/memorial/batteringRamScript.json"
-	],
-	"skills": [
-		"config/h6/skills_racial.json"
 	],
 	"bonuses": [
 		"config/h6/bonuses.json",
@@ -113,6 +109,61 @@
 			}
 		},
 		"bonuses": {
+			"perHero": {
+				"h6MemorialRage": {
+					"type": "heroes-memorial.h6:H6_RC_RAGE_ON_H6C",
+					"val": 3,
+					"limiters": [
+						"CREATURES_ONLY",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "heroes-memorial.h6:H6_BLOODRAGE_H6C"
+						}
+					],
+					"stacking": "h6RcRageOn",
+					"hidden": true
+				},
+				"h6MemorialRageCharge": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "heroes-memorial.h6:h6RcRageCharge",
+					"val": 0,
+					"hidden": true,
+					"propagator": "BATTLE_WIDE",
+					"stacking": "h6RcRageCharge",
+					"addInfo": {
+						"animation": "h6/spellfx/rc_rage",
+						"sound": "h6/spells/h6RcBloodrage",
+						"turns": 1
+					}
+				},
+				"h6MemorialGate": {
+					"type": "heroes-memorial.h6:H6_RC_GATE_ON_H6C",
+					"val": 1,
+					"limiters": [
+						"CREATURES_ONLY",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "heroes-memorial.h6:H6_GATING_H6C"
+						}
+					],
+					"stacking": "h6RcGateOn",
+					"hidden": true
+				},
+				"h6MemorialGateCharge": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "heroes-memorial.h6:h6RcGateCharge",
+					"val": 0,
+					"hidden": true,
+					"limiters": [
+						"CREATURES_ONLY",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "heroes-memorial.h6:H6_GATING_H6C"
+						}
+					],
+					"stacking": "h6RcGateCharge"
+				}
+			},
 			"global": {
 				"h6Evil_necropolis": {
 					"type": "H6_EVIL_H6C",

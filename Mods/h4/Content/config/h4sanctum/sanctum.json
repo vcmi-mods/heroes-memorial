@@ -304,7 +304,7 @@
 							},
 							{
 								"type": "SPELL_DAMAGE",
-								"subtype": "spellSchool.01lightSchool",
+								"subtype": "spellSchool.lightSchool",
 								"val": 50,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_life_1",
@@ -887,7 +887,7 @@
 							},
 							{
 								"type": "SPELL_DAMAGE",
-								"subtype": "spellSchool.02darkSchool",
+								"subtype": "spellSchool.darkSchool",
 								"val": 50,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_death_1",

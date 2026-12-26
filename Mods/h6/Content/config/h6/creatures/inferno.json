@@ -31,8 +31,32 @@
 			"h6InfernoDemented"
 		],
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -55,7 +79,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -258,8 +282,32 @@
 			"max": 6
 		},
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -282,7 +330,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -501,8 +549,32 @@
 			"h6InfernoCerberus"
 		],
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -536,7 +608,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -741,8 +813,32 @@
 			"max": 6
 		},
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -776,7 +872,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -990,8 +1086,32 @@
 		],
 		"shots": 24,
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -1033,7 +1153,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -1263,8 +1383,32 @@
 		},
 		"shots": 24,
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -1306,7 +1450,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -1577,8 +1721,32 @@
 		],
 		"shots": 24,
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -1606,7 +1774,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -1835,8 +2003,32 @@
 		},
 		"shots": 24,
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -1864,7 +2056,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -2118,8 +2310,32 @@
 			"h6InfernoLacerator"
 		],
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -2157,7 +2373,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -2400,8 +2616,32 @@
 			"max": 6
 		},
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -2439,7 +2679,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -2685,8 +2925,32 @@
 			"h6InfernoRavager"
 		],
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -2726,7 +2990,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -2967,8 +3231,32 @@
 			"max": 6
 		},
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -3008,7 +3296,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -3272,8 +3560,32 @@
 			"h6InfernoPitLord"
 		],
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -3336,7 +3648,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
@@ -3543,8 +3855,32 @@
 			"max": 3
 		},
 		"abilities": {
+			"memorialGateI": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingI",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
+			"memorialGateIII": {
+				"type": "SPELL",
+				"subtype": "heroes-memorial.h6:h6RcGatingIII",
+				"val": 0,
+				"addInfo": true,
+				"hidden": true,
+				"propagator": "HERO"
+			},
 			"toaDemonic": {
-				"type": "tears-of-ashan:DEMONIC",
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
 				"val": 1,
 				"hidden": true
 			},
@@ -3607,7 +3943,7 @@
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"

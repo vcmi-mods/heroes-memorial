@@ -8,7 +8,7 @@
 		],
 		"description": "把《英雄无敌》4、5、6、7 代的兵种、魔法、能力和地图物件搬进 VCMI，尽量贴近原作。每一代是一个子 mod，可以单独关闭（6 代需要 7 代，宝箱需要四代全开）。素材来自《英雄无敌》4、5、6、7 代原版（© Ubisoft），由作者渲染转换为 VCMI 格式；部分图标、头像、地图物件和战斗特效用 AI（OpenArt）制作或在原画基础上重绘。攻城槌脚本来自 Karyoplasma 的 batteringRam mod。非商业同人作品，与 Ubisoft 无关。"
 	},
-	"version": "0.1.8",
+	"version": "0.1.9",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/heroes-memorial",
 	"changelog": {
@@ -60,6 +60,19 @@
 			"Heroes VII status effects no longer play animations while the AI simulates a move; Tears of Ashan Poison counts as negative magic for Heroes VII immunities",
 			"Elemental Conflux H4 to H7: can now appear as a random dwelling, has a random map value, and takes at most a 2x2 footprint",
 			"New compatibility submods: the Xel and Citadel hero classes (Heroes 7.5 towns) can receive Dynasty Weapons"
+		],
+		"0.1.9": [
+			"Tears of Ashan is no longer required. The memorial now has its own Light and Dark spell schools (with spellbook tabs), Light Magic and Dark Magic skills, which its Magic Academies use, and its own demon marker",
+			"Without Tears of Ashan, Heroes V and VI orcs have Blood Rage and Heroes VI Inferno creatures have Gating (levels I to III) under any hero, and the Heroes V Elemental Conflux offers the four classic elements",
+			"With Tears of Ashan installed, compatibility submods switch on by themselves and everything works as before: its schools, skills, demon marker, Blood Rage, Gating and warcries are used, and the memorial's own two skills are not offered",
+			"Heroes VII: the Inferno and Sanctuary of Heroes 7.5 join as complete rosters with new units, abilities, warfare units and sanctum rewards. Inferno units replace the ones of the H3 Inferno at the exchanges; Sanctuary units are wandering neutrals, and serve the Sanctuary town when that Tears of Ashan submod is installed",
+			"Heroes VII: ten new spells of Heroes 7.5 taught at the Memorial Magic Academies",
+			"Heroes VII: the \"Move then Shoot\" action button of the mobile shooters was missing and is back",
+			"Fixed a battle freeze when a Titan or another shooter with spell-like shots hit a war machine replaced by a Heroes VII warfare unit",
+			"Heroes VII siege units: boulders land on the wall section they were aimed at",
+			"Corpses of 29 creatures of Heroes V and VII no longer keep glowing, smoking or standing",
+			"Hover outlines added for creatures that had none",
+			"Guarded chests of the Heroes VII demons hold a full stack of Lilims instead of a single one"
 		]
 	},
 	"modType": "Creatures",
@@ -76,6 +89,23 @@
 	"bonuses": [
 		"config/memorial/bonuses.json"
 	],
+	"skills": [
+		"config/memorial/skills.json"
+	],
+	"spellSchools": {
+		"lightSchool": {
+			"name": "Light",
+			"schoolBookmark": "memorial/schools/lightBookmark",
+			"schoolBorders": "memorial/schools/lightFrames",
+			"schoolHeader": "memorial/schools/lightHeader"
+		},
+		"darkSchool": {
+			"name": "Dark",
+			"schoolBookmark": "memorial/schools/darkBookmark",
+			"schoolBorders": "memorial/schools/darkFrames",
+			"schoolHeader": "memorial/schools/darkHeader"
+		}
+	},
 	"settings": {
 		"bonuses": {
 			"global": {

@@ -102,7 +102,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonAssassinExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -110,7 +110,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			}
@@ -268,7 +268,7 @@
 			{
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "spellSchool.02darkSchool",
+					"subtype": "spellSchool.darkSchool",
 					"stacking": "h6DungeonAssassinExpDark"
 				},
 				"values": [
@@ -385,7 +385,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonShadeExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -393,7 +393,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -406,7 +406,7 @@
 				"description": "{Poison Blade}\n+1 Dark dmg/unit, target -1 Speed for 3 rounds",
 				"addInfo": {
 					"per": 1,
-					"school": "02darkSchool",
+					"school": "darkSchool",
 					"spell": "heroes-memorial.h6:h6PoisonBlade",
 					"turns": 3,
 					"animation": "h6/dungeon/fx/poison"
@@ -566,7 +566,7 @@
 			{
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "spellSchool.02darkSchool",
+					"subtype": "spellSchool.darkSchool",
 					"stacking": "h6DungeonShadeExpDark"
 				},
 				"values": [
@@ -632,7 +632,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonStalkerExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -640,7 +640,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			}
@@ -883,7 +883,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonChakramDancerExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -891,7 +891,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -1202,7 +1202,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonShadowLurkerExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -1210,7 +1210,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			}
@@ -1392,7 +1392,7 @@
 			{
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "spellSchool.02darkSchool",
+					"subtype": "spellSchool.darkSchool",
 					"stacking": "h6DungeonShadowLurkerExpDark"
 				},
 				"values": [
@@ -1479,7 +1479,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonShadowWatcherExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -1487,7 +1487,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -1707,7 +1707,7 @@
 			{
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "spellSchool.02darkSchool",
+					"subtype": "spellSchool.darkSchool",
 					"stacking": "h6DungeonShadowWatcherExpDark"
 				},
 				"values": [
@@ -1772,7 +1772,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonManticoreExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -1780,7 +1780,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -2038,7 +2038,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonScorpicoreExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -2046,7 +2046,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -2307,7 +2307,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonFacelessExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -2315,7 +2315,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			}
@@ -2475,7 +2475,7 @@
 			{
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "spellSchool.02darkSchool",
+					"subtype": "spellSchool.darkSchool",
 					"stacking": "h6DungeonFacelessExpDark"
 				},
 				"values": [
@@ -2537,7 +2537,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonFacelessPuppeteerExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -2545,7 +2545,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -2771,7 +2771,7 @@
 			{
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "spellSchool.02darkSchool",
+					"subtype": "spellSchool.darkSchool",
 					"stacking": "h6DungeonFacelessPuppeteerExpDark"
 				},
 				"values": [
@@ -2827,7 +2827,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonMinotaurExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -2835,7 +2835,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			}
@@ -3044,7 +3044,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonMinotaurGuardExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -3052,7 +3052,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -3342,7 +3342,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonShadowDragonExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -3350,7 +3350,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -3542,7 +3542,7 @@
 			{
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "spellSchool.02darkSchool",
+					"subtype": "spellSchool.darkSchool",
 					"stacking": "h6DungeonShadowDragonExpDark"
 				},
 				"values": [
@@ -3640,7 +3640,7 @@
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.02darkSchool",
+				"subtype": "spellSchool.darkSchool",
 				"val": 10,
 				"stacking": "h6DungeonBlackDragonExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
@@ -3648,7 +3648,7 @@
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "spellSchool.01lightSchool",
+				"subtype": "spellSchool.lightSchool",
 				"val": -10,
 				"hidden": true
 			},
@@ -3846,7 +3846,7 @@
 			{
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "spellSchool.02darkSchool",
+					"subtype": "spellSchool.darkSchool",
 					"stacking": "h6DungeonBlackDragonExpDark"
 				},
 				"values": [

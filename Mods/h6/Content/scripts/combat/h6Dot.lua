@@ -1,5 +1,6 @@
 local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
+local Schools = require("heroes-memorial:lib/memorialSchools")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
@@ -28,14 +29,14 @@ function Script:onRoundStart(server, battle, unit)
 		local key = b:getStacking() or ""
 		local school = "earth"
 		if string.find(key, "burn", 1, true) then school = "fire"
-		elseif string.find(key, "dark", 1, true) then school = "02darkSchool"
+		elseif string.find(key, "dark", 1, true) then school = "darkSchool"
 		elseif string.find(key, "bleed", 1, true) then school = nil
 		elseif string.find(key, "zap", 1, true) then school = "air" end
 		-- Round 419: stacks immune to this school (or to all schools) do not take this share
 		local immune = false
 		if school then
 			local ok, r = pcall(function()
-				return unit:hasBonuses({ type = "SPELL_SCHOOL_IMMUNITY", subtype = "spellSchool." .. school })
+				return Schools.has(unit, "SPELL_SCHOOL_IMMUNITY", "spellSchool." .. school)
 					or unit:hasBonuses({ type = "SPELL_SCHOOL_IMMUNITY", subtype = "spellSchool.any" })
 			end)
 			immune = ok and r

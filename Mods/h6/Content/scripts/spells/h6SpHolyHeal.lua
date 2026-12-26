@@ -77,7 +77,7 @@ function Script:apply(mechanics, server, target)
 					if not Proxy.trial(server) and u:isAlive() then self:extras(mechanics, server, battle, u) end
 				end
 			elseif u:isAlive() and S.evil(u) then
-				local d = S.spellDamage(mechanics, u, dmg, "01lightSchool")
+				local d = S.spellDamage(mechanics, u, dmg, "lightSchool")
 				if Proxy.trial(server) then Proxy.damage(server, battle, u, d, {}) elseif d > 0 then server:damageUnit(battle, u, d) end
 			end
 		end
@@ -150,7 +150,7 @@ function Script:getHealthChange(mechanics, spellTarget)
 						end
 					end
 				elseif u:isAlive() and S.evil(u) then
-					local d = math.floor(S.spellDamage(mechanics, u, dmgAmt, "01lightSchool") or 0)
+					local d = math.floor(S.spellDamage(mechanics, u, dmgAmt, "lightSchool") or 0)
 					if d > 0 then
 						local copy = u:copy()
 						local hp, cnt = copy:getAvailableHealth(), copy:getCount()
