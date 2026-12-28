@@ -274,7 +274,7 @@ function Script:getHealthChange(mechanics, spellTarget)
 				local diff = caster:getAttack(true) - u:getDefense(true)
 				local factor
 				if diff > 0 then
-					factor = 1 + 0.05 * math.min(diff, 60)
+					factor = 1 + 0.05 * math.min(diff, 100)
 				else
 					factor = 1 - 0.025 * math.min(-diff, 28)
 				end

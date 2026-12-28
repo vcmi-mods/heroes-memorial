@@ -275,7 +275,7 @@ function M.attackDamage(server, attacker, target, pct, ranged)
 	local diff = attacker:getAttack(ranged) - target:getDefense(ranged)
 	local factor
 	if diff > 0 then
-		factor = 1 + 0.05 * math.min(diff, 60)
+		factor = 1 + 0.05 * math.min(diff, 100)
 	else
 		factor = 1 - 0.025 * math.min(-diff, 28)
 	end
@@ -303,7 +303,14 @@ local function bonusesOf(unit, typeName)
 end
 
 --- School immunity (SPELL_SCHOOL_IMMUNITY for that school or all)
+function M.erased(unit)
+	local ok, r = pcall(function() return unit:hasBonuses({ type = "H7_CFX_ERASED_H7C" }) end)
+	return ok and r == true
+end
+
+--- School immunity (SPELL_SCHOOL_IMMUNITY for that school or all)
 function M.schoolImmune(unit, school)
+	if M.erased(unit) then return false end
 	local names = SCHOOL_SUFFIX[school] or {}
 	local list = bonusesOf(unit, "SPELL_SCHOOL_IMMUNITY")
 	if list == nil then return false end

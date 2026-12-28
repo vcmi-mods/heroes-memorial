@@ -4070,5 +4070,1171 @@
 				]
 			}
 		]
+	},
+	"h7StrongholdRoc": {
+		"name": {
+			"singular": "Roc",
+			"plural": "Rocs"
+		},
+		"description": "It is known that Rocs earnestly protect their territory, driving away all uninvited guests, so other animals instinctively try to stay away from them. The only exception are the Air spirits in the form of giant eagles, which feel completely at ease in the presence of formidable brethren. Soaring freely in the sky on their mighty wings, these birds prefer to live in rocky caves, and they descend from the mountains during strong thunderstorms for food. When hunting, they rapidly dive down with lightning speed and claw at unsuspecting prey before it can sense the threat.",
+		"faction": "stronghold",
+		"level": 5,
+		"cost": {
+			"gold": 375
+		},
+		"speed": 8,
+		"hitPoints": 38,
+		"attack": 6,
+		"defense": 6,
+		"damage": {
+			"min": 8,
+			"max": 11
+		},
+		"doubleWide": true,
+		"fightValue": 573,
+		"aiValue": 689,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h7BloodRaged": {
+				"type": "H7_BLOODRAGE_H7C",
+				"val": 1,
+				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+			},
+			"h7BloodRageLv": {
+				"type": "H7_RAGE_LV_H7C",
+				"val": 1,
+				"hidden": true,
+				"propagator": "HERO",
+				"stacking": "h7BloodRageLv",
+				"updater": {
+					"type": "TIMES_HERO_LEVEL",
+					"stepSize": 1
+				}
+			},
+			"h7BloodRageWatch": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7BloodRage",
+				"hidden": true,
+				"stacking": "h7BloodRageWatch"
+			},
+			"immAir": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "air",
+				"val": 50,
+				"description": "{Air Immunity}\nImmune to Air curses; half Air damage."
+			},
+			"h7SchoolImmunity_air": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "air"
+				},
+				"stacking": "h7SchoolImmunity_air",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7N75Ward": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Trait",
+				"val": 10,
+				"addInfo": {
+					"kind": "ward",
+					"max": 20,
+					"need": 10
+				},
+				"stacking": "h7N75_ward",
+				"icon": "h7/abilities/h7N75Ward",
+				"description": "{Storm Eagle Immunity}\nAll allies take 10% less spell damage"
+			},
+			"h7N75WardMark": {
+				"type": "H7_N75_WARDER_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"h7N75Vigor": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitB",
+				"val": 20,
+				"addInfo": {
+					"kind": "vigor",
+					"need": 10,
+					"stat": "knowledge"
+				},
+				"stacking": "h7N75_vigor",
+				"icon": "h7/abilities/h7N75Roc",
+				"description": "{Roc Aura}\nHero 10+ Knowledge: +20% HP, 10% more warding"
+			},
+			"cast_h7AbN75Flash": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Flash",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Flash",
+				"description": "{Lightning Flash}\nOnce: 4 Air per unit to a foe and those beside"
+			},
+			"casts_h7AbN75Flash": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Flash": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/Roc/battle.json",
+			"map": "h7/n75/Roc/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/Roc/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/Roc/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7StrongholdRoc_large.png",
+			"iconSmall": "h7/n75/icons/h7StrongholdRoc_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 37,
+					"upperY": -68,
+					"middleX": 23,
+					"middleY": -74,
+					"lowerX": 30,
+					"lowerY": -83
+				},
+				"attackClimaxFrame": 8,
+				"projectile": "h7/projectiles/h7N75Roc.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_firebird_attack.ogg",
+			"shoot": "h7/spell_lightning_bolt_01.ogg",
+			"defend": "h7/creature_firebird_defend.ogg",
+			"wince": "h7/creature_firebird_hit.ogg",
+			"killed": "h7/creature_firebird_die.ogg",
+			"move": "h7/creature_firebird_move_01.ogg",
+			"startMoving": "h7/spell_static_discharge_01.ogg",
+			"endMoving": "h7/spell_teleport_impact.ogg"
+		},
+		"shots": 18,
+		"upgrades": [
+			"h7StrongholdThunderbird"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7StrongholdThunderbird": {
+		"name": {
+			"singular": "Thunderbird",
+			"plural": "Thunderbirds"
+		},
+		"description": "As they mature, some Rocs improve their mastery of Air element to the point where they gain the ability to control lightning, becoming Thunderbirds. Shamans perceive their appearance above Orc settlements as a sign from Father Sky, who wants to see for himself that the tribe is worthy of his favor. From time to time, Thunderbirds come into conflict with Paokais, eager to feast on their eggs, and the outcome of the confrontation between sky messengers often determines which path the chieftain chooses - the path of peace or the path of war.",
+		"faction": "stronghold",
+		"level": 5,
+		"cost": {
+			"gold": 475
+		},
+		"speed": 11,
+		"hitPoints": 44,
+		"attack": 7,
+		"defense": 9,
+		"damage": {
+			"min": 8,
+			"max": 12
+		},
+		"doubleWide": true,
+		"fightValue": 687,
+		"aiValue": 825,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h7BloodRaged": {
+				"type": "H7_BLOODRAGE_H7C",
+				"val": 1,
+				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+			},
+			"h7BloodRageLv": {
+				"type": "H7_RAGE_LV_H7C",
+				"val": 1,
+				"hidden": true,
+				"propagator": "HERO",
+				"stacking": "h7BloodRageLv",
+				"updater": {
+					"type": "TIMES_HERO_LEVEL",
+					"stepSize": 1
+				}
+			},
+			"h7BloodRageWatch": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7BloodRage",
+				"hidden": true,
+				"stacking": "h7BloodRageWatch"
+			},
+			"immAir": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "air",
+				"val": 50,
+				"description": "{Air Immunity}\nImmune to Air curses; half Air damage."
+			},
+			"h7SchoolImmunity_air": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "air"
+				},
+				"stacking": "h7SchoolImmunity_air",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7N75Ward": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Trait",
+				"val": 10,
+				"addInfo": {
+					"kind": "ward",
+					"max": 20,
+					"need": 10
+				},
+				"stacking": "h7N75_ward",
+				"icon": "h7/abilities/h7N75Ward",
+				"description": "{Storm Eagle Immunity}\nAll allies take 10% less spell damage"
+			},
+			"h7N75WardMark": {
+				"type": "H7_N75_WARDER_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"h7N75Vigor": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitB",
+				"val": 20,
+				"addInfo": {
+					"kind": "vigor",
+					"need": 10,
+					"stat": "knowledge"
+				},
+				"stacking": "h7N75_vigor",
+				"icon": "h7/abilities/h7N75Roc",
+				"description": "{Roc Aura}\nHero 10+ Knowledge: +20% HP, 10% more warding"
+			},
+			"cast_h7AbN75Flash": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Flash",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Flash",
+				"description": "{Lightning Flash}\nOnce: 4 Air per unit to a foe and those beside"
+			},
+			"casts_h7AbN75Flash": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Flash": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7N75Static": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitC",
+				"val": 4,
+				"addInfo": {
+					"kind": "static",
+					"slow": 2
+				},
+				"stacking": "h7N75_static",
+				"icon": "h7/abilities/h7N75Static",
+				"description": "{Lightning Aura}\nAdjacent foes: -2 Speed, Air damage next round"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/Thunderbird/battle.json",
+			"map": "h7/n75/Thunderbird/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/Thunderbird/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/Thunderbird/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7StrongholdThunderbird_large.png",
+			"iconSmall": "h7/n75/icons/h7StrongholdThunderbird_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 37,
+					"upperY": -68,
+					"middleX": 23,
+					"middleY": -74,
+					"lowerX": 30,
+					"lowerY": -83
+				},
+				"attackClimaxFrame": 8,
+				"projectile": "h7/projectiles/h7N75Thunder.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_firebird_attack.ogg",
+			"shoot": "h7/spell_lightning_bolt_01.ogg",
+			"defend": "h7/creature_firebird_defend.ogg",
+			"wince": "h7/creature_firebird_hit.ogg",
+			"killed": "h7/creature_firebird_die.ogg",
+			"move": "h7/creature_firebird_move_01.ogg",
+			"startMoving": "h7/spell_static_discharge_01.ogg",
+			"endMoving": "h7/spell_teleport_impact.ogg"
+		},
+		"shots": 18,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralPaokai": {
+		"name": {
+			"singular": "Paokai",
+			"plural": "Paokais"
+		},
+		"description": "According to the Crimson Wizards of Al-Rubit, Paokai were the result of one of Agar's failed experiments to improve the Orcs. Unfortunately, due to the lack of real evidence to prove it, their claims are usually taken with a grain of salt. Another version of these creatures' origin is based on the old Orc legend about the chieftain, who found a small pack of caged young Vetalas in the enemy tribe settlement and raised them. During the investigation, it was found that settlement was real and belonged to the Blackskull Clan, known for its deep connection to Chaos. This discovery led Wizards to the conclusion that Blackskull Orcs could use the power of Chaos Dragonblood crystals to transform their prisoners into hideous monsters. Anyway, for other Orcs Vetalas are the sacred beasts, sent by Father Sky to protect the tribes. Thanks to their chaotic nature, these giant bat-like creatures are so ferocious and bloodthirsty on the battlefield, that they won't stop until the last enemy is dead.",
+		"faction": "stronghold",
+		"level": 7,
+		"cost": {
+			"gold": 2830,
+			"mercury": 4
+		},
+		"speed": 12,
+		"hitPoints": 256,
+		"attack": 21,
+		"defense": 16,
+		"damage": {
+			"min": 40,
+			"max": 45
+		},
+		"doubleWide": true,
+		"fightValue": 4314,
+		"aiValue": 5900,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"h7BloodRaged": {
+				"type": "H7_BLOODRAGE_H7C",
+				"val": 1,
+				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+			},
+			"h7BloodRageLv": {
+				"type": "H7_RAGE_LV_H7C",
+				"val": 1,
+				"hidden": true,
+				"propagator": "HERO",
+				"stacking": "h7BloodRageLv",
+				"updater": {
+					"type": "TIMES_HERO_LEVEL",
+					"stepSize": 1
+				}
+			},
+			"h7BloodRageWatch": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7BloodRage",
+				"hidden": true,
+				"stacking": "h7BloodRageWatch"
+			},
+			"h7N75Fury": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Elite",
+				"val": 0,
+				"addInfo": {
+					"kind": "fury",
+					"max": 5
+				},
+				"stacking": "h7N75_fury",
+				"icon": "h7/abilities/h7N75Fury",
+				"description": "{Battle Fury}\nEach round +1 Attack and damage, up to 5"
+			},
+			"h7N75Frenzy": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75EliteB",
+				"val": 0,
+				"addInfo": {
+					"kind": "frenzy",
+					"max": 3
+				},
+				"stacking": "h7N75_frenzy",
+				"icon": "h7/abilities/h7N75Frenzy",
+				"description": "{Frenzy}\nEach loss: +1 Speed and Luck, up to 3"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/Paokai/battle.json",
+			"map": "h7/n75/Paokai/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/Paokai/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/Paokai/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralPaokai_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralPaokai_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_behemoth_attack.ogg",
+			"defend": "h7/creature_behemoth_defend.ogg",
+			"wince": "h7/creature_behemoth_hit.ogg",
+			"killed": "h7/creature_behemoth_die.ogg",
+			"move": "h7/creature_behemoth_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		]
+	},
+	"h7NeutralSkyDaughter": {
+		"name": {
+			"singular": "Sky Daughter",
+			"plural": "Sky Daughters"
+		},
+		"description": "The mighty riders of the steppe war boars are called Sky Daughters by the Orcs, who honor them as friends of the wild boars. They tamed these powerful wild pigs and bred them to make them huge and dangerous. They mount their mighty backs and use them like living rams. This is the strangest cavalry you can meet in all of Ashan.",
+		"faction": "stronghold",
+		"level": 6,
+		"cost": {
+			"gold": 1635,
+			"wood": 2
+		},
+		"speed": 6,
+		"hitPoints": 126,
+		"attack": 24,
+		"defense": 18,
+		"damage": {
+			"min": 20,
+			"max": 27
+		},
+		"doubleWide": true,
+		"fightValue": 2050,
+		"aiValue": 2406,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7BloodRaged": {
+				"type": "H7_BLOODRAGE_H7C",
+				"val": 1,
+				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+			},
+			"h7BloodRageLv": {
+				"type": "H7_RAGE_LV_H7C",
+				"val": 1,
+				"hidden": true,
+				"propagator": "HERO",
+				"stacking": "h7BloodRageLv",
+				"updater": {
+					"type": "TIMES_HERO_LEVEL",
+					"stepSize": 1
+				}
+			},
+			"h7BloodRageWatch": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7BloodRage",
+				"hidden": true,
+				"stacking": "h7BloodRageWatch"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "blackKnight",
+				"hidden": true
+			},
+			"h7N75Soul": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Elite",
+				"val": 30,
+				"addInfo": {
+					"kind": "soulward"
+				},
+				"stacking": "h7N75_soulward",
+				"icon": "h7/abilities/h7N75Soul",
+				"description": "{Soul Ward}\nLoss: 30% to halve damage until next turn ends"
+			},
+			"cast_h7AbN75Bond": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Bond",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Bond",
+				"description": "{Shaman Bond}\nOnce: heals an ally and grants it Soul Ward"
+			},
+			"casts_h7AbN75Bond": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Bond": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7N75Grudge": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75EliteB",
+				"val": 0,
+				"addInfo": {
+					"kind": "grudge",
+					"turns": 3
+				},
+				"stacking": "h7N75_grudge",
+				"icon": "h7/abilities/h7N75Grudge",
+				"description": "{Barbarian Wrath}\nLucky strikes on foes that hit it, 3 rounds"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/SkyDaughter/battle.json",
+			"map": "h7/n75/SkyDaughter/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/SkyDaughter/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/SkyDaughter/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralSkyDaughter_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralSkyDaughter_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_basilisk_rider_attack.ogg",
+			"defend": "h7/creature_basilisk_rider_defend.ogg",
+			"wince": "h7/creature_basilisk_rider_hit.ogg",
+			"killed": "h7/creature_basilisk_rider_die.ogg",
+			"move": "h7/creature_basilisk_rider_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "JOUSTING",
+					"description": "{Charge}\nMore damage per hex moved"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		]
 	}
 }

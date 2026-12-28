@@ -13,7 +13,7 @@ local function school(self) return self.school or "any" end
 local function key(self) return "h7Imm|" .. school(self) end
 
 local function ensure(self, server, battle, unit)
-	if not unit:isAlive() or unit:isGhost() then return end
+	if not unit:isAlive() or unit:isGhost() or Imm.erased(unit) then return end
 	Imm.ensure(server, battle, unit, key(self), Imm.debuffs(school(self)))
 end
 
@@ -27,7 +27,7 @@ end
 
 function Script:onSpellHit(server, battle, unit, other, payload)
 	local spell = payload.spell
-	if spell == nil or not unit:isAlive() then return end
+	if spell == nil or not unit:isAlive() or Imm.erased(unit) then return end
 	ensure(self, server, battle, unit)
 	if not Imm.shouldStrip(spell, school(self)) then return end
 	if Imm.stripSpell(server, battle, unit, spell) > 0 then

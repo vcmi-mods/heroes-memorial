@@ -17,7 +17,7 @@ M.LEVEL = "h7WfLevel" -- On G: level
 M.PREFIX = "h7Warfare" -- Creature id = h7Warfare + the short name in the table below
 
 -- Faction ids (the smithy records them on the hero by hero class: stacking h7WfFaction, value 1-7)
-M.FACTIONS = { "castle", "tower", "necropolis", "stronghold", "rampart", "dungeon", "bastille", "inferno", "sanctuary" }
+M.FACTIONS = { "castle", "tower", "necropolis", "stronghold", "rampart", "dungeon", "bastille", "inferno", "sanctuary", "conflux" }
 
 -- Original machine -> slot
 M.SLOT_OF = { ballista = "ballista", firstAidTent = "tent", catapult = "catapult", ammoCart = "cart" }
@@ -35,6 +35,7 @@ M.UNITS = {
 	bastille = { ballista = "DwarvenBallista", tent = "Runestone", catapult = "FireCannon" },
 	inferno = { ballista = "Breeder", tent = "Akuma", catapult = "HellfireBloater" },
 	sanctuary = { ballista = "Anemone", catapult = "SeaSerpent" },
+	conflux = { cart = "Magnifier", catapult = "GreaterEarthElemental" },
 }
 -- Those replaced by another creature at level 5 (the Sister resurrects at level 5, siege units get 1 more shot); other level 5 effects are decided by the skill scripts by level
 M.LV5 = { HealingSister = "HealingSister5", HavenCatapult = "HavenCatapult5", GreatPyramid = "GreatPyramid5",
@@ -67,6 +68,7 @@ M.DELTA = {
 	CaveWyvern = { [3] = { hp = 666, att = 0, def = 10 }, [4] = { hp = 1666, att = 0, def = 20 }, [5] = { hp = 3666, att = 0, def = 30 } },
 	FireCannon = { [3] = { hp = 666, att = 0, def = 12 }, [4] = { hp = 1333, att = 0, def = 24 }, [5] = { hp = 3333, att = 0, def = 35 } },
 	Namtaru = { [3] = { hp = 16, att = 8, def = 5, dmin = 1, dmax = 1 }, [4] = { hp = 16, att = 16, def = 10, dmin = 1, dmax = 1 }, [5] = { hp = 33, att = 25, def = 15, dmin = 2, dmax = 3 } },
+	Magnifier = { [3] = { hp = 16, att = 8, def = 5, dmin = 0, dmax = 1 }, [4] = { hp = 33, att = 16, def = 10, dmin = 1, dmax = 1 }, [5] = { hp = 50, att = 25, def = 15, dmin = 2, dmax = 3 } },
 	Dreamwalker = { [3] = { hp = 16, att = 8, def = 5, dmin = 0, dmax = 1 }, [4] = { hp = 33, att = 16, def = 10, dmin = 1, dmax = 1 }, [5] = { hp = 50, att = 25, def = 15, dmin = 2, dmax = 3 } },
 }
 
@@ -94,7 +96,7 @@ M.SKILL = {
 
 -- Ranged ones: damage as the original Ballista x (hero Attack + K), K see M.ballistaK (5 with the HotA balance in the pack)
 M.RANGED = { HavenBallista = true, SylvanBallista = true, DwarvenBallista = true, SmallPyramid = true, ShadowLurker = true, Breeder = true, Anemone = true,
-	Namtaru = true, Dreamwalker = true }
+	Namtaru = true, Dreamwalker = true, Magnifier = true }
 
 function M.bare(key)
 	local i = key:find(":", 1, true)

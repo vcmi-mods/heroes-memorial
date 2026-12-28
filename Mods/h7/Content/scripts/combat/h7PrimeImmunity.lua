@@ -16,7 +16,7 @@ Script.__index = Script
 local KEY = "h7Imm|prime"
 
 local function ensure(self, server, battle, unit)
-	if not unit:isAlive() or unit:isGhost() then return end
+	if not unit:isAlive() or unit:isGhost() or Imm.erased(unit) then return end
 	local all = Imm.existing(Imm.PRIME, false)
 	local debuffs, extra = {}, {}
 	for _, s in ipairs(all) do
@@ -35,7 +35,7 @@ end
 
 function Script:onSpellHit(server, battle, unit, other, payload)
 	local spell = payload.spell
-	if spell == nil or not unit:isAlive() then return end
+	if spell == nil or not unit:isAlive() or Imm.erased(unit) then return end
 	ensure(self, server, battle, unit)
 	if not Imm.inNames(spell, Imm.PRIME) or not Imm.shouldStrip(spell, nil) then return end
 	if Imm.stripSpell(server, battle, unit, spell) > 0 then

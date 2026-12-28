@@ -1385,16 +1385,16 @@
 				}
 			},
 			"none": {
-				"description": "{Maiming Sting}\n\nCan be cast only once per battle. Once prepared, its next melee attack this turn deals half damage and suffers no retaliation, and the stung target cannot retaliate until the end of the next round. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round. If an enemy attacks it before it strikes, or the round ends, this use does not count.)"
+				"description": "{Maiming Sting}\n\nCan be cast only once per battle. Once prepared, its next melee attack this turn deals half damage and suffers no retaliation, and the stung target cannot retaliate until the end of the next round. A target stung by a Scorpicore also cannot move. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round. If an enemy attacks it before it strikes, or the round ends, this use does not count.)"
 			},
 			"basic": {
-				"description": "{Maiming Sting}\n\nCan be cast only once per battle. Once prepared, its next melee attack this turn deals half damage and suffers no retaliation, and the stung target cannot retaliate until the end of the next round. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round. If an enemy attacks it before it strikes, or the round ends, this use does not count.)"
+				"description": "{Maiming Sting}\n\nCan be cast only once per battle. Once prepared, its next melee attack this turn deals half damage and suffers no retaliation, and the stung target cannot retaliate until the end of the next round. A target stung by a Scorpicore also cannot move. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round. If an enemy attacks it before it strikes, or the round ends, this use does not count.)"
 			},
 			"advanced": {
-				"description": "{Maiming Sting}\n\nCan be cast only once per battle. Once prepared, its next melee attack this turn deals half damage and suffers no retaliation, and the stung target cannot retaliate until the end of the next round. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round. If an enemy attacks it before it strikes, or the round ends, this use does not count.)"
+				"description": "{Maiming Sting}\n\nCan be cast only once per battle. Once prepared, its next melee attack this turn deals half damage and suffers no retaliation, and the stung target cannot retaliate until the end of the next round. A target stung by a Scorpicore also cannot move. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round. If an enemy attacks it before it strikes, or the round ends, this use does not count.)"
 			},
 			"expert": {
-				"description": "{Maiming Sting}\n\nCan be cast only once per battle. Once prepared, its next melee attack this turn deals half damage and suffers no retaliation, and the stung target cannot retaliate until the end of the next round. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round. If an enemy attacks it before it strikes, or the round ends, this use does not count.)"
+				"description": "{Maiming Sting}\n\nCan be cast only once per battle. Once prepared, its next melee attack this turn deals half damage and suffers no retaliation, and the stung target cannot retaliate until the end of the next round. A target stung by a Scorpicore also cannot move. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round. If an enemy attacks it before it strikes, or the round ends, this use does not count.)"
 			}
 		},
 		"canCastWithoutSkip": true
@@ -3447,6 +3447,11 @@
 					"smart": true
 				},
 				"battleEffects": {
+					"dropSpring": {
+						"type": "h7Guild75",
+						"kind": "drop",
+						"drops": [ "heroes-memorial.h7:h7HealingSpring" ]
+					},
 					"regen": {
 						"type": "h7EarthAttach",
 						"eventScript": "heroes-memorial.h7:h7RegenTick",
@@ -3479,22 +3484,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (in H7 it heals on its turn; here at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines.\n\nFor the next 3 rounds, restores 10 + 3×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat)."
+				"description": "{Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (in H7 it heals on its turn; here at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines. Replaces Healing Spring (H7).\n\nFor the next 3 rounds, restores 10 + 3×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat)."
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (in H7 it heals on its turn; here at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines.\n\nFor the next 3 rounds, restores 25 + 3×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat)."
+				"description": "{Basic Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (in H7 it heals on its turn; here at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines. Replaces Healing Spring (H7).\n\nFor the next 3 rounds, restores 25 + 3×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat)."
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (in H7 it heals on its turn; here at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines.\n\nFor the next 3 rounds, restores 40 + 4×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat)."
+				"description": "{Advanced Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (in H7 it heals on its turn; here at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines. Replaces Healing Spring (H7).\n\nFor the next 3 rounds, restores 40 + 4×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat)."
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (in H7 it heals on its turn; here at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines.\n\nFor the next 3 rounds, restores 55 + 5×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat).\nExpert (with Earth Understanding I): affects the target and all allied stacks within 3 hexes (6×6 area in H7).",
+				"description": "{Expert Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (in H7 it heals on its turn; here at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines. Replaces Healing Spring (H7).\n\nFor the next 3 rounds, restores 55 + 5×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat).\nExpert (with Earth Understanding I): affects the target and all allied stacks within 3 hexes (6×6 area in H7).",
 				"range": "0-3",
 				"targetModifier": {
 					"smart": true
@@ -10537,6 +10542,3516 @@
 			},
 			"expert": {
 				"description": "{Sanctuary Display}\n\nInternal battlefield marker (lasting Bubbles, animation order). Cannot be cast."
+			}
+		}
+	},
+	"h7AbCfxPowder": {
+		"type": "ability",
+		"name": "Healing Powder",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_heal_01.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCfxPowder/Book",
+			"iconScroll": "h7/spells/h7AbCfxPowder/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCfxPowder/Scenario",
+			"iconEffect": "h7/spells/h7AbCfxPowder/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CfxSkill",
+						"kind": "powder"
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbCfxPowder",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Healing Powder}\n\nOnce per combat: an allied stack recovers HP equal to the damage of one normal attack of this stack; the dead can be raised, and its harmful spells are removed. No effect on undead, constructs or war machines. Cannot target itself."
+			},
+			"basic": {
+				"description": "{Healing Powder}\n\nOnce per combat: an allied stack recovers HP equal to the damage of one normal attack of this stack; the dead can be raised, and its harmful spells are removed. No effect on undead, constructs or war machines. Cannot target itself."
+			},
+			"advanced": {
+				"description": "{Healing Powder}\n\nOnce per combat: an allied stack recovers HP equal to the damage of one normal attack of this stack; the dead can be raised, and its harmful spells are removed. No effect on undead, constructs or war machines. Cannot target itself."
+			},
+			"expert": {
+				"description": "{Healing Powder}\n\nOnce per combat: an allied stack recovers HP equal to the damage of one normal attack of this stack; the dead can be raised, and its harmful spells are removed. No effect on undead, constructs or war machines. Cannot target itself."
+			}
+		}
+	},
+	"h7AbCfxCircle": {
+		"type": "ability",
+		"name": "Circle of Protection",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_celestial_armor_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCfxCircle/Book",
+			"iconScroll": "h7/spells/h7AbCfxCircle/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCfxCircle/Scenario",
+			"iconEffect": "h7/spells/h7AbCfxCircle/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CfxSkill",
+						"kind": "circle",
+						"val": 30,
+						"turns": 2
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbCfxCircle",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Circle of Protection}\n\nOnce per combat: all allied stacks take 30% less spell damage for 2 rounds. Can be dispelled."
+			},
+			"basic": {
+				"description": "{Circle of Protection}\n\nOnce per combat: all allied stacks take 30% less spell damage for 2 rounds. Can be dispelled."
+			},
+			"advanced": {
+				"description": "{Circle of Protection}\n\nOnce per combat: all allied stacks take 30% less spell damage for 2 rounds. Can be dispelled."
+			},
+			"expert": {
+				"description": "{Circle of Protection}\n\nOnce per combat: all allied stacks take 30% less spell damage for 2 rounds. Can be dispelled."
+			}
+		}
+	},
+	"h7AbCfxErase": {
+		"type": "ability",
+		"name": "Reassure of Water",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"sounds": {
+			"cast": "h7/spell_tsunami_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCfxErase/Book",
+			"iconScroll": "h7/spells/h7AbCfxErase/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCfxErase/Scenario",
+			"iconEffect": "h7/spells/h7AbCfxErase/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CfxSkill",
+						"kind": "erase",
+						"val": 22
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbCfxErase",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Reassure of Water}\n\nOnce per combat: all enemy stacks lose their magic immunities and innate school resistances until the end of combat. For every enemy stack, this stack recovers 22 HP per unit (cannot raise the dead)."
+			},
+			"basic": {
+				"description": "{Reassure of Water}\n\nOnce per combat: all enemy stacks lose their magic immunities and innate school resistances until the end of combat. For every enemy stack, this stack recovers 22 HP per unit (cannot raise the dead)."
+			},
+			"advanced": {
+				"description": "{Reassure of Water}\n\nOnce per combat: all enemy stacks lose their magic immunities and innate school resistances until the end of combat. For every enemy stack, this stack recovers 22 HP per unit (cannot raise the dead)."
+			},
+			"expert": {
+				"description": "{Reassure of Water}\n\nOnce per combat: all enemy stacks lose their magic immunities and innate school resistances until the end of combat. For every enemy stack, this stack recovers 22 HP per unit (cannot raise the dead)."
+			}
+		}
+	},
+	"h7AbCfxControl": {
+		"type": "ability",
+		"name": "Mental Control",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_despair_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCfxControl/Book",
+			"iconScroll": "h7/spells/h7AbCfxControl/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCfxControl/Scenario",
+			"iconEffect": "h7/spells/h7AbCfxControl/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CfxSkill",
+						"kind": "control"
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbCfxControl",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Mental Control}\n\nOnce per combat: forces an enemy stack to strike a random stack next to it, friend or foe, for the damage of one normal attack without retaliation. No effect on stacks immune to Mind spells."
+			},
+			"basic": {
+				"description": "{Mental Control}\n\nOnce per combat: forces an enemy stack to strike a random stack next to it, friend or foe, for the damage of one normal attack without retaliation. No effect on stacks immune to Mind spells."
+			},
+			"advanced": {
+				"description": "{Mental Control}\n\nOnce per combat: forces an enemy stack to strike a random stack next to it, friend or foe, for the damage of one normal attack without retaliation. No effect on stacks immune to Mind spells."
+			},
+			"expert": {
+				"description": "{Mental Control}\n\nOnce per combat: forces an enemy stack to strike a random stack next to it, friend or foe, for the damage of one normal attack without retaliation. No effect on stacks immune to Mind spells."
+			}
+		}
+	},
+	"h7AbCfxTear": {
+		"type": "ability",
+		"name": "Tear of the Phoenix",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_regeneration_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCfxTear/Book",
+			"iconScroll": "h7/spells/h7AbCfxTear/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCfxTear/Scenario",
+			"iconEffect": "h7/spells/h7AbCfxTear/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CfxSkill",
+						"kind": "tear",
+						"val": 16,
+						"turns": 5,
+						"refund": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Tear of the Phoenix}\n\nAn allied stack recovers 16 HP per unit of this stack (cannot raise the dead). The same stack can receive it only once every 5 rounds. Cannot target itself."
+			},
+			"basic": {
+				"description": "{Tear of the Phoenix}\n\nAn allied stack recovers 16 HP per unit of this stack (cannot raise the dead). The same stack can receive it only once every 5 rounds. Cannot target itself."
+			},
+			"advanced": {
+				"description": "{Tear of the Phoenix}\n\nAn allied stack recovers 16 HP per unit of this stack (cannot raise the dead). The same stack can receive it only once every 5 rounds. Cannot target itself."
+			},
+			"expert": {
+				"description": "{Tear of the Phoenix}\n\nAn allied stack recovers 16 HP per unit of this stack (cannot raise the dead). The same stack can receive it only once every 5 rounds. Cannot target itself."
+			}
+		}
+	},
+	"h7AbCfxDrain": {
+		"type": "ability",
+		"name": "Soul Drain",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_liquid_membrane_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCfxDrain/Book",
+			"iconScroll": "h7/spells/h7AbCfxDrain/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCfxDrain/Scenario",
+			"iconEffect": "h7/spells/h7AbCfxDrain/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CfxSkill",
+						"kind": "drain",
+						"val": 11,
+						"turns": 3,
+						"refund": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Soul Drain}\n\nOnce per combat: for the next 3 rounds, an enemy stack takes 11 Water damage per unit at the start of each round and this stack recovers as much; meanwhile 30% of the damage this stack takes goes to the victim. If the victim dies during that time, Soul Drain can be used again."
+			},
+			"basic": {
+				"description": "{Soul Drain}\n\nOnce per combat: for the next 3 rounds, an enemy stack takes 11 Water damage per unit at the start of each round and this stack recovers as much; meanwhile 30% of the damage this stack takes goes to the victim. If the victim dies during that time, Soul Drain can be used again."
+			},
+			"advanced": {
+				"description": "{Soul Drain}\n\nOnce per combat: for the next 3 rounds, an enemy stack takes 11 Water damage per unit at the start of each round and this stack recovers as much; meanwhile 30% of the damage this stack takes goes to the victim. If the victim dies during that time, Soul Drain can be used again."
+			},
+			"expert": {
+				"description": "{Soul Drain}\n\nOnce per combat: for the next 3 rounds, an enemy stack takes 11 Water damage per unit at the start of each round and this stack recovers as much; meanwhile 30% of the damage this stack takes goes to the victim. If the victim dies during that time, Soul Drain can be used again."
+			}
+		}
+	},
+	"h7AbCfxTime": {
+		"type": "ability",
+		"name": "Time Distortion",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_time_control_slow_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCfxTime/Book",
+			"iconScroll": "h7/spells/h7AbCfxTime/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCfxTime/Scenario",
+			"iconEffect": "h7/spells/h7AbCfxTime/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CfxSkill",
+						"kind": "time",
+						"val": 20
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbCfxTime",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Time Distortion}\n\nOnce per combat: next round, hero spells cost 20 less mana; any unused part is lost. Adds up with Magical Attraction. Needs a hero."
+			},
+			"basic": {
+				"description": "{Time Distortion}\n\nOnce per combat: next round, hero spells cost 20 less mana; any unused part is lost. Adds up with Magical Attraction. Needs a hero."
+			},
+			"advanced": {
+				"description": "{Time Distortion}\n\nOnce per combat: next round, hero spells cost 20 less mana; any unused part is lost. Adds up with Magical Attraction. Needs a hero."
+			},
+			"expert": {
+				"description": "{Time Distortion}\n\nOnce per combat: next round, hero spells cost 20 less mana; any unused part is lost. Adds up with Magical Attraction. Needs a hero."
+			}
+		}
+	},
+	"h7AbCfxNova": {
+		"type": "ability",
+		"name": "Magic Explosion",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/h7ab_nova_cast.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCfxNova/Book",
+			"iconScroll": "h7/spells/h7AbCfxNova/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCfxNova/Scenario",
+			"iconEffect": "h7/spells/h7AbCfxNova/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CfxSkill",
+						"kind": "nova",
+						"refund": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Magic Explosion}\n\nReleases all the damage stored by Magic Strengthening at an enemy stack as a random element: Fire, Water, Air, Earth or Prime. The store is emptied; cannot be used while it is empty."
+			},
+			"basic": {
+				"description": "{Magic Explosion}\n\nReleases all the damage stored by Magic Strengthening at an enemy stack as a random element: Fire, Water, Air, Earth or Prime. The store is emptied; cannot be used while it is empty."
+			},
+			"advanced": {
+				"description": "{Magic Explosion}\n\nReleases all the damage stored by Magic Strengthening at an enemy stack as a random element: Fire, Water, Air, Earth or Prime. The store is emptied; cannot be used while it is empty."
+			},
+			"expert": {
+				"description": "{Magic Explosion}\n\nReleases all the damage stored by Magic Strengthening at an enemy stack as a random element: Fire, Water, Air, Earth or Prime. The store is emptied; cannot be used while it is empty."
+			}
+		}
+	},
+	"h7AbCfxTouch": {
+		"type": "ability",
+		"name": "Touch of Light",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_cleansing_light_01.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCfxTouch/Book",
+			"iconScroll": "h7/spells/h7AbCfxTouch/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCfxTouch/Scenario",
+			"iconEffect": "h7/spells/h7AbCfxTouch/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CfxSkill",
+						"kind": "touch"
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbCfxTouch",
+						"uses": 3,
+						"noRoot": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Touch of Light}\n\nThree times per combat: moves next to an allied stack, removes its harmful spells and restores HP equal to the damage of one normal attack (cannot raise the dead). Cannot target itself."
+			},
+			"basic": {
+				"description": "{Touch of Light}\n\nThree times per combat: moves next to an allied stack, removes its harmful spells and restores HP equal to the damage of one normal attack (cannot raise the dead). Cannot target itself."
+			},
+			"advanced": {
+				"description": "{Touch of Light}\n\nThree times per combat: moves next to an allied stack, removes its harmful spells and restores HP equal to the damage of one normal attack (cannot raise the dead). Cannot target itself."
+			},
+			"expert": {
+				"description": "{Touch of Light}\n\nThree times per combat: moves next to an allied stack, removes its harmful spells and restores HP equal to the damage of one normal attack (cannot raise the dead). Cannot target itself."
+			}
+		}
+	},
+	"h7AbN75BoneCare": {
+		"type": "ability",
+		"name": "Care of Bones",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_regeneration_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75BoneCare/Book",
+			"iconScroll": "h7/spells/h7AbN75BoneCare/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75BoneCare/Scenario",
+			"iconEffect": "h7/spells/h7AbN75BoneCare/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Skill",
+						"kind": "bonecare",
+						"val": 1
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75BoneCare",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Care of Bones}\n\nOnce per combat: for every Skeleton on its side, each other undead ally recovers 1 HP; the dead can be raised. Skeletons themselves are not healed, and it cannot be used without Skeletons on the battlefield."
+			},
+			"basic": {
+				"description": "{Care of Bones}\n\nOnce per combat: for every Skeleton on its side, each other undead ally recovers 1 HP; the dead can be raised. Skeletons themselves are not healed, and it cannot be used without Skeletons on the battlefield."
+			},
+			"advanced": {
+				"description": "{Care of Bones}\n\nOnce per combat: for every Skeleton on its side, each other undead ally recovers 1 HP; the dead can be raised. Skeletons themselves are not healed, and it cannot be used without Skeletons on the battlefield."
+			},
+			"expert": {
+				"description": "{Care of Bones}\n\nOnce per combat: for every Skeleton on its side, each other undead ally recovers 1 HP; the dead can be raised. Skeletons themselves are not healed, and it cannot be used without Skeletons on the battlefield."
+			}
+		}
+	},
+	"h7AbN75Flash": {
+		"type": "ability",
+		"name": "Lightning Flash",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_chain_lightning_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Flash/Book",
+			"iconScroll": "h7/spells/h7AbN75Flash/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Flash/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Flash/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Skill",
+						"kind": "flash",
+						"min": 4,
+						"max": 4
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Flash",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Lightning Flash}\n\nOnce per combat: an enemy stack and every enemy next to it take 4 Air damage per unit of this stack, modified by Attack and Defense."
+			},
+			"basic": {
+				"description": "{Lightning Flash}\n\nOnce per combat: an enemy stack and every enemy next to it take 4 Air damage per unit of this stack, modified by Attack and Defense."
+			},
+			"advanced": {
+				"description": "{Lightning Flash}\n\nOnce per combat: an enemy stack and every enemy next to it take 4 Air damage per unit of this stack, modified by Attack and Defense."
+			},
+			"expert": {
+				"description": "{Lightning Flash}\n\nOnce per combat: an enemy stack and every enemy next to it take 4 Air damage per unit of this stack, modified by Attack and Defense."
+			}
+		}
+	},
+	"h7AbN75Bramble": {
+		"type": "ability",
+		"name": "Bramble Armor",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_entangle_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Bramble/Book",
+			"iconScroll": "h7/spells/h7AbN75Bramble/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Bramble/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Bramble/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Skill",
+						"kind": "bramble",
+						"val": 25,
+						"turns": 2
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Bramble",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Bramble Armor}\n\nOnce per combat: all allied melee stacks gain +25% Defense, +25% HP and +1 Morale for 2 rounds."
+			},
+			"basic": {
+				"description": "{Bramble Armor}\n\nOnce per combat: all allied melee stacks gain +25% Defense, +25% HP and +1 Morale for 2 rounds."
+			},
+			"advanced": {
+				"description": "{Bramble Armor}\n\nOnce per combat: all allied melee stacks gain +25% Defense, +25% HP and +1 Morale for 2 rounds."
+			},
+			"expert": {
+				"description": "{Bramble Armor}\n\nOnce per combat: all allied melee stacks gain +25% Defense, +25% HP and +1 Morale for 2 rounds."
+			}
+		}
+	},
+	"h7AbN75Protect": {
+		"type": "ability",
+		"name": "Elemental Protection",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_stone_skin_01.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Protect/Book",
+			"iconScroll": "h7/spells/h7AbN75Protect/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Protect/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Protect/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Skill",
+						"kind": "protect"
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Protect",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Elemental Protection}\n\nOnce per combat: doubles its own HP and takes 90% of the attack damage dealt to all allies (not spell damage) until its next action ends."
+			},
+			"basic": {
+				"description": "{Elemental Protection}\n\nOnce per combat: doubles its own HP and takes 90% of the attack damage dealt to all allies (not spell damage) until its next action ends."
+			},
+			"advanced": {
+				"description": "{Elemental Protection}\n\nOnce per combat: doubles its own HP and takes 90% of the attack damage dealt to all allies (not spell damage) until its next action ends."
+			},
+			"expert": {
+				"description": "{Elemental Protection}\n\nOnce per combat: doubles its own HP and takes 90% of the attack damage dealt to all allies (not spell damage) until its next action ends."
+			}
+		}
+	},
+	"h7AbN75Smite": {
+		"type": "ability",
+		"name": "Celestial Smite",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_sun_beam_01.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Smite/Book",
+			"iconScroll": "h7/spells/h7AbN75Smite/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Smite/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Smite/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "smite",
+						"min": 7,
+						"max": 8,
+						"val": 5,
+						"turns": 3
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Smite",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Celestial Smite}\n\nOnce per combat: enemies in a 4-hex line starting at the target take 7-8 Light damage per unit. For 3 rounds they take another 5 Light damage per unit whenever they are hit."
+			},
+			"basic": {
+				"description": "{Celestial Smite}\n\nOnce per combat: enemies in a 4-hex line starting at the target take 7-8 Light damage per unit. For 3 rounds they take another 5 Light damage per unit whenever they are hit."
+			},
+			"advanced": {
+				"description": "{Celestial Smite}\n\nOnce per combat: enemies in a 4-hex line starting at the target take 7-8 Light damage per unit. For 3 rounds they take another 5 Light damage per unit whenever they are hit."
+			},
+			"expert": {
+				"description": "{Celestial Smite}\n\nOnce per combat: enemies in a 4-hex line starting at the target take 7-8 Light damage per unit. For 3 rounds they take another 5 Light damage per unit whenever they are hit."
+			}
+		}
+	},
+	"h7AbN75Radiance": {
+		"type": "ability",
+		"name": "Solar Radiance",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_sun_burst.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Radiance/Book",
+			"iconScroll": "h7/spells/h7AbN75Radiance/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Radiance/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Radiance/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "radiance",
+						"min": 45,
+						"max": 50,
+						"val": 50,
+						"turns": 3
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Radiance",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Solar Radiance}\n\nOnce per combat: an enemy and all enemies next to it take 45-50 Light damage per unit, and take 50% more spell damage for 3 rounds."
+			},
+			"basic": {
+				"description": "{Solar Radiance}\n\nOnce per combat: an enemy and all enemies next to it take 45-50 Light damage per unit, and take 50% more spell damage for 3 rounds."
+			},
+			"advanced": {
+				"description": "{Solar Radiance}\n\nOnce per combat: an enemy and all enemies next to it take 45-50 Light damage per unit, and take 50% more spell damage for 3 rounds."
+			},
+			"expert": {
+				"description": "{Solar Radiance}\n\nOnce per combat: an enemy and all enemies next to it take 45-50 Light damage per unit, and take 50% more spell damage for 3 rounds."
+			}
+		}
+	},
+	"h7AbN75Blockade": {
+		"type": "ability",
+		"name": "Blockade",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_storm_arrows_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Blockade/Book",
+			"iconScroll": "h7/spells/h7AbN75Blockade/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Blockade/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Blockade/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "blockade",
+						"min": 23,
+						"max": 27,
+						"val": 9,
+						"turns": 3
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Blockade",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Blockade}\n\nOnce per combat: all level 4-6 enemies take 23-27 Prime damage per unit. For 3 rounds they have -1 Speed and take 9 Prime damage per unit whenever they move."
+			},
+			"basic": {
+				"description": "{Blockade}\n\nOnce per combat: all level 4-6 enemies take 23-27 Prime damage per unit. For 3 rounds they have -1 Speed and take 9 Prime damage per unit whenever they move."
+			},
+			"advanced": {
+				"description": "{Blockade}\n\nOnce per combat: all level 4-6 enemies take 23-27 Prime damage per unit. For 3 rounds they have -1 Speed and take 9 Prime damage per unit whenever they move."
+			},
+			"expert": {
+				"description": "{Blockade}\n\nOnce per combat: all level 4-6 enemies take 23-27 Prime damage per unit. For 3 rounds they have -1 Speed and take 9 Prime damage per unit whenever they move."
+			}
+		}
+	},
+	"h7AbN75Rot": {
+		"type": "ability",
+		"name": "Rotting Strike",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_haunting_plague_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Rot/Book",
+			"iconScroll": "h7/spells/h7AbN75Rot/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Rot/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Rot/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "rot",
+						"min": 35,
+						"max": 35
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Rot",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Rotting Strike}\n\nOnce per combat: an enemy and all enemies next to it take 35 Dark damage per unit."
+			},
+			"basic": {
+				"description": "{Rotting Strike}\n\nOnce per combat: an enemy and all enemies next to it take 35 Dark damage per unit."
+			},
+			"advanced": {
+				"description": "{Rotting Strike}\n\nOnce per combat: an enemy and all enemies next to it take 35 Dark damage per unit."
+			},
+			"expert": {
+				"description": "{Rotting Strike}\n\nOnce per combat: an enemy and all enemies next to it take 35 Dark damage per unit."
+			}
+		}
+	},
+	"h7AbN75Stab": {
+		"type": "ability",
+		"name": "Assassination",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_shadow_image_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Stab/Book",
+			"iconScroll": "h7/spells/h7AbN75Stab/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Stab/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Stab/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "stab",
+						"min": 14,
+						"max": 14
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Stab",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Assassination}\n\nOnce per combat: teleports next to any enemy, deals 14 Dark damage per unit ignoring Defense, provokes no retaliation, then returns. While entangled or bound it strikes from where it stands."
+			},
+			"basic": {
+				"description": "{Assassination}\n\nOnce per combat: teleports next to any enemy, deals 14 Dark damage per unit ignoring Defense, provokes no retaliation, then returns. While entangled or bound it strikes from where it stands."
+			},
+			"advanced": {
+				"description": "{Assassination}\n\nOnce per combat: teleports next to any enemy, deals 14 Dark damage per unit ignoring Defense, provokes no retaliation, then returns. While entangled or bound it strikes from where it stands."
+			},
+			"expert": {
+				"description": "{Assassination}\n\nOnce per combat: teleports next to any enemy, deals 14 Dark damage per unit ignoring Defense, provokes no retaliation, then returns. While entangled or bound it strikes from where it stands."
+			}
+		}
+	},
+	"h7AbN75Siphon": {
+		"type": "ability",
+		"name": "Void Siphon",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_agony_01.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Siphon/Book",
+			"iconScroll": "h7/spells/h7AbN75Siphon/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Siphon/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Siphon/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "siphon",
+						"min": 5,
+						"max": 5,
+						"val": 30,
+						"turns": 3
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Siphon",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Void Siphon}\n\nOnce per combat: all enemies take 5 Dark damage per unit. For 3 rounds allies (except constructs) heal and raise themselves for 30% of the damage they deal."
+			},
+			"basic": {
+				"description": "{Void Siphon}\n\nOnce per combat: all enemies take 5 Dark damage per unit. For 3 rounds allies (except constructs) heal and raise themselves for 30% of the damage they deal."
+			},
+			"advanced": {
+				"description": "{Void Siphon}\n\nOnce per combat: all enemies take 5 Dark damage per unit. For 3 rounds allies (except constructs) heal and raise themselves for 30% of the damage they deal."
+			},
+			"expert": {
+				"description": "{Void Siphon}\n\nOnce per combat: all enemies take 5 Dark damage per unit. For 3 rounds allies (except constructs) heal and raise themselves for 30% of the damage they deal."
+			}
+		}
+	},
+	"h7AbN75Venom": {
+		"type": "ability",
+		"name": "Devouring Venom",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_poison_cloud_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Venom/Book",
+			"iconScroll": "h7/spells/h7AbN75Venom/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Venom/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Venom/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "venom",
+						"val": 5
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Venom",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Devouring Venom}\n\nOnce per combat: the target takes 5 Dark damage per unit at the start of every round until the battle ends. Works on undead and constructs, but not on enemies immune to harmful or Dark magic."
+			},
+			"basic": {
+				"description": "{Devouring Venom}\n\nOnce per combat: the target takes 5 Dark damage per unit at the start of every round until the battle ends. Works on undead and constructs, but not on enemies immune to harmful or Dark magic."
+			},
+			"advanced": {
+				"description": "{Devouring Venom}\n\nOnce per combat: the target takes 5 Dark damage per unit at the start of every round until the battle ends. Works on undead and constructs, but not on enemies immune to harmful or Dark magic."
+			},
+			"expert": {
+				"description": "{Devouring Venom}\n\nOnce per combat: the target takes 5 Dark damage per unit at the start of every round until the battle ends. Works on undead and constructs, but not on enemies immune to harmful or Dark magic."
+			}
+		}
+	},
+	"h7AbN75Bond": {
+		"type": "ability",
+		"name": "Shaman Bond",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_regeneration_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Bond/Book",
+			"iconScroll": "h7/spells/h7AbN75Bond/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Bond/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Bond/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "bond",
+						"val": 14
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Bond",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Shaman Bond}\n\nOnce per combat: the top creature of an allied stack (or its own) recovers up to 14 HP per unit, without raising the dead, and gains Soul Ward: half damage until its next action ends. Constructs are warded but not healed."
+			},
+			"basic": {
+				"description": "{Shaman Bond}\n\nOnce per combat: the top creature of an allied stack (or its own) recovers up to 14 HP per unit, without raising the dead, and gains Soul Ward: half damage until its next action ends. Constructs are warded but not healed."
+			},
+			"advanced": {
+				"description": "{Shaman Bond}\n\nOnce per combat: the top creature of an allied stack (or its own) recovers up to 14 HP per unit, without raising the dead, and gains Soul Ward: half damage until its next action ends. Constructs are warded but not healed."
+			},
+			"expert": {
+				"description": "{Shaman Bond}\n\nOnce per combat: the top creature of an allied stack (or its own) recovers up to 14 HP per unit, without raising the dead, and gains Soul Ward: half damage until its next action ends. Constructs are warded but not healed."
+			}
+		}
+	},
+	"h7AbN75Storm": {
+		"type": "ability",
+		"name": "Forest Storm",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_cyclone_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Storm/Book",
+			"iconScroll": "h7/spells/h7AbN75Storm/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Storm/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Storm/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "storm",
+						"min": 18,
+						"max": 18,
+						"turns": 3,
+						"radius": 2
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Storm",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Forest Storm}\n\nOnce per combat: enemies within 2 hexes of the chosen spot take 18 Air damage per unit. Shooters among them have a 20% chance to miss when shooting for 3 rounds."
+			},
+			"basic": {
+				"description": "{Forest Storm}\n\nOnce per combat: enemies within 2 hexes of the chosen spot take 18 Air damage per unit. Shooters among them have a 20% chance to miss when shooting for 3 rounds."
+			},
+			"advanced": {
+				"description": "{Forest Storm}\n\nOnce per combat: enemies within 2 hexes of the chosen spot take 18 Air damage per unit. Shooters among them have a 20% chance to miss when shooting for 3 rounds."
+			},
+			"expert": {
+				"description": "{Forest Storm}\n\nOnce per combat: enemies within 2 hexes of the chosen spot take 18 Air damage per unit. Shooters among them have a 20% chance to miss when shooting for 3 rounds."
+			}
+		}
+	},
+	"h7AbN75Strafe": {
+		"type": "ability",
+		"name": "Aerial Assault",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_stone_spikes_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Strafe/Book",
+			"iconScroll": "h7/spells/h7AbN75Strafe/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Strafe/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Strafe/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "strafe",
+						"min": 40,
+						"max": 40,
+						"val": 8,
+						"turns": 3
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Strafe",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Aerial Assault}\n\nOnce per combat: enemies in a 5-hex line starting at the target take 40 Earth damage per unit, then 8 more per unit at the start of each of the next 3 rounds."
+			},
+			"basic": {
+				"description": "{Aerial Assault}\n\nOnce per combat: enemies in a 5-hex line starting at the target take 40 Earth damage per unit, then 8 more per unit at the start of each of the next 3 rounds."
+			},
+			"advanced": {
+				"description": "{Aerial Assault}\n\nOnce per combat: enemies in a 5-hex line starting at the target take 40 Earth damage per unit, then 8 more per unit at the start of each of the next 3 rounds."
+			},
+			"expert": {
+				"description": "{Aerial Assault}\n\nOnce per combat: enemies in a 5-hex line starting at the target take 40 Earth damage per unit, then 8 more per unit at the start of each of the next 3 rounds."
+			}
+		}
+	},
+	"h7AbN75Eternal": {
+		"type": "ability",
+		"name": "Eternal Life",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_heal_01.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Eternal/Book",
+			"iconScroll": "h7/spells/h7AbN75Eternal/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Eternal/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Eternal/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "eternal",
+						"val": 5,
+						"heal": 14,
+						"turns": 2
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Eternal",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Eternal Life}\n\nOnce per combat: recovers 5 HP per unit and can raise its own dead. Allies in harmony with the earth (Sylvan creatures and those immune to Earth) recover up to 14 HP per unit at the start of the next 2 rounds, without raising the dead."
+			},
+			"basic": {
+				"description": "{Eternal Life}\n\nOnce per combat: recovers 5 HP per unit and can raise its own dead. Allies in harmony with the earth (Sylvan creatures and those immune to Earth) recover up to 14 HP per unit at the start of the next 2 rounds, without raising the dead."
+			},
+			"advanced": {
+				"description": "{Eternal Life}\n\nOnce per combat: recovers 5 HP per unit and can raise its own dead. Allies in harmony with the earth (Sylvan creatures and those immune to Earth) recover up to 14 HP per unit at the start of the next 2 rounds, without raising the dead."
+			},
+			"expert": {
+				"description": "{Eternal Life}\n\nOnce per combat: recovers 5 HP per unit and can raise its own dead. Allies in harmony with the earth (Sylvan creatures and those immune to Earth) recover up to 14 HP per unit at the start of the next 2 rounds, without raising the dead."
+			}
+		}
+	},
+	"h7AbN75Ram": {
+		"type": "ability",
+		"name": "Piercing Ram",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_earth_quake_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Ram/Book",
+			"iconScroll": "h7/spells/h7AbN75Ram/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Ram/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Ram/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "ram",
+						"min": 30,
+						"max": 35
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Ram",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Piercing Ram}\n\nOnce per combat: every enemy on the line from it through the target to the edge of the battlefield takes 30-35 Earth damage per unit."
+			},
+			"basic": {
+				"description": "{Piercing Ram}\n\nOnce per combat: every enemy on the line from it through the target to the edge of the battlefield takes 30-35 Earth damage per unit."
+			},
+			"advanced": {
+				"description": "{Piercing Ram}\n\nOnce per combat: every enemy on the line from it through the target to the edge of the battlefield takes 30-35 Earth damage per unit."
+			},
+			"expert": {
+				"description": "{Piercing Ram}\n\nOnce per combat: every enemy on the line from it through the target to the edge of the battlefield takes 30-35 Earth damage per unit."
+			}
+		}
+	},
+	"h7AbN75Tempest": {
+		"type": "ability",
+		"name": "Elemental Storm",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_erratic_storm_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Tempest/Book",
+			"iconScroll": "h7/spells/h7AbN75Tempest/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Tempest/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Tempest/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "tempest",
+						"min": 14,
+						"max": 14
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Tempest",
+						"uses": 1,
+						"notInMelee": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Elemental Storm}\n\nOnce per combat: enemies in two rows of 6 hexes ahead of the chosen spot take 14 Air damage per unit, and flyers cannot move for 1 round. Cannot be used while an enemy is adjacent."
+			},
+			"basic": {
+				"description": "{Elemental Storm}\n\nOnce per combat: enemies in two rows of 6 hexes ahead of the chosen spot take 14 Air damage per unit, and flyers cannot move for 1 round. Cannot be used while an enemy is adjacent."
+			},
+			"advanced": {
+				"description": "{Elemental Storm}\n\nOnce per combat: enemies in two rows of 6 hexes ahead of the chosen spot take 14 Air damage per unit, and flyers cannot move for 1 round. Cannot be used while an enemy is adjacent."
+			},
+			"expert": {
+				"description": "{Elemental Storm}\n\nOnce per combat: enemies in two rows of 6 hexes ahead of the chosen spot take 14 Air damage per unit, and flyers cannot move for 1 round. Cannot be used while an enemy is adjacent."
+			}
+		}
+	},
+	"h7AbN75Gust": {
+		"type": "ability",
+		"name": "Air Manipulation",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_gust_of_wind_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Gust/Book",
+			"iconScroll": "h7/spells/h7AbN75Gust/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Gust/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Gust/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Power",
+						"kind": "gust"
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Gust",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Air Manipulation}\n\nOnce per combat: deals the Air damage of one normal attack to an enemy and pushes it back up to 4 hexes, or until blocked. War machines and immovable targets are not pushed."
+			},
+			"basic": {
+				"description": "{Air Manipulation}\n\nOnce per combat: deals the Air damage of one normal attack to an enemy and pushes it back up to 4 hexes, or until blocked. War machines and immovable targets are not pushed."
+			},
+			"advanced": {
+				"description": "{Air Manipulation}\n\nOnce per combat: deals the Air damage of one normal attack to an enemy and pushes it back up to 4 hexes, or until blocked. War machines and immovable targets are not pushed."
+			},
+			"expert": {
+				"description": "{Air Manipulation}\n\nOnce per combat: deals the Air damage of one normal attack to an enemy and pushes it back up to 4 hexes, or until blocked. War machines and immovable targets are not pushed."
+			}
+		}
+	},
+	"h7AbN75Embalm": {
+		"type": "ability",
+		"name": "Embalming",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "CREATURE",
+		"flags": {
+			"special": true,
+			"positive": true,
+			"rising": true
+		},
+		"sounds": {
+			"cast": "h7/spell_heal_01.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Embalm/Book",
+			"iconScroll": "h7/spells/h7AbN75Embalm/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Embalm/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Embalm/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75Embalm",
+						"mode": "resurrect",
+						"per": 5,
+						"min": 4,
+						"max": 6
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Embalm"
+					}
+				}
+			},
+			"none": {
+				"description": "{Embalming}\n\nUsable once after dealing damage, until the end of the next round: another allied stack, living or dead, recovers 4-6 HP per unit and its dead can be raised. Dealing damage again makes it usable again. No effect on undead, constructs or war machines."
+			},
+			"basic": {
+				"description": "{Embalming}\n\nUsable once after dealing damage, until the end of the next round: another allied stack, living or dead, recovers 4-6 HP per unit and its dead can be raised. Dealing damage again makes it usable again. No effect on undead, constructs or war machines."
+			},
+			"advanced": {
+				"description": "{Embalming}\n\nUsable once after dealing damage, until the end of the next round: another allied stack, living or dead, recovers 4-6 HP per unit and its dead can be raised. Dealing damage again makes it usable again. No effect on undead, constructs or war machines."
+			},
+			"expert": {
+				"description": "{Embalming}\n\nUsable once after dealing damage, until the end of the next round: another allied stack, living or dead, recovers 4-6 HP per unit and its dead can be raised. Dealing damage again makes it usable again. No effect on undead, constructs or war machines."
+			}
+		}
+	},
+	"h7AbN75Guard": {
+		"type": "ability",
+		"name": "Dark Protection",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_shadow_cloak_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Guard/Book",
+			"iconScroll": "h7/spells/h7AbN75Guard/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Guard/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Guard/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "guard",
+						"val": 80,
+						"max": 50,
+						"turns": 2
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Guard",
+						"uses": 2
+					}
+				}
+			},
+			"none": {
+				"description": "{Dark Protection}\n\nTwice per combat: gains +50% HP and takes 80% of the attack damage dealt to all allies (not spell damage) until the end of the next round."
+			},
+			"basic": {
+				"description": "{Dark Protection}\n\nTwice per combat: gains +50% HP and takes 80% of the attack damage dealt to all allies (not spell damage) until the end of the next round."
+			},
+			"advanced": {
+				"description": "{Dark Protection}\n\nTwice per combat: gains +50% HP and takes 80% of the attack damage dealt to all allies (not spell damage) until the end of the next round."
+			},
+			"expert": {
+				"description": "{Dark Protection}\n\nTwice per combat: gains +50% HP and takes 80% of the attack damage dealt to all allies (not spell damage) until the end of the next round."
+			}
+		}
+	},
+	"h7AbN75Rekindle": {
+		"type": "ability",
+		"name": "Fiery Renewal",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_regeneration_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Rekindle/Book",
+			"iconScroll": "h7/spells/h7AbN75Rekindle/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Rekindle/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Rekindle/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "rekindle",
+						"val": 10,
+						"turns": 3
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Rekindle",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Fiery Renewal}\n\nOnce per combat: for 3 rounds all allies gain +1 Morale and the top creature of each stack recovers up to 10 HP per unit at the start of every round, without raising the dead. Undead and constructs are not healed."
+			},
+			"basic": {
+				"description": "{Fiery Renewal}\n\nOnce per combat: for 3 rounds all allies gain +1 Morale and the top creature of each stack recovers up to 10 HP per unit at the start of every round, without raising the dead. Undead and constructs are not healed."
+			},
+			"advanced": {
+				"description": "{Fiery Renewal}\n\nOnce per combat: for 3 rounds all allies gain +1 Morale and the top creature of each stack recovers up to 10 HP per unit at the start of every round, without raising the dead. Undead and constructs are not healed."
+			},
+			"expert": {
+				"description": "{Fiery Renewal}\n\nOnce per combat: for 3 rounds all allies gain +1 Morale and the top creature of each stack recovers up to 10 HP per unit at the start of every round, without raising the dead. Undead and constructs are not healed."
+			}
+		}
+	},
+	"h7AbN75Rose": {
+		"type": "ability",
+		"name": "Climbing Rose",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_entangle_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Rose/Book",
+			"iconScroll": "h7/spells/h7AbN75Rose/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Rose/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Rose/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "rose",
+						"min": 5,
+						"max": 5,
+						"val": 50,
+						"turns": 2
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Rose",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Climbing Rose}\n\nOnce per combat: an enemy takes 5 Earth damage per unit and has -50% Defense and -2 Speed until the end of the next round. No penalties on enemies immune to harmful or Earth magic."
+			},
+			"basic": {
+				"description": "{Climbing Rose}\n\nOnce per combat: an enemy takes 5 Earth damage per unit and has -50% Defense and -2 Speed until the end of the next round. No penalties on enemies immune to harmful or Earth magic."
+			},
+			"advanced": {
+				"description": "{Climbing Rose}\n\nOnce per combat: an enemy takes 5 Earth damage per unit and has -50% Defense and -2 Speed until the end of the next round. No penalties on enemies immune to harmful or Earth magic."
+			},
+			"expert": {
+				"description": "{Climbing Rose}\n\nOnce per combat: an enemy takes 5 Earth damage per unit and has -50% Defense and -2 Speed until the end of the next round. No penalties on enemies immune to harmful or Earth magic."
+			}
+		}
+	},
+	"h7AbN75Weaken": {
+		"type": "ability",
+		"name": "Shantiri Weakening",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_weakness_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Weaken/Book",
+			"iconScroll": "h7/spells/h7AbN75Weaken/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Weaken/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Weaken/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "weaken",
+						"min": 10,
+						"max": 10,
+						"turns": 2
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Weaken",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Shantiri Weakening}\n\nOnce per combat: an enemy takes 10 Prime damage per unit, and its attacks deal almost no damage until the end of the next round. No penalties on enemies immune to harmful or Prime magic."
+			},
+			"basic": {
+				"description": "{Shantiri Weakening}\n\nOnce per combat: an enemy takes 10 Prime damage per unit, and its attacks deal almost no damage until the end of the next round. No penalties on enemies immune to harmful or Prime magic."
+			},
+			"advanced": {
+				"description": "{Shantiri Weakening}\n\nOnce per combat: an enemy takes 10 Prime damage per unit, and its attacks deal almost no damage until the end of the next round. No penalties on enemies immune to harmful or Prime magic."
+			},
+			"expert": {
+				"description": "{Shantiri Weakening}\n\nOnce per combat: an enemy takes 10 Prime damage per unit, and its attacks deal almost no damage until the end of the next round. No penalties on enemies immune to harmful or Prime magic."
+			}
+		}
+	},
+	"h7AbN75Fortune": {
+		"type": "ability",
+		"name": "Luck of the Leprechaun",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_fortune_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Fortune/Book",
+			"iconScroll": "h7/spells/h7AbN75Fortune/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Fortune/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Fortune/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "fortune",
+						"val": 1,
+						"turns": 3
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Fortune",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Luck of the Leprechaun}\n\nOnce per combat: all allies gain +1 Luck for 3 rounds."
+			},
+			"basic": {
+				"description": "{Luck of the Leprechaun}\n\nOnce per combat: all allies gain +1 Luck for 3 rounds."
+			},
+			"advanced": {
+				"description": "{Luck of the Leprechaun}\n\nOnce per combat: all allies gain +1 Luck for 3 rounds."
+			},
+			"expert": {
+				"description": "{Luck of the Leprechaun}\n\nOnce per combat: all allies gain +1 Luck for 3 rounds."
+			}
+		}
+	},
+	"h7AbN75Revenge": {
+		"type": "ability",
+		"name": "Forest Vengeance",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_wasp_swarm_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Revenge/Book",
+			"iconScroll": "h7/spells/h7AbN75Revenge/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Revenge/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Revenge/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "revenge",
+						"min": 4,
+						"max": 6,
+						"val": 8,
+						"turns": 2
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Revenge",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Forest Vengeance}\n\nOnce per combat: an enemy and all enemies next to it take 4-6 Earth damage per unit and have -8 Attack and -8 Defense until the end of the next round. No penalties on enemies immune to harmful or Earth magic."
+			},
+			"basic": {
+				"description": "{Forest Vengeance}\n\nOnce per combat: an enemy and all enemies next to it take 4-6 Earth damage per unit and have -8 Attack and -8 Defense until the end of the next round. No penalties on enemies immune to harmful or Earth magic."
+			},
+			"advanced": {
+				"description": "{Forest Vengeance}\n\nOnce per combat: an enemy and all enemies next to it take 4-6 Earth damage per unit and have -8 Attack and -8 Defense until the end of the next round. No penalties on enemies immune to harmful or Earth magic."
+			},
+			"expert": {
+				"description": "{Forest Vengeance}\n\nOnce per combat: an enemy and all enemies next to it take 4-6 Earth damage per unit and have -8 Attack and -8 Defense until the end of the next round. No penalties on enemies immune to harmful or Earth magic."
+			}
+		}
+	},
+	"h7AbN75Wither": {
+		"type": "ability",
+		"name": "Forest Weakening",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_weakness_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Wither/Book",
+			"iconScroll": "h7/spells/h7AbN75Wither/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Wither/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Wither/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "wither",
+						"val": 50,
+						"turns": 3
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Wither",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Forest Weakening}\n\nOnce per combat: an enemy deals 50% less damage for 3 rounds. No effect on enemies immune to harmful or Earth magic."
+			},
+			"basic": {
+				"description": "{Forest Weakening}\n\nOnce per combat: an enemy deals 50% less damage for 3 rounds. No effect on enemies immune to harmful or Earth magic."
+			},
+			"advanced": {
+				"description": "{Forest Weakening}\n\nOnce per combat: an enemy deals 50% less damage for 3 rounds. No effect on enemies immune to harmful or Earth magic."
+			},
+			"expert": {
+				"description": "{Forest Weakening}\n\nOnce per combat: an enemy deals 50% less damage for 3 rounds. No effect on enemies immune to harmful or Earth magic."
+			}
+		}
+	},
+	"h7AbN75Tsunami": {
+		"type": "ability",
+		"name": "Tidal Tsunami",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": null
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Tsunami/Book",
+			"iconScroll": "h7/spells/h7AbN75Tsunami/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Tsunami/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Tsunami/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "tsunami",
+						"min": 4,
+						"max": 6
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Tsunami",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Tidal Tsunami}\n\nOnce per combat: all enemies take 4-6 Water damage per unit and are pushed back up to 2 hexes, or until blocked. War machines and immovable enemies are not pushed."
+			},
+			"basic": {
+				"description": "{Tidal Tsunami}\n\nOnce per combat: all enemies take 4-6 Water damage per unit and are pushed back up to 2 hexes, or until blocked. War machines and immovable enemies are not pushed."
+			},
+			"advanced": {
+				"description": "{Tidal Tsunami}\n\nOnce per combat: all enemies take 4-6 Water damage per unit and are pushed back up to 2 hexes, or until blocked. War machines and immovable enemies are not pushed."
+			},
+			"expert": {
+				"description": "{Tidal Tsunami}\n\nOnce per combat: all enemies take 4-6 Water damage per unit and are pushed back up to 2 hexes, or until blocked. War machines and immovable enemies are not pushed."
+			}
+		}
+	},
+	"h7AbN75Immolate": {
+		"type": "ability",
+		"name": "Destructive Sacrifice",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_retribution_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Immolate/Book",
+			"iconScroll": "h7/spells/h7AbN75Immolate/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Immolate/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Immolate/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "immolate",
+						"min": 20,
+						"max": 20
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Immolate",
+						"uses": 2
+					}
+				}
+			},
+			"none": {
+				"description": "{Destructive Sacrifice}\n\nTwice per combat: every adjacent enemy takes 20 Fire damage per unit."
+			},
+			"basic": {
+				"description": "{Destructive Sacrifice}\n\nTwice per combat: every adjacent enemy takes 20 Fire damage per unit."
+			},
+			"advanced": {
+				"description": "{Destructive Sacrifice}\n\nTwice per combat: every adjacent enemy takes 20 Fire damage per unit."
+			},
+			"expert": {
+				"description": "{Destructive Sacrifice}\n\nTwice per combat: every adjacent enemy takes 20 Fire damage per unit."
+			}
+		}
+	},
+	"h7AbN75Offering": {
+		"type": "ability",
+		"name": "Healing Sacrifice",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_heal_01.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Offering/Book",
+			"iconScroll": "h7/spells/h7AbN75Offering/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Offering/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Offering/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "offering",
+						"val": 75
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Offering",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Healing Sacrifice}\n\nThe whole stack dies, and each adjacent ally recovers 75 HP per unit; the dead can be raised. No effect on undead, constructs or war machines. Needs an injured ally beside it. Summoned stacks and clones cannot use it."
+			},
+			"basic": {
+				"description": "{Healing Sacrifice}\n\nThe whole stack dies, and each adjacent ally recovers 75 HP per unit; the dead can be raised. No effect on undead, constructs or war machines. Needs an injured ally beside it. Summoned stacks and clones cannot use it."
+			},
+			"advanced": {
+				"description": "{Healing Sacrifice}\n\nThe whole stack dies, and each adjacent ally recovers 75 HP per unit; the dead can be raised. No effect on undead, constructs or war machines. Needs an injured ally beside it. Summoned stacks and clones cannot use it."
+			},
+			"expert": {
+				"description": "{Healing Sacrifice}\n\nThe whole stack dies, and each adjacent ally recovers 75 HP per unit; the dead can be raised. No effect on undead, constructs or war machines. Needs an injured ally beside it. Summoned stacks and clones cannot use it."
+			}
+		}
+	},
+	"h7AbN75Judgment": {
+		"type": "ability",
+		"name": "Holy Judgment",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_celestial_armor_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Judgment/Book",
+			"iconScroll": "h7/spells/h7AbN75Judgment/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Judgment/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Judgment/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "judgment",
+						"min": 13,
+						"max": 14
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Judgment",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Holy Judgment}\n\nOnce per combat: every ally recovers 13-14 HP per unit and its dead can be raised. The Paladins can still act afterwards. No effect on undead, constructs or war machines."
+			},
+			"basic": {
+				"description": "{Holy Judgment}\n\nOnce per combat: every ally recovers 13-14 HP per unit and its dead can be raised. The Paladins can still act afterwards. No effect on undead, constructs or war machines."
+			},
+			"advanced": {
+				"description": "{Holy Judgment}\n\nOnce per combat: every ally recovers 13-14 HP per unit and its dead can be raised. The Paladins can still act afterwards. No effect on undead, constructs or war machines."
+			},
+			"expert": {
+				"description": "{Holy Judgment}\n\nOnce per combat: every ally recovers 13-14 HP per unit and its dead can be raised. The Paladins can still act afterwards. No effect on undead, constructs or war machines."
+			}
+		},
+		"canCastWithoutSkip": true
+	},
+	"h7AbN75Absorb": {
+		"type": "ability",
+		"name": "Absorption",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "CREATURE",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_agony_02.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Absorb/Book",
+			"iconScroll": "h7/spells/h7AbN75Absorb/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Absorb/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Absorb/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "absorb",
+						"val": 25,
+						"heal": 72
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Absorb",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Absorption}\n\nOnce per combat: an allied stack loses 25% of its current HP, and the Molochs recover 72 HP per unit and can raise their own dead. Cannot be used at full strength."
+			},
+			"basic": {
+				"description": "{Absorption}\n\nOnce per combat: an allied stack loses 25% of its current HP, and the Molochs recover 72 HP per unit and can raise their own dead. Cannot be used at full strength."
+			},
+			"advanced": {
+				"description": "{Absorption}\n\nOnce per combat: an allied stack loses 25% of its current HP, and the Molochs recover 72 HP per unit and can raise their own dead. Cannot be used at full strength."
+			},
+			"expert": {
+				"description": "{Absorption}\n\nOnce per combat: an allied stack loses 25% of its current HP, and the Molochs recover 72 HP per unit and can raise their own dead. Cannot be used at full strength."
+			}
+		}
+	},
+	"h7AbN75Fatal": {
+		"type": "ability",
+		"name": "Fatal Blow",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_retribution_tick.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Fatal/Book",
+			"iconScroll": "h7/spells/h7AbN75Fatal/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Fatal/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Fatal/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7N75MercPower",
+						"kind": "fatal",
+						"val": 46
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Fatal",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Fatal Blow}\n\nOnce per combat: its next melee attack this round deals 46 Fire damage per unit instead of normal damage. It can still act after preparing; if no attack is made, the use is not spent."
+			},
+			"basic": {
+				"description": "{Fatal Blow}\n\nOnce per combat: its next melee attack this round deals 46 Fire damage per unit instead of normal damage. It can still act after preparing; if no attack is made, the use is not spent."
+			},
+			"advanced": {
+				"description": "{Fatal Blow}\n\nOnce per combat: its next melee attack this round deals 46 Fire damage per unit instead of normal damage. It can still act after preparing; if no attack is made, the use is not spent."
+			},
+			"expert": {
+				"description": "{Fatal Blow}\n\nOnce per combat: its next melee attack this round deals 46 Fire damage per unit instead of normal damage. It can still act after preparing; if no attack is made, the use is not spent."
+			}
+		},
+		"canCastWithoutSkip": true
+	},
+	"h7AbN75Nova": {
+		"type": "ability",
+		"name": "Nova",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/h7ab_nova_cast"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Nova/Book",
+			"iconScroll": "h7/spells/h7AbN75Nova/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Nova/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Nova/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"arm": {
+						"type": "h7AbArm",
+						"mark": "H7_NOVA_ARMED_H7C",
+						"icon": "h7/abilities/h7Nova",
+						"log": 5
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbN75Nova",
+						"uses": 1,
+						"notInMelee": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Nova}\n\nOnce per combat: its next shot this round hits the target and everyone next to it, friend or foe, for the damage of a normal shot. Cannot be used while an enemy is adjacent; if no shot is made, the use is not spent."
+			},
+			"basic": {
+				"description": "{Nova}\n\nOnce per combat: its next shot this round hits the target and everyone next to it, friend or foe, for the damage of a normal shot. Cannot be used while an enemy is adjacent; if no shot is made, the use is not spent."
+			},
+			"advanced": {
+				"description": "{Nova}\n\nOnce per combat: its next shot this round hits the target and everyone next to it, friend or foe, for the damage of a normal shot. Cannot be used while an enemy is adjacent; if no shot is made, the use is not spent."
+			},
+			"expert": {
+				"description": "{Nova}\n\nOnce per combat: its next shot this round hits the target and everyone next to it, friend or foe, for the damage of a normal shot. Cannot be used while an enemy is adjacent; if no shot is made, the use is not spent."
+			}
+		},
+		"canCastWithoutSkip": true
+	},
+	"h7AbN75Implode": {
+		"type": "ability",
+		"name": "Imploding Arrow",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": ""
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbN75Implode/Book",
+			"iconScroll": "h7/spells/h7AbN75Implode/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbN75Implode/Scenario",
+			"iconEffect": "h7/spells/h7AbN75Implode/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"arm": {
+						"type": "h7AbArm",
+						"mark": "H7_IMPLODE_ARMED_H7C",
+						"icon": "h7/abilities/h7ImplodingArrow",
+						"log": 8
+					},
+					"count": {
+						"type": "h7N75Round",
+						"key": "h7AbN75Implode",
+						"notInMelee": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Imploding Arrow}\n\nOnce per round: after its next shot this round hits, all units within 3 hexes of the target, friend or foe, are pulled 1 hex toward it, except war machines and the archers themselves. Cannot be used while an enemy is adjacent."
+			},
+			"basic": {
+				"description": "{Imploding Arrow}\n\nOnce per round: after its next shot this round hits, all units within 3 hexes of the target, friend or foe, are pulled 1 hex toward it, except war machines and the archers themselves. Cannot be used while an enemy is adjacent."
+			},
+			"advanced": {
+				"description": "{Imploding Arrow}\n\nOnce per round: after its next shot this round hits, all units within 3 hexes of the target, friend or foe, are pulled 1 hex toward it, except war machines and the archers themselves. Cannot be used while an enemy is adjacent."
+			},
+			"expert": {
+				"description": "{Imploding Arrow}\n\nOnce per round: after its next shot this round hits, all units within 3 hexes of the target, friend or foe, are pulled 1 hex toward it, except war machines and the archers themselves. Cannot be used while an enemy is adjacent."
+			}
+		},
+		"canCastWithoutSkip": true
+	},
+	"h7Vampirism": {
+		"type": "combat",
+		"name": "Vampirism (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false,
+			"darkSchool": true
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7Vampirism/Book",
+			"iconScroll": "h7/spells/h7Vampirism/Scroll",
+			"iconScenarioBonus": "h7/spells/h7Vampirism/Scenario",
+			"iconEffect": "h7/spells/h7Vampirism/Effect",
+			"iconImmune": "h7/spells/h7Vampirism/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/h7GuildVamp"
+			]
+		},
+		"sounds": {
+			"cast": "h7/sf_burning_determination.ogg"
+		},
+		"targetType": "CREATURE",
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"vamp": {
+						"type": "h7Guild75",
+						"kind": "vamp",
+						"base": [
+							1,
+							1,
+							1,
+							1
+						],
+						"per": [
+							15,
+							15,
+							15,
+							15
+						],
+						"turns": [
+							2,
+							2,
+							2,
+							2
+						],
+						"icon": "h7/spells/h7Vampirism/Effect"
+					}
+				},
+				"targetModifier": {
+					"smart": true
+				}
+			},
+			"none": {
+				"cost": 40,
+				"power": 1000,
+				"description": "{Vampirism (H7)}\n\nEach time the target ally deals damage by attacking or retaliating, it restores 1 + 15 x Spell Power Hit Points to itself, for 2 rounds. Heals only the wounded top creature and cannot resurrect. Works on undead; no effect on constructs (non-living, mechanical) or war machines."
+			},
+			"basic": {
+				"cost": 40,
+				"power": 1000,
+				"description": "{Basic Vampirism (H7)}\n\nEach time the target ally deals damage by attacking or retaliating, it restores 1 + 15 x Spell Power Hit Points to itself, for 2 rounds. Heals only the wounded top creature and cannot resurrect. Works on undead; no effect on constructs (non-living, mechanical) or war machines."
+			},
+			"advanced": {
+				"cost": 40,
+				"power": 1000,
+				"description": "{Advanced Vampirism (H7)}\n\nEach time the target ally deals damage by attacking or retaliating, it restores 1 + 15 x Spell Power Hit Points to itself, for 2 rounds. Heals only the wounded top creature and cannot resurrect. Works on undead; no effect on constructs (non-living, mechanical) or war machines."
+			},
+			"expert": {
+				"cost": 40,
+				"power": 1000,
+				"description": "{Expert Vampirism (H7)}\n\nEach time the target ally deals damage by attacking or retaliating, it restores 1 + 15 x Spell Power Hit Points to itself, for 2 rounds. Heals only the wounded top creature and cannot resurrect. Works on undead; no effect on constructs (non-living, mechanical) or war machines.\n\nExpert (with Dark Understanding III): affects the target and all allies within 3 hexes.",
+				"range": "0-3",
+				"targetModifier": {
+					"smart": true
+				}
+			}
+		}
+	},
+	"h7TreeLife": {
+		"type": "combat",
+		"name": "Flower of Life (H7)",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 4,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7TreeLife/Book",
+			"iconScroll": "h7/spells/h7TreeLife/Scroll",
+			"iconScenarioBonus": "h7/spells/h7TreeLife/Scenario",
+			"iconEffect": "h7/spells/h7TreeLife/Effect",
+			"iconImmune": "h7/spells/h7TreeLife/Effect"
+		},
+		"animation": {
+			"hit": [
+				"h7/fx/sfSummonElemental"
+			]
+		},
+		"sounds": {
+			"cast": "h7/sf_summon_elemental.ogg"
+		},
+		"targetType": "LOCATION",
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"bloom": {
+						"type": "h7Guild75",
+						"kind": "bloom",
+						"creature": "heroes-memorial.h7:h7FlowerOfLife",
+						"hp": [
+							500,
+							500,
+							500,
+							1000
+						],
+						"base": [
+							0,
+							0,
+							0,
+							0
+						],
+						"per": [
+							9,
+							9,
+							9,
+							15
+						]
+					}
+				}
+			},
+			"none": {
+				"cost": 60,
+				"power": 1000,
+				"description": "{Flower of Life (H7)}\n\nSummons a two-hex Flower of Life on the chosen empty space (a summoned unit that cannot act or retaliate and is immune to magic). It lasts until destroyed or until the battle ends. You can have only one at a time.\n\n500 Hit Points. At the start of each following round it restores 9 x Spell Power Hit Points to every adjacent ally and can resurrect (kept after battle); no effect on undead, constructs (non-living, mechanical) or war machines. With the Ring of Oblivion it heals but does not resurrect.\nThe flower takes 30% of the melee and ranged damage dealt to adjacent allies. If only the flower remains, it leaves the battle."
+			},
+			"basic": {
+				"cost": 60,
+				"power": 1000,
+				"description": "{Basic Flower of Life (H7)}\n\nSummons a two-hex Flower of Life on the chosen empty space (a summoned unit that cannot act or retaliate and is immune to magic). It lasts until destroyed or until the battle ends. You can have only one at a time.\n\n500 Hit Points. At the start of each following round it restores 9 x Spell Power Hit Points to every adjacent ally and can resurrect (kept after battle); no effect on undead, constructs (non-living, mechanical) or war machines. With the Ring of Oblivion it heals but does not resurrect.\nThe flower takes 30% of the melee and ranged damage dealt to adjacent allies. If only the flower remains, it leaves the battle."
+			},
+			"advanced": {
+				"cost": 60,
+				"power": 1000,
+				"description": "{Advanced Flower of Life (H7)}\n\nSummons a two-hex Flower of Life on the chosen empty space (a summoned unit that cannot act or retaliate and is immune to magic). It lasts until destroyed or until the battle ends. You can have only one at a time.\n\n500 Hit Points. At the start of each following round it restores 9 x Spell Power Hit Points to every adjacent ally and can resurrect (kept after battle); no effect on undead, constructs (non-living, mechanical) or war machines. With the Ring of Oblivion it heals but does not resurrect.\nThe flower takes 30% of the melee and ranged damage dealt to adjacent allies. If only the flower remains, it leaves the battle."
+			},
+			"expert": {
+				"cost": 60,
+				"power": 1000,
+				"description": "{Expert Flower of Life (H7)}\n\nSummons a two-hex Flower of Life on the chosen empty space (a summoned unit that cannot act or retaliate and is immune to magic). It lasts until destroyed or until the battle ends. You can have only one at a time.\n\n1000 Hit Points. At the start of each following round it restores 15 x Spell Power Hit Points to every adjacent ally and can resurrect (kept after battle); no effect on undead, constructs (non-living, mechanical) or war machines. With the Ring of Oblivion it heals but does not resurrect.\nThe flower takes 30% of the melee and ranged damage dealt to adjacent allies. If only the flower remains, it leaves the battle.\nExpert (with Earth Understanding III): more Hit Points and stronger healing (already included above)."
+			}
+		}
+	},
+	"h7MeteorShower": {
+		"type": "combat",
+		"name": "Meteor Shower (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"damage": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7MeteorShower/Book",
+			"iconScroll": "h7/spells/h7MeteorShower/Scroll",
+			"iconScenarioBonus": "h7/spells/h7MeteorShower/Scenario",
+			"iconEffect": "h7/spells/h7MeteorShower/Effect",
+			"iconImmune": "h7/spells/h7MeteorShower/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/h7GuildMeteor"
+			]
+		},
+		"sounds": {
+			"cast": "h7/sf_fireball.ogg"
+		},
+		"targetType": "CREATURE",
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"meteor": {
+						"type": "h7Guild75",
+						"kind": "meteor",
+						"lo": [
+							10,
+							30,
+							50,
+							70
+						],
+						"hi": [
+							35,
+							50,
+							65,
+							80
+						],
+						"per": [
+							5,
+							7,
+							9,
+							11
+						]
+					}
+				},
+				"targetModifier": {
+					"smart": true
+				}
+			},
+			"none": {
+				"cost": 30,
+				"power": 1000,
+				"description": "{Meteor Shower (H7)}\n\nMeteors strike all enemy units, war machines included, without harming allies.\n\nEach enemy unit takes 10-35 + 5 x Spell Power Fire damage."
+			},
+			"basic": {
+				"cost": 30,
+				"power": 1000,
+				"description": "{Basic Meteor Shower (H7)}\n\nMeteors strike all enemy units, war machines included, without harming allies.\n\nEach enemy unit takes 30-50 + 7 x Spell Power Fire damage."
+			},
+			"advanced": {
+				"cost": 30,
+				"power": 1000,
+				"description": "{Advanced Meteor Shower (H7)}\n\nMeteors strike all enemy units, war machines included, without harming allies.\n\nEach enemy unit takes 50-65 + 9 x Spell Power Fire damage."
+			},
+			"expert": {
+				"cost": 30,
+				"power": 1000,
+				"description": "{Expert Meteor Shower (H7)}\n\nMeteors strike all enemy units, war machines included, without harming allies.\n\nEach enemy unit takes 70-80 + 11 x Spell Power Fire damage.\nExpert (with Fire Understanding III): targets take +30% Fire damage for 2 rounds.",
+				"battleEffects": {
+					"zvuln": {
+						"type": "h7Guild75",
+						"kind": "vuln",
+						"pct": [
+							0,
+							0,
+							0,
+							30
+						],
+						"turns": [
+							2,
+							2,
+							2,
+							2
+						],
+						"icon": "h7/spells/h7MeteorShower/Effect"
+					}
+				}
+			}
+		}
+	},
+	"h7ElrathMiracle": {
+		"type": "combat",
+		"name": "Elrath's Miracle (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false,
+			"lightSchool": true
+		},
+		"level": 4,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7ElrathMiracle/Book",
+			"iconScroll": "h7/spells/h7ElrathMiracle/Scroll",
+			"iconScenarioBonus": "h7/spells/h7ElrathMiracle/Scenario",
+			"iconEffect": "h7/spells/h7ElrathMiracle/Effect",
+			"iconImmune": "h7/spells/h7ElrathMiracle/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/slCleansingLight"
+			]
+		},
+		"sounds": {
+			"cast": "h7/spell_cleansing_light_01.ogg"
+		},
+		"targetType": "CREATURE",
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"a1heal": {
+						"type": "h7Guild75",
+						"kind": "heal",
+						"only": "any", "livingOnly": true,
+						"base": [
+							150,
+							150,
+							150,
+							150
+						],
+						"per": [
+							24,
+							24,
+							24,
+							24
+						]
+					},
+					"c3again": {
+						"type": "h7Guild75",
+						"kind": "again"
+					}
+				},
+				"targetModifier": {
+					"smart": true
+				}
+			},
+			"none": {
+				"cost": 70,
+				"power": 1000,
+				"description": "{Elrath's Miracle (H7)}\n\nRestores 150 + 24 x Spell Power Hit Points to the target ally and can resurrect (kept after battle). If it has already acted or defended this round, it may act once more (clones cannot).\n\nUndead and constructs are neither healed nor resurrected; they can only act again if they have already acted. No effect on war machines. With the Ring of Oblivion it heals but does not resurrect."
+			},
+			"basic": {
+				"cost": 70,
+				"power": 1000,
+				"description": "{Basic Elrath's Miracle (H7)}\n\nRestores 150 + 24 x Spell Power Hit Points to the target ally and can resurrect (kept after battle). If it has already acted or defended this round, it may act once more (clones cannot).\n\nUndead and constructs are neither healed nor resurrected; they can only act again if they have already acted. No effect on war machines. With the Ring of Oblivion it heals but does not resurrect."
+			},
+			"advanced": {
+				"cost": 70,
+				"power": 1000,
+				"description": "{Advanced Elrath's Miracle (H7)}\n\nRestores 150 + 24 x Spell Power Hit Points to the target ally and can resurrect (kept after battle). If it has already acted or defended this round, it may act once more (clones cannot).\n\nUndead and constructs are neither healed nor resurrected; they can only act again if they have already acted. No effect on war machines. With the Ring of Oblivion it heals but does not resurrect."
+			},
+			"expert": {
+				"cost": 70,
+				"power": 1000,
+				"description": "{Expert Elrath's Miracle (H7)}\n\nRestores 150 + 24 x Spell Power Hit Points to the target ally and can resurrect (kept after battle). If it has already acted or defended this round, it may act once more (clones cannot).\n\nUndead and constructs are neither healed nor resurrected; they can only act again if they have already acted. No effect on war machines. With the Ring of Oblivion it heals but does not resurrect.\nExpert (with Chosen of the Light): this round the target has +2 Attack, +2 Defense, +1 Luck, +1 Morale and always deals maximum damage.",
+				"battleEffects": {
+					"b2buff": {
+						"type": "heroes-memorial:h5Timed",
+						"durBase": [
+							1,
+							1,
+							1,
+							1
+						],
+						"durPer": [
+							0,
+							0,
+							0,
+							0
+						],
+						"exclude": [
+							"SIEGE_WEAPON"
+						],
+						"bonus": {
+							"atk": {
+								"type": "PRIMARY_SKILL",
+								"subtype": "attack",
+								"duration": "N_TURNS",
+								"val": 2
+							},
+							"def": {
+								"type": "PRIMARY_SKILL",
+								"subtype": "defence",
+								"duration": "N_TURNS",
+								"val": 2
+							},
+							"luck": {
+								"type": "LUCK",
+								"duration": "N_TURNS",
+								"val": 1
+							},
+							"morale": {
+								"type": "MORALE",
+								"duration": "N_TURNS",
+								"val": 1
+							},
+							"max": {
+								"type": "ALWAYS_MAXIMUM_DAMAGE",
+								"duration": "N_TURNS",
+								"val": 0
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"h7InstantRecharge": {
+		"type": "combat",
+		"name": "Instant Recharge (H7)",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 4,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7InstantRecharge/Book",
+			"iconScroll": "h7/spells/h7InstantRecharge/Scroll",
+			"iconScenarioBonus": "h7/spells/h7InstantRecharge/Scenario",
+			"iconEffect": "h7/spells/h7InstantRecharge/Effect",
+			"iconImmune": "h7/spells/h7InstantRecharge/Effect"
+		},
+		"animation": {},
+		"sounds": {
+			"cast": "h7/spell_dispel_magic_impact.ogg"
+		},
+		"targetType": "NO_TARGET",
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"recharge": {
+						"type": "h7Guild75",
+						"kind": "recharge",
+						"val": 2
+					}
+				}
+			},
+			"none": {
+				"cost": 60,
+				"power": 1000,
+				"description": "{Instant Recharge (H7)}\n\nYour hero's Heroes VI spells finish cooling down at once (once-per-battle spells are not restored), and the hero may cast 2 more spells this round.\n\nOnce per battle."
+			},
+			"basic": {
+				"cost": 60,
+				"power": 1000,
+				"description": "{Basic Instant Recharge (H7)}\n\nYour hero's Heroes VI spells finish cooling down at once (once-per-battle spells are not restored), and the hero may cast 2 more spells this round.\n\nOnce per battle."
+			},
+			"advanced": {
+				"cost": 35,
+				"power": 1000,
+				"description": "{Advanced Instant Recharge (H7)}\n\nYour hero's Heroes VI spells finish cooling down at once (once-per-battle spells are not restored), and the hero may cast 2 more spells this round.\n\nOnce per battle."
+			},
+			"expert": {
+				"cost": 25,
+				"power": 1000,
+				"description": "{Expert Instant Recharge (H7)}\n\nYour hero's Heroes VI spells finish cooling down at once (once-per-battle spells are not restored), and the hero may cast 2 more spells this round.\n\nOnce per battle."
+			}
+		}
+	},
+	"h7Repair": {
+		"type": "combat",
+		"name": "Repair (H7)",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"positive": true,
+			"rising": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7Repair/Book",
+			"iconScroll": "h7/spells/h7Repair/Scroll",
+			"iconScenarioBonus": "h7/spells/h7Repair/Scenario",
+			"iconEffect": "h7/spells/h7Repair/Effect",
+			"iconImmune": "h7/spells/h7Repair/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/h7GuildRepair"
+			]
+		},
+		"sounds": {
+			"cast": "h7/h7ab_soldering_hit.ogg"
+		},
+		"targetType": "CREATURE",
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"heal": {
+						"type": "h7Guild75",
+						"kind": "heal",
+						"only": "construct",
+						"base": [
+							20,
+							25,
+							30,
+							40
+						],
+						"per": [
+							4,
+							5,
+							6,
+							8
+						]
+					}
+				},
+				"targetModifier": {
+					"smart": true
+				}
+			},
+			"none": {
+				"cost": 20,
+				"power": 1000,
+				"description": "{Repair (H7)}\n\nRepairs a friendly construct (non-living, mechanical) or war machine, restoring 20 + 4 x Spell Power Hit Points; can resurrect (kept after battle). No effect on living or undead units. With the Ring of Oblivion it heals but does not resurrect."
+			},
+			"basic": {
+				"cost": 20,
+				"power": 1000,
+				"description": "{Basic Repair (H7)}\n\nRepairs a friendly construct (non-living, mechanical) or war machine, restoring 25 + 5 x Spell Power Hit Points; can resurrect (kept after battle). No effect on living or undead units. With the Ring of Oblivion it heals but does not resurrect."
+			},
+			"advanced": {
+				"cost": 20,
+				"power": 1000,
+				"description": "{Advanced Repair (H7)}\n\nRepairs a friendly construct (non-living, mechanical) or war machine, restoring 30 + 6 x Spell Power Hit Points; can resurrect (kept after battle). No effect on living or undead units. With the Ring of Oblivion it heals but does not resurrect."
+			},
+			"expert": {
+				"cost": 20,
+				"power": 1000,
+				"description": "{Expert Repair (H7)}\n\nRepairs a friendly construct (non-living, mechanical) or war machine, restoring 40 + 8 x Spell Power Hit Points; can resurrect (kept after battle). No effect on living or undead units. With the Ring of Oblivion it heals but does not resurrect.\n\nExpert (with Prime Understanding I): affects the target and all friendly constructs and war machines within 2 hexes.",
+				"range": "0-2",
+				"targetModifier": {
+					"smart": true
+				}
+			}
+		}
+	},
+	"h7IceArmor": {
+		"type": "combat",
+		"name": "Ice Armor (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7IceArmor/Book",
+			"iconScroll": "h7/spells/h7IceArmor/Scroll",
+			"iconScenarioBonus": "h7/spells/h7IceArmor/Scenario",
+			"iconEffect": "h7/spells/h7IceArmor/Effect",
+			"iconImmune": "h7/spells/h7IceArmor/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/h7GuildIceArmor"
+			]
+		},
+		"sounds": {
+			"cast": "h7/spell_stone_skin_01.ogg"
+		},
+		"targetType": "CREATURE",
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"def": {
+						"type": "heroes-memorial:h5Timed",
+						"durBase": [
+							1,
+							1,
+							2,
+							3
+						],
+						"durPer": [
+							0,
+							0,
+							0,
+							0
+						],
+						"exclude": [
+							"SIEGE_WEAPON"
+						],
+						"bonus": {
+							"iceArmor": {
+								"type": "PRIMARY_SKILL",
+								"subtype": "defence",
+								"duration": "N_TURNS",
+								"val": 0
+							}
+						},
+						"values": {
+							"iceArmor": {
+								"base": [
+									1,
+									1,
+									1,
+									1
+								],
+								"per": [
+									0.5,
+									0.5,
+									0.5,
+									0.5
+								],
+								"scale": 1
+							}
+						}
+					},
+					"frost": {
+						"type": "h7Guild75",
+						"kind": "ice",
+						"chance": [
+							50,
+							50,
+							50,
+							50
+						],
+						"turns": [
+							1,
+							1,
+							2,
+							3
+						],
+						"icon": "h7/spells/h7IceArmor/Effect"
+					}
+				},
+				"targetModifier": {
+					"smart": true
+				}
+			},
+			"none": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Ice Armor (H7)}\n\nThe target ally gains +(1 + 0.5 x Spell Power) Defense (rounded down) for 1 round.\n\nEnemies that strike it in melee have a 50% chance to freeze: they lose 1 action, cannot retaliate and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds. Units immune to Water or ice magic cannot be frozen. No effect on war machines."
+			},
+			"basic": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Basic Ice Armor (H7)}\n\nThe target ally gains +(1 + 0.5 x Spell Power) Defense (rounded down) for 1 round.\n\nEnemies that strike it in melee have a 50% chance to freeze: they lose 1 action, cannot retaliate and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds. Units immune to Water or ice magic cannot be frozen. No effect on war machines."
+			},
+			"advanced": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Advanced Ice Armor (H7)}\n\nThe target ally gains +(1 + 0.5 x Spell Power) Defense (rounded down) for 2 rounds.\n\nEnemies that strike it in melee have a 50% chance to freeze: they lose 1 action, cannot retaliate and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds. Units immune to Water or ice magic cannot be frozen. No effect on war machines."
+			},
+			"expert": {
+				"cost": 15,
+				"power": 1000,
+				"description": "{Expert Ice Armor (H7)}\n\nThe target ally gains +(1 + 0.5 x Spell Power) Defense (rounded down) for 3 rounds.\n\nEnemies that strike it in melee have a 50% chance to freeze: they lose 1 action, cannot retaliate and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds. Units immune to Water or ice magic cannot be frozen. No effect on war machines.\nExpert (with Water Understanding II): affects the target and all allies within 2 hexes.",
+				"range": "0-2",
+				"targetModifier": {
+					"smart": true
+				}
+			}
+		}
+	},
+	"h7HealingSpring": {
+		"type": "combat",
+		"name": "Healing Spring (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true
+		},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7HealingSpring/Book",
+			"iconScroll": "h7/spells/h7HealingSpring/Scroll",
+			"iconScenarioBonus": "h7/spells/h7HealingSpring/Scenario",
+			"iconEffect": "h7/spells/h7HealingSpring/Effect",
+			"iconImmune": "h7/spells/h7HealingSpring/Effect"
+		},
+		"animation": {
+			"affect": [
+				"h7/fx/h7GuildSpring"
+			]
+		},
+		"sounds": {
+			"cast": "h7/spell_heal_01.ogg"
+		},
+		"targetType": "CREATURE",
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"a1heal": {
+						"type": "h7Guild75",
+						"kind": "heal",
+						"only": "living",
+						"base": [
+							0,
+							0,
+							0,
+							0
+						],
+						"per": [
+							4,
+							6,
+							8,
+							10
+						]
+					},
+					"b2regen": {
+						"type": "h7Guild75",
+						"kind": "regen",
+						"only": "living",
+						"base": [
+							0,
+							0,
+							0,
+							0
+						],
+						"per": [
+							4,
+							6,
+							9,
+							12
+						],
+						"turns": [
+							3,
+							3,
+							3,
+							3
+						],
+						"drops": [
+							"heroes-memorial.h7:h7Regeneration"
+						],
+						"icon": "h7/spells/h7HealingSpring/Effect"
+					}
+				},
+				"targetModifier": {
+					"smart": true
+				}
+			},
+			"none": {
+				"cost": 20,
+				"power": 1000,
+				"description": "{Healing Spring (H7)}\n\nRestores 4 x Spell Power Hit Points to the target ally at once, then 4 x Spell Power at the start of each of the next 2 rounds; can resurrect (kept after battle). Replaces Regeneration (H7).\n\nNo effect on undead, constructs (non-living, mechanical) or war machines. With the Ring of Oblivion it heals but does not resurrect."
+			},
+			"basic": {
+				"cost": 20,
+				"power": 1000,
+				"description": "{Basic Healing Spring (H7)}\n\nRestores 6 x Spell Power Hit Points to the target ally at once, then 6 x Spell Power at the start of each of the next 2 rounds; can resurrect (kept after battle). Replaces Regeneration (H7).\n\nNo effect on undead, constructs (non-living, mechanical) or war machines. With the Ring of Oblivion it heals but does not resurrect."
+			},
+			"advanced": {
+				"cost": 20,
+				"power": 1000,
+				"description": "{Advanced Healing Spring (H7)}\n\nRestores 8 x Spell Power Hit Points to the target ally at once, then 9 x Spell Power at the start of each of the next 2 rounds; can resurrect (kept after battle). Replaces Regeneration (H7).\n\nNo effect on undead, constructs (non-living, mechanical) or war machines. With the Ring of Oblivion it heals but does not resurrect."
+			},
+			"expert": {
+				"cost": 20,
+				"power": 1000,
+				"description": "{Expert Healing Spring (H7)}\n\nRestores 10 x Spell Power Hit Points to the target ally at once, then 12 x Spell Power at the start of each of the next 2 rounds; can resurrect (kept after battle). Replaces Regeneration (H7).\n\nNo effect on undead, constructs (non-living, mechanical) or war machines. With the Ring of Oblivion it heals but does not resurrect.\nExpert (with Water Understanding III): affects the target and all allies within 1 hex.",
+				"range": "0-1",
+				"targetModifier": {
+					"smart": true
+				}
 			}
 		}
 	}

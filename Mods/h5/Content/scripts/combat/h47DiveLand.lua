@@ -64,7 +64,7 @@ function Script:diveDamage(server, griffin, target)
 	local diff = griffin:getAttack(false) - target:getDefense(false)
 	local factor
 	if diff > 0 then
-		factor = 1 + 0.05 * math.min(diff, 60)
+		factor = 1 + 0.05 * math.min(diff, 100)
 	else
 		factor = 1 - 0.025 * math.min(-diff, 28)
 	end
