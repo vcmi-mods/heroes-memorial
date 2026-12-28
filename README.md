@@ -2,6 +2,8 @@
 
 **英雄无敌4～7纪念版** — creatures, spells, abilities and adventure objects from *Heroes of Might and Magic IV, V, VI and VII* brought to [VCMI](https://vcmi.eu), as close to the originals as the engine allows.
 
+![Heroes V creatures in battle](screenshots/02-heroes-5.png)
+
 ## Contents
 
 The main mod holds what the generations share (the Light and Dark spell schools with their two skills, spell-effect scripts, the four Heroes VI battlefield statuses Chilled, Frozen, Soaked and Dazed, Stealth). Each generation is a submod that can be switched off on its own (see the dependencies below):
