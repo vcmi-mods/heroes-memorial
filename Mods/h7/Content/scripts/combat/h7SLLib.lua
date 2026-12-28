@@ -55,6 +55,7 @@ local function stackedSum(list, pred)
 end
 
 function M.schoolImmune(unit, tag)
+	if M.has(unit, "H7_CFX_ERASED_H7C") then return false end      -- magic immunity was removed by Soothing Waters (Conflux family)
 	local function by(t, pred)
 		local ok, list = pcall(function() return unit:getBonuses({ type = t }) end)
 		if not ok or not list then return false end

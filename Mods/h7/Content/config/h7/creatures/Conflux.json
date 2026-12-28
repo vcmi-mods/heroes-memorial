@@ -1,0 +1,6355 @@
+{
+	"h7ConfluxFairy": {
+		"name": {
+			"singular": "Fairy",
+			"plural": "Fairies"
+		},
+		"description": "As many forests have become anything but a place of peace and quiet, Fairies have found a home behind the walls of the Conflux. These small flying creatures are usually found in large numbers and have the ability to suddenly appear unnoticed from ambush.",
+		"faction": "conflux",
+		"level": 1,
+		"cost": {
+			"gold": 45
+		},
+		"speed": 5,
+		"hitPoints": 5,
+		"attack": 2,
+		"defense": 1,
+		"damage": {
+			"min": 1,
+			"max": 2
+		},
+		"doubleWide": false,
+		"fightValue": 52,
+		"aiValue": 52,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"noRetaliation": {
+				"type": "BLOCKS_RETALIATION",
+				"description": "{No Retaliation}\nIts targets cannot retaliate."
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/Fairy/battle.json",
+			"map": "h7/conflux/Fairy/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/Fairy/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/Fairy/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxFairy_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxFairy_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_pixie_attack.ogg",
+			"defend": "h7/creature_pixie_defend.ogg",
+			"wince": "h7/creature_pixie_hit.ogg",
+			"killed": "h7/creature_pixie_die.ogg",
+			"move": "h7/creature_pixie_move.ogg"
+		},
+		"upgrades": [
+			"h7ConfluxSylph"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	},
+	"h7ConfluxSylph": {
+		"name": {
+			"singular": "Sylph",
+			"plural": "Sylphs"
+		},
+		"description": "Sylphs are somewhat stronger and more agile than their relatives, the Fairies. They are surrounded by a slightly luminous aura and have the ability to heal not only themselves but also distant beings.",
+		"faction": "conflux",
+		"level": 1,
+		"cost": {
+			"gold": 60
+		},
+		"speed": 6,
+		"hitPoints": 6,
+		"attack": 4,
+		"defense": 3,
+		"damage": {
+			"min": 2,
+			"max": 2
+		},
+		"doubleWide": false,
+		"fightValue": 73,
+		"aiValue": 73,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"noRetaliation": {
+				"type": "BLOCKS_RETALIATION",
+				"description": "{No Retaliation}\nIts targets cannot retaliate."
+			},
+			"cast_h7AbCfxPowder": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbCfxPowder",
+				"val": 0,
+				"icon": "h7/abilities/h7CfxPowder",
+				"description": "{Healing Powder}\nOnce: heals, revives and cleanses an ally"
+			},
+			"casts_h7AbCfxPowder": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbCfxPowder": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/Sylph/battle.json",
+			"map": "h7/conflux/Sylph/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/Sylph/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/Sylph/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxSylph_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxSylph_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_pixie_attack.ogg",
+			"defend": "h7/creature_pixie_defend.ogg",
+			"wince": "h7/creature_pixie_hit.ogg",
+			"killed": "h7/creature_pixie_die.ogg",
+			"move": "h7/creature_pixie_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			}
+		]
+	},
+	"h7ConfluxPrimeAdept": {
+		"name": {
+			"singular": "Adept of Prime",
+			"plural": "Adepts of Prime"
+		},
+		"description": "Although for most, elemental magic is associated with the words meditation, spirit, calm and prudence, the Adepts of Prime tend to be the ruffians of the Conflux faction. In addition to Prime magic, they also master the other elements, but without seeking true control over them. Instead of being orderly and prudent, they tend to be loud and boisterous, which is also noticeable on the battlefield.",
+		"faction": "conflux",
+		"level": 2,
+		"cost": {
+			"gold": 120
+		},
+		"speed": 4,
+		"hitPoints": 16,
+		"attack": 9,
+		"defense": 5,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"doubleWide": false,
+		"fightValue": 173,
+		"aiValue": 194,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7CfxProvoke": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 25,
+				"addInfo": {
+					"kind": "provoke"
+				},
+				"stacking": "h7Cfx_provoke",
+				"icon": "h7/abilities/h7CfxProvoke",
+				"description": "{Provocation}\nAfter acting: adjacent foes -25% until they act"
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/AdeptPrime/battle.json",
+			"map": "h7/conflux/AdeptPrime/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/AdeptPrime/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/AdeptPrime/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxPrimeAdept_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxPrimeAdept_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_blade_dancer_attack.ogg",
+			"defend": "h7/creature_blade_dancer_defend.ogg",
+			"wince": "h7/creature_blade_dancer_hit.ogg",
+			"killed": "h7/creature_blade_dancer_die.ogg",
+			"move": "h7/creature_blade_dancer_move.ogg"
+		},
+		"upgrades": [
+			"h7ConfluxPrimeElemental"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	},
+	"h7ConfluxPrimeElemental": {
+		"name": {
+			"singular": "Elemental of Prime",
+			"plural": "Elementals of Prime"
+		},
+		"description": "Unlike the Adepts, Elementals of Prime have learned to look out not only for themselves but also for others. They use their ability to reduce magical damage not only on themselves, but also on others, because who wants to end up all alone on the battlefield?",
+		"faction": "conflux",
+		"level": 2,
+		"cost": {
+			"gold": 160
+		},
+		"speed": 6,
+		"hitPoints": 18,
+		"attack": 9,
+		"defense": 9,
+		"damage": {
+			"min": 4,
+			"max": 5
+		},
+		"doubleWide": false,
+		"fightValue": 244,
+		"aiValue": 273,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7CfxProvoke": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 25,
+				"addInfo": {
+					"kind": "provoke"
+				},
+				"stacking": "h7Cfx_provoke",
+				"icon": "h7/abilities/h7CfxProvoke",
+				"description": "{Provocation}\nAfter acting: adjacent foes -25% until they act"
+			},
+			"cast_h7AbCfxCircle": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbCfxCircle",
+				"val": 0,
+				"icon": "h7/abilities/h7CfxCircle",
+				"description": "{Circle of Protection}\nOnce: allies take -30% spell damage, 2 rounds"
+			},
+			"casts_h7AbCfxCircle": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbCfxCircle": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/ElementalPrime/battle.json",
+			"map": "h7/conflux/ElementalPrime/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/ElementalPrime/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/ElementalPrime/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxPrimeElemental_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxPrimeElemental_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_blade_dancer_attack.ogg",
+			"defend": "h7/creature_blade_dancer_defend.ogg",
+			"wince": "h7/creature_blade_dancer_hit.ogg",
+			"killed": "h7/creature_blade_dancer_die.ogg",
+			"move": "h7/creature_blade_dancer_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			}
+		]
+	},
+	"h7ConfluxCultist": {
+		"name": {
+			"singular": "Elemental Cultist",
+			"plural": "Elemental Cultists"
+		},
+		"description": "Under the protection of the Conflux, Elemental Shapers have earned a solid place. But it is a long road to becoming a fully trained Elemental Shaper. The training begins as a Cultist with bow training, where the focus is not on hitting the target, but on concentration and meditation to free the mind and body from all elemental influences. The path to mastering all the elements begins with the most primal of all elements, the earth.",
+		"faction": "conflux",
+		"level": 3,
+		"cost": {
+			"gold": 230
+		},
+		"speed": 6,
+		"hitPoints": 17,
+		"attack": 10,
+		"defense": 6,
+		"damage": {
+			"min": 3,
+			"max": 3
+		},
+		"doubleWide": false,
+		"fightValue": 221,
+		"aiValue": 262,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h7PrimeImmunity": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7PrimeImmunity",
+				"val": 50,
+				"icon": "h7/abilities/h7PrimeImmunity",
+				"description": "{Prime Immunity}\nImmune to Prime curses; half Prime damage."
+			},
+			"h7PrimeImmunityMark": {
+				"type": "H7_PRIME_IMMUNITY_H7C",
+				"hidden": true,
+				"val": 50
+			},
+			"h7CfxQuake": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 2,
+				"addInfo": {
+					"kind": "quake",
+					"turns": 2
+				},
+				"stacking": "h7Cfx_quake",
+				"icon": "h7/abilities/h7CfxQuake",
+				"description": "{Earth-Shot}\nShots slow foes by 2 Speed for 2 rounds."
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/Cultist/battle.json",
+			"map": "h7/conflux/Cultist/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/Cultist/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/Cultist/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxCultist_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxCultist_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 31,
+					"upperY": -46,
+					"middleX": 33,
+					"middleY": -35,
+					"lowerX": 3,
+					"lowerY": -28
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/h7CfxEarth.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_arcane_archer_attack.ogg",
+			"shoot": "h7/creature_arcane_archer_attack_ranged.ogg",
+			"defend": "h7/creature_arcane_archer_defend.ogg",
+			"wince": "h7/creature_arcane_archer_hit.ogg",
+			"killed": "h7/creature_arcane_archer_die.ogg",
+			"move": "h7/creature_arcane_archer_move_01.ogg"
+		},
+		"shots": 21,
+		"upgrades": [
+			"h7ConfluxShaper"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_MELEE_PENALTY",
+					"description": "{No Melee Penalty}\nDeals full damage in melee"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxShaper": {
+		"name": {
+			"singular": "Elemental Shaper",
+			"plural": "Elemental Shapers"
+		},
+		"description": "After years of training, the best elemental cultists manage to perfect their art of archery and master all elements equally. From this point on, they are called Elemental Shapers.",
+		"faction": "conflux",
+		"level": 3,
+		"cost": {
+			"gold": 305
+		},
+		"speed": 7,
+		"hitPoints": 20,
+		"attack": 10,
+		"defense": 6,
+		"damage": {
+			"min": 3,
+			"max": 4
+		},
+		"doubleWide": false,
+		"fightValue": 261,
+		"aiValue": 310,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h7PrimeImmunity": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7PrimeImmunity",
+				"val": 50,
+				"icon": "h7/abilities/h7PrimeImmunity",
+				"description": "{Prime Immunity}\nImmune to Prime curses; half Prime damage."
+			},
+			"h7PrimeImmunityMark": {
+				"type": "H7_PRIME_IMMUNITY_H7C",
+				"hidden": true,
+				"val": 50
+			},
+			"h7CfxFlux": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 2,
+				"addInfo": {
+					"kind": "flux",
+					"turns": 2,
+					"min": 2,
+					"max": 4
+				},
+				"stacking": "h7Cfx_flux",
+				"icon": "h7/abilities/h7CfxFlux",
+				"description": "{Elemental Flux}\nShots change element and effect each round."
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/Shaper/battle.json",
+			"map": "h7/conflux/Shaper/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/Shaper/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/Shaper/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxShaper_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxShaper_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 31,
+					"upperY": -46,
+					"middleX": 33,
+					"middleY": -35,
+					"lowerX": 2,
+					"lowerY": -28
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/h7CfxShaper.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_arcane_archer_attack.ogg",
+			"shoot": "h7/creature_arcane_archer_attack_ranged.ogg",
+			"defend": "h7/creature_arcane_archer_defend.ogg",
+			"wince": "h7/creature_arcane_archer_hit.ogg",
+			"killed": "h7/creature_arcane_archer_die.ogg",
+			"move": "h7/creature_arcane_archer_move_01.ogg"
+		},
+		"shots": 21,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_MELEE_PENALTY",
+					"description": "{No Melee Penalty}\nDeals full damage in melee"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxWaterElemental": {
+		"name": {
+			"singular": "Water Elemental (H7)",
+			"plural": "Water Elementals (H7)"
+		},
+		"description": "Water Elementals can be born wherever the power of Shalassa, Dragon of Water, reaches: oceans, rivers, lakes or glaciers. Water magic flowing through the ley lines can also give rise to Water Elementals. Their appearance varies widely with the region and the local water. Their bodies may be made of clear water, sea foam, mist and fog, snowflakes or sheets of ice. When born in deltas and swamps, they may even be made of mud and sewage.",
+		"faction": "conflux",
+		"level": 4,
+		"cost": {
+			"gold": 305
+		},
+		"speed": 7,
+		"hitPoints": 32,
+		"attack": 10,
+		"defense": 10,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"doubleWide": true,
+		"fightValue": 537,
+		"aiValue": 616,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"immWater": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "water",
+				"val": 50,
+				"description": "{Water Immunity}\nImmune to Water curses; half Water damage."
+			},
+			"unlimitedRetaliations": {
+				"type": "UNLIMITED_RETALIATIONS",
+				"description": "{Unlimited Retaliations}\nRetaliates whenever it can."
+			},
+			"vulnAir": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "air",
+				"val": -25,
+				"description": "{Air Vulnerability}\nTakes 25% more Air damage."
+			},
+			"h7SchoolImmunity_water": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "water"
+				},
+				"stacking": "h7SchoolImmunity_water",
+				"hidden": true,
+				"description": "~"
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/VWater/battle.json",
+			"map": "h7/conflux/VWater/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/VWater/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/VWater/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxWaterElemental_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxWaterElemental_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 75,
+					"upperY": -69,
+					"middleX": 78,
+					"middleY": -63,
+					"lowerX": 67,
+					"lowerY": -47
+				},
+				"attackClimaxFrame": 6,
+				"projectile": "h7/projectiles/h7CfxWater.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_water_elemental_attack.ogg",
+			"shoot": "h7/creature_water_elemental_attack_ranged.ogg",
+			"defend": "h7/creature_water_elemental_defend.ogg",
+			"wince": "h7/creature_water_elemental_hit.ogg",
+			"killed": "h7/creature_water_elemental_die.ogg",
+			"move": "h7/creature_water_elemental_move.ogg"
+		},
+		"shots": 20,
+		"upgrades": [
+			"h7ConfluxGreaterWater"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxGreaterWater": {
+		"name": {
+			"singular": "Greater Water Elemental",
+			"plural": "Greater Water Elementals"
+		},
+		"description": "Born in the depths of the ocean, these water elementals have drunk the strength of age-old currents and gleam a deep blue-green. Soldiers swear that war machines escorted by them strike with the weight of the tide.",
+		"faction": "conflux",
+		"level": 4,
+		"cost": {
+			"gold": 400
+		},
+		"speed": 7,
+		"hitPoints": 38,
+		"attack": 11,
+		"defense": 11,
+		"damage": {
+			"min": 7,
+			"max": 11
+		},
+		"doubleWide": true,
+		"fightValue": 670,
+		"aiValue": 767,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"immWater": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "water",
+				"val": 50,
+				"description": "{Water Immunity}\nImmune to Water curses; half Water damage."
+			},
+			"unlimitedRetaliations": {
+				"type": "UNLIMITED_RETALIATIONS",
+				"description": "{Unlimited Retaliations}\nRetaliates whenever it can."
+			},
+			"vulnAir": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "air",
+				"val": -25,
+				"description": "{Air Vulnerability}\nTakes 25% more Air damage."
+			},
+			"h7SchoolImmunity_water": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "water"
+				},
+				"stacking": "h7SchoolImmunity_water",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7InfSupport": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "support"
+				},
+				"stacking": "h7Inf_support",
+				"icon": "h7/abilities/h7InfSupport",
+				"description": "{Military Support}\nWar machines deal extra damage each round."
+			},
+			"h7InfSupportMark": {
+				"type": "H7_INF_SUPPORT_H7C",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/GWater/battle.json",
+			"map": "h7/conflux/GWater/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/GWater/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/GWater/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxGreaterWater_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxGreaterWater_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 75,
+					"upperY": -69,
+					"middleX": 78,
+					"middleY": -63,
+					"lowerX": 67,
+					"lowerY": -47
+				},
+				"attackClimaxFrame": 6,
+				"projectile": "h7/projectiles/h7CfxGreaterWater.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_water_elemental_attack.ogg",
+			"shoot": "h7/creature_water_elemental_attack_ranged.ogg",
+			"defend": "h7/creature_water_elemental_defend.ogg",
+			"wince": "h7/creature_water_elemental_hit.ogg",
+			"killed": "h7/creature_water_elemental_die.ogg",
+			"move": "h7/creature_water_elemental_move.ogg"
+		},
+		"shots": 20,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxFireElemental": {
+		"name": {
+			"singular": "Fire Elemental (H7)",
+			"plural": "Fire Elementals (H7)"
+		},
+		"description": "When the wrath of Arkath, the Dragon of Fire, grows strong enough to pierce the barrier between the Plane of Fire and Ashan, fiery Fire Elementals spring from the elemental tides this wrath creates. Most arise in spontaneous forest fires, while others come from great lava flows or volcanic eruptions.",
+		"faction": "conflux",
+		"level": 4,
+		"cost": {
+			"gold": 305
+		},
+		"speed": 8,
+		"hitPoints": 24,
+		"attack": 12,
+		"defense": 9,
+		"damage": {
+			"min": 4,
+			"max": 8
+		},
+		"doubleWide": true,
+		"fightValue": 418,
+		"aiValue": 479,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"flying": {
+				"type": "FLYING"
+			},
+			"immFire": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50,
+				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+			},
+			"vulnWater": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "water",
+				"val": -25,
+				"description": "{Water Vulnerability}\nTakes 25% more Water damage."
+			},
+			"h7SchoolImmunity_fire": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "fire"
+				},
+				"stacking": "h7SchoolImmunity_fire",
+				"hidden": true,
+				"description": "~"
+			},
+			"fireNova": {
+				"type": "SPELL_LIKE_ATTACK",
+				"subtype": "h7AbFireNovaArea",
+				"val": 0,
+				"icon": "h7/abilities/h7FireNova",
+				"description": "{Nova}\nShots hit all units in 3×3 area (allies too)."
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/VFire/battle.json",
+			"map": "h7/conflux/VFire/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/VFire/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/VFire/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxFireElemental_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxFireElemental_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 36,
+					"upperY": -102,
+					"middleX": 54,
+					"middleY": -94,
+					"lowerX": 42,
+					"lowerY": -83
+				},
+				"attackClimaxFrame": 6,
+				"projectile": "h7/projectiles/h7CfxFire.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/fireelemental_attacklaunchmelee.ogg",
+			"shoot": "h7/fireelemental_attacklaunchranged.ogg",
+			"defend": "h7/fireelemental_defend.ogg",
+			"wince": "h7/fireelemental_hit.ogg",
+			"killed": "h7/fireelemental_die.ogg",
+			"move": "h7/fireelemental_move.ogg"
+		},
+		"shots": 20,
+		"upgrades": [
+			"h7ConfluxGreaterFire"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxGreaterFire": {
+		"name": {
+			"singular": "Greater Fire Elemental",
+			"plural": "Greater Fire Elementals"
+		},
+		"description": "When a flame burns hot enough, it turns from orange to blue-white. Such fire elementals are dangerously unstable: every blow sets off a burst of fire that engulfs the enemies around them.",
+		"faction": "conflux",
+		"level": 4,
+		"cost": {
+			"gold": 400
+		},
+		"speed": 8,
+		"hitPoints": 28,
+		"attack": 13,
+		"defense": 10,
+		"damage": {
+			"min": 5,
+			"max": 9
+		},
+		"doubleWide": true,
+		"fightValue": 508,
+		"aiValue": 582,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"flying": {
+				"type": "FLYING"
+			},
+			"immFire": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50,
+				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+			},
+			"vulnWater": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "water",
+				"val": -25,
+				"description": "{Water Vulnerability}\nTakes 25% more Water damage."
+			},
+			"h7SchoolImmunity_fire": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "fire"
+				},
+				"stacking": "h7SchoolImmunity_fire",
+				"hidden": true,
+				"description": "~"
+			},
+			"fireNova": {
+				"type": "SPELL_LIKE_ATTACK",
+				"subtype": "h7AbFireNovaArea",
+				"val": 0,
+				"icon": "h7/abilities/h7FireNova",
+				"description": "{Nova}\nShots hit all units in 3×3 area (allies too)."
+			},
+			"h7CfxExplode": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 1,
+				"addInfo": {
+					"kind": "explode"
+				},
+				"stacking": "h7Cfx_explode",
+				"icon": "h7/abilities/h7CfxExplode",
+				"description": "{Explosion}\nWhen hurt, deals 1 Fire per unit to foes near"
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/GFire/battle.json",
+			"map": "h7/conflux/GFire/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/GFire/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/GFire/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxGreaterFire_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxGreaterFire_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 36,
+					"upperY": -102,
+					"middleX": 54,
+					"middleY": -94,
+					"lowerX": 42,
+					"lowerY": -83
+				},
+				"attackClimaxFrame": 6,
+				"projectile": "h7/projectiles/h7CfxGreaterFire.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/fireelemental_attacklaunchmelee.ogg",
+			"shoot": "h7/fireelemental_attacklaunchranged.ogg",
+			"defend": "h7/fireelemental_defend.ogg",
+			"wince": "h7/fireelemental_hit.ogg",
+			"killed": "h7/fireelemental_die.ogg",
+			"move": "h7/fireelemental_move.ogg"
+		},
+		"shots": 20,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxEarthElemental": {
+		"name": {
+			"singular": "Earth Elemental (H7)",
+			"plural": "Earth Elementals (H7)"
+		},
+		"description": "Commonly called \"Stonebreakers\" by the people of Ashan, Earth Elementals usually arise in ore deposits near dragon veins; the strongest of them always appear with earthquakes and landslides. Though these nature spirits are at least partly made of stone, the kinds of stone differ, so Earth Elementals often look quite different from one another.",
+		"faction": "conflux",
+		"level": 5,
+		"cost": {
+			"gold": 470
+		},
+		"speed": 5,
+		"hitPoints": 64,
+		"attack": 13,
+		"defense": 16,
+		"damage": {
+			"min": 11,
+			"max": 15
+		},
+		"doubleWide": true,
+		"fightValue": 1000,
+		"aiValue": 1112,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"immEarth": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "earth",
+				"val": 50,
+				"description": "{Earth Immunity}\nImmune to Earth curses; half Earth damage."
+			},
+			"vulnFire": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": -25,
+				"description": "{Fire Vulnerability}\nTakes 25% more Fire damage."
+			},
+			"h7SchoolImmunity_earth": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "earth"
+				},
+				"stacking": "h7SchoolImmunity_earth",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7Bash": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7Bash",
+				"icon": "h7/abilities/h7Bash",
+				"description": "{Bash}\nLucky hit: no retaliation; stuns 1 turn"
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/VEarth/battle.json",
+			"map": "h7/conflux/VEarth/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/VEarth/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/VEarth/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxEarthElemental_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxEarthElemental_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/earthelemental_attacklaunchmelee.ogg",
+			"defend": "h7/earthelemental_defend.ogg",
+			"wince": "h7/earthelemental_hit.ogg",
+			"killed": "h7/earthelemental_die.ogg",
+			"move": "h7/earthelemental_move1.ogg"
+		},
+		"upgrades": [
+			"h7ConfluxGreaterEarth"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "BLOCKS_RETALIATION",
+					"description": "{No Retaliation}\nIts targets cannot retaliate"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxGreaterEarth": {
+		"name": {
+			"singular": "Greater Earth Elemental (H7)",
+			"plural": "Greater Earth Elementals (H7)"
+		},
+		"description": "Earth elementals that slept longest beside the ley lines have bodies of darkened rock, with amber crystals growing in the cracks. The life within those crystals slowly mends them and the comrades at their side.",
+		"faction": "conflux",
+		"level": 5,
+		"cost": {
+			"gold": 610
+		},
+		"speed": 5,
+		"hitPoints": 75,
+		"attack": 14,
+		"defense": 18,
+		"damage": {
+			"min": 13,
+			"max": 18
+		},
+		"doubleWide": true,
+		"fightValue": 1175,
+		"aiValue": 1307,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"immEarth": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "earth",
+				"val": 50,
+				"description": "{Earth Immunity}\nImmune to Earth curses; half Earth damage."
+			},
+			"vulnFire": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": -25,
+				"description": "{Fire Vulnerability}\nTakes 25% more Fire damage."
+			},
+			"h7SchoolImmunity_earth": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "earth"
+				},
+				"stacking": "h7SchoolImmunity_earth",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7Bash": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7Bash",
+				"icon": "h7/abilities/h7Bash",
+				"description": "{Bash}\nLucky hit: no retaliation; stuns 1 turn"
+			},
+			"h7CfxRenew": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 4,
+				"addInfo": {
+					"kind": "renew"
+				},
+				"stacking": "h7Cfx_renew",
+				"icon": "h7/abilities/h7CfxRenew",
+				"description": "{Aura of Renewal}\nEach round it and adjacent allies heal 4 each."
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/GEarth/battle.json",
+			"map": "h7/conflux/GEarth/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/GEarth/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/GEarth/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxGreaterEarth_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxGreaterEarth_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/earthelemental_attacklaunchmelee.ogg",
+			"defend": "h7/earthelemental_defend.ogg",
+			"wince": "h7/earthelemental_hit.ogg",
+			"killed": "h7/earthelemental_die.ogg",
+			"move": "h7/earthelemental_move1.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "BLOCKS_RETALIATION",
+					"description": "{No Retaliation}\nIts targets cannot retaliate"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxAirElemental": {
+		"name": {
+			"singular": "Air Elemental (H7)",
+			"plural": "Air Elementals (H7)"
+		},
+		"description": "Strong winds blowing along the dragon veins through deep valleys, cliffs, mountains and plains gather and carry dust charged with powerful elemental energy. It has been observed that this dust settles and coalesces, giving rise to Air Elementals. Other spontaneous births are linked with the storms, hurricanes and tornadoes that rage across Ashan. And a rare kind of Air Elemental is born from the last breath of a high priest of Ylath, the Dragon of Air; such elementals are uncommonly powerful and revered as leaders by their kind.",
+		"faction": "conflux",
+		"level": 5,
+		"cost": {
+			"gold": 470
+		},
+		"speed": 11,
+		"hitPoints": 48,
+		"attack": 14,
+		"defense": 14,
+		"damage": {
+			"min": 8,
+			"max": 14
+		},
+		"doubleWide": true,
+		"fightValue": 777,
+		"aiValue": 864,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"immAir": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "air",
+				"val": 50,
+				"description": "{Air Immunity}\nImmune to Air curses; half Air damage."
+			},
+			"returnAfterStrike": {
+				"type": "RETURN_AFTER_STRIKE",
+				"description": "{Strike and Return}\nReturns to its starting hex after attacking."
+			},
+			"vulnEarth": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "earth",
+				"val": -25,
+				"description": "{Earth Vulnerability}\nTakes 25% more Earth damage."
+			},
+			"h7SchoolImmunity_air": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "air"
+				},
+				"stacking": "h7SchoolImmunity_air",
+				"hidden": true,
+				"description": "~"
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/VAir/battle.json",
+			"map": "h7/conflux/VAir/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/VAir/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/VAir/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxAirElemental_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxAirElemental_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/airelemental_attacklaunchmelee.ogg",
+			"defend": "h7/airelemental_defend.ogg",
+			"wince": "h7/airelemental_hit.ogg",
+			"killed": "h7/airelemental_die.ogg",
+			"move": "h7/airelemental_move.ogg"
+		},
+		"upgrades": [
+			"h7ConfluxGreaterAir"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxGreaterAir": {
+		"name": {
+			"singular": "Greater Air Elemental",
+			"plural": "Greater Air Elementals"
+		},
+		"description": "Condensed from thunderclouds, these air elementals are violet whirlwinds laced with thin sparks of lightning. The wall of wind around them turns the first blow aside.",
+		"faction": "conflux",
+		"level": 5,
+		"cost": {
+			"gold": 610
+		},
+		"speed": 11,
+		"hitPoints": 56,
+		"attack": 15,
+		"defense": 16,
+		"damage": {
+			"min": 10,
+			"max": 16
+		},
+		"doubleWide": true,
+		"fightValue": 961,
+		"aiValue": 1070,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"immAir": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "air",
+				"val": 50,
+				"description": "{Air Immunity}\nImmune to Air curses; half Air damage."
+			},
+			"returnAfterStrike": {
+				"type": "RETURN_AFTER_STRIKE",
+				"description": "{Strike and Return}\nReturns to its starting hex after attacking."
+			},
+			"vulnEarth": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "earth",
+				"val": -25,
+				"description": "{Earth Vulnerability}\nTakes 25% more Earth damage."
+			},
+			"h7SchoolImmunity_air": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "air"
+				},
+				"stacking": "h7SchoolImmunity_air",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7CfxShield": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "shield"
+				},
+				"stacking": "h7Cfx_shield",
+				"icon": "h7/abilities/h7CfxShield",
+				"description": "{Wind Shield}\nFully blocks the first damage it takes."
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/GAir/battle.json",
+			"map": "h7/conflux/GAir/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/GAir/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/GAir/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxGreaterAir_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxGreaterAir_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/airelemental_attacklaunchmelee.ogg",
+			"defend": "h7/airelemental_defend.ogg",
+			"wince": "h7/airelemental_hit.ogg",
+			"killed": "h7/airelemental_die.ogg",
+			"move": "h7/airelemental_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxLightElemental": {
+		"name": {
+			"singular": "Light Elemental (H7)",
+			"plural": "Light Elementals (H7)"
+		},
+		"description": "Light Elementals usually appear at dawn, when the faint reddish light is refracted by clouds and dew and woven into a visible form. These lovely sprites seem friendly and a little frivolous, and often help lost travelers. Light Elementals care nothing for loyalty; they judge the purity of each person they meet by their own standards.",
+		"faction": "conflux",
+		"level": 6,
+		"cost": {
+			"gold": 900
+		},
+		"speed": 9,
+		"hitPoints": 88,
+		"attack": 15,
+		"defense": 17,
+		"damage": {
+			"min": 16,
+			"max": 22
+		},
+		"doubleWide": true,
+		"fightValue": 1508,
+		"aiValue": 1781,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"immLight": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": 50,
+				"description": "{Light Immunity}\nImmune to Light curses; half Light damage."
+			},
+			"vulnDarkness": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "darkSchool",
+				"val": -25,
+				"description": "{Darkness Vulnerability}\nTakes 25% more Dark damage."
+			},
+			"h7SchoolImmunity_light": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "light"
+				},
+				"stacking": "h7SchoolImmunity_light",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7BlindingLight": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7BlindingLight",
+				"icon": "h7/abilities/h7BlindingLight",
+				"description": "{Blinding Light}\nLucky hit: target stunned 1 turn.",
+				"addInfo": {
+					"school": "light",
+					"spell": "blind"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/VLight/battle.json",
+			"map": "h7/conflux/VLight/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/VLight/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/VLight/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxLightElemental_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxLightElemental_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_light_elemental_attacklaunchmelee.ogg",
+			"defend": "h7/creature_light_elemental_defend.ogg",
+			"wince": "h7/creature_light_elemental_hit.ogg",
+			"killed": "h7/creature_light_elemental_die.ogg",
+			"move": "h7/creature_light_elemental_move.ogg",
+			"startMoving": "h7/creature_light_elemental_move.ogg",
+			"endMoving": "h7/spell_teleport_impact.ogg"
+		},
+		"upgrades": [
+			"h7ConfluxGreaterLight"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxGreaterLight": {
+		"name": {
+			"singular": "Greater Light Elemental",
+			"plural": "Greater Light Elementals"
+		},
+		"description": "These majestic beings are born from pure astral energy. They appear in places of great harmony or after victorious battles of the righteous. Their light heals and protects - yet can burn as fiercely as the sun.",
+		"faction": "conflux",
+		"level": 6,
+		"cost": {
+			"gold": 1170
+		},
+		"speed": 9,
+		"hitPoints": 103,
+		"attack": 17,
+		"defense": 19,
+		"damage": {
+			"min": 18,
+			"max": 26
+		},
+		"doubleWide": true,
+		"fightValue": 1872,
+		"aiValue": 2210,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"immLight": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": 50,
+				"description": "{Light Immunity}\nImmune to Light curses; half Light damage."
+			},
+			"vulnDarkness": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "darkSchool",
+				"val": -25,
+				"description": "{Darkness Vulnerability}\nTakes 25% more Dark damage."
+			},
+			"h7SchoolImmunity_light": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "light"
+				},
+				"stacking": "h7SchoolImmunity_light",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7BlindingLight": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7BlindingLight",
+				"icon": "h7/abilities/h7BlindingLight",
+				"description": "{Blinding Light}\nLucky hit: target stunned 1 turn.",
+				"addInfo": {
+					"school": "light",
+					"spell": "blind"
+				}
+			},
+			"cast_h7AbCfxTouch": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbCfxTouch",
+				"val": 0,
+				"icon": "h7/abilities/h7CfxTouch",
+				"description": "{Touch of Light}\n3 times: moves to an ally, cleanses and heals"
+			},
+			"casts_h7AbCfxTouch": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbCfxTouch": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/GLight/battle.json",
+			"map": "h7/conflux/GLight/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/GLight/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/GLight/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxGreaterLight_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxGreaterLight_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_light_elemental_attacklaunchmelee.ogg",
+			"defend": "h7/creature_light_elemental_defend.ogg",
+			"wince": "h7/creature_light_elemental_hit.ogg",
+			"killed": "h7/creature_light_elemental_die.ogg",
+			"move": "h7/creature_light_elemental_move.ogg",
+			"startMoving": "h7/creature_light_elemental_move.ogg",
+			"endMoving": "h7/spell_teleport_impact.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxDarkElemental": {
+		"name": {
+			"singular": "Darkness Elemental (H7)",
+			"plural": "Darkness Elementals (H7)"
+		},
+		"description": "Most Darkness Elementals arise in the depths of Ashan: caves, tunnels, and every shadowed place strongly touched by Malassa, the Dragon Goddess of Darkness. Caverns, rock crevices and deep pits can all spawn Darkness Elementals. As vague and mysterious nature spirits, their exact form is hard to make out. They look like moving shadows, or a mass that makes light grow strangely dim.",
+		"faction": "conflux",
+		"level": 6,
+		"cost": {
+			"gold": 900
+		},
+		"speed": 9,
+		"hitPoints": 94,
+		"attack": 19,
+		"defense": 14,
+		"damage": {
+			"min": 16,
+			"max": 22
+		},
+		"doubleWide": true,
+		"fightValue": 1581,
+		"aiValue": 1866,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"immDarkness": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "darkSchool",
+				"val": 50,
+				"description": "{Darkness Immunity}\nImmune to Dark curses; half Dark damage."
+			},
+			"noRetaliation": {
+				"type": "BLOCKS_RETALIATION",
+				"description": "{No Enemy Retaliation}\nTarget cannot retaliate."
+			},
+			"vulnLight": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"description": "{Light Vulnerability}\nTakes 25% more Light damage."
+			},
+			"h7SchoolImmunity_dark": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "dark"
+				},
+				"stacking": "h7SchoolImmunity_dark",
+				"hidden": true,
+				"description": "~"
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/VDark/battle.json",
+			"map": "h7/conflux/VDark/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/VDark/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/VDark/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxDarkElemental_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxDarkElemental_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_dark_elemental_attacklaunchmelee.ogg",
+			"defend": "h7/creature_dark_elemental_defend.ogg",
+			"wince": "h7/creature_dark_elemental_hit.ogg",
+			"killed": "h7/creature_dark_elemental_die.ogg",
+			"move": "h7/creature_dark_elemental_moveend.ogg",
+			"startMoving": "h7/spell_teleport_impact.ogg",
+			"endMoving": "h7/creature_dark_elemental_moveend.ogg"
+		},
+		"upgrades": [
+			"h7ConfluxGreaterDark"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxGreaterDark": {
+		"name": {
+			"singular": "Greater Darkness Elemental",
+			"plural": "Greater Darkness Elementals"
+		},
+		"description": "A Dark Elemental of this magnitude forms only where centuries of despair have warped reality. It is made of pure darkness that merely imitates physical shape. Its presence erodes courage and dissolves hope.",
+		"faction": "conflux",
+		"level": 6,
+		"cost": {
+			"gold": 1170
+		},
+		"speed": 9,
+		"hitPoints": 110,
+		"attack": 21,
+		"defense": 16,
+		"damage": {
+			"min": 18,
+			"max": 26
+		},
+		"doubleWide": true,
+		"fightValue": 1940,
+		"aiValue": 2291,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"immDarkness": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "darkSchool",
+				"val": 50,
+				"description": "{Darkness Immunity}\nImmune to Dark curses; half Dark damage."
+			},
+			"noRetaliation": {
+				"type": "BLOCKS_RETALIATION",
+				"description": "{No Enemy Retaliation}\nTarget cannot retaliate."
+			},
+			"vulnLight": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"description": "{Light Vulnerability}\nTakes 25% more Light damage."
+			},
+			"h7SchoolImmunity_dark": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "dark"
+				},
+				"stacking": "h7SchoolImmunity_dark",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7CfxShadow": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 25,
+				"addInfo": {
+					"kind": "shadow",
+					"turns": 3
+				},
+				"stacking": "h7Cfx_shadow",
+				"icon": "h7/abilities/h7CfxShadow",
+				"description": "{Shadow of Death}\nWounded foes lose 25% max HP for 3 rounds."
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/GDark/battle.json",
+			"map": "h7/conflux/GDark/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/GDark/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/GDark/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxGreaterDark_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxGreaterDark_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_dark_elemental_attacklaunchmelee.ogg",
+			"defend": "h7/creature_dark_elemental_defend.ogg",
+			"wince": "h7/creature_dark_elemental_hit.ogg",
+			"killed": "h7/creature_dark_elemental_die.ogg",
+			"move": "h7/creature_dark_elemental_moveend.ogg",
+			"startMoving": "h7/spell_teleport_impact.ogg",
+			"endMoving": "h7/creature_dark_elemental_moveend.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxGanesha": {
+		"name": {
+			"singular": "Ganesha",
+			"plural": "Ganeshas"
+		},
+		"description": "Basically, the four main elements are in competition with each other. Fire shuns water just as earth banishes air. Ganesha has learned to feel the individual elements as beings, has recognized what strengthens them and what weakens them. Therefore, it is possible that fire no longer shuns water and air cannot be banished by earth.",
+		"faction": "conflux",
+		"level": 6,
+		"cost": {
+			"gold": 900
+		},
+		"speed": 7,
+		"hitPoints": 94,
+		"attack": 15,
+		"defense": 18,
+		"damage": {
+			"min": 18,
+			"max": 24
+		},
+		"doubleWide": true,
+		"fightValue": 1668,
+		"aiValue": 1970,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"cast_h7AbCfxErase": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbCfxErase",
+				"val": 0,
+				"icon": "h7/abilities/h7CfxErase",
+				"description": "{Reassure of Water}\nOnce: foes lose magic immunity; heals itself"
+			},
+			"casts_h7AbCfxErase": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbCfxErase": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7CfxEarthen": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 22,
+				"addInfo": {
+					"kind": "earthen",
+					"hp": 22
+				},
+				"stacking": "h7Cfx_earthen",
+				"icon": "h7/abilities/h7CfxEarthen",
+				"description": "{Earthiness}\nDefending: +22 Defense and HP, strikes first"
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/Ganesha/battle.json",
+			"map": "h7/conflux/Ganesha/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/Ganesha/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/Ganesha/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxGanesha_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxGanesha_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_rakshasa_attack.ogg",
+			"defend": "h7/creature_rakshasa_basic_defend.ogg",
+			"wince": "h7/creature_rakshasa_hit.ogg",
+			"killed": "h7/creature_rakshasa_basic_die.ogg",
+			"move": "h7/creature_colossus_move_01.ogg"
+		},
+		"upgrades": [
+			"h7ConfluxShiva"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxShiva": {
+		"name": {
+			"singular": "Shiva",
+			"plural": "Shivas"
+		},
+		"description": "Shiva can not only sense the four main elements, but also guide them. This is only possible if the elements can act on Shiva simultaneously and with equal intensity. As this being has four arms, it can control each element individually and use the respective power for himself.",
+		"faction": "conflux",
+		"level": 6,
+		"cost": {
+			"gold": 1170
+		},
+		"speed": 7,
+		"hitPoints": 119,
+		"attack": 16,
+		"defense": 18,
+		"damage": {
+			"min": 20,
+			"max": 26
+		},
+		"doubleWide": true,
+		"fightValue": 1940,
+		"aiValue": 2291,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"cast_h7AbCfxErase": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbCfxErase",
+				"val": 0,
+				"icon": "h7/abilities/h7CfxErase",
+				"description": "{Reassure of Water}\nOnce: foes lose magic immunity; heals itself"
+			},
+			"casts_h7AbCfxErase": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbCfxErase": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7CfxEarthen": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 22,
+				"addInfo": {
+					"kind": "earthen",
+					"hp": 22
+				},
+				"stacking": "h7Cfx_earthen",
+				"icon": "h7/abilities/h7CfxEarthen",
+				"description": "{Earthiness}\nDefending: +22 Defense and HP, strikes first"
+			},
+			"h7CfxWrath": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTraitB",
+				"val": 0,
+				"addInfo": {
+					"kind": "cone",
+					"min": 9,
+					"max": 11,
+					"turns": 2
+				},
+				"stacking": "h7Cfx_cone",
+				"icon": "h7/abilities/h7CfxWrath",
+				"description": "{Wrath of Fire}\nMelee burns a cone for 9-11 Fire per unit."
+			},
+			"h7CfxFleet": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTraitC",
+				"val": 2,
+				"addInfo": {
+					"kind": "fleet"
+				},
+				"stacking": "h7Cfx_fleet",
+				"icon": "h7/abilities/h7CfxFleet",
+				"description": "{Fast as the Wind}\nWaiting gives +2 Speed until the round ends."
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/Shiva/battle.json",
+			"map": "h7/conflux/Shiva/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/Shiva/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/Shiva/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxShiva_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxShiva_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_rakshasa_attack.ogg",
+			"defend": "h7/creature_rakshasa_basic_defend.ogg",
+			"wince": "h7/creature_rakshasa_hit.ogg",
+			"killed": "h7/creature_rakshasa_basic_die.ogg",
+			"move": "h7/creature_colossus_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7ConfluxPrismaticDragon": {
+		"name": {
+			"singular": "Prismatic Dragon",
+			"plural": "Prismatic Dragons"
+		},
+		"description": "The prismatic dragon has long been a legend. In fact, no group of adventurers who went looking for it returned. Their corpses were found some time later: they had killed each other. It took a long time to understand how groups also united reached such extremes. It was the scholar Sicosnus who first put forward the hypothesis of the mental control of the prismatic dragon over its victim. And he was right.",
+		"faction": "conflux",
+		"level": 7,
+		"cost": {
+			"gold": 2590,
+			"gems": 1
+		},
+		"speed": 19,
+		"hitPoints": 180,
+		"attack": 18,
+		"defense": 18,
+		"damage": {
+			"min": 38,
+			"max": 40
+		},
+		"doubleWide": true,
+		"fightValue": 3514,
+		"aiValue": 4578,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"dragonNature": {
+				"type": "DRAGON_NATURE"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			},
+			"h7PrimeImmunity": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7PrimeImmunity",
+				"val": 50,
+				"icon": "h7/abilities/h7PrimeImmunity",
+				"description": "{Prime Immunity}\nImmune to Prime curses; half Prime damage."
+			},
+			"h7PrimeImmunityMark": {
+				"type": "H7_PRIME_IMMUNITY_H7C",
+				"hidden": true,
+				"val": 50
+			},
+			"cast_h7AbCfxControl": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbCfxControl",
+				"val": 0,
+				"icon": "h7/abilities/h7CfxControl",
+				"description": "{Mental Control}\nOnce: a foe attacks a random adjacent stack"
+			},
+			"casts_h7AbCfxControl": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbCfxControl": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7CfxAmplify": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 1,
+				"addInfo": {
+					"kind": "amplify"
+				},
+				"stacking": "h7Cfx_amplify",
+				"icon": "h7/abilities/h7CfxAmplify",
+				"description": "{Magical Reinforcement}\nWaiting: hero +1 Power per adjacent foe."
+			},
+			"h7WarfareGuard": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareGuard",
+				"hidden": true,
+				"description": "~",
+				"addInfo": {
+					"faction": "conflux",
+					"army": "h7ConfluxFairy,h7ConfluxPrimeAdept,h7ConfluxCultist,h7ConfluxWaterElemental,h7ConfluxEarthElemental,h7ConfluxLightElemental"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/PrismaticDragon/battle.json",
+			"map": "h7/conflux/PrismaticDragon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/PrismaticDragon/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/PrismaticDragon/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxPrismaticDragon_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxPrismaticDragon_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_gold_dragon_attack.ogg",
+			"defend": "h7/creature_gold_dragon_defend.ogg",
+			"wince": "h7/creature_gold_dragon_hit.ogg",
+			"killed": "h7/creature_gold_dragon_die.ogg",
+			"move": "h7/creature_gold_dragon_move.ogg",
+			"startMoving": "h7/creature_gold_dragon_fly_start.ogg",
+			"endMoving": "h7/creature_gold_dragon_fly_end.ogg"
+		},
+		"upgrades": [
+			"h7ConfluxQuantumDragon"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "BLOCKS_RETALIATION",
+					"description": "{No Retaliation}\nIts targets cannot retaliate"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	},
+	"h7ConfluxQuantumDragon": {
+		"name": {
+			"singular": "Quantum Dragon",
+			"plural": "Quantum Dragons"
+		},
+		"description": "The existence of the quantum dragon, even more than that of the prismatic dragon, was long ignored. It was a bit by chance that a scientist, named Gliebro, one evening while drinking, told his comrades that matter could pass through time, like a wave. The next day, no one remembered this absurdity, except Teineins, another scientist, present in the inn and strangely sober, who found the idea so stupid that he mocked it before everyone: Ylath does not play dice! And yet, Gerdinshroe, a third scholar, hearing these words, made it his object of study and proved that, yes, Ylath does play dice! And quantum dragons go back in time...",
+		"faction": "conflux",
+		"level": 7,
+		"cost": {
+			"gold": 3365,
+			"gems": 2,
+			"crystal": 1
+		},
+		"speed": 20,
+		"hitPoints": 198,
+		"attack": 22,
+		"defense": 21,
+		"damage": {
+			"min": 40,
+			"max": 55
+		},
+		"doubleWide": true,
+		"fightValue": 4330,
+		"aiValue": 5641,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"dragonNature": {
+				"type": "DRAGON_NATURE"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			},
+			"h7PrimeImmunity": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7PrimeImmunity",
+				"val": 50,
+				"icon": "h7/abilities/h7PrimeImmunity",
+				"description": "{Prime Immunity}\nImmune to Prime curses; half Prime damage."
+			},
+			"h7PrimeImmunityMark": {
+				"type": "H7_PRIME_IMMUNITY_H7C",
+				"hidden": true,
+				"val": 50
+			},
+			"cast_h7AbCfxControl": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbCfxControl",
+				"val": 0,
+				"icon": "h7/abilities/h7CfxControl",
+				"description": "{Mental Control}\nOnce: a foe attacks a random adjacent stack"
+			},
+			"casts_h7AbCfxControl": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbCfxControl": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7CfxAmplify": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 1,
+				"addInfo": {
+					"kind": "amplify"
+				},
+				"stacking": "h7Cfx_amplify",
+				"icon": "h7/abilities/h7CfxAmplify",
+				"description": "{Magical Reinforcement}\nWaiting: hero +1 Power per adjacent foe."
+			},
+			"h7CfxRift": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTraitB",
+				"val": 25,
+				"addInfo": {
+					"kind": "rift"
+				},
+				"stacking": "h7Cfx_rift",
+				"icon": "h7/abilities/h7CfxRift",
+				"description": "{Temporal Rift}\nAfter round 2, allies revive 25% of losses."
+			},
+			"h7SanctumTwin": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanctumTwin",
+				"hidden": true,
+				"description": "~",
+				"addInfo": {
+					"twin": "h7ConfluxPhoenix",
+					"army": "h7ConfluxSylph,h7ConfluxPrimeElemental,h7ConfluxShaper,h7ConfluxGreaterWater,h7ConfluxGreaterEarth,h7ConfluxGreaterLight"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/QuantumDragon/battle.json",
+			"map": "h7/conflux/QuantumDragon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/QuantumDragon/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/QuantumDragon/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxQuantumDragon_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxQuantumDragon_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_shadow_dragon_attack.ogg",
+			"defend": "h7/creature_shadow_dragon_defend.ogg",
+			"wince": "h7/creature_shadow_dragon_hit.ogg",
+			"killed": "h7/creature_shadow_dragon_die.ogg",
+			"move": "h7/creature_shadow_dragon_move.ogg",
+			"startMoving": "h7/creature_shadow_dragon_fly_start.ogg",
+			"endMoving": "h7/creature_shadow_dragon_fly_end.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "BLOCKS_RETALIATION",
+					"description": "{No Retaliation}\nIts targets cannot retaliate"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			}
+		]
+	},
+	"h7ConfluxPhoenix": {
+		"name": {
+			"singular": "Phoenix",
+			"plural": "Phoenixes"
+		},
+		"description": "These birds of pure fire roam freely in the skies. They are powerful allies for any hero lucky enough to find their hidden lairs and enlist their support. The essence of fire makes Phoenixes very hard to hit - any attacking creature will burn in their flames. But the most amazing Phoenix ability is to rise anew from the ashes they burn down to after their death.",
+		"faction": "conflux",
+		"level": 7,
+		"cost": {
+			"gold": 3365,
+			"crystal": 2,
+			"mercury": 1
+		},
+		"speed": 21,
+		"hitPoints": 248,
+		"attack": 21,
+		"defense": 21,
+		"damage": {
+			"min": 42,
+			"max": 45
+		},
+		"doubleWide": true,
+		"fightValue": 5011,
+		"aiValue": 7050,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"immFire": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50,
+				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+			},
+			"h7SchoolImmunity_fire": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "fire"
+				},
+				"stacking": "h7SchoolImmunity_fire",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7AuraOfFire": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7AuraOfFire",
+				"val": 1,
+				"icon": "h7/abilities/h7AuraOfFire",
+				"description": "{Aura of Fire}\nIt, adjacent allies purge, ignore Water curses"
+			},
+			"h7AuraZone": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7AuraZone",
+				"val": 0,
+				"stacking": "h7AuraZone",
+				"propagator": "BATTLE_WIDE",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7RebirthFirebird": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "rebirth",
+				"val": 29,
+				"icon": "h7/abilities/h7RebirthFirebird",
+				"description": "{Rebirth}\nOnce: when wiped out, 29% of start revives.",
+				"addInfo": {
+					"guaranteed": true
+				}
+			},
+			"h7CfxBreath": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "cone",
+					"min": 10,
+					"max": 10,
+					"turns": 2
+				},
+				"stacking": "h7Cfx_cone",
+				"icon": "h7/abilities/h7CfxBreath",
+				"description": "{Breath of the Phoenix}\nMelee burns a cone for 10 Fire per unit."
+			},
+			"cast_h7AbCfxTear": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbCfxTear",
+				"val": 0,
+				"icon": "h7/abilities/h7CfxTear",
+				"description": "{Tear of the Phoenix}\nHeals an ally; once per 5 rounds each"
+			},
+			"casts_h7AbCfxTear": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbCfxTear": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7SanctumTwin": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanctumTwin",
+				"hidden": true,
+				"description": "~",
+				"addInfo": {
+					"twin": "h7ConfluxQuantumDragon",
+					"army": "h7ConfluxSylph,h7ConfluxPrimeElemental,h7ConfluxShaper,h7ConfluxGreaterWater,h7ConfluxGreaterEarth,h7ConfluxGreaterLight"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "h7/Firebird/battle.json",
+			"map": "h7/Firebird/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/Firebird/map/atkL.png",
+			"mapAttackFromRight": "h7/Firebird/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7ConfluxPhoenix_large.png",
+			"iconSmall": "h7/conflux/icons/h7ConfluxPhoenix_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_firebird_attack.ogg",
+			"defend": "h7/creature_firebird_defend.ogg",
+			"wince": "h7/creature_firebird_hit.ogg",
+			"killed": "h7/creature_firebird_die.ogg",
+			"move": "h7/creature_firebird_move_01.ogg",
+			"startMoving": "h7/creature_firebird_fly_start.ogg",
+			"endMoving": "h7/creature_firebird_fly_end.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "FEARLESS",
+					"description": "{Fearless}\nImmune to fear"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralAlchemist": {
+		"name": {
+			"singular": "Conflux Alchemist",
+			"plural": "Conflux Alchemists"
+		},
+		"description": "There are many legends about the alchemist. Some say he is a lonely guardian of time who maintains the balance between good and evil. But no one knows his true origins or his fate.\nIn the hidden libraries of magicians and witches, his stories are written on parchment and various orders search for his traces. Perhaps one day you will meet the Alchemist on your travels - a being who moves between worlds and guards the secrets of the universe.",
+		"faction": "conflux",
+		"level": 6,
+		"cost": {
+			"gold": 1635,
+			"ore": 2
+		},
+		"speed": 8,
+		"hitPoints": 119,
+		"attack": 24,
+		"defense": 18,
+		"damage": {
+			"min": 18,
+			"max": 27
+		},
+		"doubleWide": false,
+		"fightValue": 1940,
+		"aiValue": 2291,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"description": "{Ghostwalk}\nMoves through units and obstacles."
+			},
+			"cast_h7AbCfxDrain": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbCfxDrain",
+				"val": 0,
+				"icon": "h7/abilities/h7CfxDrain",
+				"description": "{Soul Drain}\nOnce: drains a foe 3 rounds, shifts 30% damage"
+			},
+			"casts_h7AbCfxDrain": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbCfxDrain": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"cast_h7AbCfxTime": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbCfxTime",
+				"val": 0,
+				"icon": "h7/abilities/h7CfxTime",
+				"description": "{Time Distortion}\nOnce: hero spells cost 20 less mana next round"
+			},
+			"casts_h7AbCfxTime": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbCfxTime": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7CfxAttract": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 5,
+				"addInfo": {
+					"kind": "attract"
+				},
+				"stacking": "h7Cfx_attract",
+				"icon": "h7/abilities/h7CfxAttract",
+				"description": "{Magical Attraction}\nWaiting: 5 less mana cost per adjacent foe."
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/Alchemist/battle.json",
+			"map": "h7/conflux/Alchemist/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/Alchemist/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/Alchemist/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7NeutralAlchemist_large.png",
+			"iconSmall": "h7/conflux/icons/h7NeutralAlchemist_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_djinn_attack_critical_01.ogg",
+			"defend": "h7/creature_djinn_defend_01.ogg",
+			"wince": "h7/creature_djinn_hit_01.ogg",
+			"killed": "h7/creature_djinn_die_01.ogg",
+			"move": "h7/creature_light_elemental_move.ogg",
+			"startMoving": "h7/creature_djinn_fly_start.ogg",
+			"endMoving": "h7/creature_djinn_fly_end.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "BLOCKS_RETALIATION",
+					"description": "{No Retaliation}\nIts targets cannot retaliate"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h7NeutralFaerieDragon": {
+		"name": {
+			"singular": "Faerie Dragon",
+			"plural": "Faerie Dragons"
+		},
+		"description": "Faerie Dragons are deceptively cute, but in truth, are mischievous tricksters. Little is known about these notorious troublemakers. What is known is found more in storybooks than magical tomes. Some say they are invisible. Some say they can cast mighty spells. Some say absorbing or reflecting magic energy is one of their capabilities.",
+		"faction": "conflux",
+		"level": 7,
+		"cost": {
+			"gold": 2830,
+			"sulfur": 4
+		},
+		"speed": 15,
+		"hitPoints": 270,
+		"attack": 15,
+		"defense": 24,
+		"damage": {
+			"min": 45,
+			"max": 50
+		},
+		"doubleWide": true,
+		"fightValue": 4805,
+		"aiValue": 6259,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"dragonNature": {
+				"type": "DRAGON_NATURE"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			},
+			"h7CfxMirror": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "mirror"
+				},
+				"stacking": "h7Cfx_mirror",
+				"icon": "h7/abilities/h7CfxMirror",
+				"description": "{Magic Mirror}\nAlso gains any helpful spell a hero casts."
+			},
+			"h7CfxMirrorMark": {
+				"type": "H7_CFX_MIRROR_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"h7MagicAbsorption": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7MagicAbsorption",
+				"icon": "h7/abilities/h7MagicAbsorption",
+				"description": "{Magic Strengthening}\nNext attack adds spell damage taken (capped)"
+			},
+			"cast_h7AbCfxNova": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbCfxNova",
+				"val": 0,
+				"icon": "h7/abilities/h7CfxNova",
+				"description": "{Magic Explosion}\nReleases absorbed damage as a random element"
+			},
+			"casts_h7AbCfxNova": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbCfxNova": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/FaerieDragon/battle.json",
+			"map": "h7/conflux/FaerieDragon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/conflux/FaerieDragon/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/FaerieDragon/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7NeutralFaerieDragon_large.png",
+			"iconSmall": "h7/conflux/icons/h7NeutralFaerieDragon_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_green_dragon_attack.ogg",
+			"defend": "h7/creature_green_dragon_defend.ogg",
+			"wince": "h7/creature_green_dragon_hit.ogg",
+			"killed": "h7/creature_green_dragon_die.ogg",
+			"move": "h7/creature_green_dragon_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "BLOCKS_RETALIATION",
+					"description": "{No Retaliation}\nIts targets cannot retaliate"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	}
+}

@@ -3752,5 +3752,1086 @@
 				]
 			}
 		]
+	},
+	"h7SylvanCentaurWarrior": {
+		"name": {
+			"singular": "Centaur Warrior",
+			"plural": "Centaur Warriors"
+		},
+		"description": "Ancient legend says that the sudden news of the desecration of Sylanna's sacred grove by a band of thugs caused a squad of Irollan scouts to immediately set off in pursuit using the help from Unicorns. Under the cover of night, the Elves overtook the wicked and were one step away from victory, when the bridge where the battle took place suddenly collapsed, and everyone on it fell into the turbulent waters of a magical river filled with Dragon Blood. No human managed to escape death, and the surviving Elves underwent drastic changes, not only becoming one with Sylanna's sacred creatures, but also adopting some of the features of their enemies.",
+		"faction": "rampart",
+		"level": 4,
+		"cost": {
+			"gold": 270
+		},
+		"speed": 6,
+		"hitPoints": 30,
+		"attack": 7,
+		"defense": 10,
+		"damage": {
+			"min": 5,
+			"max": 6
+		},
+		"doubleWide": true,
+		"fightValue": 418,
+		"aiValue": 479,
+		"growth": 5,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h7N75Perfect": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Trait",
+				"val": 25,
+				"addInfo": {
+					"kind": "perfect",
+					"turns": 2
+				},
+				"stacking": "h7N75_perfect",
+				"icon": "h7/abilities/h7N75Perfect",
+				"description": "{Perfect Shot}\nA lucky strike gives +25% damage for 2 rounds"
+			},
+			"h7InfSupport": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "support"
+				},
+				"stacking": "h7Inf_support",
+				"icon": "h7/abilities/h7InfSupport",
+				"description": "{Military Support}\nWar machines deal extra damage each round."
+			},
+			"h7InfSupportMark": {
+				"type": "H7_INF_SUPPORT_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"h7N75Instinct": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitB",
+				"val": 15,
+				"addInfo": {
+					"kind": "instinct",
+					"need": 10
+				},
+				"stacking": "h7N75_instinct",
+				"icon": "h7/abilities/h7N75Instinct",
+				"description": "{Instinctive Shot}\nHero 10+ Attack: may shoot after moving (15%)"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/CentaurWarrior/battle.json",
+			"map": "h7/n75/CentaurWarrior/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/CentaurWarrior/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/CentaurWarrior/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7SylvanCentaurWarrior_large.png",
+			"iconSmall": "h7/n75/icons/h7SylvanCentaurWarrior_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 57,
+					"upperY": -68,
+					"middleX": 60,
+					"middleY": -58,
+					"lowerX": 33,
+					"lowerY": -50
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/h7N75Arrow.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_centaur_attack.ogg",
+			"shoot": "h7/creature_arcane_archer_attack_ranged.ogg",
+			"defend": "h7/creature_centaur_defend.ogg",
+			"wince": "h7/creature_centaur_hit.ogg",
+			"killed": "h7/creature_centaur_die.ogg",
+			"move": "h7/creature_centaur_move.ogg"
+		},
+		"shots": 15,
+		"upgrades": [
+			"h7SylvanElderCentaur"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7SylvanElderCentaur": {
+		"name": {
+			"singular": "Elder Centaur",
+			"plural": "Elder Centaurs"
+		},
+		"description": "For a long time, the Centaurs hid from their former brethren in the forest thicket, because they considered their new look a punishment for insufficient service to Sylanna. They revealed themselves to the world only during the First Eclipse, wishing to protect the forests of Irollan from the invasion of Demons. Combining the speed of Unicorns and Elven bow mastery, the Centaurs proved to be formidable foes for the spawns of Urgash. Their remarkable physical strength allowed them to send deadly arrows over great distances, piercing through the skulls of even the toughest enemies, and the elders of Centaur tribes were always ready to use Earth magic to protect the allies' positions with thorny vines.",
+		"faction": "rampart",
+		"level": 4,
+		"cost": {
+			"gold": 350
+		},
+		"speed": 7,
+		"hitPoints": 34,
+		"attack": 8,
+		"defense": 11,
+		"damage": {
+			"min": 5,
+			"max": 8
+		},
+		"doubleWide": true,
+		"fightValue": 505,
+		"aiValue": 579,
+		"growth": 5,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h7N75Perfect": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Trait",
+				"val": 25,
+				"addInfo": {
+					"kind": "perfect",
+					"turns": 2
+				},
+				"stacking": "h7N75_perfect",
+				"icon": "h7/abilities/h7N75Perfect",
+				"description": "{Perfect Shot}\nA lucky strike gives +25% damage for 2 rounds"
+			},
+			"h7InfSupport": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "support"
+				},
+				"stacking": "h7Inf_support",
+				"icon": "h7/abilities/h7InfSupport",
+				"description": "{Military Support}\nWar machines deal extra damage each round."
+			},
+			"h7InfSupportMark": {
+				"type": "H7_INF_SUPPORT_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"h7N75Instinct": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitB",
+				"val": 15,
+				"addInfo": {
+					"kind": "instinct",
+					"need": 10
+				},
+				"stacking": "h7N75_instinct",
+				"icon": "h7/abilities/h7N75Instinct",
+				"description": "{Instinctive Shot}\nHero 10+ Attack: may shoot after moving (15%)"
+			},
+			"cast_h7AbN75Bramble": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Bramble",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Bramble",
+				"description": "{Bramble Armor}\nOnce: melee allies +25% Def and HP, +1 Morale"
+			},
+			"casts_h7AbN75Bramble": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Bramble": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/ElderCentaur/battle.json",
+			"map": "h7/n75/ElderCentaur/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/ElderCentaur/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/ElderCentaur/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7SylvanElderCentaur_large.png",
+			"iconSmall": "h7/n75/icons/h7SylvanElderCentaur_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 56,
+					"upperY": -68,
+					"middleX": 59,
+					"middleY": -58,
+					"lowerX": 32,
+					"lowerY": -50
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/h7N75ElderArrow.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_centaur_attack.ogg",
+			"shoot": "h7/creature_arcane_archer_attack_ranged.ogg",
+			"defend": "h7/creature_centaur_defend.ogg",
+			"wince": "h7/creature_centaur_hit.ogg",
+			"killed": "h7/creature_centaur_die.ogg",
+			"move": "h7/creature_centaur_move.ogg"
+		},
+		"shots": 15,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralAncientEmerald": {
+		"name": {
+			"singular": "Ancient Emerald Dragon",
+			"plural": "Ancient Emerald Dragons"
+		},
+		"description": "When Emerald Dragons live long enough, they can evolve into Ancient Emerald Dragons. They settle down in a deep cave and fall asleep for 50 years. Their bodies are then wrapped in a cocoon of hard fibers of an unknown material. When the dragon awakens, its entire body is covered with scales of pure emerald, powerful wings grow from its back, and from its mouth it can breathe green fire. They are said to be the most beautiful dragons in Ashan.",
+		"faction": "rampart",
+		"level": 7,
+		"cost": {
+			"gold": 2830,
+			"sulfur": 4
+		},
+		"speed": 18,
+		"hitPoints": 284,
+		"attack": 24,
+		"defense": 18,
+		"damage": {
+			"min": 45,
+			"max": 55
+		},
+		"doubleWide": true,
+		"fightValue": 5927,
+		"aiValue": 8105,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"fullRange": {
+				"type": "NO_DISTANCE_PENALTY",
+				"description": "{Full Range}\nNo ranged distance penalty."
+			},
+			"dragonNature": {
+				"type": "DRAGON_NATURE"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			},
+			"ancientRock": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"subtype": "damageTypeAll",
+				"val": 25,
+				"icon": "h7/abilities/h7N75Rock",
+				"description": "{Ancient Rock}\nTakes 25% less attack damage"
+			},
+			"cast_h7AbN75Storm": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Storm",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Storm",
+				"description": "{Forest Storm}\nOnce: Air blast; shooters may miss for 3 rounds"
+			},
+			"casts_h7AbN75Storm": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Storm": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"cast_h7AbN75Strafe": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Strafe",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Strafe",
+				"description": "{Aerial Assault}\nOnce: 5-hex Earth line, then 3 rounds of damage"
+			},
+			"casts_h7AbN75Strafe": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Strafe": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/AncientEmerald/battle.json",
+			"map": "h7/n75/AncientEmerald/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/AncientEmerald/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/AncientEmerald/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralAncientEmerald_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralAncientEmerald_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 72,
+					"upperY": -82,
+					"middleX": 85,
+					"middleY": -67,
+					"lowerX": 50,
+					"lowerY": -53
+				},
+				"attackClimaxFrame": 6,
+				"projectile": "h7/projectiles/h7N75Emerald.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_green_dragon_attack.ogg",
+			"shoot": "h7/spell_poison_spray_impact.ogg",
+			"defend": "h7/creature_green_dragon_defend.ogg",
+			"wince": "h7/creature_green_dragon_hit.ogg",
+			"killed": "h7/creature_green_dragon_die.ogg",
+			"move": "h7/creature_green_dragon_move.ogg"
+		},
+		"shots": 24,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralUnicorn": {
+		"name": {
+			"singular": "Unicorn",
+			"plural": "Unicorns"
+		},
+		"description": "Powerful allies of the Elves, the Silver Unicorns emerge from the heart of the woods to chase away any invader. Their silvery aura is able to heal all creatures in harmony with the earth. If a unicorn dies in battle, its powerful spirit protects allies from enemy magic.",
+		"faction": "rampart",
+		"level": 6,
+		"cost": {
+			"gold": 1635,
+			"ore": 1,
+			"wood": 1
+		},
+		"speed": 9,
+		"hitPoints": 119,
+		"attack": 24,
+		"defense": 18,
+		"damage": {
+			"min": 20,
+			"max": 26
+		},
+		"doubleWide": true,
+		"fightValue": 1818,
+		"aiValue": 2134,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"immEarth": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "earth",
+				"val": 50,
+				"description": "{Earth Immunity}\nImmune to Earth curses; half Earth damage."
+			},
+			"h7SchoolImmunity_earth": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "earth"
+				},
+				"stacking": "h7SchoolImmunity_earth",
+				"hidden": true,
+				"description": "~"
+			},
+			"cast_h7AbN75Eternal": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Eternal",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Eternal",
+				"description": "{Eternal Life}\nOnce: heals itself; earth allies regenerate"
+			},
+			"casts_h7AbN75Eternal": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Eternal": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7N75Pure": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Elite",
+				"val": 0,
+				"addInfo": {
+					"kind": "pureblood",
+					"turns": 2
+				},
+				"stacking": "h7N75_pureblood",
+				"icon": "h7/abilities/h7N75Pure",
+				"description": "{Pure Blood}\nOn death: allies ignore hostile magic, 2 rounds"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/Unicorn/battle.json",
+			"map": "h7/n75/Unicorn/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/Unicorn/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/Unicorn/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralUnicorn_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralUnicorn_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_sun_deer_attack.ogg",
+			"defend": "h7/creature_sun_deer_defend.ogg",
+			"wince": "h7/creature_sun_deer_hit.ogg",
+			"killed": "h7/creature_sun_deer_die.ogg",
+			"move": "h7/creature_sun_deer_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
 	}
 }

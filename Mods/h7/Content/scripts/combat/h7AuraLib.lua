@@ -177,14 +177,18 @@ M.KINDS = {
 		self = true, show = "H7_AURA_INSPIRE_H7C",
 		eff = function(v) return { { type = "MORALE", val = v }, { type = "LUCK", val = v } } end
 	},
+	h7N75AntiMagic = {
+		self = true, show = "H7_AURA_ANTIMAGIC_H7C",
+		eff = function(v) return { { type = "SPELL_DAMAGE_REDUCTION", subtype = "spellSchool.any", val = v } } end
+	},
 	h7AuraOfFire = {
 		self = true, show = "H7_AURA_FIRE_H7C",
-		eff = function(v) return { { type = "NEGATIVE_EFFECTS_IMMUNITY", subtype = "spellSchool.earth" } } end,
-		onApply = function(server, battle, u) Imm.stripSchool(server, battle, u, "earth") end
+		eff = function(v) return { { type = "NEGATIVE_EFFECTS_IMMUNITY", subtype = "spellSchool.water" } } end,
+		onApply = function(server, battle, u) Imm.stripSchool(server, battle, u, "water") end
 	},
 }
 M.ORDER = { "h7AuraOfCleansing", "h7AuraOfPurity", "h7HeartOfDarkness", "h7SHIELDING", "h7Soulfire",
-	"h7TreantSynergy", "h7InspiringPresence", "h7AuraOfFire" }
+	"h7TreantSynergy", "h7InspiringPresence", "h7AuraOfFire", "h7N75AntiMagic" }
 
 local function stackKey(kind) return "h7Aura|" .. kind end
 M.stackKey = stackKey

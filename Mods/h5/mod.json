@@ -8,7 +8,7 @@
 		],
 		"description": "英雄无敌5的兵种（带原版能力和狂暴之血）加入对应的 VCMI 城镇，另有英雄无敌5魔法，以及纪念魔法学院、换兵所和纪念圣殿。"
 	},
-	"version": "0.1.4",
+	"version": "0.1.5",
 	"author": "yche2990",
 	"modType": "Creatures",
 	"compatibility": {
@@ -64,7 +64,7 @@
 			},
 			"global": {
 				"h5ElemTerrain_lava": {
-					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
+					"type": "heroes-memorial:MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 1,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -78,7 +78,7 @@
 					]
 				},
 				"h5ElemTerrain_water": {
-					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
+					"type": "heroes-memorial:MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 2,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -92,7 +92,7 @@
 					]
 				},
 				"h5ElemTerrain_snow": {
-					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
+					"type": "heroes-memorial:MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 2,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -106,7 +106,7 @@
 					]
 				},
 				"h5ElemTerrain_swamp": {
-					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
+					"type": "heroes-memorial:MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 2,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -120,7 +120,7 @@
 					]
 				},
 				"h5ElemTerrain_dirt": {
-					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
+					"type": "heroes-memorial:MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 3,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -134,7 +134,7 @@
 					]
 				},
 				"h5ElemTerrain_rough": {
-					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
+					"type": "heroes-memorial:MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 3,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -148,7 +148,7 @@
 					]
 				},
 				"h5ElemTerrain_subterra": {
-					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
+					"type": "heroes-memorial:MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 3,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -162,7 +162,7 @@
 					]
 				},
 				"h5ElemTerrain_rock": {
-					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
+					"type": "heroes-memorial:MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 3,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -176,7 +176,7 @@
 					]
 				},
 				"h5ElemTerrain_grass": {
-					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
+					"type": "heroes-memorial:MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 4,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,
@@ -190,7 +190,7 @@
 					]
 				},
 				"h5ElemTerrain_sand": {
-					"type": "MEMORIAL_ELEMENTAL_TERRAIN",
+					"type": "heroes-memorial:MEMORIAL_ELEMENTAL_TERRAIN",
 					"val": 4,
 					"valueType": "BASE_NUMBER",
 					"hidden": true,

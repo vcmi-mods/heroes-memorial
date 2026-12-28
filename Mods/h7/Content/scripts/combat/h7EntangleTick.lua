@@ -11,6 +11,10 @@ local TELEPORTERS = {
 	h7AcademySimurgh = true,
 	h7NecropolisVampire = true,
 	h7NecropolisVampireLord = true,
+	h7NeutralDivinePriestess = true,
+	h7NeutralVampirePrince = true,
+	h7StrongholdRoc = true,
+	h7StrongholdThunderbird = true,
 	h7DungeonTroglodyte = true,
 	h7DungeonChthonian = true,
 	h7NeutralDarknessElemental = true,
@@ -20,6 +24,10 @@ local TELEPORTERS = {
 	h7InfernoAbyssalWorm = true,
 	h7SanctuaryUnagi = true,
 	h7SanctuaryDenkiUnagi = true,
+	h7ConfluxLightElemental = true,
+	h7ConfluxGreaterLight = true,
+	h7ConfluxDarkElemental = true,
+	h7ConfluxGreaterDark = true,
 }
 
 local function teleporter(unit)

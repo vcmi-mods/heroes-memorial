@@ -156,8 +156,8 @@ end
 
 --- H7 audit (Yu's decision 2a): "once per battle" preparation abilities get the use refunded when the preparation goes unused (removed because an enemy attacked first, or expired at the end of the round).
 --- When preparing, h7ArmPending is recorded on the stack (value = index in the table below); cleared on its own attack (combat/h7StatusTick), refunded when removed / expired.
-L.ARM_TYPES = { "H7_LEAF_ARMED_H7C", "H7_IMPLODE_ARMED_H7C", "H7_STING_ARMED_H7C" }
-L.ARM_USES = { H7_LEAF_ARMED_H7C = "h7AbLeafDaggers", H7_IMPLODE_ARMED_H7C = "h7AbImplodingArrow", H7_STING_ARMED_H7C = "h7AbCripplingSting" }
+L.ARM_TYPES = { "H7_LEAF_ARMED_H7C", "H7_IMPLODE_ARMED_H7C", "H7_STING_ARMED_H7C", "H7_NOVA_ARMED_H7C" }
+L.ARM_USES = { H7_LEAF_ARMED_H7C = "h7AbLeafDaggers", H7_IMPLODE_ARMED_H7C = "h7AbImplodingArrow", H7_STING_ARMED_H7C = "h7AbCripplingSting", H7_NOVA_ARMED_H7C = "h7AbN75Nova" }      -- the apprentice's nova is unlimited, so there is no use to refund
 L.ARM_PENDING = "h7ArmPending"
 
 function L.armPending(server, battle, unit, mark)
@@ -329,7 +329,7 @@ function L.rollDamage(server, attacker, target, attackBonus, pct, ranged)
 	local diff = attacker:getAttack(ranged or false) + (attackBonus or 0) - target:getDefense(ranged or false)
 	local factor
 	if diff > 0 then
-		factor = 1 + 0.05 * math.min(diff, 60)
+		factor = 1 + 0.05 * math.min(diff, 100)
 	else
 		factor = 1 - 0.025 * math.min(-diff, 28)
 	end

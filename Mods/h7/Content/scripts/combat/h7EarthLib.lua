@@ -61,6 +61,7 @@ end
 --- Creatures immune to Prime (Djinn etc.; hidden mark H7_PRIME_IMMUNITY_H7C added by the creature script h7PrimeImmunity; the old name H7_PRIMEIMMUNE_H7C is also recognized).
 --- Halved damage is already applied in the engine's damage flow by MORE_DAMAGE_FROM_SPELL from h7PrimeImmunity; this is only used to block negative effects.
 function M.primeImmune(u)
+	if M.has(u, "H7_CFX_ERASED_H7C") then return false end      -- Soothing Waters removed its magic immunity
 	return M.has(u, "H7_PRIME_IMMUNITY_H7C") or M.has(u, "H7_PRIMEIMMUNE_H7C")
 end
 

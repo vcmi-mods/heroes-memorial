@@ -58,7 +58,7 @@ function Script:terrainIndex(battle)
 		end
 	end
 	for _, u in ipairs(units) do
-		local ok, mk = pcall(function() return u:getBonuses({ type = "MEMORIAL_ELEMENTAL_TERRAIN", sourceType = ENUM.BonusSource.global }) end)
+		local ok, mk = pcall(function() return u:getBonuses({ type = "heroes-memorial:MEMORIAL_ELEMENTAL_TERRAIN", sourceType = ENUM.BonusSource.global }) end)
 		if not ok or mk == nil then return nil end
 		for i = 1, mk:size() do
 			local v = mk:getBonus(i):getVal()

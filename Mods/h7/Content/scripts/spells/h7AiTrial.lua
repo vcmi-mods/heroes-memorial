@@ -32,7 +32,7 @@ function T.est(attacker, target, pct, ranged, plusAtk, ignoreDef)
 	local def = ignoreDef and 0 or target:getDefense(ranged)
 	local diff = attacker:getAttack(ranged) + (plusAtk or 0) - def
 	local f
-	if diff > 0 then f = 1 + 0.05 * math.min(diff, 60) else f = 1 - 0.025 * math.min(-diff, 28) end
+	if diff > 0 then f = 1 + 0.05 * math.min(diff, 100) else f = 1 - 0.025 * math.min(-diff, 28) end
 	return attacker:getCount() * (lo + hi) / 2 * f * (pct or 100) / 100
 end
 

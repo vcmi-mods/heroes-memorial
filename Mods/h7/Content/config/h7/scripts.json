@@ -93,7 +93,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Aura of Fire}\nSelf and adjacent allies are immune to negative Earth spells"
+		"description": "{Aura of Fire}\nSelf and adjacent allies are immune to negative Water spells"
 	},
 	"h7TreantSynergy": {
 		"implements": "battleEvent",
@@ -4070,5 +4070,948 @@
 			"properties": {},
 			"additionalProperties": false
 		}
+	},
+	"h7CfxTrait": {
+		"implements": "battleEvent",
+		"script": "combat/h7CfxTrait",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"provoke",
+						"quake",
+						"flux",
+						"earthen",
+						"fleet",
+						"cone",
+						"amplify",
+						"rift",
+						"attract",
+						"mirror",
+						"shadow",
+						"explode",
+						"renew",
+						"shield"
+					]
+				},
+				"turns": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7CfxTraitB": {
+		"implements": "battleEvent",
+		"script": "combat/h7CfxTrait",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"provoke",
+						"quake",
+						"flux",
+						"earthen",
+						"fleet",
+						"cone",
+						"amplify",
+						"rift",
+						"attract",
+						"mirror",
+						"shadow",
+						"explode",
+						"renew",
+						"shield"
+					]
+				},
+				"turns": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7CfxTraitC": {
+		"implements": "battleEvent",
+		"script": "combat/h7CfxTrait",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"provoke",
+						"quake",
+						"flux",
+						"earthen",
+						"fleet",
+						"cone",
+						"amplify",
+						"rift",
+						"attract",
+						"mirror",
+						"shadow",
+						"explode",
+						"renew",
+						"shield"
+					]
+				},
+				"turns": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7CfxState": {
+		"implements": "battleEvent",
+		"script": "combat/h7CfxState",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"provoked",
+						"drain",
+						"linked",
+						"rift",
+						"mirror"
+					]
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7CfxReversal": {
+		"implements": "battleEvent",
+		"script": "combat/h7CfxReversal",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Reversal of Elements}\n+25% damage from the opposing school.\n+1 Power per Knowledge, up to +5."
+	},
+	"h7CfxSkill": {
+		"implements": "spellEffect",
+		"script": "spells/h7CfxSkill",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"kind": {
+					"type": "string"
+				},
+				"val": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"refund": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h7N75Trait": {
+		"implements": "battleEvent",
+		"script": "combat/h7N75Trait",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"amplify",
+						"purify",
+						"restore",
+						"deflect",
+						"devour",
+						"volley",
+						"vigor",
+						"sting",
+						"ward",
+						"static",
+						"perfect",
+						"instinct",
+						"protect",
+						"erupt"
+					]
+				},
+				"stat": {
+					"type": "string"
+				},
+				"need": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"slow": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7N75TraitB": {
+		"implements": "battleEvent",
+		"script": "combat/h7N75Trait",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"amplify",
+						"purify",
+						"restore",
+						"deflect",
+						"devour",
+						"volley",
+						"vigor",
+						"sting",
+						"ward",
+						"static",
+						"perfect",
+						"instinct",
+						"protect",
+						"erupt"
+					]
+				},
+				"stat": {
+					"type": "string"
+				},
+				"need": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"slow": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7N75TraitC": {
+		"implements": "battleEvent",
+		"script": "combat/h7N75Trait",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"amplify",
+						"purify",
+						"restore",
+						"deflect",
+						"devour",
+						"volley",
+						"vigor",
+						"sting",
+						"ward",
+						"static",
+						"perfect",
+						"instinct",
+						"protect",
+						"erupt"
+					]
+				},
+				"stat": {
+					"type": "string"
+				},
+				"need": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"slow": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7N75TraitD": {
+		"implements": "battleEvent",
+		"script": "combat/h7N75Trait",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"amplify",
+						"purify",
+						"restore",
+						"deflect",
+						"devour",
+						"volley",
+						"vigor",
+						"sting",
+						"ward",
+						"static",
+						"perfect",
+						"instinct",
+						"protect",
+						"erupt"
+					]
+				},
+				"stat": {
+					"type": "string"
+				},
+				"need": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"slow": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7N75State": {
+		"implements": "battleEvent",
+		"script": "combat/h7N75State",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"charged",
+						"bramble",
+						"shielded"
+					]
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7N75Skill": {
+		"implements": "spellEffect",
+		"script": "spells/h7N75Skill",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"kind": {
+					"type": "string"
+				},
+				"val": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h7N75Elite": {
+		"implements": "battleEvent",
+		"script": "combat/h7N75Elite",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"prophet",
+						"avenge",
+						"prayer",
+						"embalm",
+						"afterlife",
+						"zombify",
+						"blood",
+						"void",
+						"fury",
+						"frenzy",
+						"soulward",
+						"grudge",
+						"pureblood",
+						"runes"
+					]
+				},
+				"turns": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"half": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7N75EliteB": {
+		"implements": "battleEvent",
+		"script": "combat/h7N75Elite",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"prophet",
+						"avenge",
+						"prayer",
+						"embalm",
+						"afterlife",
+						"zombify",
+						"blood",
+						"void",
+						"fury",
+						"frenzy",
+						"soulward",
+						"grudge",
+						"pureblood",
+						"runes"
+					]
+				},
+				"turns": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"half": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7N75EliteR": {
+		"implements": "battleEvent",
+		"script": "combat/h7N75Elite",
+		"patches": [],
+		"priority": 50,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"prophet",
+						"avenge",
+						"prayer",
+						"embalm",
+						"afterlife",
+						"zombify",
+						"blood",
+						"void",
+						"fury",
+						"frenzy",
+						"soulward",
+						"grudge",
+						"pureblood",
+						"runes"
+					]
+				},
+				"turns": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"half": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7N75EliteState": {
+		"implements": "battleEvent",
+		"script": "combat/h7N75EliteState",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"venom",
+						"blood",
+						"scorch",
+						"regen",
+						"smitten",
+						"caltrop",
+						"souled",
+						"stormy"
+					]
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7N75Power": {
+		"implements": "spellEffect",
+		"script": "spells/h7N75Power",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"kind": {
+					"type": "string"
+				},
+				"val": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"radius": {
+					"type": "number"
+				},
+				"heal": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h7N75Embalm": {
+		"implements": "spellEffect",
+		"script": "spells/h7N75Embalm",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"mode": {
+					"type": "string"
+				},
+				"per": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h7N75Merc": {
+		"implements": "battleEvent",
+		"script": "combat/h7N75Merc",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"shadowson",
+						"lonewolf",
+						"guard",
+						"predator",
+						"contagion",
+						"vamphate",
+						"revive",
+						"holyheal",
+						"excite",
+						"fatal"
+					]
+				},
+				"turns": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"heal": {
+					"type": "number"
+				},
+				"speed": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7N75MercB": {
+		"implements": "battleEvent",
+		"script": "combat/h7N75Merc",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"shadowson",
+						"lonewolf",
+						"guard",
+						"predator",
+						"contagion",
+						"vamphate",
+						"revive",
+						"holyheal",
+						"excite",
+						"fatal"
+					]
+				},
+				"turns": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"heal": {
+					"type": "number"
+				},
+				"speed": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7N75AntiMagic": {
+		"implements": "battleEvent",
+		"script": "combat/h7AllyAura",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Anti-Magic Shield}\nIt and adjacent allies take less magic damage"
+	},
+	"h7N75MercPower": {
+		"implements": "spellEffect",
+		"script": "spells/h7N75MercPower",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"kind": {
+					"type": "string"
+				},
+				"val": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"heal": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h7N75Round": {
+		"implements": "spellEffect",
+		"script": "spells/h7N75Round",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"key": {
+					"type": "string"
+				},
+				"notInMelee": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h7Guild75": {
+		"implements": "spellEffect",
+		"script": "spells/h7Guild75",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"ignoreImmunity": {
+					"type": "boolean"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"livingOnly": {
+					"type": "boolean"
+				},
+				"only": {
+					"type": "string"
+				},
+				"creature": {
+					"type": "string"
+				},
+				"icon": {
+					"type": "string"
+				},
+				"val": {
+					"type": "number"
+				},
+				"drops": {
+					"type": "array",
+					"items": {
+						"type": "string"
+					}
+				},
+				"base": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"per": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"turns": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"chance": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"lo": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"hi": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"pct": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"hp": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h7Guild75Event": {
+		"implements": "battleEvent",
+		"script": "combat/h7Guild75",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "Internal event of the guild spells (hidden)"
+	},
+	"h7VampirismEvent": {
+		"implements": "battleEvent",
+		"script": "combat/h7Guild75",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Vampirism (H7)}\nHeals ${val} HP per hit; cannot resurrect."
+	},
+	"h7IceArmorEvent": {
+		"implements": "battleEvent",
+		"script": "combat/h7Guild75",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Ice Armor (H7)}\nMelee attackers have a ${val}% chance to freeze."
+	},
+	"h7SpringTick": {
+		"implements": "battleEvent",
+		"script": "combat/h7RegenTick",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Healing Spring (H7)}\nRestores ${val} HP each round; can resurrect."
 	}
 }

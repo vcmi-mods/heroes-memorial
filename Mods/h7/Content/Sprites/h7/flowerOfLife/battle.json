@@ -1,0 +1,99 @@
+{
+ "basepath": "h7/flowerOfLife/battle/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "stand_01.png",
+    "stand_02.png",
+    "stand_03.png",
+    "stand_04.png",
+    "stand_05.png",
+    "stand_06.png",
+    "stand_07.png",
+    "stand_08.png",
+    "stand_09.png",
+    "stand_10.png",
+    "stand_11.png",
+    "stand_12.png"
+   ]
+  },
+  {
+   "group": 1,
+   "frames": [
+    "stand_01.png",
+    "stand_02.png",
+    "stand_03.png",
+    "stand_04.png",
+    "stand_05.png",
+    "stand_06.png",
+    "stand_07.png",
+    "stand_08.png",
+    "stand_09.png",
+    "stand_10.png",
+    "stand_11.png",
+    "stand_12.png"
+   ]
+  },
+  {
+   "group": 2,
+   "frames": [
+    "stand_01.png",
+    "stand_02.png",
+    "stand_03.png",
+    "stand_04.png",
+    "stand_05.png",
+    "stand_06.png",
+    "stand_07.png",
+    "stand_08.png",
+    "stand_09.png",
+    "stand_10.png",
+    "stand_11.png",
+    "stand_12.png"
+   ]
+  },
+  {
+   "group": 3,
+   "frames": [
+    "hit_01.png",
+    "hit_02.png",
+    "hit_03.png",
+    "hit_04.png",
+    "hit_05.png",
+    "hit_06.png"
+   ]
+  },
+  {
+   "group": 4,
+   "frames": [
+    "hit_01.png",
+    "hit_02.png",
+    "hit_03.png",
+    "hit_04.png",
+    "hit_05.png",
+    "hit_06.png"
+   ]
+  },
+  {
+   "group": 5,
+   "frames": [
+    "death_01.png",
+    "death_02.png",
+    "death_03.png",
+    "death_04.png",
+    "death_05.png",
+    "death_06.png",
+    "death_07.png",
+    "death_08.png",
+    "death_09.png",
+    "death_10.png"
+   ]
+  },
+  {
+   "group": 22,
+   "frames": [
+    "death_10.png"
+   ]
+  }
+ ]
+}

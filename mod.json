@@ -8,7 +8,7 @@
 		],
 		"description": "把《英雄无敌》**4、5、6、7 代**的兵种、魔法、能力和地图物件搬进 VCMI，尽量贴近原作。每一代是一个子模组，可以单独关闭。\n\n*非商业同人作品，与 Ubisoft 无关，也未获其认可。*"
 	},
-	"version": "0.1.9",
+	"version": "0.2.0",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/heroes-memorial",
 	"changelog": {
@@ -73,6 +73,15 @@
 			"Corpses of 29 creatures of Heroes V and VII no longer keep glowing, smoking or standing",
 			"Hover outlines added for creatures that had none",
 			"Guarded chests of the Heroes VII demons hold a full stack of Lilims instead of a single one"
+		],
+		"0.2.0": [
+			"Heroes VII: the elemental family of Heroes 7.5 joins the Conflux: 25 creatures from the Fairy to the Quantum Dragon, the Phoenix and the Faerie Dragon, with their own abilities, the Elemental Magnifier warfare unit for Conflux heroes, exchanges with the original Conflux creatures and an ultimate skill at the Memorial Sanctum",
+			"Heroes VII: 25 more creatures for Haven, Academy, Necropolis, Dungeon, Fortress, Stronghold and Sylvan, among them the Archangel, Rune Golem, Oblivion Archon, Wight, Paokai, Ancient Emerald Dragon and Vampire Prince",
+			"Heroes VII: 24 new wandering neutrals of the mercenary camps, such as the Werewolf, Moloch, Black Knight, Sylvan Queen, Ocean Amazon and Golden Shantiri Titan. The former Shadow Panther is now called Black Panther, and the former Lizardman is now called Lizardman Warrior",
+			"Heroes VII: eight new spells at the Memorial Magic Academies: Vampirism, Flower of Life, Meteor Shower, Elrath's Miracle, Instant Recharge, Repair, Ice Armor and Healing Spring",
+			"Scripted attacks of Heroes V, VI and VII count an attack and defence difference of up to 100 points, up from 60, like normal attacks",
+			"Heroes VI: creatures that change form in battle no longer jump back to their old position on screen",
+			"Corpses, glows and death animations of more creatures cleaned up"
 		]
 	},
 	"modType": "Creatures",
