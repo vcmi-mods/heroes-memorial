@@ -71,6 +71,7 @@ end
 function X.construct(u) return has(u, "NON_LIVING") or has(u, "MECHANICAL") or has(u, "GARGOYLE") or has(u, "SIEGE_WEAPON") end
 function X.living(u) return not X.construct(u) and not has(u, "UNDEAD") end
 function X.negImmune(u)
+	if has(u, "H7_CFX_ERASED_H7C") then return false end      -- magic immunity was removed by Soothing Waters (Conflux family)
 	return has(u, "NEGATIVE_EFFECTS_IMMUNITY", "any") or has(u, "NEGATIVE_EFFECTS_IMMUNITY", "spellSchool.any")
 end
 

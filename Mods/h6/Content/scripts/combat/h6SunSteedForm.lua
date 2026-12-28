@@ -22,6 +22,7 @@ function Script:revert(server, battle, G)
 	local dir = facing(G)
 	-- First move this round's changes from G back to O, then remove G
 	F.syncBack(server, battle, G, O)
+	F.follow(server, battle, G, O)
 	server:removeUnit(battle, G)
 	if self.endFx and server:describeChanges() then
 		server:showBattleAnimation(battle, { { hex = pos } }, self.endFx .. dir, self.sound or "", 1.0, false)

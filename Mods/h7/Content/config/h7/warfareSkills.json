@@ -346,6 +346,10 @@
 							{
 								"type": "CREATURE_TYPE_LIMITER",
 								"creature": "h7WarfareAnemone"
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "h7WarfareMagnifier"
 							}
 						]
 					]
@@ -405,6 +409,10 @@
 							{
 								"type": "CREATURE_TYPE_LIMITER",
 								"creature": "h7WarfareAnemone"
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "h7WarfareMagnifier"
 							}
 						]
 					]
@@ -522,6 +530,44 @@
 							"creature": "h7WarfareAnemone"
 						}
 					]
+				},
+				"h7WarfareMagnifierCtrl": {
+					"type": "MANUAL_CONTROL",
+					"subtype": "h7WarfareMagnifier",
+					"val": 100,
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfareMagnifierChance": {
+					"type": "BONUS_DAMAGE_CHANCE",
+					"subtype": "h7WarfareMagnifier",
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfareMagnifierPower": {
+					"type": "BONUS_DAMAGE_PERCENTAGE",
+					"subtype": "h7WarfareMagnifier",
+					"val": 100,
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfareMagnifierAttack": {
+					"type": "ADDITIONAL_ATTACK",
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareMagnifier"
+						}
+					]
+				},
+				"h7WarfareMagnifierCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"propagator": "ARMY",
+					"valueType": "AT_MOST",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareMagnifier"
+						}
+					]
 				}
 			}
 		},
@@ -629,6 +675,16 @@
 				},
 				"h7WarfareAnemoneCap": {
 					"val": 40
+				},
+				"h7WarfareMagnifierChance": {
+					"val": 50
+				},
+				"h7WarfareMagnifierAttack": {
+					"val": 0,
+					"hidden": true
+				},
+				"h7WarfareMagnifierCap": {
+					"val": 40
 				}
 			}
 		},
@@ -725,6 +781,15 @@
 					"val": 1
 				},
 				"h7WarfareAnemoneCap": {
+					"val": 40
+				},
+				"h7WarfareMagnifierChance": {
+					"val": 75
+				},
+				"h7WarfareMagnifierAttack": {
+					"val": 1
+				},
+				"h7WarfareMagnifierCap": {
 					"val": 40
 				}
 			}
@@ -942,6 +1007,27 @@
 					"val": 1
 				},
 				"h7WarfareAnemoneCap": {
+					"val": 40
+				},
+				"h7WarfareMagnifierChance": {
+					"val": 100
+				},
+				"h7WarfareMagnifierPower": {
+					"val": 150
+				},
+				"h7WarfareMagnifierNoDist": {
+					"type": "NO_DISTANCE_PENALTY",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfareMagnifier"
+						}
+					]
+				},
+				"h7WarfareMagnifierAttack": {
+					"val": 1
+				},
+				"h7WarfareMagnifierCap": {
 					"val": 40
 				}
 			}

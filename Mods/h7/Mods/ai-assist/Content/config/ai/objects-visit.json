@@ -174,6 +174,14 @@
 																"type": "heroes-memorial.h7:h7AcademyRakshasaRaja"
 															}
 														]
+													},
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7AcademySpiritMystic"
+															}
+														]
 													}
 												]
 											},
@@ -270,6 +278,14 @@
 																"type": "heroes-memorial.h7:h7NecropolisVampireLord"
 															}
 														]
+													},
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7NecropolisGraveOracle"
+															}
+														]
 													}
 												]
 											},
@@ -352,6 +368,14 @@
 															{
 																"amount": 1,
 																"type": "heroes-memorial.h7:h7DungeonSoulless"
+															}
+														]
+													},
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7DungeonScorpicore"
 															}
 														]
 													}
@@ -450,6 +474,14 @@
 																"type": "heroes-memorial.h7:h7StrongholdVenomousWyvern"
 															}
 														]
+													},
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7StrongholdThunderbird"
+															}
+														]
 													}
 												]
 											},
@@ -532,6 +564,14 @@
 															{
 																"amount": 1,
 																"type": "heroes-memorial.h7:h7SylvanDruidElder"
+															}
+														]
+													},
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7SylvanElderCentaur"
 															}
 														]
 													}
@@ -640,6 +680,14 @@
 															{
 																"amount": 1,
 																"type": "heroes-memorial.h7:h7FortressMagmaElemental"
+															}
+														]
+													},
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7FortressVolcanicGolem"
 															}
 														]
 													}
@@ -888,6 +936,129 @@
 															{
 																"amount": 1,
 																"type": "heroes-memorial.h7:h7SanctuaryDenkiUnagi"
+															}
+														]
+													}
+												]
+											}
+										]
+									},
+									{
+										"heroLevel": 999
+									},
+									{
+										"allOf": [
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7ConfluxSylph"
+															}
+														]
+													}
+												]
+											},
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7ConfluxPrimeElemental"
+															}
+														]
+													}
+												]
+											},
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7ConfluxShaper"
+															}
+														]
+													}
+												]
+											},
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7ConfluxGreaterWater"
+															}
+														]
+													},
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7ConfluxGreaterFire"
+															}
+														]
+													}
+												]
+											},
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7ConfluxGreaterEarth"
+															}
+														]
+													},
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7ConfluxGreaterAir"
+															}
+														]
+													}
+												]
+											},
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7ConfluxGreaterLight"
+															}
+														]
+													},
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7ConfluxGreaterDark"
+															}
+														]
+													}
+												]
+											},
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7ConfluxQuantumDragon"
+															}
+														]
+													},
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7ConfluxPhoenix"
 															}
 														]
 													}

@@ -3526,5 +3526,501 @@
 				]
 			}
 		]
+	},
+	"h7NeutralArchangel": {
+		"name": {
+			"singular": "Archangel",
+			"plural": "Archangels"
+		},
+		"description": "Archangels are the highest-ranking commanders of the Angels. They commanded the Celestials troops in the ancient wars. There were 5 Cherubs under each Archangel, under which there were 20 Celestials and Seraphs. Which means each Archangel has commanded over 100 Angels. Today, however, their race is not so numerous, and there are only a dozen Archangels left. They are the most beautiful among Angels, with a cheerful face, white hair shining with light, four enormous golden wings, 3 meters high. And, of course, with centuries of combat experience.",
+		"faction": "castle",
+		"level": 7,
+		"cost": {
+			"gold": 2830,
+			"gems": 4
+		},
+		"speed": 17,
+		"hitPoints": 279,
+		"attack": 24,
+		"defense": 13,
+		"damage": {
+			"min": 45,
+			"max": 58
+		},
+		"doubleWide": true,
+		"fightValue": 5379,
+		"aiValue": 7356,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"h7N75Prophet": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Elite",
+				"val": 1,
+				"addInfo": {
+					"kind": "prophet"
+				},
+				"stacking": "h7N75_prophet",
+				"icon": "h7/abilities/h7N75Prophet",
+				"description": "{Prophet's Luck}\nOnce hurt, all allies get +1 Luck for the battle"
+			},
+			"h7N75Avenge": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75EliteB",
+				"val": 60,
+				"addInfo": {
+					"kind": "avenge"
+				},
+				"stacking": "h7N75_avenge",
+				"icon": "h7/abilities/h7N75Avenge",
+				"description": "{Celestial Vengeance}\nFirst loss: 60 Light per unit to all foes, once"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/Archangel/battle.json",
+			"map": "h7/n75/Archangel/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/Archangel/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/Archangel/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralArchangel_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralArchangel_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_seraph_attack.ogg",
+			"defend": "h7/creature_seraph_defend.ogg",
+			"wince": "h7/creature_seraph_hit.ogg",
+			"killed": "h7/creature_seraph_die.ogg",
+			"move": "h7/creature_seraph_fly_loop_01.ogg",
+			"startMoving": "h7/creature_seraph_fly_start.ogg",
+			"endMoving": "h7/creature_seraph_fly_end.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralDivinePriestess": {
+		"name": {
+			"singular": "Divine Priestess",
+			"plural": "Divine Priestesses"
+		},
+		"description": "When the Inquisition was closed, the male inquisitors were transformed into priests of Elrath. The female inquisitors, because there were few of them, formed the order of the Divine Priestesses. As powerful spirit guides, they rarely became involved in the life of the empire. However, if there was a need, the Emperor could ask for their help. And they always responded.",
+		"faction": "castle",
+		"level": 6,
+		"cost": {
+			"gold": 1635,
+			"ore": 2
+		},
+		"speed": 9,
+		"hitPoints": 119,
+		"attack": 24,
+		"defense": 18,
+		"damage": {
+			"min": 22,
+			"max": 26
+		},
+		"doubleWide": false,
+		"fightValue": 2288,
+		"aiValue": 2686,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"rangedRetaliation": {
+				"type": "RANGED_RETALIATION",
+				"description": "{Ranged Retaliation}\nShoots back every time it is shot at."
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY",
+				"description": "{No Melee Penalty}\nDeals full damage in melee."
+			},
+			"h7BlindingLight": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7BlindingLight",
+				"icon": "h7/abilities/h7BlindingLight",
+				"description": "{Blinding Light}\nLucky hit: target stunned 1 turn.",
+				"addInfo": {
+					"school": "light",
+					"spell": "blind"
+				}
+			},
+			"cast_h7AbN75Smite": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Smite",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Smite",
+				"description": "{Celestial Smite}\nOnce: 4-hex Light line; foes then hurt more"
+			},
+			"casts_h7AbN75Smite": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Smite": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/DivinePriestess/battle.json",
+			"map": "h7/n75/DivinePriestess/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/DivinePriestess/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/DivinePriestess/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralDivinePriestess_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralDivinePriestess_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 76,
+					"upperY": -48,
+					"middleX": 71,
+					"middleY": -23,
+					"lowerX": -4,
+					"lowerY": -9
+				},
+				"attackClimaxFrame": 8,
+				"projectile": "h7/projectiles/h7N75Holy.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_chaplain_attack.ogg",
+			"shoot": "h7/creature_chaplain_attack.ogg",
+			"defend": "h7/creature_chaplain_defend.ogg",
+			"wince": "h7/creature_chaplain_hit.ogg",
+			"killed": "h7/creature_chaplain_die.ogg",
+			"move": "h7/creature_chaplain_move.ogg",
+			"startMoving": "h7/spell_celestial_armor_impact.ogg",
+			"endMoving": "h7/spell_teleport_impact.ogg"
+		},
+		"shots": 20,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
 	}
 }

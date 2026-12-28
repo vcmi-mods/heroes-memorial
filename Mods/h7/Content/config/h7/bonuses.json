@@ -92,7 +92,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7AuraOfFire"
 		},
-		"description": "{Fire Aura}\nImmune to harmful Earth spells."
+		"description": "{Fire Aura}\nImmune to harmful Water spells."
 	},
 	"H7_DEFENSIVE_H7C": {
 		"creatureNature": false,
@@ -980,5 +980,580 @@
 	"H7_SAN_LV_H7C": {
 		"hidden": true,
 		"creatureNature": false
+	},
+	"H7_LOG_CFX_H7C": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "Provocation: %s make %s deal %d percent less damage.",
+			"2": "Soul Drain: %s drain %s for %d HP.",
+			"3": "Aura of Renewal: %s and nearby allies recover %d HP.",
+			"4": "Wind Shield: %s block %d damage.",
+			"5": "Explosion: %s deal to %s: %d Fire damage.",
+			"6": "Shadow of Death: %s lower the maximum HP of %s by %d percent.",
+			"7": "Touch of Light: %s cleanse %s and restore %d HP.",
+			"8": "Earth-Shot: %s slow %s by %d Speed.",
+			"9": "Paranoia: %s cost %s %d Luck.",
+			"10": "Wave of Care: the shot of %s restores %d HP to allies.",
+			"11": "Earthiness: %s gain +%d Defense and +%d HP.",
+			"12": "Fast as the Wind: %s gain +%d Speed.",
+			"13": "Magical Reinforcement: %s give the hero +%d Power this round.",
+			"14": "Temporal Rift: %s get %d units back.",
+			"15": "%s make hero spells cost %d less mana next round.",
+			"16": "Magic Mirror: %s also receive %s.",
+			"17": "Healing Powder: %s restore to %s %d HP and raise %d.",
+			"18": "Circle of Protection: %s cut spell damage to all allies by %d percent.",
+			"19": "Reassure of Water: %s wash away enemy magic immunities and recover %d HP.",
+			"20": "Mental Control: %s lose their minds and hit %s for %d damage.",
+			"21": "Elemental Flux: %s turn to Earth.",
+			"22": "Elemental Flux: %s turn to Fire.",
+			"23": "Elemental Flux: %s turn to Water.",
+			"24": "Elemental Flux: %s turn to Air.",
+			"25": "Elemental Flux: %s turn to Prime.",
+			"26": "Soul Drain: %s pass damage on to %s: %d.",
+			"27": "Soul Drain: %s seize the soul of %s.",
+			"28": "Magic Explosion: %s hit %s for %d damage.",
+			"29": "Magic Weakening: %s make %s take %d percent more elemental damage.",
+			"30": "Reversal of Elements: %s take %d percent more damage from the opposing school.",
+			"31": "Reversal of Elements: the hero gains +%d Power.",
+			"32": "Tear of the Phoenix: %s heal %s for %d HP.",
+			"33": "Flames: %s burn %s for %d extra Fire damage.",
+			"34": "Healing Powder: %s cleanse %s.",
+			"35": "Healing Powder: %s restore to %s %d HP.",
+			"36": "Reassure of Water: %s strip the enemies' magic immunities.",
+			"37": "Touch of Light: %s cleanse %s."
+		}
+	},
+	"H7_CFX_PROVOKE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxProvoke"
+		},
+		"description": "{Provocation}\n-${val}% damage until its next action ends."
+	},
+	"H7_CFX_DRAIN_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxDrain"
+		},
+		"description": "{Soul Drain}\nTakes ${val} Water per Alchemist each round."
+	},
+	"H7_CFX_EARTHEN_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxEarthen"
+		},
+		"description": "{Earthiness}\n+${val} Defense, +22 HP, strikes first."
+	},
+	"H7_CFX_FLEET_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxFleet"
+		},
+		"description": "{Fast as the Wind}\n+${val} Speed until the round ends."
+	},
+	"H7_CFX_AMPLIFY_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxAmplify"
+		},
+		"description": "{Magical Reinforcement}\nHero has +${val} Power this round."
+	},
+	"H7_CFX_RIFT_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxRift"
+		},
+		"description": "{Temporal Rift}\nAfter round 2, revives ${val}% of losses."
+	},
+	"H7_CFX_SHADOW_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxShadow"
+		},
+		"description": "{Shadow of Death}\n-${val}% maximum HP."
+	},
+	"H7_CFX_OBSTRUCT_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxQuake"
+		},
+		"description": "{Obstruction}\n-${val} Speed."
+	},
+	"H7_CFX_PARANOIA_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxParanoia"
+		},
+		"description": "{Paranoia}\n-${val} Luck."
+	},
+	"H7_CFX_CIRCLE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxCircle"
+		},
+		"description": "{Circle of Protection}\n-${val}% spell damage taken."
+	},
+	"H7_CFX_ERASED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxErase"
+		},
+		"description": "{Elementary Deletion}\nMagic immunities and resistances are gone."
+	},
+	"H7_CFX_TEAR_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxTear"
+		},
+		"description": "{Tear of the Phoenix}\nCannot be healed by a Phoenix again yet."
+	},
+	"H7_CFX_REVERSED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxReversal"
+		},
+		"description": "{Reversal of Elements}\n+${val}% damage from the opposing school."
+	},
+	"H7_CFX_WEAKEN_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7wfMagicWeaken"
+		},
+		"description": "{Magic Weakening}\n+${val}% elemental and Prime damage taken."
+	},
+	"H7_CFX_MIRROR_H7C": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_CFX_SHIELD_H7C": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_CFX_FLUX_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CfxFlux",
+			"valueIcons": {
+				"1": "h7/abilities/h7CfxFlux1",
+				"2": "h7/abilities/h7CfxFlux2",
+				"3": "h7/abilities/h7CfxFlux3",
+				"4": "h7/abilities/h7CfxFlux4",
+				"5": "h7/abilities/h7CfxFlux5"
+			}
+		},
+		"valueDescriptions": {
+			"1": "{Natural Earth}\nShots slow foes by 2 Speed for 2 rounds.",
+			"2": "{Natural Fire}\nShots burn foes for 2-4 per unit, 2 rounds.",
+			"3": "{Natural Water}\nAllies next to the target heal 2-4 per unit.",
+			"4": "{Natural Air}\nShots ignore the target's Defense.",
+			"5": "{Natural Prime}\nShots cost foes 2 Luck for 2 rounds."
+		}
+	},
+	"H7_LOG_N75_H7C": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "Magical Purification: %s free %s from %s.",
+			"2": "Magical Recovery: %s restore %d HP to allied spellcasters.",
+			"3": "Magical Deflection: %s strike back at %s for %d Prime damage.",
+			"4": "Magical Deflection: %s strip %s of %s.",
+			"5": "Corpse Eater: %s add to %s %d more Skeletons.",
+			"6": "Secret ability: %s gain %d percent maximum HP.",
+			"7": "Maiming Sting: %s pin %s in place.",
+			"8": "Lightning Aura: %s charge %s with static, Speed -%d.",
+			"9": "Perfect Shot: %s deal %d percent more damage.",
+			"10": "Instinctive Shot: %s hit %s for %d damage.",
+			"11": "Eruption: %s deal %d Fire damage to the enemy.",
+			"12": "Lightning Aura: static from %s shocks %s for %d Air damage.",
+			"13": "Protector: %s take for %s %d damage.",
+			"14": "Care of Bones: %s restore %d HP to undead allies and raise %d.",
+			"15": "Lightning Flash: %s deal to %s %d Air damage.",
+			"16": "Bramble Armor: %s give melee allies %d percent more Defense and HP.",
+			"17": "Elemental Protection: %s shield all allies.",
+			"18": "Care of Bones: %s restore %d HP to undead allies.",
+			"19": "Lightning Aura: %s charge %s with static.",
+			"20": "Prophet's Luck: %s are hurt, all allies gain +%d Luck.",
+			"21": "Celestial Vengeance: %s deal %d Light damage to all enemies.",
+			"22": "Shantiri Prayer: %s repair %d HP of allied constructs.",
+			"23": "Friend of Death: %s rise again, %d strong.",
+			"24": "Zombification: %s turn %s undead.",
+			"25": "Fresh Blood: %s scent the blood of %s.",
+			"26": "Blood Drinker: %s recover %d HP.",
+			"27": "Void Cleansing: %s deal to %s %d Prime damage.",
+			"28": "Frenzy: %s have +%d Speed and Luck.",
+			"29": "Barbarian Wrath: %s will remember %s.",
+			"30": "Barbarian Wrath: %s land a lucky strike on %s!",
+			"31": "Pure Blood: %s fall; allies are immune to hostile magic for %d rounds.",
+			"32": "Celestial Smite: %s deal to %s %d Light damage.",
+			"33": "Celestial Smite: the mark of %s burns %s for %d Light damage.",
+			"34": "Solar Radiance: %s deal to %s %d Light damage.",
+			"35": "Blockade: %s deal to %s %d Prime damage.",
+			"36": "Blockade: the knives of %s cut the moving %s for %d Prime damage.",
+			"37": "Rotting Strike: %s deal to %s %d Dark damage.",
+			"38": "Assassination: %s deal to %s %d Dark damage.",
+			"39": "Void Siphon: %s deal %d Dark damage to all enemies.",
+			"40": "Devouring Venom: %s poison %s for %d damage each round.",
+			"41": "Devouring Venom: the poison of %s deals to %s %d Dark damage.",
+			"42": "Fresh Blood: marked by %s, %s lose %d HP.",
+			"43": "Aerial Assault: the fire of %s burns %s for %d Earth damage.",
+			"44": "Soul Ward: %s take half damage.",
+			"45": "Shaman Bond: %s heal %s for %d HP.",
+			"46": "Forest Storm: %s deal to %s %d Air damage.",
+			"47": "Forest Storm: %s miss their shot.",
+			"48": "Aerial Assault: %s deal to %s %d Earth damage.",
+			"49": "Eternal Life: %s recover %d HP.",
+			"50": "Regeneration: %s recover %d HP.",
+			"51": "Piercing Ram: %s deal to %s %d Earth damage.",
+			"52": "Elemental Storm: %s deal to %s %d Air damage.",
+			"53": "Air Manipulation: %s deal to %s %d Air damage.",
+			"54": "Embalming: %s restore to %s %d HP and raise %d.",
+			"55": "Embalming: %s restore to %s %d HP.",
+			"56": "Son of Darkness: %s deal to %s %d Dark damage.",
+			"57": "Predator: %s gain %d more.",
+			"58": "Contagion: %s make enemy hero spells cost %d more mana.",
+			"59": "Vampire Hatred: %s keep %s from healing.",
+			"60": "Earthen Renewal: %s recover %d HP.",
+			"61": "Holy Healing: %s restore %d HP to adjacent allies.",
+			"62": "Excitement: %s gain +%d Speed.",
+			"63": "Fatal Blow: %s deal to %s %d Fire damage.",
+			"64": "Climbing Rose: %s deal to %s %d Earth damage.",
+			"65": "Shantiri Weakening: %s deal to %s %d Prime damage.",
+			"66": "Forest Vengeance: %s deal to %s %d Earth damage.",
+			"67": "Tidal Tsunami: %s deal to %s %d Water damage.",
+			"68": "Destructive Sacrifice: %s deal to %s %d Fire damage.",
+			"69": "Dark Protection: %s shield all allies.",
+			"70": "Fiery Renewal: %s let allies recover up to %d HP each round.",
+			"71": "Luck of the Leprechaun: %s give all allies +%d Luck.",
+			"72": "Forest Weakening: %s make %s deal %d percent less damage.",
+			"73": "Healing Sacrifice: %s die to restore %d HP to adjacent allies.",
+			"74": "Holy Judgment: %s restore %d HP to all allies.",
+			"75": "Absorption: %s take from %s %d HP and recover %d.",
+			"76": "Fatal Blow: %s are ready to strike."
+		}
+	},
+	"H7_N75_AMPLIFIED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Amplify"
+		},
+		"description": "{Magical Boost}\n+${val}% damage."
+	},
+	"H7_N75_VIGOR_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Vigor"
+		},
+		"description": "{Secret Ability}\nHero is strong enough: +${val}% HP."
+	},
+	"H7_N75_ROOTED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Tail"
+		},
+		"description": "{Maiming Sting}\nCannot move until the end of next round."
+	},
+	"H7_N75_WARDED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Ward"
+		},
+		"description": "{Storm Eagle Immunity}\n-${val}% spell damage taken."
+	},
+	"H7_N75_CHARGED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Static"
+		},
+		"description": "{Charged}\nSlowed; takes ${val} Air damage next round."
+	},
+	"H7_N75_PERFECT_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Perfect"
+		},
+		"description": "{Perfect Shot}\n+${val}% damage."
+	},
+	"H7_N75_SCORCHED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Brazier"
+		},
+		"description": "{Living Brazier}\n-${val}% Attack, -1 Speed."
+	},
+	"H7_N75_BRAMBLE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Bramble"
+		},
+		"description": "{Bramble Armor}\n+${val}% Defense and HP, +1 Morale."
+	},
+	"H7_N75_PROTECT_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Protect"
+		},
+		"description": "{Protector}\nMore HP; takes ${val}% of damage to allies."
+	},
+	"H7_N75_SHIELDED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Protect"
+		},
+		"description": "{Protected}\nIts protector takes ${val}% of attack damage."
+	},
+	"H7_N75_AMPLIFIER_H7C": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_N75_WARDER_H7C": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_N75_PROPHET_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Prophet"
+		},
+		"description": "{Prophet's Luck}\n+${val} Luck for the rest of the battle."
+	},
+	"H7_N75_ZOMBIE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Zombify"
+		},
+		"description": "{Zombification}\nCounts as undead, +25% Light damage taken."
+	},
+	"H7_N75_BLOOD_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Blood"
+		},
+		"description": "{Fresh Blood}\nTakes ${val} Dark damage each round."
+	},
+	"H7_N75_VOID_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Void"
+		},
+		"description": "{Void Cleansing}\n-1 Morale until next round ends."
+	},
+	"H7_N75_FURY_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Fury"
+		},
+		"description": "{Battle Fury}\n+${val} Attack, +${val} damage."
+	},
+	"H7_N75_FRENZY_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Frenzy"
+		},
+		"description": "{Frenzy}\n+${val} Speed, +${val} Luck."
+	},
+	"H7_N75_SOULWARD_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Soul"
+		},
+		"description": "{Soul Ward}\n-${val}% damage taken until its next turn ends."
+	},
+	"H7_N75_GRUDGE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Grudge"
+		},
+		"description": "{Barbarian Wrath}\nSky Daughters always strike it luckily."
+	},
+	"H7_N75_PURE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Pure"
+		},
+		"description": "{Pure Blood}\nImmune to hostile magic."
+	},
+	"H7_N75_RUNED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Runes"
+		},
+		"description": "{Runic Might}\n+${val} Attack and Defense."
+	},
+	"H7_N75_SMITTEN_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Smite"
+		},
+		"description": "{Celestial Smite}\nTakes ${val} Light damage whenever hit."
+	},
+	"H7_N75_RADIANT_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Radiance"
+		},
+		"description": "{Solar Radiance}\n+${val}% spell damage taken."
+	},
+	"H7_N75_CALTROP_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Blockade"
+		},
+		"description": "{Blockade}\n-1 Speed; moving costs ${val} Prime damage."
+	},
+	"H7_N75_SIPHON_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Siphon"
+		},
+		"description": "{Void Siphon}\nDrains ${val}% of the damage it deals."
+	},
+	"H7_N75_VENOM_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Venom"
+		},
+		"description": "{Devouring Venom}\nTakes ${val} Dark damage each round."
+	},
+	"H7_N75_STORMY_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Storm"
+		},
+		"description": "{Forest Storm}\n${val}% chance to miss when shooting."
+	},
+	"H7_N75_SCORCH_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Strafe"
+		},
+		"description": "{Aerial Assault}\nTakes ${val} Earth damage each round."
+	},
+	"H7_N75_GROUNDED_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Tempest"
+		},
+		"description": "{Elemental Storm}\nCannot move."
+	},
+	"H7_N75_REGEN_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Eternal"
+		},
+		"description": "{Eternal Life}\nRecovers up to ${val} HP each round."
+	},
+	"H7_N75_EMBALM_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Embalm"
+		},
+		"description": "{Embalming}\nReady to be used."
+	},
+	"H7_N75_RUNER_H7C": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_N75_LONE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75LoneWolf"
+		},
+		"description": "{Lone Wolf}\nNo ally beside it: +${val}% HP, +1 Speed."
+	},
+	"H7_N75_CONTAGION_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Contagion"
+		},
+		"description": "{Contagion}\nEnemy hero spells cost ${val} more mana."
+	},
+	"H7_N75_EXCITE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Excite"
+		},
+		"description": "{Excitement}\n+${val} Speed."
+	},
+	"H7_N75_FATAL_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Fatal"
+		},
+		"description": "{Fatal Blow}\nNext melee attack: ${val} Fire per unit."
+	},
+	"H7_N75_ROSE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Rose"
+		},
+		"description": "{Climbing Rose}\n-${val}% Defense, -2 Speed."
+	},
+	"H7_N75_WEAKEN_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Weaken"
+		},
+		"description": "{Shantiri Weakening}\nIts attacks deal almost no damage."
+	},
+	"H7_N75_REVENGE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Revenge"
+		},
+		"description": "{Forest Vengeance}\n-${val} Attack and Defense."
+	},
+	"H7_N75_WITHER_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Wither"
+		},
+		"description": "{Forest Weakening}\nDeals ${val}% less damage."
+	},
+	"H7_N75_REKINDLE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Rekindle"
+		},
+		"description": "{Fiery Renewal}\n+${val} Morale, recovers HP each round."
+	},
+	"H7_N75_FORTUNE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75Fortune"
+		},
+		"description": "{Luck of the Leprechaun}\n+${val} Luck."
+	},
+	"H7_AURA_ANTIMAGIC_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7N75AntiMagic"
+		},
+		"description": "{Anti-Magic Shield}\n-${val}% spell damage taken."
+	},
+	"H7_GUILD75_LOG_H7C": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s: drained life, restored %d Hit Points.",
+			"2": "%s: blessed by a miracle, may act again.",
+			"3": "Power surges back: the hero may cast %d more spells this round.",
+			"4": "%s: restored %d Hit Points to adjacent allies.",
+			"5": "%s: absorbed for %s %d damage; the ally actually takes %d."
+		}
+	},
+	"H7_BLOOM_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7BloomHeal"
+		},
+		"description": "{Gift of the Flower}\nEach round heals adjacent allies ${val} HP."
+	},
+	"H7_BLOOM_SHARE_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7BloomShare"
+		},
+		"description": "{Shelter of the Flower}\nTakes ${val}% of hits on adjacent allies."
 	}
 }

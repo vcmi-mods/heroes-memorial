@@ -1477,7 +1477,7 @@
 			"singular": "Greater Earth Elemental",
 			"plural": "Greater Earth Elementals"
 		},
-		"description": "A Greater Earth Elemental summoned by the Sylvan, which hurls boulders at town defenses.\n\nH7 Warfare Unit: when a Sylvan hero has received the Catapult slot token at the H7 Memorial Blacksmith and has Engineering, it replaces the original Catapult during sieges (level: Basic Engineering 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together, and Reaper Arts from Undead King counts as all three). On level 5 it throws one extra time per round. The Catapult is never lost when destroyed anyway.",
+		"description": "A Greater Earth Elemental summoned by the Sylvan, which hurls boulders at town defenses.\n\nH7 Warfare Unit: when a Sylvan or Conflux hero has received the Catapult slot token at the H7 Memorial Blacksmith and has Engineering, it replaces the original Catapult during sieges (level: Basic Engineering 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together, and Reaper Arts from Undead King counts as all three). On level 5 it throws one extra time per round. The Catapult is never lost when destroyed anyway.",
 		"faction": "neutral",
 		"special": true,
 		"excludeFromRandomization": true,
@@ -1562,7 +1562,7 @@
 			"singular": "Greater Earth Elemental",
 			"plural": "Greater Earth Elementals"
 		},
-		"description": "A Greater Earth Elemental summoned by the Sylvan, which hurls boulders at town defenses.\n\nH7 Warfare Unit: when a Sylvan hero has received the Catapult slot token at the H7 Memorial Blacksmith and has Engineering, it replaces the original Catapult during sieges (level: Basic Engineering 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together, and Reaper Arts from Undead King counts as all three). On level 5 it throws one extra time per round. The Catapult is never lost when destroyed anyway.",
+		"description": "A Greater Earth Elemental summoned by the Sylvan, which hurls boulders at town defenses.\n\nH7 Warfare Unit: when a Sylvan or Conflux hero has received the Catapult slot token at the H7 Memorial Blacksmith and has Engineering, it replaces the original Catapult during sieges (level: Basic Engineering 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together, and Reaper Arts from Undead King counts as all three). On level 5 it throws one extra time per round. The Catapult is never lost when destroyed anyway.",
 		"faction": "neutral",
 		"special": true,
 		"excludeFromRandomization": true,
@@ -3037,5 +3037,121 @@
 			"wince": "h7/creature_kraken_hit.ogg",
 			"killed": "h7/creature_kraken_die.ogg"
 		}
+	},
+	"h7WarfareMagnifier": {
+		"name": {
+			"singular": "Elemental Magnifier",
+			"plural": "Elemental Magnifiers"
+		},
+		"description": "The Elemental Magnifiers are forged from the finest stones, scorched by the fire of the phoenixes, imbued with primal magic, chilled by the wind and cooled completely in the deep waters. The warfare units created by this process, led by skilled heroes, are able to absorb the residual energy of the spells he cast, strengthening their offense and defense.\n\nH7 Warfare Unit: when a Conflux hero has received the Ammo Cart slot token at the H7 Memorial Blacksmith and knows Artillery, it replaces the standard Ammo Cart at the start of combat (level: Basic Artillery 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together; the Undead King's Reaper Arts count as all three). Each round it can cast Magic Weakening once before shooting. If it dies, the standard Ammo Cart is lost too.",
+		"faction": "neutral",
+		"special": true,
+		"excludeFromRandomization": true,
+		"level": 5,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 2,
+		"hitPoints": 117,
+		"attack": 17,
+		"defense": 10,
+		"damage": {
+			"min": 3,
+			"max": 4
+		},
+		"doubleWide": false,
+		"fightValue": 5,
+		"aiValue": 400,
+		"growth": 0,
+		"abilities": {
+			"siegeWeapon": {
+				"type": "SIEGE_WEAPON"
+			},
+			"h7WarfareLink": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareLink",
+				"hidden": true,
+				"description": "~"
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"cpuControlled": {
+				"type": "CPU_CONTROLLED",
+				"hidden": true
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"description": "{War Machine}\nWar machines cannot retaliate."
+			},
+			"noRangedRetaliation": {
+				"type": "BLOCKS_RANGED_RETALIATION",
+				"hidden": true
+			},
+			"h7wfBallistaK": {
+				"type": "heroes-memorial.h7:H7_WARFARE_MARK_H7C",
+				"stacking": "h7WfBallistaK",
+				"val": 5,
+				"valueType": "BASE_NUMBER",
+				"hidden": true
+			},
+			"cast": {
+				"type": "SPELLCASTER",
+				"subtype": "heroes-memorial.h7:h7wfMagicWeaken",
+				"val": 0,
+				"icon": "h7/abilities/h7wfMagicWeaken",
+				"description": "{Magic Weakening}\nFoe takes +20% elemental damage; then shoots"
+			},
+			"casts": {
+				"type": "CASTS",
+				"val": 999,
+				"hidden": true
+			},
+			"noSpellDefault": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/conflux/Magnifier/battle.json",
+			"iconLarge": "h7/conflux/icons/h7WarfareMagnifier_large.png",
+			"iconSmall": "h7/conflux/icons/h7WarfareMagnifier_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 17,
+					"upperY": -92,
+					"middleX": 22,
+					"middleY": -93,
+					"lowerX": 26,
+					"lowerY": -92
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/h7CfxAll.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_hero_prime_magic_cast.ogg",
+			"shoot": "h7/creature_hero_prime_magic_cast.ogg",
+			"wince": "h7/creature_golem_hit.ogg",
+			"killed": "h7/creature_golem_die.ogg"
+		},
+		"shots": 24
 	}
 }

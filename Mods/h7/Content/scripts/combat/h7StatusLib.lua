@@ -128,6 +128,7 @@ local function h7Immune(t, school)
 end
 
 function M.schoolImmune(t, school)
+	if has(t, "H7_CFX_ERASED_H7C") then return false end      -- Soothing Waters removed its magic immunity
 	if has(t, "NEGATIVE_EFFECTS_IMMUNITY", "any") then return true end
 	for _, id in ipairs(SCHOOL[school] or {}) do
 		if has(t, "SPELL_SCHOOL_IMMUNITY", id) or has(t, "NEGATIVE_EFFECTS_IMMUNITY", id) then return true end

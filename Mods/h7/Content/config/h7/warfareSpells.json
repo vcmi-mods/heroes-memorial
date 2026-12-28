@@ -1003,5 +1003,73 @@
 				"description": "{Blasphemy}\n\nThe Akuma blasphemes a foe for 2 rounds: Morale -1 (-2 at level 4-5), +5% Fire damage taken (+10% from level 3)."
 			}
 		}
+	},
+	"h7wfMagicWeaken": {
+		"type": "ability",
+		"name": "Magic Weakening",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true,
+			"nonMagical": true
+		},
+		"sounds": {
+			"cast": "h7/spell_weakness_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7wfMagicWeaken/Book",
+			"iconScroll": "h7/spells/h7wfMagicWeaken/Scroll",
+			"iconScenarioBonus": "h7/spells/h7wfMagicWeaken/Scenario",
+			"iconEffect": "h7/spells/h7wfMagicWeaken/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CfxSkill",
+						"kind": "weaken",
+						"val": 20
+					},
+					"once": {
+						"type": "h7wfOnce",
+						"key": "h7wfMagicWeaken"
+					}
+				}
+			},
+			"none": {
+				"description": "{Magic Weakening}\n\nThe Elemental Magnifier makes an enemy stack take 20% more Air, Fire, Water, Earth and Prime damage until the end of the round. Once per round; it can still shoot afterwards."
+			},
+			"basic": {
+				"description": "{Magic Weakening}\n\nThe Elemental Magnifier makes an enemy stack take 20% more Air, Fire, Water, Earth and Prime damage until the end of the round. Once per round; it can still shoot afterwards."
+			},
+			"advanced": {
+				"description": "{Magic Weakening}\n\nThe Elemental Magnifier makes an enemy stack take 20% more Air, Fire, Water, Earth and Prime damage until the end of the round. Once per round; it can still shoot afterwards."
+			},
+			"expert": {
+				"description": "{Magic Weakening}\n\nThe Elemental Magnifier makes an enemy stack take 20% more Air, Fire, Water, Earth and Prime damage until the end of the round. Once per round; it can still shoot afterwards."
+			}
+		},
+		"canCastWithoutSkip": true,
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		}
 	}
 }

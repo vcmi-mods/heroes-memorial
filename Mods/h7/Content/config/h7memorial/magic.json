@@ -271,9 +271,16 @@
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7InstantRecharge",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Expert Air Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nFortune (H7), Lightning Burst (H7), Tempest Arrows (H7), Time Control (H7), Gust of Wind (H7), Lightning Bolt (H7), Healing Breeze (H7), Cyclone (H7), Lightning Reflexes (H7), Chain Lightning (H7), Erratic Storm (H7)"
+						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Expert Air Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nFortune (H7), Lightning Burst (H7), Tempest Arrows (H7), Time Control (H7), Gust of Wind (H7), Lightning Bolt (H7), Healing Breeze (H7), Cyclone (H7), Lightning Reflexes (H7), Chain Lightning (H7), Erratic Storm (H7), Instant Recharge (H7)"
 					},
 					{
 						"limiter": {
@@ -335,9 +342,16 @@
 								"val": 1,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Repair",
+								"val": 1,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Basic Earth Magic, you learned (or reinforced) the following spells here, cast at Basic mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7)"
+						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Basic Earth Magic, you learned (or reinforced) the following spells here, cast at Basic mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Repair (H7)"
 					},
 					{
 						"limiter": {
@@ -420,9 +434,16 @@
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Repair",
+								"val": 2,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Advanced Earth Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Earthquake (H7), Implosion (H7), Rock Spikes (H7)"
+						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Advanced Earth Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Earthquake (H7), Implosion (H7), Rock Spikes (H7), Repair (H7)"
 					},
 					{
 						"limiter": {
@@ -519,9 +540,23 @@
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Repair",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7TreeLife",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Expert Earth Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Earthquake (H7), Implosion (H7), Rock Spikes (H7), Poison Cloud (H7), Time Stasis (H7), Wasp Swarm (H7)"
+						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Expert Earth Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Earthquake (H7), Implosion (H7), Rock Spikes (H7), Poison Cloud (H7), Time Stasis (H7), Wasp Swarm (H7), Repair (H7), Flower of Life (H7)"
 					},
 					{
 						"limiter": {
@@ -654,9 +689,16 @@
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7MeteorShower",
+								"val": 2,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Advanced Fire Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nBurning Resolve (H7), Fire Bolt (H7), Fire Wall (H7), Inner Fire (H7), Torment (H7), Fireball (H7), Frenzy (H7), Summon Elemental (H7)"
+						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Advanced Fire Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nBurning Resolve (H7), Fire Bolt (H7), Fire Wall (H7), Inner Fire (H7), Torment (H7), Fireball (H7), Frenzy (H7), Summon Elemental (H7), Meteor Shower (H7)"
 					},
 					{
 						"limiter": {
@@ -746,9 +788,16 @@
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7MeteorShower",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Expert Fire Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nBurning Resolve (H7), Fire Bolt (H7), Fire Wall (H7), Inner Fire (H7), Torment (H7), Fireball (H7), Frenzy (H7), Summon Elemental (H7), Armageddon (H7), Fire Sentry (H7), Soul Conflagration (H7)"
+						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Expert Fire Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nBurning Resolve (H7), Fire Bolt (H7), Fire Wall (H7), Inner Fire (H7), Torment (H7), Fireball (H7), Frenzy (H7), Summon Elemental (H7), Armageddon (H7), Fire Sentry (H7), Soul Conflagration (H7), Meteor Shower (H7)"
 					},
 					{
 						"limiter": {
@@ -817,9 +866,16 @@
 								"val": 1,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7HealingSpring",
+								"val": 1,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Basic Water Magic, you learned (or reinforced) the following spells here, cast at Basic mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7)"
+						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Basic Water Magic, you learned (or reinforced) the following spells here, cast at Basic mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Healing Spring (H7)"
 					},
 					{
 						"limiter": {
@@ -909,9 +965,23 @@
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7HealingSpring",
+								"val": 2,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7IceArmor",
+								"val": 2,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Advanced Water Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Ice Circle (H7), Liquid Membrane (H7), Ice Spear (H7)"
+						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Advanced Water Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Ice Circle (H7), Liquid Membrane (H7), Ice Spear (H7), Healing Spring (H7), Ice Armor (H7)"
 					},
 					{
 						"limiter": {
@@ -1008,9 +1078,23 @@
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7HealingSpring",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7IceArmor",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Expert Water Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Ice Circle (H7), Liquid Membrane (H7), Ice Spear (H7), Freezing Orb (H7), Tsunami (H7)"
+						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Expert Water Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Ice Circle (H7), Liquid Membrane (H7), Ice Spear (H7), Freezing Orb (H7), Tsunami (H7), Healing Spring (H7), Ice Armor (H7)"
 					},
 					{
 						"limiter": {
@@ -1214,9 +1298,16 @@
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7ElrathMiracle",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Expert Light Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nHeal (H7), Sunbeam (H7), Celestial Armor (H7), Cleansing Light (H7), Bless (H7), Retribution (H7), Sunburst (H7), Martyr (H7), Resurrection (H7)"
+						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Expert Light Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nHeal (H7), Sunbeam (H7), Celestial Armor (H7), Cleansing Light (H7), Bless (H7), Retribution (H7), Sunburst (H7), Martyr (H7), Resurrection (H7), Elrath's Miracle (H7)"
 					},
 					{
 						"limiter": {
@@ -1349,9 +1440,16 @@
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Vampirism",
+								"val": 2,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Advanced Dark Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nDespair (H7), Weakness (H7), Face of Fear (H7), Expunge (H7), Curse (H7), Agony (H7), Shadow Image (H7), Animate Dead (H7)"
+						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Advanced Dark Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nDespair (H7), Weakness (H7), Face of Fear (H7), Expunge (H7), Curse (H7), Agony (H7), Shadow Image (H7), Animate Dead (H7), Vampirism (H7)"
 					},
 					{
 						"limiter": {
@@ -1434,9 +1532,16 @@
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Vampirism",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Expert Dark Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nDespair (H7), Weakness (H7), Face of Fear (H7), Expunge (H7), Curse (H7), Agony (H7), Shadow Image (H7), Animate Dead (H7), Haunting Plague (H7), Shadow Cloak (H7)"
+						"message": "{H7 Memorial Advanced Magic Academy}\n\nWith Expert Dark Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nDespair (H7), Weakness (H7), Face of Fear (H7), Expunge (H7), Curse (H7), Agony (H7), Shadow Image (H7), Animate Dead (H7), Haunting Plague (H7), Shadow Cloak (H7), Vampirism (H7)"
 					}
 				],
 				"onEmpty": [
@@ -1793,9 +1898,16 @@
 								"val": 1,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Repair",
+								"val": 1,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Basic Earth Magic, you learned (or reinforced) the following spells here, cast at Basic mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7)"
+						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Basic Earth Magic, you learned (or reinforced) the following spells here, cast at Basic mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Repair (H7)"
 					},
 					{
 						"limiter": {
@@ -1878,9 +1990,16 @@
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Repair",
+								"val": 2,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Advanced Earth Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Earthquake (H7), Implosion (H7), Rock Spikes (H7)"
+						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Advanced Earth Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Earthquake (H7), Implosion (H7), Rock Spikes (H7), Repair (H7)"
 					},
 					{
 						"limiter": {
@@ -1956,9 +2075,16 @@
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Repair",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Expert Earth Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Earthquake (H7), Implosion (H7), Rock Spikes (H7)"
+						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Expert Earth Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Earthquake (H7), Implosion (H7), Rock Spikes (H7), Repair (H7)"
 					},
 					{
 						"limiter": {
@@ -2091,9 +2217,16 @@
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7MeteorShower",
+								"val": 2,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Advanced Fire Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nBurning Resolve (H7), Fire Bolt (H7), Fire Wall (H7), Inner Fire (H7), Torment (H7), Fireball (H7), Frenzy (H7), Summon Elemental (H7)"
+						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Advanced Fire Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nBurning Resolve (H7), Fire Bolt (H7), Fire Wall (H7), Inner Fire (H7), Torment (H7), Fireball (H7), Frenzy (H7), Summon Elemental (H7), Meteor Shower (H7)"
 					},
 					{
 						"limiter": {
@@ -2162,9 +2295,16 @@
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7MeteorShower",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Expert Fire Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nBurning Resolve (H7), Fire Bolt (H7), Fire Wall (H7), Inner Fire (H7), Torment (H7), Fireball (H7), Frenzy (H7), Summon Elemental (H7)"
+						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Expert Fire Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nBurning Resolve (H7), Fire Bolt (H7), Fire Wall (H7), Inner Fire (H7), Torment (H7), Fireball (H7), Frenzy (H7), Summon Elemental (H7), Meteor Shower (H7)"
 					},
 					{
 						"limiter": {
@@ -2233,9 +2373,16 @@
 								"val": 1,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7HealingSpring",
+								"val": 1,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Basic Water Magic, you learned (or reinforced) the following spells here, cast at Basic mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7)"
+						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Basic Water Magic, you learned (or reinforced) the following spells here, cast at Basic mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Healing Spring (H7)"
 					},
 					{
 						"limiter": {
@@ -2325,9 +2472,23 @@
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7HealingSpring",
+								"val": 2,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7IceArmor",
+								"val": 2,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Advanced Water Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Ice Circle (H7), Liquid Membrane (H7), Ice Spear (H7)"
+						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Advanced Water Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Ice Circle (H7), Liquid Membrane (H7), Ice Spear (H7), Healing Spring (H7), Ice Armor (H7)"
 					},
 					{
 						"limiter": {
@@ -2410,9 +2571,23 @@
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7HealingSpring",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7IceArmor",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Expert Water Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Ice Circle (H7), Liquid Membrane (H7), Ice Spear (H7)"
+						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Expert Water Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Ice Circle (H7), Liquid Membrane (H7), Ice Spear (H7), Healing Spring (H7), Ice Armor (H7)"
 					},
 					{
 						"limiter": {
@@ -2737,9 +2912,16 @@
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Vampirism",
+								"val": 2,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Advanced Dark Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nDespair (H7), Weakness (H7), Face of Fear (H7), Expunge (H7), Curse (H7), Agony (H7), Shadow Image (H7), Animate Dead (H7)"
+						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Advanced Dark Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nDespair (H7), Weakness (H7), Face of Fear (H7), Expunge (H7), Curse (H7), Agony (H7), Shadow Image (H7), Animate Dead (H7), Vampirism (H7)"
 					},
 					{
 						"limiter": {
@@ -2808,9 +2990,16 @@
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Vampirism",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Expert Dark Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nDespair (H7), Weakness (H7), Face of Fear (H7), Expunge (H7), Curse (H7), Agony (H7), Shadow Image (H7), Animate Dead (H7)"
+						"message": "{H7 Memorial Intermediate Magic Academy}\n\nWith Expert Dark Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nDespair (H7), Weakness (H7), Face of Fear (H7), Expunge (H7), Curse (H7), Agony (H7), Shadow Image (H7), Animate Dead (H7), Vampirism (H7)"
 					}
 				],
 				"onEmpty": [
@@ -3139,9 +3328,16 @@
 								"val": 1,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Repair",
+								"val": 1,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Basic Magic Academy}\n\nWith Basic Earth Magic, you learned (or reinforced) the following spells here, cast at Basic mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7)"
+						"message": "{H7 Memorial Basic Magic Academy}\n\nWith Basic Earth Magic, you learned (or reinforced) the following spells here, cast at Basic mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Repair (H7)"
 					},
 					{
 						"limiter": {
@@ -3203,9 +3399,16 @@
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Repair",
+								"val": 2,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Basic Magic Academy}\n\nWith Advanced Earth Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7)"
+						"message": "{H7 Memorial Basic Magic Academy}\n\nWith Advanced Earth Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Repair (H7)"
 					},
 					{
 						"limiter": {
@@ -3260,9 +3463,16 @@
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7Repair",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Basic Magic Academy}\n\nWith Expert Earth Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7)"
+						"message": "{H7 Memorial Basic Magic Academy}\n\nWith Expert Earth Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nRegeneration (H7), Stone Skin (H7), Purifying Mud (H7), Infection (H7), Entangle (H7), Poison Spray (H7), Repair (H7)"
 					},
 					{
 						"limiter": {
@@ -3495,9 +3705,16 @@
 								"val": 1,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7HealingSpring",
+								"val": 1,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Basic Magic Academy}\n\nWith Basic Water Magic, you learned (or reinforced) the following spells here, cast at Basic mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7)"
+						"message": "{H7 Memorial Basic Magic Academy}\n\nWith Basic Water Magic, you learned (or reinforced) the following spells here, cast at Basic mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Healing Spring (H7)"
 					},
 					{
 						"limiter": {
@@ -3566,9 +3783,16 @@
 								"val": 2,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7HealingSpring",
+								"val": 2,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Basic Magic Academy}\n\nWith Advanced Water Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7)"
+						"message": "{H7 Memorial Basic Magic Academy}\n\nWith Advanced Water Magic, you learned (or reinforced) the following spells here, cast at Advanced mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Healing Spring (H7)"
 					},
 					{
 						"limiter": {
@@ -3630,9 +3854,16 @@
 								"val": 3,
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSpell"
+							},
+							{
+								"type": "SPELL",
+								"subtype": "heroes-memorial.h7:h7HealingSpring",
+								"val": 3,
+								"duration": "PERMANENT",
+								"stacking": "h7MemorialSpell"
 							}
 						],
-						"message": "{H7 Memorial Basic Magic Academy}\n\nWith Expert Water Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7)"
+						"message": "{H7 Memorial Basic Magic Academy}\n\nWith Expert Water Magic, you learned (or reinforced) the following spells here, cast at Expert mastery:\nBlizzard (H7), Fog Shroud (H7), Dispel (H7), Frost Arrow (H7), Ice Strike (H7), Teleport (H7), Healing Freeze (H7), Healing Spring (H7)"
 					},
 					{
 						"limiter": {

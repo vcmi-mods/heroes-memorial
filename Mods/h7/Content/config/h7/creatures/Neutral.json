@@ -492,6 +492,9 @@
 					true
 				]
 			}
+		],
+		"upgrades": [
+			"h7NeutralShadowArcher"
 		]
 	},
 	"h7NeutralBlackGuard": {
@@ -681,6 +684,9 @@
 					true
 				]
 			}
+		],
+		"upgrades": [
+			"h7NeutralBlackKnight"
 		]
 	},
 	"h7NeutralDarknessElemental": {
@@ -1731,11 +1737,11 @@
 			"plural": "Firebirds"
 		},
 		"description": "Firebirds are great fire spirits that resemble the Prime phoenix in many ways, which often leads people to confuse the two. These splendid creatures embody the unstoppable, inextinguishable flame that consumes all.",
-		"faction": "neutral",
+		"faction": "conflux",
 		"level": 7,
 		"cost": {
-			"gold": 2105,
-			"crystal": 3
+			"gold": 2590,
+			"crystal": 1
 		},
 		"speed": 21,
 		"hitPoints": 182,
@@ -1779,7 +1785,7 @@
 				"subtype": "h7AuraOfFire",
 				"val": 1,
 				"icon": "h7/abilities/h7AuraOfFire",
-				"description": "{Aura of Fire}\nIt, adjacent allies purge, ignore Earth curses"
+				"description": "{Aura of Fire}\nIt, adjacent allies purge, ignore Water curses"
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1799,19 +1805,29 @@
 				"addInfo": {
 					"guaranteed": true
 				}
+			},
+			"h7WarfareGuard": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareGuard",
+				"hidden": true,
+				"description": "~",
+				"addInfo": {
+					"faction": "conflux",
+					"army": "h7ConfluxFairy,h7ConfluxPrimeAdept,h7ConfluxCultist,h7ConfluxWaterElemental,h7ConfluxEarthElemental,h7ConfluxLightElemental"
+				}
 			}
 		},
 		"graphics": {
-			"animation": "h7/Firebird/battle.json",
-			"map": "h7/Firebird/map.json",
+			"animation": "h7/conflux/Firebird/battle.json",
+			"map": "h7/conflux/Firebird/map.json",
 			"mapMask": [
 				"VV",
 				"VA"
 			],
-			"mapAttackFromLeft": "h7/Firebird/map/atkL.png",
-			"mapAttackFromRight": "h7/Firebird/map/atkR.png",
-			"iconLarge": "h7/Firebird/iconLarge.png",
-			"iconSmall": "h7/Firebird/iconSmall.png",
+			"mapAttackFromLeft": "h7/conflux/Firebird/map/atkL.png",
+			"mapAttackFromRight": "h7/conflux/Firebird/map/atkR.png",
+			"iconLarge": "h7/conflux/icons/h7NeutralFirebird_large.png",
+			"iconSmall": "h7/conflux/icons/h7NeutralFirebird_small.png",
 			"animationTime": {
 				"walk": 1,
 				"attack": 1,
@@ -1990,6 +2006,9 @@
 					50
 				]
 			}
+		],
+		"upgrades": [
+			"h7ConfluxPhoenix"
 		]
 	},
 	"h7NeutralGoldDragon": {
@@ -3922,8 +3941,8 @@
 	},
 	"h7NeutralLizardman": {
 		"name": {
-			"singular": "Lizardman",
-			"plural": "Lizardmen"
+			"singular": "Lizardman Warrior",
+			"plural": "Lizardman Warriors"
 		},
 		"description": "Lizardmen are beastmen created by mages of the School of Life-Shaping. Although records show that Lizardmen were created by the eccentric mage Agg, the Lizardmen found in the swamps and rivers of the Aegin Peninsula are a recently born breed.",
 		"faction": "neutral",
@@ -3989,6 +4008,17 @@
 						"bonusType": "H7_SCATTER_ARMED_H7C"
 					}
 				]
+			},
+			"h7PoisonedBlades": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7PoisonedBlades",
+				"icon": "h7/abilities/h7PoisonedBlades",
+				"description": "{Poisoned Blades}\nRising Dark dmg for 3 rounds, from 2×stack",
+				"addInfo": {
+					"kind": "blades",
+					"perCreature": 2,
+					"turns": 3
+				}
 			}
 		},
 		"graphics": {
@@ -4175,7 +4205,7 @@
 			"plural": "Manticores"
 		},
 		"description": "Manticores are magical beasts born in the Mythic Age, when dragon veins covered the surface of Ashan. Creatures that drank from rivers carrying the dragon-blood crystals were forever changed by their powerful magic. Manticores seem to mix the features of many animals: lion, bat and scorpion. They are famous for their venomous tail stings.",
-		"faction": "neutral",
+		"faction": "dungeon",
 		"level": 5,
 		"cost": {
 			"gold": 360
@@ -4426,6 +4456,9 @@
 					true
 				]
 			}
+		],
+		"upgrades": [
+			"h7DungeonScorpicore"
 		]
 	},
 	"h7NeutralMermaid": {
@@ -4939,14 +4972,17 @@
 					true
 				]
 			}
+		],
+		"upgrades": [
+			"h7NeutralPirateCaptain"
 		]
 	},
 	"h7NeutralShadowPanther": {
 		"name": {
-			"singular": "Shadow Panther",
-			"plural": "Shadow Panthers"
+			"singular": "Black Panther",
+			"plural": "Black Panthers"
 		},
-		"description": "Among the orcs of the Pao Islands there has long been a tale of a legendary creature, the Shadow Panther, larger and fiercer than even the mighty known Pao leopards. Shadow Panthers do exist, but they are no ordinary cats. Touched by the forces of darkness, they have become the most terrifying predators on the islands.",
+		"description": "Among the orcs of the Pao Islands there has long been a tale of a legendary creature, the Black Panther, larger and fiercer than even the mighty known Pao leopards. Black Panthers do exist, but they are no ordinary cats. Touched by the forces of darkness, they have become the most terrifying predators on the islands.",
 		"faction": "neutral",
 		"level": 3,
 		"cost": {
@@ -5143,6 +5179,9 @@
 					true
 				]
 			}
+		],
+		"upgrades": [
+			"h7NeutralShadowPantherElite"
 		]
 	},
 	"h7NeutralShantiriGolem": {
@@ -5636,6 +5675,9 @@
 					5
 				]
 			}
+		],
+		"upgrades": [
+			"h7NeutralGoldenTitan"
 		]
 	},
 	"h7NeutralWaterElemental": {
@@ -6345,6 +6387,5834 @@
 		"sound": {
 			"killed": "h7/spell_freezing_orb_move_01.ogg",
 			"wince": "h7/spell_ice_strike_impact.ogg"
+		}
+	},
+	"h7NeutralLizardmanBase": {
+		"name": {
+			"singular": "Lizardman",
+			"plural": "Lizardmen"
+		},
+		"description": "Lizardmen dwell in the scorching southern swamps and worship ancient serpent gods. Their society is strictly hierarchical, led by shamans capable of influencing the weather. They greet outsiders with suspicion - or with arrows.",
+		"faction": "neutral",
+		"level": 2,
+		"cost": {
+			"gold": 115
+		},
+		"speed": 4,
+		"hitPoints": 10,
+		"attack": 5,
+		"defense": 1,
+		"damage": {
+			"min": 2,
+			"max": 3
+		},
+		"doubleWide": false,
+		"fightValue": 100,
+		"aiValue": 118,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"cast_h7AbScatterShot": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbScatterShot",
+				"val": 0,
+				"icon": "h7/abilities/h7ScatterShot",
+				"description": "{Scatter Shot}\nNext shot hits all units in 3×3, half damage."
+			},
+			"casts_h7AbScatterShot": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbScatterShot": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"scatterShot": {
+				"type": "SPELL_LIKE_ATTACK",
+				"subtype": "h7AbScatterShotArea",
+				"val": 0,
+				"hidden": true,
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "H7_SCATTER_ARMED_H7C"
+					}
+				]
+			},
+			"scatterDamage": {
+				"type": "PERCENTAGE_DAMAGE_BOOST",
+				"subtype": "damageTypeRanged",
+				"val": -50,
+				"hidden": true,
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "H7_SCATTER_ARMED_H7C"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/LizardmanBase/battle.json",
+			"map": "h7/n75/LizardmanBase/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/LizardmanBase/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/LizardmanBase/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralLizardmanBase_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralLizardmanBase_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 30,
+					"upperY": -80,
+					"middleX": 49,
+					"middleY": -66,
+					"lowerX": 21,
+					"lowerY": -51
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/h7N75Arrow.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_lizardman_attack.ogg",
+			"shoot": "h7/creature_lizardman_attack_ranged.ogg",
+			"defend": "h7/creature_lizardman_defend.ogg",
+			"wince": "h7/creature_lizardman_hit.ogg",
+			"killed": "h7/creature_lizardman_die.ogg",
+			"move": "h7/creature_lizardman_move_01.ogg"
+		},
+		"shots": 19,
+		"upgrades": [
+			"h7NeutralLizardman"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralShadowPantherElite": {
+		"name": {
+			"singular": "Shadow Panther",
+			"plural": "Shadow Panthers"
+		},
+		"description": "These creatures glide through the night almost unseen and are feared for their silent strikes. Their eyes glow like cold stars and are said to pierce the minds of their prey. Some druids claim they guard ancient shadow paths.",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 195
+		},
+		"speed": 13,
+		"hitPoints": 21,
+		"attack": 9,
+		"defense": 3,
+		"damage": {
+			"min": 3,
+			"max": 6
+		},
+		"doubleWide": true,
+		"fightValue": 325,
+		"aiValue": 369,
+		"growth": 7,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"description": "{Ghostwalk}\nMoves through units and obstacles."
+			},
+			"mindImmunity": {
+				"type": "MIND_IMMUNITY",
+				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
+			},
+			"resDarkness": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "darkSchool",
+				"val": 50,
+				"description": "{Darkness Resistance}\nTakes half damage from Dark."
+			},
+			"h7IndomitableMorale": {
+				"type": "MORALE",
+				"hidden": true,
+				"val": 0,
+				"valueType": "AT_LEAST",
+				"stacking": "h7Indomitable"
+			},
+			"h7IndomitableMark": {
+				"type": "H7_INDOMITABLE_H7C",
+				"hidden": true,
+				"val": 1
+			},
+			"returnAfterStrike": {
+				"type": "RETURN_AFTER_STRIKE",
+				"description": "{Strike and Return}\nReturns to its starting hex after attacking."
+			},
+			"h7N75Shadowson": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Merc",
+				"val": 1,
+				"addInfo": {
+					"kind": "shadowson"
+				},
+				"stacking": "h7N75_shadowson",
+				"icon": "h7/abilities/h7N75Shadowson",
+				"description": "{Son of Darkness}\nFoes it passes over take 1 Dark per unit"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/ShadowPanther/battle.json",
+			"map": "h7/n75/ShadowPanther/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/ShadowPanther/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/ShadowPanther/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralShadowPantherElite_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralShadowPantherElite_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_shadow_panther_attack.ogg",
+			"defend": "h7/creature_shadow_panther_defend.ogg",
+			"wince": "h7/creature_shadow_panther_hit.ogg",
+			"killed": "h7/creature_shadow_panther_die.ogg",
+			"move": "h7/creature_shadow_panther_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralPirateCaptain": {
+		"name": {
+			"singular": "Pirate Captain",
+			"plural": "Pirate Captains"
+		},
+		"description": "This captain is infamous for her boldness and unshakable humor even in the face of death. Her ship is said to be blessed, or cursed, by an ancient sea spirit. She follows no banner but her own.",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 260
+		},
+		"speed": 9,
+		"hitPoints": 22,
+		"attack": 9,
+		"defense": 4,
+		"damage": {
+			"min": 3,
+			"max": 5
+		},
+		"doubleWide": false,
+		"fightValue": 366,
+		"aiValue": 429,
+		"growth": 7,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"cleave": {
+				"type": "ADDITIONAL_ATTACK",
+				"val": 1,
+				"description": "{Cleave}\nStrikes twice; target retaliates after 1st"
+			},
+			"h7SeaWarfare": {
+				"type": "H7_SEA_WARFARE_H7C",
+				"val": 0,
+				"description": "{Sea Warfare}\nAt sea: +6 Attack/Defense, +2 Speed, +3 HP/dmg"
+			},
+			"h7SeaSpeed": {
+				"type": "STACKS_SPEED",
+				"hidden": true,
+				"val": 2,
+				"limiters": [
+					{
+						"type": "TERRAIN_LIMITER",
+						"terrain": "water"
+					}
+				],
+				"stacking": "h7SeaWarfare"
+			},
+			"h7SeaHealth": {
+				"type": "STACK_HEALTH",
+				"hidden": true,
+				"val": 3,
+				"limiters": [
+					{
+						"type": "TERRAIN_LIMITER",
+						"terrain": "water"
+					}
+				],
+				"stacking": "h7SeaWarfare"
+			},
+			"h7SeaAttack": {
+				"type": "PRIMARY_SKILL",
+				"hidden": true,
+				"subtype": "attack",
+				"val": 6,
+				"limiters": [
+					{
+						"type": "TERRAIN_LIMITER",
+						"terrain": "water"
+					}
+				],
+				"stacking": "h7SeaWarfare"
+			},
+			"h7SeaDefence": {
+				"type": "PRIMARY_SKILL",
+				"hidden": true,
+				"subtype": "defence",
+				"val": 6,
+				"limiters": [
+					{
+						"type": "TERRAIN_LIMITER",
+						"terrain": "water"
+					}
+				],
+				"stacking": "h7SeaWarfare"
+			},
+			"h7SeaDamage": {
+				"type": "CREATURE_DAMAGE",
+				"hidden": true,
+				"subtype": "creatureDamageBoth",
+				"val": 3,
+				"limiters": [
+					{
+						"type": "TERRAIN_LIMITER",
+						"terrain": "water"
+					}
+				],
+				"stacking": "h7SeaWarfare"
+			},
+			"h7N75LoneWolf": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Merc",
+				"val": 15,
+				"addInfo": {
+					"kind": "lonewolf",
+					"speed": 1
+				},
+				"stacking": "h7N75_lonewolf",
+				"icon": "h7/abilities/h7N75LoneWolf",
+				"description": "{Lone Wolf}\n+15% HP, +1 Speed with no ally beside it"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/PirateCaptain/battle.json",
+			"map": "h7/n75/PirateCaptain/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/PirateCaptain/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/PirateCaptain/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralPirateCaptain_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralPirateCaptain_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_sea_elf_pirate_attack.ogg",
+			"defend": "h7/creature_sea_elf_pirate_defend.ogg",
+			"wince": "h7/creature_sea_elf_pirate_hit.ogg",
+			"killed": "h7/creature_sea_elf_pirate_die.ogg",
+			"move": "h7/creature_sea_elf_pirate_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralBlackKnight": {
+		"name": {
+			"singular": "Black Knight",
+			"plural": "Black Knights"
+		},
+		"description": "The Black Knight is a fallen paladin whose soul is bound to a cursed suit of armor. He wanders the land seeking redemption, yet his deeds only drag him deeper into darkness. His axe is said to drain the warmth from every living thing.",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 225
+		},
+		"speed": 5,
+		"hitPoints": 34,
+		"attack": 9,
+		"defense": 18,
+		"damage": {
+			"min": 4,
+			"max": 7
+		},
+		"doubleWide": false,
+		"fightValue": 462,
+		"aiValue": 538,
+		"growth": 7,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7Defensive": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7Defensive",
+				"val": 0,
+				"icon": "h7/abilities/h7Defensive",
+				"description": "{Defensive Stance}\nDefend: unlimited retaliation, no flank/rear"
+			},
+			"cast_h7AbN75Guard": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Guard",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Guard",
+				"description": "{Dark Protection}\nTwice: +50% HP, takes 80% of damage to allies"
+			},
+			"casts_h7AbN75Guard": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Guard": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7N75guard": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Merc",
+				"val": 0,
+				"addInfo": {
+					"kind": "guard"
+				},
+				"stacking": "h7N75_guard",
+				"hidden": true,
+				"description": "~"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/BlackKnight/battle.json",
+			"map": "h7/n75/BlackKnight/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/BlackKnight/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/BlackKnight/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralBlackKnight_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralBlackKnight_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_black_guard_attack.ogg",
+			"defend": "h7/creature_black_guard_defend.ogg",
+			"wince": "h7/creature_black_guard_hit.ogg",
+			"killed": "h7/creature_black_guard_die.ogg",
+			"move": "h7/creature_black_guard_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralShadowArcher": {
+		"name": {
+			"singular": "Shadow Archer",
+			"plural": "Shadow Archers"
+		},
+		"description": "These silent hunters move like flickering silhouettes through the darkness. Their arrows are infused with magic that seems to devour light itself. No one knows whether they were once human or born from the Shadow Realm.",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 310
+		},
+		"speed": 7,
+		"hitPoints": 28,
+		"attack": 13,
+		"defense": 7,
+		"damage": {
+			"min": 5,
+			"max": 10
+		},
+		"doubleWide": false,
+		"fightValue": 833,
+		"aiValue": 833,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"forceArrows": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 25,
+				"description": "{Force Arrows}\nRanged attacks ignore 25% of target's Defense."
+			},
+			"cast_h7AbN75Implode": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Implode",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Implode",
+				"description": "{Imploding Arrow}\nOnce a round: next shot pulls units 1 hex closer"
+			},
+			"casts_h7AbN75Implode": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Implode": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"implode": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7AbStrike",
+				"val": 0,
+				"hidden": true,
+				"stacking": "h7AbStrikeImplode",
+				"addInfo": {
+					"mode": "implode",
+					"mark": "H7_IMPLODE_ARMED_H7C",
+					"ranged": true,
+					"radius": 3,
+					"animation": "h7/fx/h7abImplosion",
+					"sound": "h7/h7ab_implosion",
+					"log": 12
+				}
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/ShadowArcher/battle.json",
+			"map": "h7/n75/ShadowArcher/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/ShadowArcher/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/ShadowArcher/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralShadowArcher_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralShadowArcher_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 21,
+					"upperY": -60,
+					"middleX": 22,
+					"middleY": -53,
+					"lowerX": 1,
+					"lowerY": -47
+				},
+				"attackClimaxFrame": 6,
+				"projectile": "h7/projectiles/h7N75Shadow.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_arcane_archer_attack.ogg",
+			"shoot": "h7/creature_arcane_archer_attack_ranged.ogg",
+			"defend": "h7/creature_arcane_archer_defend.ogg",
+			"wince": "h7/creature_arcane_archer_hit.ogg",
+			"killed": "h7/creature_arcane_archer_die.ogg",
+			"move": "h7/creature_arcane_archer_move_01.ogg"
+		},
+		"shots": 15,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralWhiteTiger": {
+		"name": {
+			"singular": "White Tiger",
+			"plural": "White Tigers"
+		},
+		"description": "The wise and fearsome White Tiger is a fast and fierce opponent. He always strikes first, even when attacked.",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 245
+		},
+		"speed": 7,
+		"hitPoints": 30,
+		"attack": 9,
+		"defense": 6,
+		"damage": {
+			"min": 5,
+			"max": 8
+		},
+		"doubleWide": true,
+		"fightValue": 464,
+		"aiValue": 464,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"firstStrike": {
+				"type": "FIRST_STRIKE",
+				"description": "{First Strike}\nRetaliates before the enemy attacks."
+			},
+			"mindImmunity": {
+				"type": "MIND_IMMUNITY",
+				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
+			},
+			"h7IndomitableMorale": {
+				"type": "MORALE",
+				"hidden": true,
+				"val": 0,
+				"valueType": "AT_LEAST",
+				"stacking": "h7Indomitable"
+			},
+			"h7IndomitableMark": {
+				"type": "H7_INDOMITABLE_H7C",
+				"hidden": true,
+				"val": 1
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/WhiteTiger/battle.json",
+			"map": "h7/n75/WhiteTiger/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/WhiteTiger/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/WhiteTiger/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralWhiteTiger_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralWhiteTiger_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_shadow_panther_attack.ogg",
+			"defend": "h7/creature_shadow_panther_defend.ogg",
+			"wince": "h7/creature_shadow_panther_hit.ogg",
+			"killed": "h7/creature_shadow_panther_die.ogg",
+			"move": "h7/creature_shadow_panther_move_01.ogg"
+		},
+		"upgrades": [
+			"h7NeutralAzureTiger"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	},
+	"h7NeutralAzureTiger": {
+		"name": {
+			"singular": "Fierce Tiger",
+			"plural": "Fierce Tigers"
+		},
+		"description": "Bigger and bolder than the White Tiger, the Fierce Tiger is a fast and deadly opponent. It always strikes first, even when attacked.",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 320
+		},
+		"speed": 8,
+		"hitPoints": 35,
+		"attack": 13,
+		"defense": 8,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"doubleWide": true,
+		"fightValue": 527,
+		"aiValue": 527,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"firstStrike": {
+				"type": "FIRST_STRIKE",
+				"description": "{First Strike}\nRetaliates before the enemy attacks."
+			},
+			"mindImmunity": {
+				"type": "MIND_IMMUNITY",
+				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
+			},
+			"h7IndomitableMorale": {
+				"type": "MORALE",
+				"hidden": true,
+				"val": 0,
+				"valueType": "AT_LEAST",
+				"stacking": "h7Indomitable"
+			},
+			"h7IndomitableMark": {
+				"type": "H7_INDOMITABLE_H7C",
+				"hidden": true,
+				"val": 1
+			},
+			"h7N75Predator": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Merc",
+				"val": 35,
+				"addInfo": {
+					"kind": "predator",
+					"max": 3
+				},
+				"stacking": "h7N75_predator",
+				"icon": "h7/abilities/h7N75Predator",
+				"description": "{Predator}\nMelee kill: 35% to gain a tiger, 3 per combat"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/AzureTiger/battle.json",
+			"map": "h7/n75/AzureTiger/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/AzureTiger/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/AzureTiger/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralAzureTiger_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralAzureTiger_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_shadow_panther_attack.ogg",
+			"defend": "h7/creature_shadow_panther_defend.ogg",
+			"wince": "h7/creature_shadow_panther_hit.ogg",
+			"killed": "h7/creature_shadow_panther_die.ogg",
+			"move": "h7/creature_shadow_panther_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			}
+		]
+	},
+	"h7NeutralGolemChampion": {
+		"name": {
+			"singular": "Shantiri Golem Champion",
+			"plural": "Shantiri Golem Champions"
+		},
+		"description": "The Shantiri Golems were created by a long-lost civilization to guard their temples. Their bodies are made of magically reinforced stone that even dragon teeth cannot pierce. Though silent, they act with unwavering precision.",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 1500,
+			"crystal": 1
+		},
+		"speed": 7,
+		"hitPoints": 115,
+		"attack": 18,
+		"defense": 18,
+		"damage": {
+			"min": 17,
+			"max": 23
+		},
+		"doubleWide": false,
+		"fightValue": 1656,
+		"aiValue": 1932,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"nonLiving": {
+				"type": "NON_LIVING",
+				"description": "{Construct}\nImmune: poison, blind, Mind, Morale; no heals"
+			},
+			"mindImmunity": {
+				"type": "MIND_IMMUNITY"
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"h7Bash": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7Bash",
+				"icon": "h7/abilities/h7Bash",
+				"description": "{Bash}\nLucky hit: no retaliation; stuns 1 turn"
+			},
+			"h7ManaDrain": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7ManaDrain",
+				"val": 1,
+				"icon": "h7/abilities/h7ManaDrain",
+				"description": "{Mana Drain}\nPer kill: hero's spells cost 1 less next round"
+			},
+			"h7CfxMirror": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "mirror"
+				},
+				"stacking": "h7Cfx_mirror",
+				"icon": "h7/abilities/h7CfxMirror",
+				"description": "{Magic Mirror}\nAlso gains any helpful spell a hero casts."
+			},
+			"h7CfxMirrorMark": {
+				"type": "H7_CFX_MIRROR_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"cast_h7AbN75Rekindle": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Rekindle",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Rekindle",
+				"description": "{Fiery Renewal}\nOnce: allies +1 Morale, regain 10 HP per unit"
+			},
+			"casts_h7AbN75Rekindle": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Rekindle": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/GolemChampion/battle.json",
+			"map": "h7/n75/GolemChampion/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/GolemChampion/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/GolemChampion/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralGolemChampion_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralGolemChampion_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/earthelemental_attacklaunchmelee.ogg",
+			"defend": "h7/earthelemental_defend.ogg",
+			"wince": "h7/earthelemental_hit.ogg",
+			"killed": "h7/earthelemental_die.ogg",
+			"move": "h7/earthelemental_move1.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralGoldenDragonet": {
+		"name": {
+			"singular": "Golden Dragonet",
+			"plural": "Golden Dragonets"
+		},
+		"description": "Golden Dragonets are Gold Dragons not yet fully grown. Gold Dragons are the avatars of Elrath, the Dragon-God of Light. Majestic and powerful, these great feathered serpents are also elusive, rarely interacting with the other inhabitants of Ashan, even the worshippers of Elrath. Some scholars claim this is because true light must remain an ideal, and therefore out of reach. Throughout history, several knights have received aid from friendly Gold Dragons to accomplish virtuous quests.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 2175,
+			"crystal": 2
+		},
+		"speed": 18,
+		"hitPoints": 180,
+		"attack": 16,
+		"defense": 15,
+		"damage": {
+			"min": 28,
+			"max": 34
+		},
+		"doubleWide": true,
+		"fightValue": 2767,
+		"aiValue": 3674,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"immLight": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": 50,
+				"description": "{Light Immunity}\nImmune to Light curses; half Light damage."
+			},
+			"vulnDarkness": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "darkSchool",
+				"val": -25,
+				"description": "{Darkness Vulnerability}\nTakes 25% more Dark damage."
+			},
+			"dragonNature": {
+				"type": "DRAGON_NATURE"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			},
+			"h7AuraOfPurity": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7AuraOfPurity",
+				"val": 1,
+				"icon": "h7/abilities/h7AuraOfPurity",
+				"description": "{Aura of Purity}\nIt and adjacent allies can't be cursed."
+			},
+			"h7AuraZone": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7AuraZone",
+				"val": 0,
+				"stacking": "h7AuraZone",
+				"propagator": "BATTLE_WIDE",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7SchoolImmunity_light": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "light"
+				},
+				"stacking": "h7SchoolImmunity_light",
+				"hidden": true,
+				"description": "~"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/GoldenDragonet/battle.json",
+			"map": "h7/n75/GoldenDragonet/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/GoldenDragonet/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/GoldenDragonet/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralGoldenDragonet_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralGoldenDragonet_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_gold_dragon_attack.ogg",
+			"defend": "h7/creature_gold_dragon_defend.ogg",
+			"wince": "h7/creature_gold_dragon_hit.ogg",
+			"killed": "h7/creature_gold_dragon_die.ogg",
+			"move": "h7/creature_gold_dragon_move.ogg",
+			"startMoving": "h7/creature_gold_dragon_fly_start.ogg",
+			"endMoving": "h7/creature_gold_dragon_fly_end.ogg"
+		},
+		"upgrades": [
+			"h7NeutralGoldDragon"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40
+				]
+			}
+		]
+	},
+	"h7NeutralGoldenTitan": {
+		"name": {
+			"singular": "Golden Shantiri Titan",
+			"plural": "Golden Shantiri Titans"
+		},
+		"description": "This titan is the pinnacle of Shantiri craftsmanship, a guardian of immense power. Its golden body stores solar energy, which it unleashes in devastating beams. Few have ever seen it - and fewer still survived.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 3600,
+			"crystal": 2,
+			"gems": 4
+		},
+		"speed": 12,
+		"hitPoints": 261,
+		"attack": 18,
+		"defense": 21,
+		"damage": {
+			"min": 40,
+			"max": 48
+		},
+		"doubleWide": true,
+		"fightValue": 8691,
+		"aiValue": 11323,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"nonLiving": {
+				"type": "NON_LIVING",
+				"description": "{Construct}\nImmune: poison, blind, Mind, Morale; no heals"
+			},
+			"mindImmunity": {
+				"type": "MIND_IMMUNITY"
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"regeneration": {
+				"type": "HP_REGENERATION",
+				"val": 153,
+				"description": "{Regeneration}\nTop unit heals ${val} HP each round start."
+			},
+			"h7Rooting": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7Rooting",
+				"icon": "h7/abilities/h7Rooting",
+				"description": "{Rooting}\nHit foes -3 Speed; lucky hit: stunned 1 turn",
+				"addInfo": {
+					"speed": 3,
+					"turns": 2
+				}
+			},
+			"h7MagicAbsorption": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7MagicAbsorption",
+				"icon": "h7/abilities/h7MagicAbsorption",
+				"description": "{Magic Absorption}\nNext attack adds spell damage taken (capped)"
+			},
+			"cast_h7AbN75Rose": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Rose",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Rose",
+				"description": "{Climbing Rose}\nOnce: 5 Earth per unit, -50% Def, -2 Speed"
+			},
+			"casts_h7AbN75Rose": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Rose": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"cast_h7AbN75Weaken": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Weaken",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Weaken",
+				"description": "{Shantiri Weakening}\nOnce: 10 Prime per unit; foe deals no damage"
+			},
+			"casts_h7AbN75Weaken": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Weaken": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"cast_h7AbN75Nova": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Nova",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Nova",
+				"description": "{Nova}\nOnce: next shot also hits everyone beside target"
+			},
+			"casts_h7AbN75Nova": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Nova": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"novaShot": {
+				"type": "SPELL_LIKE_ATTACK",
+				"subtype": "h7AbNovaArea",
+				"val": 0,
+				"hidden": true,
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "H7_NOVA_ARMED_H7C"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/GoldenTitan/battle.json",
+			"map": "h7/n75/GoldenTitan/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/GoldenTitan/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/GoldenTitan/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralGoldenTitan_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralGoldenTitan_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 55,
+					"upperY": -104,
+					"middleX": 59,
+					"middleY": -92,
+					"lowerX": 26,
+					"lowerY": -83
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/h7N75Golden.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_colossus_attack_01.ogg",
+			"shoot": "h7/creature_colossus_attack_ranged_01.ogg",
+			"defend": "h7/creature_colossus_defend_01.ogg",
+			"wince": "h7/creature_colossus_hit_01.ogg",
+			"killed": "h7/creature_colossus_die_01.ogg",
+			"move": "h7/creature_colossus_move_01.ogg"
+		},
+		"shots": 24,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "SHOTS",
+					"description": "{Ammunition}\nMore shots"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		]
+	},
+	"h7NeutralWerewolf": {
+		"name": {
+			"singular": "Werewolf",
+			"plural": "Werewolves"
+		},
+		"description": "The Magellanian werewolves are the last representatives of the werewolves on Mondalar. They were saved from extinction, or rather extermination, by Ramon Crane, who wanted to keep a couple of these bloodthirsty beasts as living specimens for his collection on his estate. He also decided to 'enhance' them with a specially designed plague called 'bewitchment', which severely weakened the mages. However, this contagion also had a negative effect on the appearance of the werewolves themselves, whose fur disappeared. Eventually, their bodies weakened, and Crane decided to abandon the werewolves to their fate. Little did he know, however, that by releasing them into the wild, their ranks would swell to dozens within a few years, and organised packs would begin to invade the surrounding villages. Their natural hatred of vampires made them formidable opponents, especially if they could prevent them from sucking the life out of them. The pack was last seen with a new leader who calls himself Black Claw.",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 290
+		},
+		"speed": 13,
+		"hitPoints": 30,
+		"attack": 11,
+		"defense": 7,
+		"damage": {
+			"min": 3,
+			"max": 7
+		},
+		"doubleWide": false,
+		"fightValue": 351,
+		"aiValue": 385,
+		"growth": 7,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7N75Contagion": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Merc",
+				"val": 5,
+				"addInfo": {
+					"kind": "contagion"
+				},
+				"stacking": "h7N75_contagion",
+				"icon": "h7/abilities/h7N75Contagion",
+				"description": "{Contagion}\nLucky hit: foe hero spells cost +5 for a round"
+			},
+			"h7N75VampHate": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75MercB",
+				"val": 100,
+				"addInfo": {
+					"kind": "vamphate",
+					"turns": 2
+				},
+				"stacking": "h7N75_vamphate",
+				"icon": "h7/abilities/h7N75VampHate",
+				"description": "{Vampire Hatred}\nDouble damage to vampires; they cannot heal"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/Werewolf/battle.json",
+			"map": "h7/n75/Werewolf/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/Werewolf/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/Werewolf/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralWerewolf_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralWerewolf_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_direwolf_attack_01.ogg",
+			"defend": "h7/creature_direwolf_defend_01.ogg",
+			"wince": "h7/creature_direwolf_hit_01.ogg",
+			"killed": "h7/creature_direwolf_die_01.ogg",
+			"move": "h7/creature_direwolf_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h7NeutralLeprechaun": {
+		"name": {
+			"singular": "Leprechaun",
+			"plural": "Leprechauns"
+		},
+		"description": "These mystical nature spirits dwell deep within the hidden forests of Ashan. They fearlessly charge into the fray with their small walking sticks to defend their homeland. Their true power, however, lies in their connection to fate and prosperity. They bless the entire army with good fortune, and their endless pot of gold adds a few coins to their master's treasury every day.",
+		"faction": "neutral",
+		"level": 3,
+		"cost": {
+			"gold": 200
+		},
+		"speed": 6,
+		"hitPoints": 17,
+		"attack": 7,
+		"defense": 6,
+		"damage": {
+			"min": 3,
+			"max": 5
+		},
+		"doubleWide": false,
+		"fightValue": 189,
+		"aiValue": 217,
+		"growth": 7,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7N75Lucky": {
+				"type": "LUCK",
+				"val": 1,
+				"icon": "h7/abilities/h7NatureLuck",
+				"description": "{Lucky}\n+1 Luck"
+			},
+			"h7N75Pot": {
+				"type": "GENERATE_RESOURCE",
+				"subtype": "gold",
+				"propagator": "PLAYER",
+				"valueType": "BASE_NUMBER",
+				"updater": {
+					"type": "TIMES_ARMY_SIZE",
+					"filteredCreature": "h7NeutralLeprechaun"
+				},
+				"stacking": "h7NeutralLeprechaun",
+				"val": 5,
+				"icon": "h7/abilities/h7N75Pot",
+				"description": "{Endless Pot of Gold}\nEach one brings in 5 gold every day"
+			},
+			"cast_h7AbN75Fortune": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Fortune",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Fortune",
+				"description": "{Luck of the Leprechaun}\nOnce: all allies +1 Luck for 3 rounds"
+			},
+			"casts_h7AbN75Fortune": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Fortune": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/Leprechaun/battle.json",
+			"map": "h7/n75/Leprechaun/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/Leprechaun/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/Leprechaun/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralLeprechaun_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralLeprechaun_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_cabir_attack_01.ogg",
+			"shoot": "h7/creature_cabir_attack_01.ogg",
+			"defend": "h7/creature_cabir_defend_01.ogg",
+			"wince": "h7/creature_cabir_hit_01.ogg",
+			"killed": "h7/creature_cabir_die_01.ogg",
+			"move": "h7/creature_kobold_scout_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h7NeutralSylvanPrincess": {
+		"name": {
+			"singular": "Sylvan Princess",
+			"plural": "Sylvan Princesses"
+		},
+		"description": "The Sylvan Princess is the chosen voice of the Sylvan people and carries the wisdom of the oldest trees. She can speak with animals and call upon nature for protection. Many see her as the last hope against the encroaching darkness.",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 290
+		},
+		"speed": 7,
+		"hitPoints": 26,
+		"attack": 12,
+		"defense": 6,
+		"damage": {
+			"min": 6,
+			"max": 8
+		},
+		"doubleWide": false,
+		"fightValue": 617,
+		"aiValue": 617,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h7N75Revive": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Merc",
+				"val": 30,
+				"addInfo": {
+					"kind": "revive",
+					"heal": 95
+				},
+				"stacking": "h7N75_revive",
+				"icon": "h7/abilities/h7N75Revive",
+				"description": "{Earthen Renewal}\nHurt: 30% chance to recover 95 HP"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/SylvanPrincess/battle.json",
+			"map": "h7/n75/SylvanPrincess/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/SylvanPrincess/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/SylvanPrincess/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralSylvanPrincess_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralSylvanPrincess_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 12,
+					"upperY": -77,
+					"middleX": 12,
+					"middleY": -71,
+					"lowerX": -6,
+					"lowerY": -67
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/h7N75Arrow.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_hunter_attack.ogg",
+			"shoot": "h7/creature_hunter_attack_ranged.ogg",
+			"defend": "h7/creature_hunter_defend.ogg",
+			"wince": "h7/creature_hunter_hit.ogg",
+			"killed": "h7/creature_hunter_die.ogg",
+			"move": "h7/creature_hunter_move.ogg"
+		},
+		"shots": 15,
+		"upgrades": [
+			"h7NeutralSylvanQueen"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralSylvanQueen": {
+		"name": {
+			"singular": "Sylvan Queen",
+			"plural": "Sylvan Queens"
+		},
+		"description": "Extraordinary dryads exist in deep, wild forests. They are called Sylvan Queens. They have a deep bond with the forest they guard. If someone enters their territory with evil intentions, they will defend their beloved forest with great fervor. Some say it is the personification of Sylanna, created to protect the wild and beautiful forests.",
+		"faction": "neutral",
+		"level": 4,
+		"cost": {
+			"gold": 375
+		},
+		"speed": 8,
+		"hitPoints": 31,
+		"attack": 14,
+		"defense": 8,
+		"damage": {
+			"min": 7,
+			"max": 9
+		},
+		"doubleWide": false,
+		"fightValue": 1017,
+		"aiValue": 1017,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h7N75Revive": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Merc",
+				"val": 30,
+				"addInfo": {
+					"kind": "revive",
+					"heal": 95
+				},
+				"stacking": "h7N75_revive",
+				"icon": "h7/abilities/h7N75Revive",
+				"description": "{Earthen Renewal}\nHurt: 30% chance to recover 95 HP"
+			},
+			"cast_h7AbN75Revenge": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Revenge",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Revenge",
+				"description": "{Forest Vengeance}\nOnce: Earth blast; foes lose 8 Atk and Def"
+			},
+			"casts_h7AbN75Revenge": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Revenge": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/SylvanQueen/battle.json",
+			"map": "h7/n75/SylvanQueen/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/SylvanQueen/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/SylvanQueen/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralSylvanQueen_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralSylvanQueen_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 12,
+					"upperY": -77,
+					"middleX": 12,
+					"middleY": -71,
+					"lowerX": -6,
+					"lowerY": -67
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/h7N75ElderArrow.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_hunter_attack.ogg",
+			"shoot": "h7/creature_hunter_attack_ranged.ogg",
+			"defend": "h7/creature_hunter_defend.ogg",
+			"wince": "h7/creature_hunter_hit.ogg",
+			"killed": "h7/creature_hunter_die.ogg",
+			"move": "h7/creature_hunter_move.ogg"
+		},
+		"shots": 15,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralSylvanGuard": {
+		"name": {
+			"singular": "Sylvan Guard",
+			"plural": "Sylvan Guards"
+		},
+		"description": "The Sylvan Guard consists of nature spirits dwelling in every tree, animal, and whisper of wind. They maintain the balance of the forest and intervene only when it is threatened. Druids and elves revere them as living manifestations of the world itself.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 420
+		},
+		"speed": 5,
+		"hitPoints": 55,
+		"attack": 12,
+		"defense": 14,
+		"damage": {
+			"min": 7,
+			"max": 10
+		},
+		"doubleWide": true,
+		"fightValue": 464,
+		"aiValue": 604,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"cleave": {
+				"type": "ADDITIONAL_ATTACK",
+				"val": 1,
+				"description": "{Cleave}\nStrikes twice; target retaliates after 1st"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/SylvanGuard/battle.json",
+			"map": "h7/n75/SylvanGuard/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/SylvanGuard/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/SylvanGuard/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralSylvanGuard_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralSylvanGuard_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_treant_attack.ogg",
+			"shoot": "h7/creature_treant_attack_ranged.ogg",
+			"defend": "h7/creature_treant_defend.ogg",
+			"wince": "h7/creature_treant_hit.ogg",
+			"killed": "h7/creature_treant_die.ogg",
+			"move": "h7/creature_treant_move.ogg"
+		},
+		"upgrades": [
+			"h7NeutralSylvanPantheon"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralSylvanPantheon": {
+		"name": {
+			"singular": "Sylvan Pantheon",
+			"plural": "Sylvan Pantheons"
+		},
+		"description": "The forests of the lands are in some places almost endless and partly impenetrable. There are undiscovered places full of power and magic, which are also better left undiscovered. To protect nature and its secrets, for centuries a league of warriors has lived as one with nature: the Sylvan Pantheon.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 555
+		},
+		"speed": 6,
+		"hitPoints": 64,
+		"attack": 15,
+		"defense": 17,
+		"damage": {
+			"min": 8,
+			"max": 11
+		},
+		"doubleWide": true,
+		"fightValue": 624,
+		"aiValue": 885,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"cleave": {
+				"type": "ADDITIONAL_ATTACK",
+				"val": 1,
+				"description": "{Cleave}\nStrikes twice; target retaliates after 1st"
+			},
+			"cast_h7AbN75Wither": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Wither",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Wither",
+				"description": "{Forest Weakening}\nOnce: a foe deals 50% less damage, 3 rounds"
+			},
+			"casts_h7AbN75Wither": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Wither": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/SylvanPantheon/battle.json",
+			"map": "h7/n75/SylvanPantheon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/SylvanPantheon/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/SylvanPantheon/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralSylvanPantheon_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralSylvanPantheon_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_treant_attack.ogg",
+			"shoot": "h7/creature_treant_attack_ranged.ogg",
+			"defend": "h7/creature_treant_defend.ogg",
+			"wince": "h7/creature_treant_hit.ogg",
+			"killed": "h7/creature_treant_die.ogg",
+			"move": "h7/creature_treant_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralOceanQueen": {
+		"name": {
+			"singular": "Ocean Queen",
+			"plural": "Ocean Queens"
+		},
+		"description": "There are too few words to describe the radiance, splendor and incomparable pride of the Ocean Queen. She is so wonderful to look at that a single glance can evoke tears, desire, jealousy and love. However, behind her flawless exterior lies a heart burdened with insecurities.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 380
+		},
+		"speed": 7,
+		"hitPoints": 38,
+		"attack": 13,
+		"defense": 9,
+		"damage": {
+			"min": 10,
+			"max": 13
+		},
+		"doubleWide": true,
+		"fightValue": 484,
+		"aiValue": 644,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7N75HolyHeal": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Merc",
+				"val": 5,
+				"addInfo": {
+					"kind": "holyheal"
+				},
+				"stacking": "h7N75_holyheal",
+				"icon": "h7/abilities/h7N75HolyHeal",
+				"description": "{Holy Healing}\nEach round heals adjacent allies 5 HP per unit"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/OceanQueen/battle.json",
+			"map": "h7/n75/OceanQueen/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/OceanQueen/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/OceanQueen/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralOceanQueen_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralOceanQueen_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_water_elemental_attack.ogg",
+			"shoot": "h7/creature_water_elemental_attack_ranged.ogg",
+			"defend": "h7/creature_water_elemental_defend.ogg",
+			"wince": "h7/creature_water_elemental_hit.ogg",
+			"killed": "h7/creature_water_elemental_die.ogg",
+			"move": "h7/creature_water_elemental_move.ogg"
+		},
+		"upgrades": [
+			"h7NeutralOceanAmazon"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h7NeutralOceanAmazon": {
+		"name": {
+			"singular": "Ocean Amazon",
+			"plural": "Ocean Amazons"
+		},
+		"description": "The Ocean Amazons hail from the sunken cities of the Western Sea and are unmatched female warriors. Their bond with the tides grants them the ability to manipulate water currents. Many coastal rulers fear them more than pirates, for they fight only for their own mysterious purposes.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 500
+		},
+		"speed": 8,
+		"hitPoints": 46,
+		"attack": 16,
+		"defense": 12,
+		"damage": {
+			"min": 11,
+			"max": 14
+		},
+		"doubleWide": true,
+		"fightValue": 860,
+		"aiValue": 1171,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7N75HolyHeal": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Merc",
+				"val": 5,
+				"addInfo": {
+					"kind": "holyheal"
+				},
+				"stacking": "h7N75_holyheal",
+				"icon": "h7/abilities/h7N75HolyHeal",
+				"description": "{Holy Healing}\nEach round heals adjacent allies 5 HP per unit"
+			},
+			"cast_h7AbN75Tsunami": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Tsunami",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Tsunami",
+				"description": "{Tidal Tsunami}\nOnce: Water damage to all foes, pushes them back"
+			},
+			"casts_h7AbN75Tsunami": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Tsunami": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/OceanAmazon/battle.json",
+			"map": "h7/n75/OceanAmazon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/OceanAmazon/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/OceanAmazon/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralOceanAmazon_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralOceanAmazon_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_water_elemental_attack.ogg",
+			"shoot": "h7/creature_water_elemental_attack_ranged.ogg",
+			"defend": "h7/creature_water_elemental_defend.ogg",
+			"wince": "h7/creature_water_elemental_hit.ogg",
+			"killed": "h7/creature_water_elemental_die.ogg",
+			"move": "h7/creature_water_elemental_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50,
+					50
+				]
+			}
+		]
+	},
+	"h7NeutralDarkLegionnaire": {
+		"name": {
+			"singular": "Dark Legionnaire",
+			"plural": "Dark Legionnaires"
+		},
+		"description": "Dark Legionnaires are the foot soldiers of a forgotten underworld army. Their bodies are forged from shadowsteel deep within the Void. They know neither pain nor doubt and march until their commander releases them.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 560
+		},
+		"speed": 6,
+		"hitPoints": 62,
+		"attack": 15,
+		"defense": 17,
+		"damage": {
+			"min": 11,
+			"max": 15
+		},
+		"doubleWide": true,
+		"fightValue": 553,
+		"aiValue": 784,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7AuraOfFire": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7AuraOfFire",
+				"val": 1,
+				"icon": "h7/abilities/h7AuraOfFire",
+				"description": "{Aura of Fire}\nIt, adjacent allies purge, ignore Water curses"
+			},
+			"h7AuraZone": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7AuraZone",
+				"val": 0,
+				"stacking": "h7AuraZone",
+				"propagator": "BATTLE_WIDE",
+				"hidden": true,
+				"description": "~"
+			},
+			"cast_h7AbN75Immolate": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Immolate",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Immolate",
+				"description": "{Destructive Sacrifice}\nTwice: 20 Fire per unit to all adjacent foes"
+			},
+			"casts_h7AbN75Immolate": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Immolate": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/DarkLegionnaire/battle.json",
+			"map": "h7/n75/DarkLegionnaire/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/DarkLegionnaire/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/DarkLegionnaire/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralDarkLegionnaire_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralDarkLegionnaire_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_black_guard_attack.ogg",
+			"defend": "h7/creature_black_guard_defend.ogg",
+			"wince": "h7/creature_black_guard_hit.ogg",
+			"killed": "h7/creature_black_guard_die.ogg",
+			"move": "h7/creature_black_guard_move_01.ogg"
+		},
+		"upgrades": [
+			"h7NeutralInfernalKnight"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralInfernalKnight": {
+		"name": {
+			"singular": "Infernal Knight",
+			"plural": "Infernal Knights"
+		},
+		"description": "Each Infernal Knight is an unhallowed relic of Humanity's ancient past. They are twisted reflections of the Imperial Knights, corrupted in form and spirit by sinister incantations, dark worship, and malevolent magic. The Knight suits were first created using Chaos Magic during the Age of Darkness. Without fear, they throw themselves sacrificially into battle, knowing that their glorious death is the goal of their time on earth.",
+		"faction": "neutral",
+		"level": 5,
+		"cost": {
+			"gold": 735
+		},
+		"speed": 6,
+		"hitPoints": 74,
+		"attack": 17,
+		"defense": 19,
+		"damage": {
+			"min": 13,
+			"max": 17
+		},
+		"doubleWide": true,
+		"fightValue": 653,
+		"aiValue": 915,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7AuraOfFire": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7AuraOfFire",
+				"val": 1,
+				"icon": "h7/abilities/h7AuraOfFire",
+				"description": "{Aura of Fire}\nIt, adjacent allies purge, ignore Water curses"
+			},
+			"h7AuraZone": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7AuraZone",
+				"val": 0,
+				"stacking": "h7AuraZone",
+				"propagator": "BATTLE_WIDE",
+				"hidden": true,
+				"description": "~"
+			},
+			"cast_h7AbN75Immolate": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Immolate",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Immolate",
+				"description": "{Destructive Sacrifice}\nTwice: 20 Fire per unit to all adjacent foes"
+			},
+			"casts_h7AbN75Immolate": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Immolate": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"cast_h7AbN75Offering": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Offering",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Offering",
+				"description": "{Healing Sacrifice}\nDies to heal adjacent allies 75 per unit"
+			},
+			"casts_h7AbN75Offering": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Offering": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/InfernalKnight/battle.json",
+			"map": "h7/n75/InfernalKnight/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/InfernalKnight/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/InfernalKnight/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralInfernalKnight_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralInfernalKnight_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_black_guard_attack.ogg",
+			"defend": "h7/creature_black_guard_defend.ogg",
+			"wince": "h7/creature_black_guard_hit.ogg",
+			"killed": "h7/creature_black_guard_die.ogg",
+			"move": "h7/creature_black_guard_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralKnightOfLight": {
+		"name": {
+			"singular": "Knight of Light",
+			"plural": "Knights of Light"
+		},
+		"description": "The Knights of Light are the most loyal protectors of the weak and a living shield against the forces of darkness. Having dedicated their lives entirely to the service of Elrath, they march into battle in gleaming armor to defend divine justice. Thanks to their unwavering faith, they remain immune to the despair that grips so many other warriors on the battlefield. With their masterfully forged longswords, they deliver every strike in the name of righteousness, while their mere presence fills the hearts of their allies with renewed courage and hope.",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 900
+		},
+		"speed": 7,
+		"hitPoints": 84,
+		"attack": 11,
+		"defense": 17,
+		"damage": {
+			"min": 14,
+			"max": 18
+		},
+		"doubleWide": true,
+		"fightValue": 1137,
+		"aiValue": 1327,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7N75AntiMagic": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75AntiMagic",
+				"val": 20,
+				"icon": "h7/abilities/h7N75AntiMagic",
+				"description": "{Anti-Magic Shield}\n-20% spell damage for it and adjacent allies"
+			},
+			"h7AuraZone": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7AuraZone",
+				"val": 0,
+				"stacking": "h7AuraZone",
+				"propagator": "BATTLE_WIDE",
+				"hidden": true,
+				"description": "~"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/KnightOfLight/battle.json",
+			"map": "h7/n75/KnightOfLight/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/KnightOfLight/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/KnightOfLight/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralKnightOfLight_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralKnightOfLight_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_black_guard_attack.ogg",
+			"defend": "h7/creature_black_guard_defend.ogg",
+			"wince": "h7/creature_black_guard_hit.ogg",
+			"killed": "h7/creature_black_guard_die.ogg",
+			"move": "h7/creature_black_guard_move_01.ogg"
+		},
+		"upgrades": [
+			"h7NeutralPaladin"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralPaladin": {
+		"name": {
+			"singular": "Paladin",
+			"plural": "Paladins"
+		},
+		"description": "A Paladin is a Knight of Light who has achieved the highest pinnacle of spiritual and martial perfection. They are no longer mere soldiers, but living conduits for Elrath's holy wrath, their blades echoing with celestial fire. On the battlefield, they perform true miracles: their indomitable zeal allows them to strike again immediately after delivering a crushing blow to utterly shatter the enemy. Their consecrated shields deflect even the darkest magic as they ride relentlessly at the vanguard of the army to cleanse the world of all evil.",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 1170
+		},
+		"speed": 7,
+		"hitPoints": 95,
+		"attack": 14,
+		"defense": 18,
+		"damage": {
+			"min": 17,
+			"max": 20
+		},
+		"doubleWide": true,
+		"fightValue": 1554,
+		"aiValue": 1813,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7N75AntiMagic": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75AntiMagic",
+				"val": 20,
+				"icon": "h7/abilities/h7N75AntiMagic",
+				"description": "{Anti-Magic Shield}\n-20% spell damage for it and adjacent allies"
+			},
+			"h7AuraZone": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7AuraZone",
+				"val": 0,
+				"stacking": "h7AuraZone",
+				"propagator": "BATTLE_WIDE",
+				"hidden": true,
+				"description": "~"
+			},
+			"cast_h7AbN75Judgment": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Judgment",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Judgment",
+				"description": "{Holy Judgment}\nOnce: heals and raises all allies, acts again"
+			},
+			"casts_h7AbN75Judgment": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Judgment": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/Paladin/battle.json",
+			"map": "h7/n75/Paladin/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/Paladin/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/Paladin/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralPaladin_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralPaladin_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_black_guard_attack.ogg",
+			"defend": "h7/creature_black_guard_defend.ogg",
+			"wince": "h7/creature_black_guard_hit.ogg",
+			"killed": "h7/creature_black_guard_die.ogg",
+			"move": "h7/creature_black_guard_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralMoloch": {
+		"name": {
+			"singular": "Moloch",
+			"plural": "Molochs"
+		},
+		"description": "The Dragon God of Chaos is fickle by nature, and at any moment he can either bless his followers or take back all the gifts. Having lost his patronage or succumbed to excessive pride, even the most fearsome Devils will be severely punished. In the blink of an eye, the destructive powers of Chaos, which they commanded with such ease, burn out their minds and subdue them, turning the mighty high Demons into pitiful shadows of their former selves. Known as Molochs, those weak-willed creatures become lesser manifestations of Urgash's aspects and obedient slaves, whose fates are entirely in the Demon Sovereign's hands.",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 1635,
+			"sulfur": 2
+		},
+		"speed": 11,
+		"hitPoints": 126,
+		"attack": 22,
+		"defense": 11,
+		"damage": {
+			"min": 18,
+			"max": 30
+		},
+		"doubleWide": true,
+		"fightValue": 2218,
+		"aiValue": 2588,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7N75Excite": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Merc",
+				"val": 2,
+				"addInfo": {
+					"kind": "excite",
+					"turns": 2
+				},
+				"stacking": "h7N75_excite",
+				"icon": "h7/abilities/h7N75Excite",
+				"description": "{Excitement}\nOnce hurt: +2 Speed for 2 rounds"
+			},
+			"cast_h7AbN75Absorb": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Absorb",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Absorb",
+				"description": "{Absorption}\nOnce: eats 25% of an ally, heals 72 per unit"
+			},
+			"casts_h7AbN75Absorb": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Absorb": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"cast_h7AbN75Fatal": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Fatal",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Fatal",
+				"description": "{Fatal Blow}\nOnce: next melee hit deals 46 Fire per unit"
+			},
+			"casts_h7AbN75Fatal": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Fatal": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7N75fatal": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75MercB",
+				"val": 46,
+				"addInfo": {
+					"kind": "fatal"
+				},
+				"stacking": "h7N75_fatal",
+				"hidden": true,
+				"description": "~"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/Moloch/battle.json",
+			"map": "h7/n75/Moloch/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/Moloch/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/Moloch/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralMoloch_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralMoloch_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_cyclops_attack.ogg",
+			"defend": "h7/creature_cyclops_defend.ogg",
+			"wince": "h7/creature_cyclops_hit.ogg",
+			"killed": "h7/creature_cyclops_die.ogg",
+			"move": "h7/creature_cyclops_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h7NeutralHellCentaur": {
+		"name": {
+			"singular": "Hell Centaur",
+			"plural": "Hell Centaurs"
+		},
+		"description": "Chaos descends upon many beastmen. Centaurs, like others, have their hellish counterparts. They differ from the ordinary ones in their ability to use chaos magic, and that after their gallop, the earth is burned, sterilized. If you see a centaur on fire, run: it's a Hell Centaur.",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 3025,
+			"sulfur": 3
+		},
+		"speed": 13,
+		"hitPoints": 265,
+		"attack": 21,
+		"defense": 17,
+		"damage": {
+			"min": 45,
+			"max": 50
+		},
+		"doubleWide": true,
+		"fightValue": 4438,
+		"aiValue": 5931,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"demonic": {
+				"type": "heroes-memorial:MEMORIAL_DEMONIC",
+				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+			},
+			"fireResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "fire",
+				"val": 50
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"h7DoubleShot": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7DoubleShot",
+				"icon": "h7/abilities/h7DoubleShot",
+				"description": "{Double Shot}\nKills 1+: shoots again; target may retaliate"
+			},
+			"h7Maneuver": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7Maneuver",
+				"val": 100,
+				"icon": "h7/abilities/h7Maneuver",
+				"description": "{Evasive Maneuver}\nMelee: steps back, then shoots back. 1/round"
+			},
+			"h7InfSear": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7InfTrait",
+				"val": 8,
+				"addInfo": {
+					"kind": "sear",
+					"turns": 3
+				},
+				"stacking": "h7Inf_sear",
+				"icon": "h7/abilities/h7InfSear",
+				"description": "{Searing Strike}\nLuck-based chance to burn: 3 rounds, 8 each."
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/HellCentaur/battle.json",
+			"map": "h7/n75/HellCentaur/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/HellCentaur/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/HellCentaur/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralHellCentaur_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralHellCentaur_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 65,
+					"upperY": -98,
+					"middleX": 87,
+					"middleY": -84,
+					"lowerX": 71,
+					"lowerY": -70
+				},
+				"attackClimaxFrame": 6,
+				"projectile": "h7/projectiles/h7N75Hell.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_centaur_attack.ogg",
+			"shoot": "h7/creature_arcane_archer_attack_ranged.ogg",
+			"defend": "h7/creature_centaur_defend.ogg",
+			"wince": "h7/creature_centaur_hit.ogg",
+			"killed": "h7/creature_centaur_die.ogg",
+			"move": "h7/creature_centaur_move.ogg"
+		},
+		"shots": 24,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7FlowerOfLife": {
+		"name": {
+			"singular": "Flower of Life",
+			"plural": "Flowers of Life"
+		},
+		"description": "A flower summoned by the spell Flower of Life (H7). It cannot act or retaliate and is immune to magic. At the start of each round it heals adjacent allies, and it takes 30% of the melee and ranged damage dealt to them.",
+		"faction": "neutral",
+		"level": 1,
+		"special": true,
+		"excludeFromRandomization": true,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 0,
+		"hitPoints": 500,
+		"attack": 0,
+		"defense": 10,
+		"damage": {
+			"min": 1,
+			"max": 1
+		},
+		"doubleWide": true,
+		"fightValue": 1,
+		"aiValue": 1,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 1
+		},
+		"abilities": {
+			"notActive": {
+				"type": "NOT_ACTIVE",
+				"hidden": true
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"hidden": true
+			},
+			"magicImmune": {
+				"type": "LEVEL_SPELL_IMMUNITY",
+				"val": 5
+			},
+			"noMorale": {
+				"type": "NO_MORALE",
+				"hidden": true
+			},
+			"noLuck": {
+				"type": "NO_LUCK",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/flowerOfLife/battle.json",
+			"map": "h7/flowerOfLife/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"iconLarge": "h7/flowerOfLife/iconLarge.png",
+			"iconSmall": "h7/flowerOfLife/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"wince": "h7/creature_treant_hit.ogg",
+			"defend": "h7/creature_treant_hit.ogg",
+			"killed": "h7/creature_treant_die.ogg"
 		}
 	}
 }

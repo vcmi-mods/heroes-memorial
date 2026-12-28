@@ -12,7 +12,7 @@ The main mod holds what the generations share (the Light and Dark spell schools 
 - **Heroes V Memorial** — 178 creatures (base, upgrade and alternative upgrade of every faction, plus neutrals) placed in the matching VCMI towns, with their original abilities, active skills and Blood Rage; 134 spells; the Memorial Magic Academies (three tiers), the Troop Exchanges and the Memorial Sanctum, whose rewards are the faction ultimates; the Heroes V Elemental Conflux.
 - **Heroes VI Memorial** — 100 creatures, the bosses with their own boss treasuries, 204 spells (hero spells and creature active skills), racial Gating and Bloodrage, the Memorial Magic Academies, Troop Exchanges and Sanctum, and the Heroes VI Elemental Conflux. Tears of Ashan's Uriel boss gets the Heroes VI look and skills.
 - **Heroes VI Dynasty Weapons** — 32 dynasty weapons in five levels each, given and upgraded by the Dynasty Weaponsmith, each with its original active and passive abilities.
-- **Heroes VII Memorial** — 213 creatures (among them the Inferno and Sanctuary rosters of Heroes 7.5), 135 spells, the Heroes VII runes, the Memorial Magic Academies, Troop Exchanges and Sanctum, the Heroes VII warfare units with the Memorial Blacksmith, and the Heroes VII Elemental Conflux.
+- **Heroes VII Memorial** — 289 creatures (among them the Inferno, Sanctuary and Conflux rosters of Heroes 7.5, its extra creatures for the other factions and its mercenary neutrals), 187 spells, the Heroes VII runes, the Memorial Magic Academies, Troop Exchanges and Sanctum, the Heroes VII warfare units with the Memorial Blacksmith, and the Heroes VII Elemental Conflux.
 - **Guarded Treasure Chests** — three kinds of chests on the adventure map, guarded by mixed armies of Heroes III–VII creatures.
 
 Each generation also has a small **AI Assist** submod so computer players visit the memorial objects and value the new creatures and artifacts correctly; human players see no difference.
@@ -42,7 +42,7 @@ Optional: small compatibility submods load automatically when their target is en
 ## Credits
 
 - Author: yche2990
-- The Inferno and Sanctuary units of the Heroes VII Memorial come from the fan-made *Heroes of Might and Magic 7.5 Ultimate Edition* (v1.45) by its community team, rendered and converted for VCMI by the author. Some of its models were taken by that team from other games, such as *SMITE* and *Warhammer*, and belong to their owners.
+- The Inferno, Sanctuary and Conflux units of the Heroes VII Memorial, its extra faction creatures and its mercenary neutrals come from the fan-made *Heroes of Might and Magic 7.5 Ultimate Edition* (v1.45) by its community team, rendered and converted for VCMI by the author. Some of its models were taken by that team from other games, such as *SMITE* and *Warhammer*, and belong to their owners.
 - Models, textures, animations, portraits, icons, effects, sounds and music come from *Heroes of Might and Magic IV, V, VI and VII* (© Ubisoft) and were rendered and converted for VCMI by the author. Some icons, portraits and map objects were repainted with AI (OpenArt) on top of the original art; the treasure chest map images, the Heroes IV Elemental Conflux and a few battle effects (dive, stealth, phantom and shadow dodges, intercept) were made with OpenArt.
 - Heroes IV creature and spell numbers follow the **Equilibris** (EQEM) community edition of Heroes IV.
 - Battering Ram (Heroes VI siege spell): the wall-ramming script is taken from the **batteringRam** mod by **Karyoplasma** (renamed identifiers, so both mods can be installed together).

@@ -179,10 +179,18 @@ function M.syncBack(server, battle, G, O)
 end
 
 --- Temporary form T back to the original stack O: move bonuses back, remove T, put O on T's hex (health as T)
+--- While original O is still hidden, silently teleports it to the hex of temporary form T; call before removing T.
+function M.follow(server, battle, T, O)
+	local pos = T:getPosition()
+	if server:describeChanges() and T:isAlive() and O:getPosition() ~= pos then server:moveUnit(battle, O, pos, true) end
+end
+
+--- Swaps temporary form T back to the original O: moves bonuses back, removes T, puts O in T's place (health follows T)
 function M.swapBack(server, battle, T, O)
 	local pos = T:getPosition()
 	local health = T:isAlive() and T:getAvailableHealth() or 0
 	M.syncBack(server, battle, T, O)
+	M.follow(server, battle, T, O)
 	server:removeUnit(battle, T)
 	M.restore(server, battle, O, pos, health)
 	return pos, health
@@ -203,6 +211,8 @@ function M.swapOut(server, battle, O, to, opts)
 	local cur = G:getAvailableHealth()
 	if cur > health then
 		local st = G:copy(); st:damage(cur - health); server:changeUnit(battle, st, 0)
+	elseif cur < health then      -- health bonuses (commander, stack experience, stack artifacts) are added afterwards, so the maximum rises while current health lags behind
+		local st = G:copy(); st:heal(health - cur, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent); server:changeUnit(battle, st, 0)
 	end
 	L.setMark(server, battle, G, M.LINK, O:unitID())
 	return G

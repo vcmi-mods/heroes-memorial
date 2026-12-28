@@ -8,7 +8,7 @@
 		],
 		"description": "英雄无敌7的兵种、魔法和符文，军备单位和纪念铁匠铺，以及纪念魔法学院、换兵所和纪念圣殿。"
 	},
-	"version": "0.1.4",
+	"version": "0.1.5",
 	"author": "yche2990",
 	"modType": "Creatures",
 	"compatibility": {
@@ -27,6 +27,7 @@
 		"config/h7/creatures/Sylvan.json",
 		"config/h7/creatures/Inferno.json",
 		"config/h7/creatures/Sanctuary.json",
+		"config/h7/creatures/Conflux.json",
 		"config/h7/creatures/Neutral.json",
 		"config/h7/creatures/Warfare.json",
 		"config/h7/creatures/WarfareCreatures.json"
@@ -66,6 +67,21 @@
 		"config/h7warfare/smithy.json",
 		"config/memorial/elementalConflux.json"
 	],
+	"settings": {
+		"bonuses": {
+			"global": {
+				"h7Acted75": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "heroes-memorial.h7:h7Guild75Event",
+					"val": 0,
+					"hidden": true,
+					"addInfo": {
+						"kind": "acted"
+					}
+				}
+			}
+		}
+	},
 	"english": {
 		"translations": [
 			"config/translations/english.json"

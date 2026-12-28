@@ -3694,5 +3694,1085 @@
 				]
 			}
 		]
+	},
+	"h7NecropolisBonePriestess": {
+		"name": {
+			"singular": "Priestess of Bones",
+			"plural": "Priestesses of Bones"
+		},
+		"description": "In everyday life, the Priestesses of Bones are engaged in the organization of funerals and take care of the safety of graves. These faithful servants of Asha impeccably fulfill their duty, but their peculiar attitude towards death raises many questions. They do not see much importance in the immortality of the soul and believe that only bones can serve as a symbol of eternal rest, since the spirit is fickle and the flesh is perishable. If there is an extreme need, then a Priestess will reluctantly tie the sinful soul to its remains and raise another skeleton warrior to protect Heresh.",
+		"faction": "necropolis",
+		"level": 6,
+		"cost": {
+			"gold": 900
+		},
+		"speed": 7,
+		"hitPoints": 72,
+		"attack": 16,
+		"defense": 13,
+		"damage": {
+			"min": 13,
+			"max": 20
+		},
+		"doubleWide": false,
+		"fightValue": 1439,
+		"aiValue": 1699,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"undead": {
+				"type": "UNDEAD",
+				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+			},
+			"h7NecroRaise": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7NecroRaise",
+				"hidden": true
+			},
+			"h7NecroRaiseInfo": {
+				"type": "H7_NECRO_RAISE_H7C"
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"rangedRetaliation": {
+				"type": "RANGED_RETALIATION",
+				"description": "{Ranged Retaliation}\nShoots back every time it is shot at."
+			},
+			"h7N75Devour": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Trait",
+				"val": 15,
+				"addInfo": {
+					"kind": "devour",
+					"max": 30,
+					"need": 10
+				},
+				"stacking": "h7N75_devour",
+				"icon": "h7/abilities/h7N75Devour",
+				"description": "{Corpse Eater}\nKill by shot: +15 Skeletons (30 if Power 10+)"
+			},
+			"h7N75Volley": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitB",
+				"val": 0,
+				"addInfo": {
+					"kind": "volley"
+				},
+				"stacking": "h7N75_volley",
+				"hidden": true,
+				"description": "~"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/BonePriestess/battle.json",
+			"map": "h7/n75/BonePriestess/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/BonePriestess/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/BonePriestess/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NecropolisBonePriestess_large.png",
+			"iconSmall": "h7/n75/icons/h7NecropolisBonePriestess_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 28,
+					"upperY": -65,
+					"middleX": 17,
+					"middleY": -57,
+					"lowerX": 7,
+					"lowerY": -60
+				},
+				"attackClimaxFrame": 8,
+				"projectile": "h7/projectiles/h7N75Bone.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_lich_attack.ogg",
+			"shoot": "h7/creature_lich_attack_ranged.ogg",
+			"defend": "h7/creature_lich_defend.ogg",
+			"wince": "h7/creature_lich_hit.ogg",
+			"killed": "h7/creature_lich_die.ogg",
+			"move": "h7/creature_lich_move.ogg"
+		},
+		"shots": 20,
+		"upgrades": [
+			"h7NecropolisGraveOracle"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NecropolisGraveOracle": {
+		"name": {
+			"singular": "Grave Oracle",
+			"plural": "Grave Oracles"
+		},
+		"description": "Grave Oracles' commitment to the material side of the death aspect is so strong that they often overstep all bounds and give Necromancers real cause for concern. In addition to their primary duties of caring for graves, Oracles also predict the future with bone divination and adhere to their philosophy even when using dark magic. Rumor has it that the most powerful of them are able to directly affect the bones of their enemies, causing them to suddenly burst out right through the flesh of the victims and inflict terrible wounds.",
+		"faction": "necropolis",
+		"level": 6,
+		"cost": {
+			"gold": 1170
+		},
+		"speed": 8,
+		"hitPoints": 84,
+		"attack": 17,
+		"defense": 14,
+		"damage": {
+			"min": 17,
+			"max": 23
+		},
+		"doubleWide": false,
+		"fightValue": 1779,
+		"aiValue": 2100,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"undead": {
+				"type": "UNDEAD",
+				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+			},
+			"h7NecroRaise": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7NecroRaise",
+				"hidden": true
+			},
+			"h7NecroRaiseInfo": {
+				"type": "H7_NECRO_RAISE_H7C"
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"rangedRetaliation": {
+				"type": "RANGED_RETALIATION",
+				"description": "{Ranged Retaliation}\nShoots back every time it is shot at."
+			},
+			"h7N75Devour": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Trait",
+				"val": 15,
+				"addInfo": {
+					"kind": "devour",
+					"max": 30,
+					"need": 10
+				},
+				"stacking": "h7N75_devour",
+				"icon": "h7/abilities/h7N75Devour",
+				"description": "{Corpse Eater}\nKill by shot: +15 Skeletons (30 if Power 10+)"
+			},
+			"h7N75Volley": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitB",
+				"val": 0,
+				"addInfo": {
+					"kind": "volley"
+				},
+				"stacking": "h7N75_volley",
+				"hidden": true,
+				"description": "~"
+			},
+			"cast_h7AbN75BoneCare": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75BoneCare",
+				"val": 0,
+				"icon": "h7/abilities/h7N75BoneCare",
+				"description": "{Care of Bones}\nOnce: undead allies heal 1 HP per Skeleton"
+			},
+			"casts_h7AbN75BoneCare": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75BoneCare": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/GraveOracle/battle.json",
+			"map": "h7/n75/GraveOracle/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/GraveOracle/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/GraveOracle/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NecropolisGraveOracle_large.png",
+			"iconSmall": "h7/n75/icons/h7NecropolisGraveOracle_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 28,
+					"upperY": -65,
+					"middleX": 17,
+					"middleY": -57,
+					"lowerX": 7,
+					"lowerY": -60
+				},
+				"attackClimaxFrame": 8,
+				"projectile": "h7/projectiles/h7N75Grave.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_lich_attack.ogg",
+			"shoot": "h7/creature_lich_attack_ranged.ogg",
+			"defend": "h7/creature_lich_defend.ogg",
+			"wince": "h7/creature_lich_hit.ogg",
+			"killed": "h7/creature_lich_die.ogg",
+			"move": "h7/creature_lich_move.ogg"
+		},
+		"shots": 20,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralWight": {
+		"name": {
+			"singular": "Wight",
+			"plural": "Wights"
+		},
+		"description": "The great war against the Order of the Void, which started shortly after the Third Eclipse, almost led to Elrath's death and shook people's faith in the Light. Even his first children weren't an exception, as many lesser Angels, seeing their Dragon God's suffering, fell into despair and left Lichtfels. Tainted by the Void, only a few of them managed to resist its temptation and remain loyal to their creator. Later, at Elrath's request, those Angels were found by his chosen heroes, but their souls could no longer return to the Light. In order to serve justice for a bit longer, they willingly chose the path of darkness by drinking the sacred spider venom, mixed with one of Caspar's potions. Now, devoid of flesh and with jet black wings, they are known as Wights, the fearsome high judges of Nar-Heresh. Their sentence to criminals and the enemies of House Eterna is harsh but fair, for all are equal before death.",
+		"faction": "necropolis",
+		"level": 7,
+		"cost": {
+			"gold": 2830,
+			"crystal": 4
+		},
+		"speed": 11,
+		"hitPoints": 261,
+		"attack": 24,
+		"defense": 14,
+		"damage": {
+			"min": 42,
+			"max": 60
+		},
+		"doubleWide": true,
+		"fightValue": 5698,
+		"aiValue": 7792,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"description": "{Ghostwalk}\nMoves through units and obstacles."
+			},
+			"undead": {
+				"type": "UNDEAD",
+				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+			},
+			"h7NecroRaise": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7NecroRaise",
+				"hidden": true
+			},
+			"h7NecroRaiseInfo": {
+				"type": "H7_NECRO_RAISE_H7C"
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"cast_h7AbN75Rot": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Rot",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Rot",
+				"description": "{Rotting Strike}\nOnce: 35 Dark per unit to a foe and neighbors"
+			},
+			"casts_h7AbN75Rot": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Rot": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7N75Afterlife": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75EliteR",
+				"val": 20,
+				"addInfo": {
+					"kind": "afterlife"
+				},
+				"stacking": "h7N75_afterlife",
+				"icon": "h7/abilities/h7N75Afterlife",
+				"description": "{Friend of Death}\nOnce: 20% chance to rise again at full strength"
+			},
+			"h7N75Zombify": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Elite",
+				"val": 0,
+				"addInfo": {
+					"kind": "zombify",
+					"turns": 2
+				},
+				"stacking": "h7N75_zombify",
+				"icon": "h7/abilities/h7N75Zombify",
+				"description": "{Zombification}\nLiving foes it hits turn undead for 2 rounds"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/Wight/battle.json",
+			"map": "h7/n75/Wight/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/Wight/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/Wight/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralWight_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralWight_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_ghost_attack.ogg",
+			"defend": "h7/creature_ghost_defend.ogg",
+			"wince": "h7/creature_ghost_hit.ogg",
+			"killed": "h7/creature_ghost_die.ogg",
+			"move": "h7/creature_vampire_move.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h7NeutralVampirePrince": {
+		"name": {
+			"singular": "Vampire Prince",
+			"plural": "Vampire Princes"
+		},
+		"description": "Vampire Lords can become Princes if they prove themselves in battle and explore the secret paths of non-life in Asha's circle. Thanks to this, they gain new powers of darkness. They are able to completely control their youthful but non-living body, and they no longer require as much blood drinking as regular Vampires, because they use Namtaru venom in their veins for powerful darkness, dematerialisation, and hypnosis spells.",
+		"faction": "necropolis",
+		"level": 6,
+		"cost": {
+			"gold": 1635,
+			"wood": 2
+		},
+		"speed": 9,
+		"hitPoints": 126,
+		"attack": 24,
+		"defense": 18,
+		"damage": {
+			"min": 22,
+			"max": 27
+		},
+		"doubleWide": false,
+		"fightValue": 2450,
+		"aiValue": 2875,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"undead": {
+				"type": "UNDEAD",
+				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+			},
+			"h7NecroRaise": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7NecroRaise",
+				"hidden": true
+			},
+			"h7NecroRaiseInfo": {
+				"type": "H7_NECRO_RAISE_H7C"
+			},
+			"lightVulnerability": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "lightSchool",
+				"val": -25,
+				"hidden": true
+			},
+			"cast_h7AbN75Stab": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Stab",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Stab",
+				"description": "{Assassination}\nOnce: 14 Dark per unit anywhere, then returns"
+			},
+			"casts_h7AbN75Stab": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Stab": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7N75Blood": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Elite",
+				"val": 9,
+				"addInfo": {
+					"kind": "blood",
+					"half": 50,
+					"turns": 3
+				},
+				"stacking": "h7N75_blood",
+				"icon": "h7/abilities/h7N75Blood",
+				"description": "{Fresh Blood}\nMarks adjacent foes: they bleed and feed it"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/VampirePrince/battle.json",
+			"map": "h7/n75/VampirePrince/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/VampirePrince/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/VampirePrince/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralVampirePrince_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralVampirePrince_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_vampire_attack.ogg",
+			"defend": "h7/creature_vampire_defend.ogg",
+			"wince": "h7/creature_vampire_hit.ogg",
+			"killed": "h7/creature_vampire_die.ogg",
+			"move": "h7/creature_vampire_move.ogg",
+			"startMoving": "h7/spell_shadow_image_impact.ogg",
+			"endMoving": "h7/spell_teleport_impact.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
 	}
 }

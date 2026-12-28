@@ -3745,5 +3745,1113 @@
 				]
 			}
 		]
+	},
+	"h7FortressSulphurGolem": {
+		"name": {
+			"singular": "Sulphur Golem",
+			"plural": "Sulphur Golems"
+		},
+		"description": "The children of Arkath greatly respect their history and the real evidence exists in the form of stone runic tablets that record all the important events of Grimheim's life. No one dares to question their contents without risking insulting all Dwarves. However, the strict respect of traditions does not prevent the runic priests from selectively adding information to their chronicles. Thus, the origin of the Bergrisar - the Sulphur Golem workers - is one of the many stories that have sunk into the darkness of the centuries without leaving any trace.",
+		"faction": "highlands-town.04modern:highlands",
+		"level": 5,
+		"cost": {
+			"gold": 420
+		},
+		"speed": 5,
+		"hitPoints": 55,
+		"attack": 10,
+		"defense": 17,
+		"damage": {
+			"min": 10,
+			"max": 12
+		},
+		"doubleWide": true,
+		"fightValue": 817,
+		"aiValue": 909,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"nonLiving": {
+				"type": "NON_LIVING",
+				"description": "{Construct}\nImmune: poison, blind, Mind, Morale; no heals"
+			},
+			"mindImmunity": {
+				"type": "MIND_IMMUNITY"
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"unfettered": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "slow",
+				"description": "{Unfettered}\nImmune to all slowing effects."
+			},
+			"h7Unfettered": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7Unfettered",
+				"val": 0,
+				"hidden": true,
+				"description": "~"
+			},
+			"cast_h7AbN75Protect": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Protect",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Protect",
+				"description": "{Elemental Protection}\nOnce: doubles HP, takes 90% of damage to allies"
+			},
+			"casts_h7AbN75Protect": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Protect": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7N75ProtectEnd": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitC",
+				"val": 0,
+				"addInfo": {
+					"kind": "protect"
+				},
+				"stacking": "h7N75_protect",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7N75Vigor": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitB",
+				"val": 20,
+				"addInfo": {
+					"kind": "vigor",
+					"need": 10,
+					"stat": "defence"
+				},
+				"stacking": "h7N75_vigor",
+				"icon": "h7/abilities/h7N75Brazier",
+				"description": "{Living Brazier}\nHero 10+ Defense: +20% HP"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/SulphurGolem/battle.json",
+			"map": "h7/n75/SulphurGolem/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/SulphurGolem/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/SulphurGolem/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7FortressSulphurGolem_large.png",
+			"iconSmall": "h7/n75/icons/h7FortressSulphurGolem_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_lava_elemental_attack.ogg",
+			"defend": "h7/creature_lava_elemental_defend.ogg",
+			"wince": "h7/creature_lava_elemental_hit.ogg",
+			"killed": "h7/creature_lava_elemental_die.ogg",
+			"move": "h7/creature_lava_elemental_move_01.ogg"
+		},
+		"upgrades": [
+			"h7FortressVolcanicGolem"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7FortressVolcanicGolem": {
+		"name": {
+			"singular": "Volcanic Golem",
+			"plural": "Volcanic Golems"
+		},
+		"description": "The gradual expansion of Tor Myrdal causes a superstitious fear among many Dwarves, which is in fact linked to the activity of Bergrisar. In the distant past, the first king of the Stone Halls secured their support for the construction of a new capital, but he did not fulfil his part of the contract. In response, the Volcanic Golems continue to work and expand the city until they receive their payment. As the tireless creatures dig deeper and deeper, the old dwarves begin to seriously fear that one day Bergrisar may reach the vast oceans of magma and use them to flood the underground part of the capital.",
+		"faction": "highlands-town.04modern:highlands",
+		"level": 5,
+		"cost": {
+			"gold": 560
+		},
+		"speed": 6,
+		"hitPoints": 66,
+		"attack": 12,
+		"defense": 19,
+		"damage": {
+			"min": 10,
+			"max": 13
+		},
+		"doubleWide": true,
+		"fightValue": 979,
+		"aiValue": 1176,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"nonLiving": {
+				"type": "NON_LIVING",
+				"description": "{Construct}\nImmune: poison, blind, Mind, Morale; no heals"
+			},
+			"mindImmunity": {
+				"type": "MIND_IMMUNITY"
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"unfettered": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "slow",
+				"description": "{Unfettered}\nImmune to all slowing effects."
+			},
+			"h7Unfettered": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7Unfettered",
+				"val": 0,
+				"hidden": true,
+				"description": "~"
+			},
+			"cast_h7AbN75Protect": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Protect",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Protect",
+				"description": "{Elemental Protection}\nOnce: doubles HP, takes 90% of damage to allies"
+			},
+			"casts_h7AbN75Protect": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Protect": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7N75ProtectEnd": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitC",
+				"val": 0,
+				"addInfo": {
+					"kind": "protect"
+				},
+				"stacking": "h7N75_protect",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7N75Vigor": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitB",
+				"val": 20,
+				"addInfo": {
+					"kind": "vigor",
+					"need": 10,
+					"stat": "defence"
+				},
+				"stacking": "h7N75_vigor",
+				"icon": "h7/abilities/h7N75Brazier",
+				"description": "{Living Brazier}\nHero 10+ Defense: +20% HP; Eruption weakens foes"
+			},
+			"h7N75Erupt": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Trait",
+				"val": 0,
+				"addInfo": {
+					"kind": "erupt",
+					"min": 4,
+					"max": 5,
+					"turns": 2
+				},
+				"stacking": "h7N75_erupt",
+				"icon": "h7/abilities/h7N75Erupt",
+				"description": "{Eruption}\nNo melee: 4-5 Fire per unit to non-caster foes"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/VolcanicGolem/battle.json",
+			"map": "h7/n75/VolcanicGolem/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/VolcanicGolem/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/VolcanicGolem/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7FortressVolcanicGolem_large.png",
+			"iconSmall": "h7/n75/icons/h7FortressVolcanicGolem_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_lava_elemental_attack.ogg",
+			"defend": "h7/creature_lava_elemental_defend.ogg",
+			"wince": "h7/creature_lava_elemental_hit.ogg",
+			"killed": "h7/creature_lava_elemental_die.ogg",
+			"move": "h7/creature_lava_elemental_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralRuneGolem": {
+		"name": {
+			"singular": "Rune Golem",
+			"plural": "Rune Golems"
+		},
+		"description": "Dwarves as blacksmiths appreciated the artistry of golems. When the wizards managed to recreate the golems of the Shantiri era, the Dwarves wanted such powerful weapons themselves. After many attempts, they finally managed to create what they wanted. Combining the skills of blacksmithing and runes, they created Arkhat's eternal fire-powered armor, powered by a myriad of runes that the construct itself can use.",
+		"faction": "highlands-town.04modern:highlands",
+		"level": 7,
+		"cost": {
+			"gold": 2830,
+			"sulfur": 4
+		},
+		"speed": 6,
+		"hitPoints": 295,
+		"attack": 10,
+		"defense": 30,
+		"damage": {
+			"min": 38,
+			"max": 48
+		},
+		"doubleWide": true,
+		"fightValue": 4784,
+		"aiValue": 6543,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"fullRange": {
+				"type": "NO_DISTANCE_PENALTY",
+				"description": "{Full Range}\nNo ranged distance penalty."
+			},
+			"nonLiving": {
+				"type": "NON_LIVING",
+				"description": "{Construct}\nImmune: poison, blind, Mind, Morale; no heals"
+			},
+			"mindImmunity": {
+				"type": "MIND_IMMUNITY"
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"steelShell": {
+				"type": "NEGATIVE_EFFECTS_IMMUNITY",
+				"subtype": "any",
+				"icon": "h7/abilities/h7N75Steel",
+				"description": "{Steel Shell}\nImmune to harmful spells; -15% attack damage"
+			},
+			"steelShellArmor": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"subtype": "damageTypeAll",
+				"val": 15,
+				"hidden": true
+			},
+			"cast_h7AbN75Ram": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Ram",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Ram",
+				"description": "{Piercing Ram}\nOnce: 30-35 Earth per unit along a whole line"
+			},
+			"casts_h7AbN75Ram": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Ram": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7N75Runes": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Elite",
+				"val": 0,
+				"addInfo": {
+					"kind": "runes",
+					"max": 5
+				},
+				"stacking": "h7N75_runes",
+				"icon": "h7/abilities/h7N75Runes",
+				"description": "{Runic Might}\n+1 Atk/Def per rune to 2-hex allies, up to 5"
+			},
+			"h7N75RunerMark": {
+				"type": "H7_N75_RUNER_H7C",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/RuneGolem/battle.json",
+			"map": "h7/n75/RuneGolem/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/RuneGolem/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/RuneGolem/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralRuneGolem_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralRuneGolem_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 82,
+					"upperY": -83,
+					"middleX": 100,
+					"middleY": -60,
+					"lowerX": 36,
+					"lowerY": -65
+				},
+				"attackClimaxFrame": 4,
+				"projectile": "h7/projectiles/h7N75RuneBolt.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_golem_attack.ogg",
+			"shoot": "h7/creature_colossus_attack_ranged_01.ogg",
+			"defend": "h7/creature_golem_defend.ogg",
+			"wince": "h7/creature_golem_hit.ogg",
+			"killed": "h7/creature_golem_die.ogg",
+			"move": "h7/creature_golem_move.ogg"
+		},
+		"shots": 24,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralRunicMatriarch": {
+		"name": {
+			"singular": "Runic Matriarch",
+			"plural": "Runic Matriarchs"
+		},
+		"description": "The Runic Matriarch is to the Rune Priests what the Dis are to Dwarven warriors. Thanks to the powerful markings carved on the body, when a Rune Priest dies in battle for Arkhat, his soul may rise as a Runic Matriarch. This powerful spirit has all the rune spells that the priest used during his lifetime. She can use them freely during the battle, supporting the remaining priests in the fight.",
+		"faction": "highlands-town.04modern:highlands",
+		"level": 6,
+		"cost": {
+			"gold": 1635,
+			"ore": 2
+		},
+		"speed": 7,
+		"hitPoints": 119,
+		"attack": 24,
+		"defense": 18,
+		"damage": {
+			"min": 18,
+			"max": 27
+		},
+		"doubleWide": false,
+		"fightValue": 1960,
+		"aiValue": 2300,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"immAir": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "air",
+				"val": 50,
+				"description": "{Air Immunity}\nImmune to Air curses; half Air damage."
+			},
+			"h7SchoolImmunity_air": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "air"
+				},
+				"stacking": "h7SchoolImmunity_air",
+				"hidden": true,
+				"description": "~"
+			},
+			"cast_h7AbN75Tempest": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Tempest",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Tempest",
+				"description": "{Elemental Storm}\nOnce: Air damage in 2 rows; grounds flyers"
+			},
+			"casts_h7AbN75Tempest": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Tempest": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"cast_h7AbN75Gust": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Gust",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Gust",
+				"description": "{Air Manipulation}\nOnce: Air damage of one attack, pushes foe back"
+			},
+			"casts_h7AbN75Gust": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Gust": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/RunicMatriarch/battle.json",
+			"map": "h7/n75/RunicMatriarch/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/RunicMatriarch/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/RunicMatriarch/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralRunicMatriarch_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralRunicMatriarch_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 59,
+					"upperY": -89,
+					"middleX": 69,
+					"middleY": -67,
+					"lowerX": 13,
+					"lowerY": -50
+				},
+				"attackClimaxFrame": 5,
+				"projectile": "h7/projectiles/h7N75Gale.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_dis_attack.ogg",
+			"shoot": "h7/creature_rune_priest_attack_ranged.ogg",
+			"defend": "h7/creature_dis_defend.ogg",
+			"wince": "h7/creature_dis_hit.ogg",
+			"killed": "h7/creature_dis_die.ogg",
+			"move": "h7/creature_rune_priest_move_01.ogg"
+		},
+		"shots": 20,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
 	}
 }

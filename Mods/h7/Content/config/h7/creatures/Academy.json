@@ -4045,5 +4045,1018 @@
 				]
 			}
 		]
+	},
+	"h7AcademySpiritElemental": {
+		"name": {
+			"singular": "Spirit Elemental",
+			"plural": "Spirit Elementals"
+		},
+		"description": "In the first few classes, it is necessary for the future mages of House Anima to know the nature of the Spirit Elementals and their behaviour. These mischievous beings are known to be manifestations of the Seventh Dragon's inquisitive mind and are always seeking to learn new things, but for most Silver League mages they are a source of endless annoyance. Closely tied to the material world and the plane of magic, they love to alter the structure of spells, which sometimes leads to unexpected results.",
+		"faction": "tower",
+		"level": 6,
+		"cost": {
+			"gold": 900
+		},
+		"speed": 7,
+		"hitPoints": 76,
+		"attack": 16,
+		"defense": 14,
+		"damage": {
+			"min": 14,
+			"max": 20
+		},
+		"doubleWide": true,
+		"fightValue": 1280,
+		"aiValue": 1512,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7N75Amplify": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Trait",
+				"val": 15,
+				"addInfo": {
+					"kind": "amplify"
+				},
+				"stacking": "h7N75_amplify",
+				"icon": "h7/abilities/h7N75Amplify",
+				"description": "{Magical Boost}\nAllied spellcasting creatures deal +15% damage"
+			},
+			"h7N75AmpMark": {
+				"type": "H7_N75_AMPLIFIER_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"h7N75Purify": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitB",
+				"val": 0,
+				"addInfo": {
+					"kind": "purify"
+				},
+				"stacking": "h7N75_purify",
+				"icon": "h7/abilities/h7N75Purify",
+				"description": "{Magical Purification}\nEach round, ally casters shed one harmful spell"
+			},
+			"h7N75Restore": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitC",
+				"val": 14,
+				"addInfo": {
+					"kind": "restore",
+					"need": 10
+				},
+				"stacking": "h7N75_restore",
+				"icon": "h7/abilities/h7N75Restore",
+				"description": "{Magical Recovery}\nHero 10+ Power: heals ally casters 14 per unit"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/SpiritElemental/battle.json",
+			"map": "h7/n75/SpiritElemental/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/SpiritElemental/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/SpiritElemental/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7AcademySpiritElemental_large.png",
+			"iconSmall": "h7/n75/icons/h7AcademySpiritElemental_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_rakshasa_attack.ogg",
+			"defend": "h7/creature_rakshasa_basic_defend.ogg",
+			"wince": "h7/creature_rakshasa_hit.ogg",
+			"killed": "h7/creature_rakshasa_basic_die.ogg",
+			"move": "h7/creature_shadow_panther_move_01.ogg"
+		},
+		"upgrades": [
+			"h7AcademySpiritMystic"
+		],
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h7AcademySpiritMystic": {
+		"name": {
+			"singular": "Spirit Mystic",
+			"plural": "Spirit Mystics"
+		},
+		"description": "To the average person, the Spirit Mystic that accompanies the wizard seems like an exotic pet, but only the master knows the true capabilities of his pet. The training of Mystics requires a great deal of patience, which is why only a few mages are willing to risk their time to discover the potential of these rebellious inhabitants of the Plane of Magic. When the excessive curiosity of the Spirit Mystic is successfully harnessed and directed in the right direction, it becomes an invaluable assistant in the study of the secrets of magic for any mage.",
+		"faction": "tower",
+		"level": 6,
+		"cost": {
+			"gold": 1170
+		},
+		"speed": 8,
+		"hitPoints": 98,
+		"attack": 17,
+		"defense": 15,
+		"damage": {
+			"min": 16,
+			"max": 22
+		},
+		"doubleWide": true,
+		"fightValue": 1598,
+		"aiValue": 1887,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"h7N75Amplify": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Trait",
+				"val": 15,
+				"addInfo": {
+					"kind": "amplify"
+				},
+				"stacking": "h7N75_amplify",
+				"icon": "h7/abilities/h7N75Amplify",
+				"description": "{Magical Boost}\nAllied spellcasting creatures deal +15% damage"
+			},
+			"h7N75AmpMark": {
+				"type": "H7_N75_AMPLIFIER_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"h7N75Purify": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitB",
+				"val": 0,
+				"addInfo": {
+					"kind": "purify"
+				},
+				"stacking": "h7N75_purify",
+				"icon": "h7/abilities/h7N75Purify",
+				"description": "{Magical Purification}\nEach round, ally casters shed one harmful spell"
+			},
+			"h7N75Restore": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitC",
+				"val": 14,
+				"addInfo": {
+					"kind": "restore",
+					"need": 10
+				},
+				"stacking": "h7N75_restore",
+				"icon": "h7/abilities/h7N75Restore",
+				"description": "{Magical Recovery}\nHero 10+ Power: heals ally casters 14 per unit"
+			},
+			"h7N75Deflect": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75TraitD",
+				"val": 3,
+				"addInfo": {
+					"kind": "deflect"
+				},
+				"stacking": "h7N75_deflect",
+				"icon": "h7/abilities/h7N75Deflect",
+				"description": "{Magical Deflection}\nHits back at casters, strips one blessing"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/SpiritMystic/battle.json",
+			"map": "h7/n75/SpiritMystic/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/SpiritMystic/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/SpiritMystic/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7AcademySpiritMystic_large.png",
+			"iconSmall": "h7/n75/icons/h7AcademySpiritMystic_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_rakshasa_attack.ogg",
+			"defend": "h7/creature_rakshasa_basic_defend.ogg",
+			"wince": "h7/creature_rakshasa_hit.ogg",
+			"killed": "h7/creature_rakshasa_basic_die.ogg",
+			"move": "h7/creature_shadow_panther_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50,
+					50
+				]
+			}
+		]
+	},
+	"h7NeutralShantiriGuardian": {
+		"name": {
+			"singular": "Shantiri Guardian",
+			"plural": "Shantiri Guardians"
+		},
+		"description": "The Shantiri were open people. However, their magicians had their secrets. Many of them, in order to hide them from the world, produced a special magical armor with which they chained their souls. When the mage's body died, the soul fueled the guardian's armor to keep the secrets of this ancient nation forever.",
+		"faction": "tower",
+		"level": 7,
+		"cost": {
+			"gold": 2830,
+			"crystal": 4
+		},
+		"speed": 11,
+		"hitPoints": 281,
+		"attack": 18,
+		"defense": 24,
+		"damage": {
+			"min": 48,
+			"max": 55
+		},
+		"doubleWide": true,
+		"fightValue": 4573,
+		"aiValue": 6254,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"nonLiving": {
+				"type": "NON_LIVING",
+				"description": "{Construct}\nImmune: poison, blind, Mind, Morale; no heals"
+			},
+			"mindImmunity": {
+				"type": "MIND_IMMUNITY"
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"h7N75Prayer": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Elite",
+				"val": 9,
+				"addInfo": {
+					"kind": "prayer"
+				},
+				"stacking": "h7N75_prayer",
+				"icon": "h7/abilities/h7N75Prayer",
+				"description": "{Shantiri Prayer}\nEach round, ally constructs repair 9 HP per unit"
+			},
+			"cast_h7AbN75Radiance": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Radiance",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Radiance",
+				"description": "{Solar Radiance}\nOnce: Light blast; foes take +50% spell damage"
+			},
+			"casts_h7AbN75Radiance": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Radiance": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/ShantiriGuardian/battle.json",
+			"map": "h7/n75/ShantiriGuardian/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/ShantiriGuardian/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/ShantiriGuardian/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralShantiriGuardian_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralShantiriGuardian_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h7/creature_colossus_attack_01.ogg",
+			"defend": "h7/creature_colossus_defend_01.ogg",
+			"wince": "h7/creature_colossus_hit_01.ogg",
+			"killed": "h7/creature_colossus_die_01.ogg",
+			"move": "h7/creature_colossus_move_01.ogg"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h7NeutralAnoukis": {
+		"name": {
+			"singular": "Anoukis",
+			"plural": "Anoukis"
+		},
+		"description": "Only blade dancers who excel in both magic and martial arts earn the name of Anoukis. Aside from constant meditation sessions, they also keep their flexible bodies in good shape by training young generations of future knife dancers. Their battle dances are said to be the most beautiful, but they rarely show those skills on the battlefield. After many years of honing their abilities, the Anoukis can create dozens of invisible throwing knives from magical energy with an innocent flutter of eyelashes. Slowed down by sudden sharp pain, their victims become easy targets for other troops and even if some persistent enemy manages to engage in close combat with an Anoukis, she will simply absorb his life force and transfer it to the wounded ally, using the ancient Shantiri arts.",
+		"faction": "tower",
+		"level": 6,
+		"cost": {
+			"gold": 1635,
+			"ore": 2
+		},
+		"speed": 9,
+		"hitPoints": 122,
+		"attack": 24,
+		"defense": 18,
+		"damage": {
+			"min": 20,
+			"max": 27
+		},
+		"doubleWide": false,
+		"fightValue": 2548,
+		"aiValue": 2991,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h7PrimeImmunity": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7PrimeImmunity",
+				"val": 50,
+				"icon": "h7/abilities/h7PrimeImmunity",
+				"description": "{Prime Immunity}\nImmune to Prime curses; half Prime damage."
+			},
+			"h7PrimeImmunityMark": {
+				"type": "H7_PRIME_IMMUNITY_H7C",
+				"hidden": true,
+				"val": 50
+			},
+			"cast_h7AbN75Blockade": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Blockade",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Blockade",
+				"description": "{Blockade}\nOnce: hurts and slows level 4-6 foes"
+			},
+			"casts_h7AbN75Blockade": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Blockade": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"cast_h7AbN75Embalm": {
+				"type": "SPELLCASTER",
+				"subtype": "h7AbN75Embalm",
+				"val": 0,
+				"icon": "h7/abilities/h7N75Embalm",
+				"description": "{Embalming}\nAfter damage: raises an ally until next round"
+			},
+			"casts_h7AbN75Embalm": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h7AbN75Embalm": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h7N75embalm": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7N75Elite",
+				"val": 0,
+				"addInfo": {
+					"kind": "embalm"
+				},
+				"stacking": "h7N75_embalm",
+				"hidden": true,
+				"description": "~"
+			}
+		},
+		"graphics": {
+			"animation": "h7/n75/Anoukis/battle.json",
+			"map": "h7/n75/Anoukis/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/n75/Anoukis/map/atkL.png",
+			"mapAttackFromRight": "h7/n75/Anoukis/map/atkR.png",
+			"iconLarge": "h7/n75/icons/h7NeutralAnoukis_large.png",
+			"iconSmall": "h7/n75/icons/h7NeutralAnoukis_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 23,
+					"upperY": -93,
+					"middleX": 36,
+					"middleY": -71,
+					"lowerX": 24,
+					"lowerY": -67
+				},
+				"attackClimaxFrame": 5,
+				"projectile": "h7/projectiles/h7N75Knife.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_apprentice_attack.ogg",
+			"shoot": "h7/creature_apprentice_attack_ranged.ogg",
+			"defend": "h7/creature_apprentice_defend.ogg",
+			"wince": "h7/creature_apprentice_hit.ogg",
+			"killed": "h7/creature_apprentice_die.ogg",
+			"move": "h7/creature_apprentice_move.ogg"
+		},
+		"shots": 20,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"description": "{Siege Shooter}\nNo damage penalty over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"description": "{Sharpshooter}\nNo ranged distance penalty"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
 	}
 }

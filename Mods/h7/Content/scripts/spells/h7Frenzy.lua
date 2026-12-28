@@ -64,7 +64,7 @@ function Script:apply(mechanics, server, target)
 				local diff = unit:getAttack(false) + mod - victim:getDefense(false)
 				local factor
 				if diff > 0 then
-					factor = 1 + 0.05 * math.min(diff, 60)
+					factor = 1 + 0.05 * math.min(diff, 100)
 				else
 					factor = 1 - 0.025 * math.min(-diff, 28)
 				end
@@ -147,7 +147,7 @@ function Script:getHealthChange(mechanics, spellTarget)
 				local diff = unit:getAttack(false) + mod - victim:getDefense(false)
 				local factor
 				if diff > 0 then
-					factor = 1 + 0.05 * math.min(diff, 60)
+					factor = 1 + 0.05 * math.min(diff, 100)
 				else
 					factor = 1 - 0.025 * math.min(-diff, 28)
 				end

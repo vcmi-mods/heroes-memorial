@@ -43,7 +43,7 @@ function Script:transformTarget(mechanics, aimPoint, spellTarget)
 			end)
 		end
 		if unit and self:isValidTarget(mechanics, unit) and self:isReceptive(mechanics, unit) and mechanics:ownerMatches(unit) then
-			table.insert(result, { unit = unit })
+			return { { unit = unit } } -- take only one stack: for the hover preview the engine passes the same corpse once by hex and once by unit
 		end
 	end
 	return result
