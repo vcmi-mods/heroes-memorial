@@ -913,7 +913,7 @@
 			"h5Taunt": {
 				"type": "H5_TAUNT_H5C",
 				"val": 1,
-				"description": "{Taunt}\nMay take attacks aimed\nat adjacent allies"
+				"description": "{Taunt}\nAbout 25%: takes attacks\naimed at adjacent allies\n(likelier with more total health)"
 			},
 			"h5TauntWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2887,7 +2887,7 @@
 					"FL",
 					"FR"
 				],
-				"description": "{Shattering Strike}\nHits a 2x2 area; may reset\nATB; can attack walls"
+				"description": "{Shattering Strike}\nHits a 2x2 area and walls;\nabout 20%: target loses its\nturn if still due"
 			},
 			"h5CrushingBlow": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3973,7 +3973,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Brutality}\nMelee may strike twice"
+				"description": "{Brutality}\nMelee, about 20%: strike twice\n(likelier with more total health)"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",

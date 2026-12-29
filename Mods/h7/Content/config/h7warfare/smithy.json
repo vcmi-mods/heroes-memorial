@@ -20,7 +20,7 @@
 						"MILITARY"
 					]
 				},
-				"description": "{H7 Memorial Blacksmith}\n\nA blacksmith in memory of H7. It is guarded by a great army of level 1-7 creatures from one H7 faction. After defeating the guards, a hero with at least Basic Artillery, Engineering or First Aid can claim the marker for the matching slot here: from then on, at the start of combat, the hero's original war machines are replaced by H7 Warfare Units of this faction (Artillery: Ballista and Ammo Cart slots; Engineering: Catapult slot; First Aid: First Aid Tent slot).\nLevel: 2 with Basic, 3 with Advanced, 4 with Expert in the matching skill; 5 with Artillery, Engineering and First Aid all together (the Undead King's Reaper Arts counts as having all three). Come back to claim more after learning a new skill.",
+				"description": "{H7 Memorial Blacksmith}\n\nA blacksmith in memory of H7. It is guarded by a great army of level 1-7 creatures from one H7 faction. After defeating the guards, a hero with at least Basic Artillery, Engineering or First Aid can claim the marker for the matching slot here: from then on, at the start of combat, the hero's original war machines are replaced by H7 Warfare Units of this faction (Artillery: Ballista and Ammo Cart slots; Engineering: Catapult slot; First Aid: First Aid Tent slot).\nLevel: 2 with Basic, 3 with Advanced, 4 with Expert in the matching skill; 5 with Artillery, Engineering and First Aid all together (the Undead King's Reaper Arts counts as having all three). Come back to claim more after learning a new skill. A Cove hero without an Ammo Cart receives one for free when claiming; if it is destroyed, come back for another.",
 				"visitMode": "unlimited",
 				"selectMode": "selectAll",
 				"onEmptyMessage": "{H7 Memorial Blacksmith}\n\nYou need at least Basic Artillery, Engineering or First Aid to claim a Warfare Unit marker here.",
@@ -374,13 +374,13 @@
 								}
 							]
 						},
-						"message": "{H7 Memorial Blacksmith}\nOnly heroes of the ten H7 factions (Haven, Academy, Necropolis, Stronghold, Sylvan, Dungeon, Fortress, Inferno, Sanctuary, Conflux) can swap in their own faction's warfare units, and your hero belongs to none of these ten."
+						"message": "{H7 Memorial Blacksmith}\nOnly heroes of the eleven H7 factions (Haven, Academy, Necropolis, Stronghold, Sylvan, Dungeon, Fortress, Inferno, Sanctuary, Conflux, Cove) can swap in their own faction's warfare units, and your hero belongs to none of these eleven."
 					},
 					{
 						"appearChance": {
 							"dice": 1,
 							"min": 0,
-							"max": 10
+							"max": 9
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -419,8 +419,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 10,
-							"max": 20
+							"min": 9,
+							"max": 18
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -459,8 +459,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 20,
-							"max": 30
+							"min": 18,
+							"max": 27
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -499,8 +499,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 30,
-							"max": 40
+							"min": 27,
+							"max": 36
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -539,8 +539,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 40,
-							"max": 50
+							"min": 36,
+							"max": 45
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -579,8 +579,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 50,
-							"max": 60
+							"min": 45,
+							"max": 55
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -619,8 +619,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 60,
-							"max": 70
+							"min": 55,
+							"max": 64
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -694,8 +694,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 70,
-							"max": 80
+							"min": 64,
+							"max": 73
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -766,8 +766,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 80,
-							"max": 90
+							"min": 73,
+							"max": 82
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -841,8 +841,8 @@
 					{
 						"appearChance": {
 							"dice": 1,
-							"min": 90,
-							"max": 100
+							"min": 82,
+							"max": 91
 						},
 						"limiter": {
 							"heroLevel": 999
@@ -874,6 +874,101 @@
 							},
 							{
 								"type": "heroes-memorial.h7:h7NeutralFirebird",
+								"amount": 3
+							}
+						]
+					},
+					{
+						"limiter": {
+							"heroLevel": 999,
+							"anyOf": [
+								{
+									"secondary": {
+										"artillery": 1
+									}
+								},
+								{
+									"secondary": {
+										"ballistics": 1
+									}
+								},
+								{
+									"secondary": {
+										"firstAid": 1
+									}
+								}
+							]
+						},
+						"bonuses": [
+							{
+								"type": "heroes-memorial.h7:H7_WARFARE_MARK_H7C",
+								"stacking": "h7WfFaction",
+								"val": 11,
+								"duration": "PERMANENT",
+								"hidden": true
+							}
+						],
+						"message": "{H7 Memorial Blacksmith}\nYour hero is of the Cove: at the start of combat you switch to the Cove's H7 Warfare Units — Pirate Cannon (Ammo Cart slot), Haven Catapult (Catapult slot) (the Ballista and First Aid Tent slots keep the original machines).\nThe cannon only takes the field if you have an Ammo Cart; only the ordinary cart counts, an upgraded one still supplies ammunition but is not replaced."
+					},
+					{
+						"limiter": {
+							"heroLevel": 999,
+							"noneOf": [
+								{
+									"artifacts": [
+										"core:ammoCart"
+									]
+								}
+							],
+							"anyOf": [
+								{
+									"secondary": {
+										"artillery": 1
+									}
+								}
+							]
+						},
+						"artifacts": [
+							"core:ammoCart"
+						],
+						"message": "{H7 Memorial Blacksmith}\nYour hero has no ordinary Ammo Cart: if the slot is empty, the blacksmith gives you one for free, and at the start of combat it is replaced by the Pirate Cannon."
+					},
+					{
+						"appearChance": {
+							"dice": 1,
+							"min": 91,
+							"max": 100
+						},
+						"limiter": {
+							"heroLevel": 999
+						},
+						"guards": [
+							{
+								"type": "heroes-memorial.h7:h7CoveBuccaneer",
+								"amount": 48
+							},
+							{
+								"type": "heroes-memorial.h7:h7CoveFishShoal",
+								"amount": 27
+							},
+							{
+								"type": "heroes-memorial.h7:h7CoveCabinBoy",
+								"amount": 20
+							},
+							{
+								"type": "heroes-memorial.h7:h7CoveCannoneer",
+								"amount": 14
+							},
+							{
+								"type": "heroes-memorial.h7:h7CoveTamedCrab",
+								"amount": 10
+							},
+							{
+								"type": "heroes-memorial.h7:h7CoveHarpooner",
+								"amount": 7
+							},
+							{
+								"type": "heroes-memorial.h7:h7CoveTentacleHorror",
 								"amount": 3
 							}
 						]

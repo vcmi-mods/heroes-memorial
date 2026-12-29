@@ -29,13 +29,14 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	local hexes = L.hexTable(battle)
 	local seen = { [unit:unitID()] = true, [target:unitID()] = true }
 	local hit = {}
-	for k = 1, n + 20 do
+	for k = self.behind and n + 1 or 1, n + 20 do
+		if self.max and #hit >= self.max then break end
 		local idx = L.lineIndex(from, to, k)
 		if idx == nil then break end
 		local h = hexes[idx]
 		if h ~= nil then
 			local u = battle:getUnitByPos(h, true)
-			if u ~= nil and not seen[u:unitID()] and L.damageable(u) then
+			if u ~= nil and not seen[u:unitID()] and L.damageable(u) and not (self.behind and u:getSide() == unit:getSide()) then
 				seen[u:unitID()] = true
 				table.insert(hit, u)
 			end
@@ -44,9 +45,17 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	if #hit == 0 then return end
 
 	local fire = self.fire == true
+	local more = 0   -- Artillery: the engine doubles the main target with two bonuses (chance and percentage), the subtype is the creature
+	local chance = 0
+	if self.artillery then
+		local key = unit:getCreature():getJsonKey()
+		chance = unit:getBonusesValue({ type = "BONUS_DAMAGE_CHANCE", subtype = key }) or 0
+		more = unit:getBonusesValue({ type = "BONUS_DAMAGE_PERCENTAGE", subtype = key }) or 0
+	end
 	for _, u in ipairs(hit) do
 		if u:isAlive() then
 			local dmg = L.attackDamage(server, unit, u, half and 50 or 100, true)
+			if more > 0 and L.roll(server, battle, unit, chance) then dmg = math.floor(dmg * (100 + more) / 100) end
 			if fire then dmg = L.schoolDamage(u, dmg, "fire") end
 			if dmg > 0 then
 				local dealt, killed = L.hit(server, battle, u, dmg, fire and "h7/fx/h7FireImpact" or "h7/fx/h7PiercingBeam", "")

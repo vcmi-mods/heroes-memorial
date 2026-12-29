@@ -1,0 +1,1787 @@
+// Exchanges and warfare units for the Cove of Horn of the Abyss
+{
+	"heroes-memorial.h7:h7MemorialSwapHigh": {
+		"types": {
+			"h7MemorialSwapHigh": {
+				"rewards": {
+					"appendItems": [
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:nymph",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:nymph": "heroes-memorial.h7:h7CoveBuccaneer"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveBuccaneer",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveBuccaneer": "hota.cove:nymph"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:oceanid",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:oceanid": "heroes-memorial.h7:h7CovePirate"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CovePirate",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CovePirate": "hota.cove:oceanid"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:crewmate",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:crewmate": "heroes-memorial.h7:h7CoveFishShoal"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveFishShoal",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveFishShoal": "hota.cove:crewmate"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seaman",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seaman": "heroes-memorial.h7:h7CovePiranhaShoal"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CovePiranhaShoal",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CovePiranhaShoal": "hota.cove:seaman"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:pirate",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:pirate": "heroes-memorial.h7:h7CoveCabinBoy"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveCabinBoy",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveCabinBoy": "hota.cove:pirate"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:corsair",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:corsair": "heroes-memorial.h7:h7CoveSeaCommander"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveSeaCommander",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveSeaCommander": "hota.cove:corsair"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:stormbird",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:stormbird": "heroes-memorial.h7:h7CoveCannoneer"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveCannoneer",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveCannoneer": "hota.cove:stormbird"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:ayssid",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:ayssid": "heroes-memorial.h7:h7CoveMasterGunner"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveMasterGunner",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveMasterGunner": "hota.cove:ayssid"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seaWitch",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seaWitch": "heroes-memorial.h7:h7CoveTamedCrab"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveTamedCrab",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveTamedCrab": "hota.cove:seaWitch"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:sorceress",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:sorceress": "heroes-memorial.h7:h7CoveRuthlessCrab"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveRuthlessCrab",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveRuthlessCrab": "hota.cove:sorceress"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:nix",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:nix": "heroes-memorial.h7:h7CoveHarpooner"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveHarpooner",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveHarpooner": "hota.cove:nix"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:nix",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:nix": "heroes-memorial.h7:h7CoveReefDevourer"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveReefDevourer",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveReefDevourer": "hota.cove:nix"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:nixWarrior",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:nixWarrior": "heroes-memorial.h7:h7CoveRuthlessHarpooner"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:nixWarrior",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:nixWarrior": "heroes-memorial.h7:h7CoveReefFury"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveRuthlessHarpooner",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveRuthlessHarpooner": "hota.cove:nixWarrior"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveReefFury",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveReefFury": "hota.cove:nixWarrior"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seaserpent",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seaserpent": "heroes-memorial.h7:h7CoveTentacleHorror"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveTentacleHorror",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveTentacleHorror": "hota.cove:seaserpent"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seaserpent",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seaserpent": "heroes-memorial.h7:h7CoveGiantOctopus"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveGiantOctopus",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveGiantOctopus": "hota.cove:seaserpent"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:haspid",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:haspid": "heroes-memorial.h7:h7CoveElderTentacle"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:haspid",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:haspid": "heroes-memorial.h7:h7NeutralKraken"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveElderTentacle",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveElderTentacle": "hota.cove:haspid"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7NeutralKraken",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7NeutralKraken": "hota.cove:haspid"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:corsair",
+										"amount": 1
+									}
+								],
+								"resources": {
+									"gold": 100
+								},
+								"noneOf": [
+									{
+										"creatures": [
+											{
+												"type": "hota.cove:corsair",
+												"amount": 5
+											}
+										],
+										"resources": {
+											"gold": 500
+										}
+									}
+								]
+							},
+							"takenCreatures": [
+								{
+									"type": "hota.cove:corsair",
+									"amount": 1
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 1
+								}
+							],
+							"resources": {
+								"gold": -100
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.pay.1.100gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:corsair",
+										"amount": 5
+									}
+								],
+								"resources": {
+									"gold": 500
+								},
+								"noneOf": [
+									{
+										"creatures": [
+											{
+												"type": "hota.cove:corsair",
+												"amount": 20
+											}
+										],
+										"resources": {
+											"gold": 2000
+										}
+									}
+								]
+							},
+							"takenCreatures": [
+								{
+									"type": "hota.cove:corsair",
+									"amount": 5
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 5
+								}
+							],
+							"resources": {
+								"gold": -500
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.pay.5.500gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:corsair",
+										"amount": 20
+									}
+								],
+								"resources": {
+									"gold": 2000
+								}
+							},
+							"takenCreatures": [
+								{
+									"type": "hota.cove:corsair",
+									"amount": 20
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 20
+								}
+							],
+							"resources": {
+								"gold": -2000
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.pay.20.2000gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seadog",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seadog": "hota.cove:corsair"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveSeaCommander",
+										"amount": 1
+									}
+								],
+								"resources": {
+									"gold": 70
+								},
+								"noneOf": [
+									{
+										"creatures": [
+											{
+												"type": "heroes-memorial.h7:h7CoveSeaCommander",
+												"amount": 5
+											}
+										],
+										"resources": {
+											"gold": 350
+										}
+									}
+								]
+							},
+							"takenCreatures": [
+								{
+									"type": "heroes-memorial.h7:h7CoveSeaCommander",
+									"amount": 1
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 1
+								}
+							],
+							"resources": {
+								"gold": -70
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.pay.1.70gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveSeaCommander",
+										"amount": 5
+									}
+								],
+								"resources": {
+									"gold": 350
+								},
+								"noneOf": [
+									{
+										"creatures": [
+											{
+												"type": "heroes-memorial.h7:h7CoveSeaCommander",
+												"amount": 20
+											}
+										],
+										"resources": {
+											"gold": 1400
+										}
+									}
+								]
+							},
+							"takenCreatures": [
+								{
+									"type": "heroes-memorial.h7:h7CoveSeaCommander",
+									"amount": 5
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 5
+								}
+							],
+							"resources": {
+								"gold": -350
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.pay.5.350gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveSeaCommander",
+										"amount": 20
+									}
+								],
+								"resources": {
+									"gold": 1400
+								}
+							},
+							"takenCreatures": [
+								{
+									"type": "heroes-memorial.h7:h7CoveSeaCommander",
+									"amount": 20
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 20
+								}
+							],
+							"resources": {
+								"gold": -1400
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.pay.20.1400gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seadog",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seadog": "heroes-memorial.h7:h7CoveSeaCommander"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapHigh.swap"
+						}
+					]
+				}
+			}
+		}
+	},
+	"heroes-memorial.h7:h7MemorialSwapMid": {
+		"types": {
+			"h7MemorialSwapMid": {
+				"rewards": {
+					"appendItems": [
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:nymph",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:nymph": "heroes-memorial.h7:h7CoveBuccaneer"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveBuccaneer",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveBuccaneer": "hota.cove:nymph"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:oceanid",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:oceanid": "heroes-memorial.h7:h7CovePirate"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CovePirate",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CovePirate": "hota.cove:oceanid"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:crewmate",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:crewmate": "heroes-memorial.h7:h7CoveFishShoal"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveFishShoal",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveFishShoal": "hota.cove:crewmate"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seaman",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seaman": "heroes-memorial.h7:h7CovePiranhaShoal"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CovePiranhaShoal",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CovePiranhaShoal": "hota.cove:seaman"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:pirate",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:pirate": "heroes-memorial.h7:h7CoveCabinBoy"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveCabinBoy",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveCabinBoy": "hota.cove:pirate"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:corsair",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:corsair": "heroes-memorial.h7:h7CoveSeaCommander"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveSeaCommander",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveSeaCommander": "hota.cove:corsair"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:stormbird",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:stormbird": "heroes-memorial.h7:h7CoveCannoneer"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveCannoneer",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveCannoneer": "hota.cove:stormbird"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:ayssid",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:ayssid": "heroes-memorial.h7:h7CoveMasterGunner"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveMasterGunner",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveMasterGunner": "hota.cove:ayssid"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seaWitch",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seaWitch": "heroes-memorial.h7:h7CoveTamedCrab"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveTamedCrab",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveTamedCrab": "hota.cove:seaWitch"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:sorceress",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:sorceress": "heroes-memorial.h7:h7CoveRuthlessCrab"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveRuthlessCrab",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveRuthlessCrab": "hota.cove:sorceress"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:corsair",
+										"amount": 1
+									}
+								],
+								"resources": {
+									"gold": 100
+								},
+								"noneOf": [
+									{
+										"creatures": [
+											{
+												"type": "hota.cove:corsair",
+												"amount": 5
+											}
+										],
+										"resources": {
+											"gold": 500
+										}
+									}
+								]
+							},
+							"takenCreatures": [
+								{
+									"type": "hota.cove:corsair",
+									"amount": 1
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 1
+								}
+							],
+							"resources": {
+								"gold": -100
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.pay.1.100gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:corsair",
+										"amount": 5
+									}
+								],
+								"resources": {
+									"gold": 500
+								},
+								"noneOf": [
+									{
+										"creatures": [
+											{
+												"type": "hota.cove:corsair",
+												"amount": 20
+											}
+										],
+										"resources": {
+											"gold": 2000
+										}
+									}
+								]
+							},
+							"takenCreatures": [
+								{
+									"type": "hota.cove:corsair",
+									"amount": 5
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 5
+								}
+							],
+							"resources": {
+								"gold": -500
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.pay.5.500gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:corsair",
+										"amount": 20
+									}
+								],
+								"resources": {
+									"gold": 2000
+								}
+							},
+							"takenCreatures": [
+								{
+									"type": "hota.cove:corsair",
+									"amount": 20
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 20
+								}
+							],
+							"resources": {
+								"gold": -2000
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.pay.20.2000gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seadog",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seadog": "hota.cove:corsair"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveSeaCommander",
+										"amount": 1
+									}
+								],
+								"resources": {
+									"gold": 70
+								},
+								"noneOf": [
+									{
+										"creatures": [
+											{
+												"type": "heroes-memorial.h7:h7CoveSeaCommander",
+												"amount": 5
+											}
+										],
+										"resources": {
+											"gold": 350
+										}
+									}
+								]
+							},
+							"takenCreatures": [
+								{
+									"type": "heroes-memorial.h7:h7CoveSeaCommander",
+									"amount": 1
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 1
+								}
+							],
+							"resources": {
+								"gold": -70
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.pay.1.70gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveSeaCommander",
+										"amount": 5
+									}
+								],
+								"resources": {
+									"gold": 350
+								},
+								"noneOf": [
+									{
+										"creatures": [
+											{
+												"type": "heroes-memorial.h7:h7CoveSeaCommander",
+												"amount": 20
+											}
+										],
+										"resources": {
+											"gold": 1400
+										}
+									}
+								]
+							},
+							"takenCreatures": [
+								{
+									"type": "heroes-memorial.h7:h7CoveSeaCommander",
+									"amount": 5
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 5
+								}
+							],
+							"resources": {
+								"gold": -350
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.pay.5.350gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveSeaCommander",
+										"amount": 20
+									}
+								],
+								"resources": {
+									"gold": 1400
+								}
+							},
+							"takenCreatures": [
+								{
+									"type": "heroes-memorial.h7:h7CoveSeaCommander",
+									"amount": 20
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 20
+								}
+							],
+							"resources": {
+								"gold": -1400
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.pay.20.1400gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seadog",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seadog": "heroes-memorial.h7:h7CoveSeaCommander"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapMid.swap"
+						}
+					]
+				}
+			}
+		}
+	},
+	"heroes-memorial.h7:h7MemorialSwapLow": {
+		"types": {
+			"h7MemorialSwapLow": {
+				"rewards": {
+					"appendItems": [
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:nymph",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:nymph": "heroes-memorial.h7:h7CoveBuccaneer"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveBuccaneer",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveBuccaneer": "hota.cove:nymph"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:oceanid",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:oceanid": "heroes-memorial.h7:h7CovePirate"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CovePirate",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CovePirate": "hota.cove:oceanid"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:crewmate",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:crewmate": "heroes-memorial.h7:h7CoveFishShoal"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveFishShoal",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveFishShoal": "hota.cove:crewmate"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seaman",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seaman": "heroes-memorial.h7:h7CovePiranhaShoal"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CovePiranhaShoal",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CovePiranhaShoal": "hota.cove:seaman"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:pirate",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:pirate": "heroes-memorial.h7:h7CoveCabinBoy"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveCabinBoy",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveCabinBoy": "hota.cove:pirate"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:corsair",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:corsair": "heroes-memorial.h7:h7CoveSeaCommander"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveSeaCommander",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"heroes-memorial.h7:h7CoveSeaCommander": "hota.cove:corsair"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:corsair",
+										"amount": 1
+									}
+								],
+								"resources": {
+									"gold": 100
+								},
+								"noneOf": [
+									{
+										"creatures": [
+											{
+												"type": "hota.cove:corsair",
+												"amount": 5
+											}
+										],
+										"resources": {
+											"gold": 500
+										}
+									}
+								]
+							},
+							"takenCreatures": [
+								{
+									"type": "hota.cove:corsair",
+									"amount": 1
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 1
+								}
+							],
+							"resources": {
+								"gold": -100
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.pay.1.100gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:corsair",
+										"amount": 5
+									}
+								],
+								"resources": {
+									"gold": 500
+								},
+								"noneOf": [
+									{
+										"creatures": [
+											{
+												"type": "hota.cove:corsair",
+												"amount": 20
+											}
+										],
+										"resources": {
+											"gold": 2000
+										}
+									}
+								]
+							},
+							"takenCreatures": [
+								{
+									"type": "hota.cove:corsair",
+									"amount": 5
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 5
+								}
+							],
+							"resources": {
+								"gold": -500
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.pay.5.500gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:corsair",
+										"amount": 20
+									}
+								],
+								"resources": {
+									"gold": 2000
+								}
+							},
+							"takenCreatures": [
+								{
+									"type": "hota.cove:corsair",
+									"amount": 20
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 20
+								}
+							],
+							"resources": {
+								"gold": -2000
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.pay.20.2000gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seadog",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seadog": "hota.cove:corsair"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveSeaCommander",
+										"amount": 1
+									}
+								],
+								"resources": {
+									"gold": 70
+								},
+								"noneOf": [
+									{
+										"creatures": [
+											{
+												"type": "heroes-memorial.h7:h7CoveSeaCommander",
+												"amount": 5
+											}
+										],
+										"resources": {
+											"gold": 350
+										}
+									}
+								]
+							},
+							"takenCreatures": [
+								{
+									"type": "heroes-memorial.h7:h7CoveSeaCommander",
+									"amount": 1
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 1
+								}
+							],
+							"resources": {
+								"gold": -70
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.pay.1.70gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveSeaCommander",
+										"amount": 5
+									}
+								],
+								"resources": {
+									"gold": 350
+								},
+								"noneOf": [
+									{
+										"creatures": [
+											{
+												"type": "heroes-memorial.h7:h7CoveSeaCommander",
+												"amount": 20
+											}
+										],
+										"resources": {
+											"gold": 1400
+										}
+									}
+								]
+							},
+							"takenCreatures": [
+								{
+									"type": "heroes-memorial.h7:h7CoveSeaCommander",
+									"amount": 5
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 5
+								}
+							],
+							"resources": {
+								"gold": -350
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.pay.5.350gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "heroes-memorial.h7:h7CoveSeaCommander",
+										"amount": 20
+									}
+								],
+								"resources": {
+									"gold": 1400
+								}
+							},
+							"takenCreatures": [
+								{
+									"type": "heroes-memorial.h7:h7CoveSeaCommander",
+									"amount": 20
+								}
+							],
+							"creatures": [
+								{
+									"type": "hota.cove:seadog",
+									"amount": 20
+								}
+							],
+							"resources": {
+								"gold": -1400
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.pay.20.1400gold"
+						},
+						{
+							"limiter": {
+								"creatures": [
+									{
+										"type": "hota.cove:seadog",
+										"amount": 1
+									}
+								]
+							},
+							"changeCreatures": {
+								"hota.cove:seadog": "heroes-memorial.h7:h7CoveSeaCommander"
+							},
+							"message": "@heroes-memorial.h7.memorial.swapLow.swap"
+						}
+					]
+				}
+			}
+		}
+	},
+	"heroes-memorial.h7:h7WarfareSmithy": {
+		"types": {
+			"h7WarfareSmithy": {
+				"rewards": {
+					"modify@11": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"hota.cove:captain",
+											"hota.cove:navigator"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@25": {
+						"limiter": {
+							"heroLevel": 0,
+							"heroClasses": [
+								"hota.cove:captain",
+								"hota.cove:navigator"
+							]
+						}
+					},
+					"modify@26": {
+						"limiter": {
+							"heroLevel": 0,
+							"heroClasses": [
+								"hota.cove:captain",
+								"hota.cove:navigator"
+							]
+						}
+					}
+				}
+			}
+		}
+	}
+}

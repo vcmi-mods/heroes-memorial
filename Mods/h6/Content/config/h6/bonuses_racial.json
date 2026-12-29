@@ -52,14 +52,14 @@
 	},
 	"H6_GATING_H6C": {
 		"creatureNature": true,
-		"description": "{Infernal Gate (H6)}\nUnder a hero: charges on attack, can be summoned (with Tears of Ashan, needs its Gating skill)",
+		"description": "{Infernal Gate}\nUnder a hero: charges on attack, can be summoned (with Tears of Ashan, needs its Gating skill)",
 		"graphics": {
 			"icon": "h6/abilities/rc_GatingI"
 		}
 	},
 	"H6_BLOODRAGE_H6C": {
 		"creatureNature": true,
-		"description": "{Blood Rage (H6)}\nUnder a hero: charges when hurt, enters Blood Rage each round (with Tears of Ashan, needs its Blood Rage skill)",
+		"description": "{Blood Rage}\nUnder a hero: charges when hurt, enters Blood Rage each round (with Tears of Ashan, needs its Blood Rage skill)",
 		"graphics": {
 			"icon": "h6/abilities/rc_BloodrageI"
 		}

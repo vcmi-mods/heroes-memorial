@@ -5499,8 +5499,8 @@
 	},
 	"h7ConfluxPhoenix": {
 		"name": {
-			"singular": "Phoenix",
-			"plural": "Phoenixes"
+			"singular": "Phoenix (H7)",
+			"plural": "Phoenixes (H7)"
 		},
 		"description": "These birds of pure fire roam freely in the skies. They are powerful allies for any hero lucky enough to find their hidden lairs and enlist their support. The essence of fire makes Phoenixes very hard to hit - any attacking creature will burn in their flames. But the most amazing Phoenix ability is to rise anew from the ashes they burn down to after their death.",
 		"faction": "conflux",
@@ -5804,7 +5804,9 @@
 			},
 			{
 				"bonus": {
-					"type": "FEARLESS",
+					"type": "FEARFUL",
+					"valueType": "AT_MOST",
+					"val": 0,
 					"description": "{Fearless}\nImmune to fear"
 				},
 				"values": [
@@ -6127,7 +6129,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagicAbsorption",
 				"icon": "h7/abilities/h7MagicAbsorption",
-				"description": "{Magic Strengthening}\nNext attack adds spell damage taken (capped)"
+				"description": "{Magic Strengthening}\nNext attack adds spell damage taken\n(at most count × maximum damage)"
 			},
 			"cast_h7AbCfxNova": {
 				"type": "SPELLCASTER",

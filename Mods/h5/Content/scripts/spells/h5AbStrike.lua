@@ -49,6 +49,7 @@ function Script:damageFor(server, battle, caster, unit, mechanics)
 	if self.mode == "perCreature" then
 		dmg = caster:getCount() * (self.per or 1)
 	elseif self.mode == "killOne" then
+		if unit:isCommander() then return 0 end   -- commanders are not affected: there is only one, so "kills at least one" would always be fatal; normal damage and the dispel still apply
 		return unit:getFirstHPleft()
 	else
 		dmg = A.attackDamage(server, caster, unit, self.pct or 100, false)
@@ -64,6 +65,7 @@ end
 function Script:hitOne(server, battle, caster, unit, mechanics)
 	if not A.damageable(unit) then return 0 end
 	local dmg = self:damageFor(server, battle, caster, unit, mechanics)
+	if dmg <= 0 then return 0 end
 	if server:describeChanges() and self.hitAnimation then
 		server:showBattleAnimation(battle, { { unit = unit } }, self.hitAnimation, self.hitSound or "", 1.0, true)
 	end
@@ -97,7 +99,7 @@ function Script:apply(mechanics, server, target)
 	end
 
 	local dealt = self:hitOne(server, battle, caster, unit, mechanics)
-	if server:describeChanges() and self.log then
+	if server:describeChanges() and self.log and not (self.mode == "killOne" and dealt <= 0) then
 		L.log(server, battle, self.log, 1, { C.name(caster), C.name(unit) }, { dealt })
 	end
 
@@ -159,6 +161,7 @@ function Script:getHealthChange(mechanics, spellTarget)
 		local out = { hpDelta = 0, unitsDelta = 0 }
 		local function one(u)
 			if not A.damageable(u) then return end
+			if self.mode == "killOne" and u:isCommander() then return end
 			local dmg
 			if self.mode == "perCreature" then
 				dmg = caster:getCount() * (self.per or 1)

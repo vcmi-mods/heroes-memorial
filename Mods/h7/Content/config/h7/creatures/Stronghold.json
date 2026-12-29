@@ -1045,7 +1045,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
+				"description": "{Demonic Blood}\n-25% Fire damage, +25% Light damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1239,8 +1239,8 @@
 	},
 	"h7StrongholdCentaur": {
 		"name": {
-			"singular": "Centaur",
-			"plural": "Centaurs"
+			"singular": "Centaur (H7)",
+			"plural": "Centaurs (H7)"
 		},
 		"description": "Like Harpies and Gnolls, Centaurs are beastmen, created by the wizards of the Seven Cities. Half human and half horse, they at first did only menial work in the army, such as carrying messages, pulling carts and mining. Both mount and rider, they can loose deadly arrows and then move to high ground, or gallop to the most favorable position to fire.\nThe Centaurs willingly joined the orc rebellion and spread across the continent of Ashan, seeking living space, dignity and freedom.",
 		"faction": "stronghold",
@@ -1499,8 +1499,8 @@
 	},
 	"h7StrongholdCentaurMarauder": {
 		"name": {
-			"singular": "Centaur Marauder",
-			"plural": "Centaur Marauders"
+			"singular": "Centaur Marauder (H7)",
+			"plural": "Centaur Marauders (H7)"
 		},
 		"description": "Centaur Marauders are Centaurs who have devoted their whole lives to the art of war. They have mastered the technique of breaking away from melee. When enemies come too close, they move a few steps back from the front line and shoot at them. They are among the best harassing units in all of Ashan, and flanking them takes dedicated tactics.",
 		"faction": "stronghold",
@@ -1766,8 +1766,8 @@
 	},
 	"h7StrongholdCrusher": {
 		"name": {
-			"singular": "Crusher",
-			"plural": "Crushers"
+			"singular": "Crusher (H7)",
+			"plural": "Crushers (H7)"
 		},
 		"description": "As the main assault troops of the orcs, Crushers are steadfast and fierce warriors. They can march for miles across the scorching sands of the Sahaar and then throw themselves into battle without pausing for breath. Some believe Crushers are driven by the divine wind of their patron god, the Sky Father.\nAlthough orcs fight in a rather simple way, their great shields are not just for show: Crushers use them to deflect the arrows of enemy ranged troops.",
 		"faction": "stronghold",
@@ -1794,7 +1794,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
+				"description": "{Demonic Blood}\n-25% Fire damage, +25% Light damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1997,8 +1997,8 @@
 	},
 	"h7StrongholdCyclops": {
 		"name": {
-			"singular": "Cyclops",
-			"plural": "Cyclopes"
+			"singular": "Cyclops (H7)",
+			"plural": "Cyclopes (H7)"
 		},
 		"description": "Like goblins, Cyclopes are “failed” products of the orc experiments. Born of the blood of greater demons, these giants have bodies and minds twisted by the tides of Chaos. Although many factions have tried to tame their power, only the orcs had the strength, patience and courage to welcome them into the family, treating them as tireless workers in the villages and heavy infantry on the battlefield.\nIt is said that goblins are the Cyclopes' favorite food. I have indeed seen Cyclopes eat goblins to ease their rage and hunger, but as far as I know, the diet of these one-eyed monsters is actually quite varied.",
 		"faction": "stronghold",
@@ -2026,7 +2026,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
+				"description": "{Demonic Blood}\n-25% Fire damage, +25% Light damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2273,8 +2273,8 @@
 	},
 	"h7StrongholdEnragedCyclops": {
 		"name": {
-			"singular": "Enraged Cyclops",
-			"plural": "Enraged Cyclopes"
+			"singular": "Enraged Cyclops (H7)",
+			"plural": "Enraged Cyclopes (H7)"
 		},
 		"description": "Although their childlike innocence keeps Cyclopes calm day to day, when they are hurt in body or mind, they erupt in a terrifying fury that springs from their chaotic blood. This makes them extremely dangerous to anyone, including their own kind. Only a chosen few Cyclopes can channel this rage at will, shooting it out through their “evil eye” to burn distant enemies to ashes.\nIt is said that the Chaos in a Cyclops's blood calms with age. Some elder Cyclopes are very kind and wise. Honestly, though, other old grumps just complain about everything all day or throw huge rocks at crowds for fun.",
 		"faction": "stronghold",
@@ -2306,7 +2306,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
+				"description": "{Demonic Blood}\n-25% Fire damage, +25% Light damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -4395,8 +4395,8 @@
 	},
 	"h7StrongholdThunderbird": {
 		"name": {
-			"singular": "Thunderbird",
-			"plural": "Thunderbirds"
+			"singular": "Thunderbird (H7)",
+			"plural": "Thunderbirds (H7)"
 		},
 		"description": "As they mature, some Rocs improve their mastery of Air element to the point where they gain the ability to control lightning, becoming Thunderbirds. Shamans perceive their appearance above Orc settlements as a sign from Father Sky, who wants to see for himself that the tribe is worthy of his favor. From time to time, Thunderbirds come into conflict with Paokais, eager to feast on their eggs, and the outcome of the confrontation between sky messengers often determines which path the chieftain chooses - the path of peace or the path of war.",
 		"faction": "stronghold",

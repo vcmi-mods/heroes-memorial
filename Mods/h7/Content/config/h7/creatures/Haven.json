@@ -278,7 +278,7 @@
 			"charge": {
 				"type": "JOUSTING",
 				"val": 10,
-				"description": "{Charge}\n+2 Attack per hex traveled before attacking.",
+				"description": "{Charge}\n+10% damage per hex moved.",
 				"stacking": "h7HavenCavalierExpJousting"
 			},
 			"skeletonTarget": {
@@ -462,8 +462,8 @@
 	},
 	"h7HavenCelestial": {
 		"name": {
-			"singular": "Celestial",
-			"plural": "Celestials"
+			"singular": "Celestial (H7)",
+			"plural": "Celestials (H7)"
 		},
 		"description": "Celestials are the fighters among the Seraphs. They are often named after legendary angels who fell in the Elder Wars, and this is no mere coincidence... Celestials are highly skilled in combat and show heroism and fearlessness in battle. They also use their Light Magic to heal allies and can even bring them back from the brink of death.\nWhen a Seraph is created, his or her human side still dominates. With time and training the balance shifts, and these beings slowly regain some of the abilities they had long lost. At that point, these Seraphs become Celestials.",
 		"faction": "castle",
@@ -1212,7 +1212,7 @@
 			"charge": {
 				"type": "JOUSTING",
 				"val": 10,
-				"description": "{Charge}\n+2 Attack per hex traveled before attacking.",
+				"description": "{Charge}\n+10% damage per hex moved.",
 				"stacking": "h7HavenCuirassierExpJousting"
 			},
 			"skeletonTarget": {
@@ -1399,8 +1399,8 @@
 	},
 	"h7HavenDireWolf": {
 		"name": {
-			"singular": "Dire Wolf",
-			"plural": "Dire Wolves"
+			"singular": "Dire Wolf (H7)",
+			"plural": "Dire Wolves (H7)"
 		},
 		"description": "In the Holy Empire, Dire Wolves are the most feared predators of the wilds. The fearless warriors of the Duchy of the Wolf chose these bloodthirsty beasts as their emblem, and they have learned how to train Dire Wolves well, turning these supposedly unreliable companions into partners for the hunt and even for war.\nThough the imperial army calls them Dire Wolves, they are not pure-blooded wolves but a cross between wolves and dogs. This also explains why they do not fear humans.",
 		"faction": "castle",
@@ -2071,6 +2071,12 @@
 				"type": "MIND_IMMUNITY",
 				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
 			},
+			"kadFearProof": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0,
+				"hidden": true
+			},
 			"h7IndomitableMorale": {
 				"type": "MORALE",
 				"hidden": true,
@@ -2671,8 +2677,8 @@
 	},
 	"h7HavenSentinel": {
 		"name": {
-			"singular": "Sentinel",
-			"plural": "Sentinels"
+			"singular": "Sentinel (H7)",
+			"plural": "Sentinels (H7)"
 		},
 		"description": "Imperial Sentinels are the backbone of the imperial army. Equipped with a shield and a spear, they usually stand on the front line, advancing relentlessly on the enemy.\nIn the past, Sentinels were usually volunteers willing to give their lives to defend the Empire, especially during the Blood Moon Eclipse. Today Sentinels are professional soldiers. As a result, they rely more on hard training than on unshakable faith.",
 		"faction": "castle",
@@ -2854,8 +2860,8 @@
 	},
 	"h7HavenSeraph": {
 		"name": {
-			"singular": "Seraph",
-			"plural": "Seraphs"
+			"singular": "Seraph (H7)",
+			"plural": "Seraphs (H7)"
 		},
 		"description": "Angels' perfection gives them a commanding physical presence: angels of Light are taller and far more beautiful than humans, and they radiate power and confidence. Seraphs, by comparison, are smaller and more human in appearance. Even so, their very presence brings hope and resolve to the hearts of soldiers on the battlefield.\nMany Seraphs were created during the Second Eclipse as part of a desperate plan to counter the slow decline of the angel race. After the war, it came out that Seraphs were made by fusing angel and human souls. This caused great unrest in the Empire, until Empress Gwendolyn decreed that Seraphs would answer directly to the Emperor rather than to their angel masters.",
 		"faction": "castle",
@@ -3329,6 +3335,12 @@
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
 				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
+			},
+			"kadFearProof": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0,
+				"hidden": true
 			},
 			"sweep": {
 				"type": "THREE_HEADED_ATTACK",

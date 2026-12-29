@@ -40,6 +40,7 @@ function Script:convertBonuses(mechanics)
 		local spec = self.values and self.values[name]
 		if spec then
 			local x = Lib.value(spec.base, spec.per, lvl, sp)
+			if spec.max then x = math.min(x, spec.max) end
 			if spec.mode == "mulCap" then
 				nb.val = math.floor((math.min(1, x) - 1) * 100)
 			else

@@ -913,7 +913,7 @@
 			"singular": "Zombie",
 			"plural": "Zombies"
 		},
-		"description": "Zombies are extremely tough.",
+		"description": "Zombies are slow, but hard to bring down.",
 		"faction": "neutral",
 		"level": 1,
 		"cost": {
@@ -1601,7 +1601,7 @@
 			},
 			"iceResistance": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
-				"description": "{Cold Resistance}\nImmune to Water magic,\nhalf damage from cold attacks",
+				"description": "{Cold Resistance}\nImmune to Water magic; H4 Ice Demons,\nWater Elementals deal it half damage",
 				"subtype": "spellSchool.water"
 			},
 			"freeze": {
@@ -2022,7 +2022,7 @@
 			"singular": "Mermaid",
 			"plural": "Mermaids"
 		},
-		"description": "Mermaids can hypnotize an enemy and control it on their next turn.",
+		"description": "Mermaids can hypnotize an enemy and control it for 3 turns.",
 		"faction": "neutral",
 		"level": 3,
 		"cost": {
@@ -2279,7 +2279,7 @@
 		"abilities": {
 			"swallow": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Swallow}\n20% chance on a hit to swallow 20%\nof the target stack (at least 1)",
+				"description": "{Swallow}\n20% chance on a hit to swallow 20%\nof the target (min 1), except commanders",
 				"subtype": "h4Proc",
 				"val": 20,
 				"addInfo": {
@@ -3411,7 +3411,7 @@
 			},
 			"fireResistance": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
-				"description": "{Fire Resistance}\nImmune to Fire magic,\nhalf damage from fire attacks",
+				"description": "{Fire Resistance}\nImmune to Fire magic; H4 Efreet, Fire\nElementals, Phoenixes deal it half damage",
 				"subtype": "spellSchool.fire"
 			},
 			"shooter": {
@@ -3686,7 +3686,7 @@
 			},
 			"iceResistance": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
-				"description": "{Cold Resistance}\nImmune to Water magic,\nhalf damage from cold attacks",
+				"description": "{Cold Resistance}\nImmune to Water magic; H4 Ice Demons,\nWater Elementals deal it half damage",
 				"subtype": "spellSchool.water"
 			},
 			"casterInfo": {
@@ -5765,6 +5765,12 @@
 				"type": "H4_FEAR_IMMUNE_H4C",
 				"description": "{Fear Immunity}\nImmune to Fear, Terror and fear attacks",
 				"icon": "h4/abilities/fearImmune"
+			},
+			"kadFearProof": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0,
+				"hidden": true
 			},
 			"terrorImmune": {
 				"type": "SPELL_IMMUNITY",

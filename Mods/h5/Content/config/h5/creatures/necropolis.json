@@ -1264,7 +1264,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Sleeping Strike}\nMelee may Sleep target 2\nrounds; sleepers take max"
+				"description": "{Sleeping Strike}\nMelee, about 55%: Sleep 2\nrounds; sleepers take max\n(likelier with more total health)"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1766,7 +1766,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Shield Bash}\nMelee may stun: no\nretaliation, ATB reset"
+				"description": "{Shield Bash}\nMelee, about 30%: no retaliation,\nloses its turn if still due\n(likelier with more total health)"
 			},
 			"h5AreaZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -5265,7 +5265,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbHarmTouch",
 				"val": 2,
-				"description": "{Harm Touch}\nKills at least 1 target,\ndispels its buffs"
+				"description": "{Harm Touch}\nKills at least 1 (not commanders),\ndispels its buffs"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",

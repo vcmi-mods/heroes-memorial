@@ -1,5 +1,4 @@
 {
-	// Mobile shooter (two battle actions, Shoot then Move and Move then Shoot, see battleActions.json)
 	"H7_MOBILE_SHOOTER_H7C": {
 		"creatureNature": false,
 		"graphics": {
@@ -1555,5 +1554,84 @@
 			"icon": "h7/abilities/h7BloomShare"
 		},
 		"description": "{Shelter of the Flower}\nTakes ${val}% of hits on adjacent allies."
+	},
+	"H7_LOG_COV_H7C": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "Ravenous Passage: %s deal to %s %d Water damage.",
+			"2": "Scavenger: %s gain %d more.",
+			"3": "Noble Strike: %s deal to %s %d damage.",
+			"5": "Blasting Shot: %s deal to %s %d Fire damage.",
+			"6": "Hunter's Mark: %s mark %s, who take %d percent more attack damage.",
+			"7": "God of the Hunt: %s give Sea Warfare allies %d percent more HP.",
+			"8": "Spirit of the Abyss: %s give aquatic Cove allies %d percent more HP.",
+			"9": "Mist Assassin: %s melt into the mist.",
+			"10": "Abyssal Prison: %s imprison %s.",
+			"11": "Abyssal Prison: %s deal to %s %d Water damage and recover %d HP.",
+			"12": "Mind Control: %s make %s strike %s for %d damage.",
+			"13": "Siren Song: %s charm %s.",
+			"14": "Damage Absorption: %s will deal %d percent more damage with the next attack.",
+			"15": "Living Bulwark: %s give adjacent allies +%d Defense.",
+			"16": "Recruitment: %s gain %d more for the price of %d Soul Pearls.",
+			"17": "Soul Pearls: %d in store."
+		}
+	},
+	"H7_COV_COMMAND_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CovCommand"
+		},
+		"description": "{Orders at Sea}\n+${val} Morale."
+	},
+	"H7_COV_LORD_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CovHunter"
+		},
+		"description": "{Blessing of the Sea}\n+${val}% HP."
+	},
+	"H7_COV_ABSORB_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CovAbsorb"
+		},
+		"description": "{Damage Absorption}\nNext attack deals +${val}% damage."
+	},
+	"H7_COV_BULWARK_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CovBulwark"
+		},
+		"description": "{Living Bulwark}\n+${val} Defense."
+	},
+	"H7_COV_HUNT_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CovHunt"
+		},
+		"description": "{Hunter's Mark}\nTakes +${val}% attack damage."
+	},
+	"H7_COV_MIST_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CovMist"
+		},
+		"description": "{Mist Assassin}\nTakes no damage, deals +${val}%."
+	},
+	"H7_COV_PRISON_H7C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h7/abilities/h7CovPrison"
+		},
+		"description": "{Abyssal Prison}\nRooted; ${val} Water per Fangarm each round."
+	},
+	"H7_COV_PRISONHEAL_H7C": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_COV_DEEP_H7C": {
+		"hidden": true,
+		"creatureNature": false
 	}
 }

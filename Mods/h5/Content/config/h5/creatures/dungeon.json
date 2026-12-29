@@ -1334,7 +1334,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Whip Strike}\nMelee may cast Slow,\nSuffering or Berserk"
+				"description": "{Whip Strike}\nMelee, about 30%: Slow,\nSuffering or Berserk\n(likelier with more total health)"
 			},
 			"cast_h5AbSlow": {
 				"type": "SPELLCASTER",
@@ -3490,7 +3490,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Whip Strike}\nMelee may cast Slow,\nSuffering or Berserk"
+				"description": "{Whip Strike}\nMelee, about 30%: Slow,\nSuffering or Berserk\n(likelier with more total health)"
 			},
 			"cast_h5AbSlow": {
 				"type": "SPELLCASTER",

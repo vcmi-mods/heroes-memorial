@@ -1,8 +1,8 @@
 {
 	"h7NeutralAirElemental": {
 		"name": {
-			"singular": "Air Elemental",
-			"plural": "Air Elementals"
+			"singular": "Air Elemental (H7)",
+			"plural": "Air Elementals (H7)"
 		},
 		"description": "Strong winds blowing along the dragon veins through deep valleys, cliffs, mountains and plains gather and carry dust charged with powerful elemental energy. It has been observed that this dust settles and coalesces, giving rise to Air Elementals. Other spontaneous births are linked with the storms, hurricanes and tornadoes that rage across Ashan. And a rare kind of Air Elemental is born from the last breath of a high priest of Ylath, the Dragon of Air; such elementals are uncommonly powerful and revered as leaders by their kind.",
 		"faction": "neutral",
@@ -691,8 +691,8 @@
 	},
 	"h7NeutralDarknessElemental": {
 		"name": {
-			"singular": "Darkness Elemental",
-			"plural": "Darkness Elementals"
+			"singular": "Darkness Elemental (H7)",
+			"plural": "Darkness Elementals (H7)"
 		},
 		"description": "Most Darkness Elementals arise in the depths of Ashan: caves, tunnels, and every shadowed place strongly touched by Malassa, the Dragon Goddess of Darkness. Caverns, rock crevices and deep pits can all spawn Darkness Elementals. As vague and mysterious nature spirits, their exact form is hard to make out. They look like moving shadows, or a mass that makes light grow strangely dim.",
 		"faction": "neutral",
@@ -923,8 +923,8 @@
 	},
 	"h7NeutralEarthElemental": {
 		"name": {
-			"singular": "Earth Elemental",
-			"plural": "Earth Elementals"
+			"singular": "Earth Elemental (H7)",
+			"plural": "Earth Elementals (H7)"
 		},
 		"description": "Commonly called \"Stonebreakers\" by the people of Ashan, Earth Elementals usually arise in ore deposits near dragon veins; the strongest of them always appear with earthquakes and landslides. Though these nature spirits are at least partly made of stone, the kinds of stone differ, so Earth Elementals often look quite different from one another.",
 		"faction": "neutral",
@@ -1470,8 +1470,8 @@
 	},
 	"h7NeutralFireElemental": {
 		"name": {
-			"singular": "Fire Elemental",
-			"plural": "Fire Elementals"
+			"singular": "Fire Elemental (H7)",
+			"plural": "Fire Elementals (H7)"
 		},
 		"description": "When the wrath of Arkath, the Dragon of Fire, grows strong enough to pierce the barrier between the Plane of Fire and Ashan, fiery Fire Elementals spring from the elemental tides this wrath creates. Most arise in spontaneous forest fires, while others come from great lava flows or volcanic eruptions.",
 		"faction": "neutral",
@@ -2299,8 +2299,8 @@
 	},
 	"h7NeutralGriffin": {
 		"name": {
-			"singular": "Griffin",
-			"plural": "Griffins"
+			"singular": "Griffin (H7)",
+			"plural": "Griffins (H7)"
 		},
 		"description": "Griffins were born in the Mythic Age, a miraculous natural fusion of lion and eagle. That was the time of the wars of the Dragon Gods, when the surface of Ashan was soaked in dragon blood and animals that drank from rivers carrying it were forever touched by its magic. It is said that this wondrous species came to be when an eagle, out of a moment's pity, saved a lion while under the influence of dragon blood.",
 		"faction": "neutral",
@@ -2493,8 +2493,8 @@
 	},
 	"h7NeutralImperialGriffin": {
 		"name": {
-			"singular": "Imperial Griffin",
-			"plural": "Imperial Griffins"
+			"singular": "Imperial Griffin (H7)",
+			"plural": "Imperial Griffins (H7)"
 		},
 		"description": "It is said that in the Age of Healing, the harmonious bond between humans and griffins so moved the elven smiths that they shared the secret of starsilver with humans. This metal is light and very hard, and when properly worked it makes excellent armor for flying beasts. The mysterious elven symbols found on Imperial Griffin armor record that long-forgotten friendship.",
 		"faction": "neutral",
@@ -2699,8 +2699,8 @@
 	},
 	"h7NeutralJuggernaut": {
 		"name": {
-			"singular": "Rampager",
-			"plural": "Rampagers"
+			"singular": "Rampager (H7)",
+			"plural": "Rampagers (H7)"
 		},
 		"description": "Rampagers are servants of the Demon Lord of Destruction. They are easy to recognize by their huge horns and basalt-covered fists and feet. They charge madly (sometimes even blindly) into enemy ranks, impaling foes on their horns, crushing them with their huge arms or trampling them to pulp.",
 		"faction": "inferno",
@@ -2743,7 +2743,7 @@
 			"charge": {
 				"type": "JOUSTING",
 				"val": 10,
-				"description": "{Charge}\n+2 Attack for damage per hex (+4 at max rank).",
+				"description": "{Charge}\n+10% damage per hex moved (+20% at max rank).",
 				"stacking": "h7NeutralJuggernautExpJousting"
 			},
 			"unfettered": {
@@ -2949,7 +2949,6 @@
 			}
 		]
 	},
-	// Kappa: changed from a level 1 neutral to the level 2 basic creature of the Sanctuary, as in 7.5
 	"h7NeutralKappa": {
 		"name": {
 			"singular": "Kappa",
@@ -3170,11 +3169,13 @@
 			"singular": "Kraken",
 			"plural": "Krakens"
 		},
-		"description": "In the war of creation, the blood of the dragon gods was spilled across Ashan, including the blood of Urgash, the Dragon of Chaos. It can mutate living things, creating twisted, insane abominations. The terrible sea monsters born in Ashan's deepest oceans are one such nightmare.",
+		"description": "In the war of creation, the blood of the dragon gods was spilled across Ashan, including the blood of Urgash, the Dragon of Chaos. It can mutate living things, creating twisted, insane abominations. The terrible sea monsters born in Ashan's deepest oceans are one such nightmare. (Heroes VII Cove, level 7)",
 		"faction": "neutral",
 		"level": 7,
 		"cost": {
-			"gold": 2105
+			"gold": 3365,
+			"gems": 2,
+			"crystal": 1
 		},
 		"speed": 10,
 		"hitPoints": 295,
@@ -3185,8 +3186,8 @@
 			"max": 45
 		},
 		"doubleWide": true,
-		"fightValue": 3779,
-		"aiValue": 4923,
+		"fightValue": 4777,
+		"aiValue": 6223,
 		"growth": 1,
 		"advMapAmount": {
 			"min": 1,
@@ -3246,6 +3247,25 @@
 					"show": "H7_INKED_H7C",
 					"icon": "h7/abilities/h7InkSpray",
 					"log": 14
+				}
+			},
+			"sixHeaded": {
+				"type": "ATTACKS_ALL_ADJACENT",
+				"description": "{Six-Headed Attack}\nMelee attacks hit every adjacent enemy"
+			},
+			"h7CovDeep": {
+				"type": "H7_COV_DEEP_H7C",
+				"val": 1,
+				"hidden": true
+			},
+			"h7SanctumTwin": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SanctumTwin",
+				"hidden": true,
+				"description": "~",
+				"addInfo": {
+					"twin": "h7CoveElderTentacle",
+					"army": "h7CovePirate,h7CovePiranhaShoal,h7CoveSeaCommander,h7CoveMasterGunner,h7CoveRuthlessCrab,h7CoveRuthlessHarpooner"
 				}
 			}
 		},
@@ -3395,7 +3415,7 @@
 					false,
 					false,
 					false,
-					false,
+					true,
 					true,
 					true
 				]
@@ -3410,11 +3430,11 @@
 					0,
 					0,
 					0,
-					0,
 					10,
 					20,
 					30,
 					40,
+					50,
 					50
 				]
 			},
@@ -3435,13 +3455,51 @@
 					false,
 					true
 				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "FEARFUL",
+					"valueType": "AT_MOST",
+					"val": 0,
+					"description": "{Fearless}\nImmune to fear"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
 			}
 		]
 	},
 	"h7NeutralLightElemental": {
 		"name": {
-			"singular": "Light Elemental",
-			"plural": "Light Elementals"
+			"singular": "Light Elemental (H7)",
+			"plural": "Light Elementals (H7)"
 		},
 		"description": "Light Elementals usually appear at dawn, when the faint reddish light is refracted by clouds and dew and woven into a visible form. These lovely sprites seem friendly and a little frivolous, and often help lost travelers. Light Elementals care nothing for loyalty; they judge the purity of each person they meet by their own standards.",
 		"faction": "neutral",
@@ -3678,8 +3736,8 @@
 	},
 	"h7NeutralLilim": {
 		"name": {
-			"singular": "Seductress",
-			"plural": "Seductresses"
+			"singular": "Seductress (H7)",
+			"plural": "Seductresses (H7)"
 		},
 		"description": "Some of Asha's children (humans, elves, dwarves and so on) pledge themselves to Urgash and the demon lords of Sheogh. After death, the men are reborn as incubi and the women as Succubi. Because of their origins, they usually serve as spies, infiltrators and diplomats, so they are skilled at illusion, charm and shapeshifting. The Seductress sees battle as a passionate prelude to death. She is often seen kissing dying enemies, the light slowly fading from their eyes while a trace of infatuation lingers.",
 		"faction": "inferno",
@@ -4231,8 +4289,8 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7CorrodingVenom",
 				"icon": "h7/abilities/h7CorrodingVenom",
-				"description": "{Corroding Venom}\nTarget of its attack -24 Defense for 1 turn.",
-				"val": 24
+				"description": "{Corroding Venom}\nTarget of its attack -5 Defense for 1 turn, cannot be dispelled.",
+				"val": 5
 			},
 			"cast_h7AbCripplingSting": {
 				"type": "SPELLCASTER",
@@ -4463,8 +4521,8 @@
 	},
 	"h7NeutralMermaid": {
 		"name": {
-			"singular": "Mermaid",
-			"plural": "Mermaids"
+			"singular": "Mermaid (H7)",
+			"plural": "Mermaids (H7)"
 		},
 		"description": "Half human and half dolphin, Mermaids were first created to guard, patrol and sail the mages' coasts. Unfortunately, the mages' land lies in the desert, and few Mermaids ever saw water, so most ended up as pets their masters showed off to amazed guests. So although Mermaids were not active in the beastmen uprising, they were glad to slip away quietly in its aftermath. Since then they have lived in the sea, more or less free, with few natural enemies and little attention.",
 		"faction": "neutral",
@@ -5009,6 +5067,12 @@
 				"type": "MIND_IMMUNITY",
 				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
 			},
+			"kadFearProof": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0,
+				"hidden": true
+			},
 			"resDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "darkSchool",
@@ -5460,7 +5524,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagicAbsorption",
 				"icon": "h7/abilities/h7MagicAbsorption",
-				"description": "{Magic Absorption}\nNext attack adds spell damage taken (capped)"
+				"description": "{Magic Absorption}\nNext attack adds spell damage taken\n(at most count × maximum damage)"
 			}
 		},
 		"graphics": {
@@ -5682,8 +5746,8 @@
 	},
 	"h7NeutralWaterElemental": {
 		"name": {
-			"singular": "Water Elemental",
-			"plural": "Water Elementals"
+			"singular": "Water Elemental (H7)",
+			"plural": "Water Elementals (H7)"
 		},
 		"description": "Water Elementals can be born wherever the power of Shalassa, Dragon of Water, reaches: oceans, rivers, lakes or glaciers. Water magic flowing through the ley lines can also give rise to Water Elementals. Their appearance varies widely with the region and the local water. Their bodies may be made of clear water, sea foam, mist and fog, snowflakes or sheets of ice. When born in deltas and swamps, they may even be made of mud and sewage.",
 		"faction": "neutral",
@@ -6643,8 +6707,8 @@
 	},
 	"h7NeutralShadowPantherElite": {
 		"name": {
-			"singular": "Shadow Panther",
-			"plural": "Shadow Panthers"
+			"singular": "Shadow Panther (H7)",
+			"plural": "Shadow Panthers (H7)"
 		},
 		"description": "These creatures glide through the night almost unseen and are feared for their silent strikes. Their eyes glow like cold stars and are said to pierce the minds of their prey. Some druids claim they guard ancient shadow paths.",
 		"faction": "neutral",
@@ -6676,6 +6740,12 @@
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
 				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
+			},
+			"kadFearProof": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0,
+				"hidden": true
 			},
 			"resDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -7646,6 +7716,12 @@
 				"type": "MIND_IMMUNITY",
 				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
 			},
+			"kadFearProof": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0,
+				"hidden": true
+			},
 			"h7IndomitableMorale": {
 				"type": "MORALE",
 				"hidden": true,
@@ -7850,6 +7926,12 @@
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
 				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
+			},
+			"kadFearProof": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0,
+				"hidden": true
 			},
 			"h7IndomitableMorale": {
 				"type": "MORALE",
@@ -8624,7 +8706,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagicAbsorption",
 				"icon": "h7/abilities/h7MagicAbsorption",
-				"description": "{Magic Absorption}\nNext attack adds spell damage taken (capped)"
+				"description": "{Magic Absorption}\nNext attack adds spell damage taken\n(at most count × maximum damage)"
 			},
 			"cast_h7AbN75Rose": {
 				"type": "SPELLCASTER",
@@ -12216,5 +12298,661 @@
 			"defend": "h7/creature_treant_hit.ogg",
 			"killed": "h7/creature_treant_die.ogg"
 		}
+	},
+	"h7NeutralMermaidElite": {
+		"name": {
+			"singular": "Mermaid (H7)",
+			"plural": "Mermaids (H7)"
+		},
+		"description": "Half-human, half-dolphin, the Mermaids were originally designed to protect, explore and navigate along the coasts of the mages. Unfortunately, since the territory of the Seven Cities is mostly desert, most Mermaids hardly ever saw the sea, remaining confined to the role of pets for masters in search of aquatic beauty. Despite this passive role in the Orc Rebellion, they did not hesitate to win their freedom and now live in relative peace in the seas, far from predators and the affairs of Asha. (Heroes VII Cove, level 6, wild)",
+		"faction": "neutral",
+		"level": 6,
+		"cost": {
+			"gold": 1635,
+			"wood": 2
+		},
+		"speed": 8,
+		"hitPoints": 115,
+		"attack": 22,
+		"defense": 17,
+		"damage": {
+			"min": 15,
+			"max": 21
+		},
+		"doubleWide": true,
+		"fightValue": 2261,
+		"aiValue": 2653,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 2,
+			"max": 6
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h7CovSiren": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CovTrait",
+				"val": 0,
+				"addInfo": {
+					"kind": "siren"
+				},
+				"stacking": "h7Cov_siren",
+				"icon": "h7/abilities/h7CovSiren",
+				"description": "{Siren Song}\nLiving melee attackers fight for you next turn"
+			},
+			"immWater": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "water",
+				"val": 50,
+				"description": "{Water Immunity}\nImmune to Water curses; half Water damage."
+			},
+			"h7SchoolImmunity_water": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7SchoolImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "water"
+				},
+				"stacking": "h7SchoolImmunity_water",
+				"hidden": true,
+				"description": "~"
+			},
+			"h7CfxRenew": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CfxTrait",
+				"val": 3,
+				"addInfo": {
+					"kind": "renew"
+				},
+				"stacking": "h7Cfx_renew",
+				"icon": "h7/abilities/h7CfxRenew",
+				"description": "{Aura of Renewal}\nEach round heals self and adjacent 3 per unit"
+			},
+			"h7FatalStrike": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7FatalStrike",
+				"icon": "h7/abilities/h7FatalStrike",
+				"description": "{Deadly Strike}\nHits kill at least 1 foe, except commanders and bosses."
+			},
+			"h7CovDeep": {
+				"type": "H7_COV_DEEP_H7C",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/cove/Mermaid/battle.json",
+			"map": "h7/cove/Mermaid/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/cove/Mermaid/map/atkL.png",
+			"mapAttackFromRight": "h7/cove/Mermaid/map/atkR.png",
+			"iconLarge": "h7/cove/icons/h7NeutralMermaidElite_large.png",
+			"iconSmall": "h7/cove/icons/h7NeutralMermaidElite_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 57,
+					"upperY": -100,
+					"middleX": 71,
+					"middleY": -82,
+					"lowerX": 29,
+					"lowerY": -66
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h7/projectiles/h7CovWater.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/cove/Mermaid_attack.ogg",
+			"shoot": "h7/cove/Mermaid_shoot.ogg",
+			"defend": "h7/cove/Mermaid_defend.ogg",
+			"wince": "h7/cove/Mermaid_wince.ogg",
+			"killed": "h7/cove/Mermaid_killed.ogg",
+			"move": "h7/cove/Mermaid_move.ogg"
+		},
+		"shots": 20,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_MELEE_PENALTY",
+					"description": "{No Melee Penalty}\nDeals full damage in melee"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h7NeutralLeviathan": {
+		"name": {
+			"singular": "Leviathan",
+			"plural": "Leviathans"
+		},
+		"description": "The largest beast of the oceans, as long as the grandest warships of Regna. Blades and cannonballs only make it angrier, and a fleet that sails beside it need never fear the waves. (Heroes VII Cove, level 7, wild)",
+		"faction": "neutral",
+		"level": 7,
+		"cost": {
+			"gold": 2830,
+			"sulfur": 4
+		},
+		"speed": 9,
+		"hitPoints": 284,
+		"attack": 11,
+		"defense": 24,
+		"damage": {
+			"min": 45,
+			"max": 55
+		},
+		"doubleWide": true,
+		"fightValue": 4864,
+		"aiValue": 6377,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 3
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"splash": {
+				"type": "SPELL_LIKE_ATTACK",
+				"subtype": "h7AbSplashArea",
+				"val": 0,
+				"icon": "h7/abilities/h7Splash",
+				"description": "{Water Bomb}\nShots hit a 3x3 area, allies too; any distance"
+			},
+			"h7CovFar": {
+				"type": "NO_DISTANCE_PENALTY",
+				"hidden": true
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			},
+			"h7CovAbsorb": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CovTrait",
+				"val": 10,
+				"addInfo": {
+					"kind": "absorb",
+					"max": 50
+				},
+				"stacking": "h7Cov_absorb",
+				"icon": "h7/abilities/h7CovAbsorb",
+				"description": "{Damage Absorption}\nEach hit taken: next attack +10%, up to +50%"
+			},
+			"h7CovBulwark": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7CovTraitB",
+				"val": 14,
+				"addInfo": {
+					"kind": "bulwark"
+				},
+				"stacking": "h7Cov_bulwark",
+				"icon": "h7/abilities/h7CovBulwark",
+				"description": "{Living Bulwark}\nAdjacent allies +14 Defense until it has acted"
+			},
+			"h7SeaWarfare": {
+				"type": "H7_SEA_WARFARE_H7C",
+				"val": 0,
+				"description": "{Sea Warfare}\nAt sea: +2 Speed, +30 HP, +3 Atk/Def, +8 dmg"
+			},
+			"h7SeaSpeed": {
+				"type": "STACKS_SPEED",
+				"hidden": true,
+				"val": 2,
+				"limiters": [
+					{
+						"type": "TERRAIN_LIMITER",
+						"terrain": "water"
+					}
+				],
+				"stacking": "h7SeaWarfare"
+			},
+			"h7SeaHealth": {
+				"type": "STACK_HEALTH",
+				"hidden": true,
+				"val": 30,
+				"limiters": [
+					{
+						"type": "TERRAIN_LIMITER",
+						"terrain": "water"
+					}
+				],
+				"stacking": "h7SeaWarfare"
+			},
+			"h7SeaAttack": {
+				"type": "PRIMARY_SKILL",
+				"hidden": true,
+				"subtype": "attack",
+				"val": 3,
+				"limiters": [
+					{
+						"type": "TERRAIN_LIMITER",
+						"terrain": "water"
+					}
+				],
+				"stacking": "h7SeaWarfare"
+			},
+			"h7SeaDefence": {
+				"type": "PRIMARY_SKILL",
+				"hidden": true,
+				"subtype": "defence",
+				"val": 3,
+				"limiters": [
+					{
+						"type": "TERRAIN_LIMITER",
+						"terrain": "water"
+					}
+				],
+				"stacking": "h7SeaWarfare"
+			},
+			"h7SeaDamage": {
+				"type": "CREATURE_DAMAGE",
+				"hidden": true,
+				"subtype": "creatureDamageBoth",
+				"val": 8,
+				"limiters": [
+					{
+						"type": "TERRAIN_LIMITER",
+						"terrain": "water"
+					}
+				],
+				"stacking": "h7SeaWarfare"
+			},
+			"h7CovDeep": {
+				"type": "H7_COV_DEEP_H7C",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h7/cove/Leviathan/battle.json",
+			"map": "h7/cove/Leviathan/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h7/cove/Leviathan/map/atkL.png",
+			"mapAttackFromRight": "h7/cove/Leviathan/map/atkR.png",
+			"iconLarge": "h7/cove/icons/h7NeutralLeviathan_large.png",
+			"iconSmall": "h7/cove/icons/h7NeutralLeviathan_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 44,
+					"upperY": -97,
+					"middleX": 68,
+					"middleY": -70,
+					"lowerX": 49,
+					"lowerY": -60
+				},
+				"attackClimaxFrame": 6,
+				"projectile": "h7/projectiles/h7CovBomb.json"
+			}
+		},
+		"sound": {
+			"attack": "h7/creature_kraken_attack.ogg",
+			"shoot": "h7/cove/Leviathan_shoot.ogg",
+			"defend": "h7/creature_kraken_defend.ogg",
+			"wince": "h7/cove/Leviathan_wince.ogg",
+			"killed": "h7/cove/Leviathan_killed.ogg",
+			"move": "h7/cove/Leviathan_move.ogg"
+		},
+		"shots": 24,
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"description": "{Magic Resistance}\nMay resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_MELEE_PENALTY",
+					"description": "{No Melee Penalty}\nDeals full damage in melee"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
 	}
 }

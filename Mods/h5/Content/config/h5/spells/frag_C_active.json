@@ -242,16 +242,16 @@
 				}
 			},
 			"none": {
-				"description": "{Berserker Rage}\n\nDefense drops to 0 and all the lost Defense is added to Attack; it then automatically attacks the nearest stack (allies if no enemies are nearby), and targets cannot retaliate. Lasts until the battle ends; casting it again ends the rage (since it attacks automatically while raging, this is hard in practice). Unlimited uses."
+				"description": "{Berserker Rage}\n\nDefense drops to 0 and all the lost Defense is added to Attack; it then automatically attacks the nearest stack (allies if no enemies are nearby), and targets cannot retaliate. Lasts until the battle ends. Unlimited uses."
 			},
 			"basic": {
-				"description": "{Berserker Rage}\n\nDefense drops to 0 and all the lost Defense is added to Attack; it then automatically attacks the nearest stack (allies if no enemies are nearby), and targets cannot retaliate. Lasts until the battle ends; casting it again ends the rage (since it attacks automatically while raging, this is hard in practice). Unlimited uses."
+				"description": "{Berserker Rage}\n\nDefense drops to 0 and all the lost Defense is added to Attack; it then automatically attacks the nearest stack (allies if no enemies are nearby), and targets cannot retaliate. Lasts until the battle ends. Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Berserker Rage}\n\nDefense drops to 0 and all the lost Defense is added to Attack; it then automatically attacks the nearest stack (allies if no enemies are nearby), and targets cannot retaliate. Lasts until the battle ends; casting it again ends the rage (since it attacks automatically while raging, this is hard in practice). Unlimited uses."
+				"description": "{Berserker Rage}\n\nDefense drops to 0 and all the lost Defense is added to Attack; it then automatically attacks the nearest stack (allies if no enemies are nearby), and targets cannot retaliate. Lasts until the battle ends. Unlimited uses."
 			},
 			"expert": {
-				"description": "{Berserker Rage}\n\nDefense drops to 0 and all the lost Defense is added to Attack; it then automatically attacks the nearest stack (allies if no enemies are nearby), and targets cannot retaliate. Lasts until the battle ends; casting it again ends the rage (since it attacks automatically while raging, this is hard in practice). Unlimited uses."
+				"description": "{Berserker Rage}\n\nDefense drops to 0 and all the lost Defense is added to Attack; it then automatically attacks the nearest stack (allies if no enemies are nearby), and targets cannot retaliate. Lasts until the battle ends. Unlimited uses."
 			}
 		},
 		"animation": {}
@@ -306,16 +306,16 @@
 				}
 			},
 			"none": {
-				"description": "{Call Lightning}\n\nCalls down lightning on one enemy stack, dealing 27 x Titans Air damage (30 in H5, converted to equivalent damage) (reduced by Air spell resistance), with no retaliation. Unlimited uses."
+				"description": "{Call Lightning}\n\nCalls down lightning on one enemy stack, dealing 27 x Titans Air damage (reduced by Air spell resistance), with no retaliation. Unlimited uses."
 			},
 			"basic": {
-				"description": "{Call Lightning}\n\nCalls down lightning on one enemy stack, dealing 27 x Titans Air damage (30 in H5, converted to equivalent damage) (reduced by Air spell resistance), with no retaliation. Unlimited uses."
+				"description": "{Call Lightning}\n\nCalls down lightning on one enemy stack, dealing 27 x Titans Air damage (reduced by Air spell resistance), with no retaliation. Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Call Lightning}\n\nCalls down lightning on one enemy stack, dealing 27 x Titans Air damage (30 in H5, converted to equivalent damage) (reduced by Air spell resistance), with no retaliation. Unlimited uses."
+				"description": "{Call Lightning}\n\nCalls down lightning on one enemy stack, dealing 27 x Titans Air damage (reduced by Air spell resistance), with no retaliation. Unlimited uses."
 			},
 			"expert": {
-				"description": "{Call Lightning}\n\nCalls down lightning on one enemy stack, dealing 27 x Titans Air damage (30 in H5, converted to equivalent damage) (reduced by Air spell resistance), with no retaliation. Unlimited uses."
+				"description": "{Call Lightning}\n\nCalls down lightning on one enemy stack, dealing 27 x Titans Air damage (reduced by Air spell resistance), with no retaliation. Unlimited uses."
 			}
 		},
 		"targetCondition": {
@@ -381,16 +381,16 @@
 				}
 			},
 			"none": {
-				"description": "{Stormcaller}\n\nCalls a storm cloud over a hex and the ring around it for 3 rounds: at the start of each round, stacks in the cloud take 9 x Storm Lords Air damage (10 in H5, converted to equivalent damage), and shooters in the cloud deal -Storm Lords % shooting damage (max 90%). Only the newest cloud is kept at a time. Unlimited uses."
+				"description": "{Stormcaller}\n\nCalls a storm cloud over a hex and the ring around it for 3 rounds: at the start of each round, stacks in the cloud take 9 x Storm Lords Air damage, and shooters in the cloud deal -Storm Lords % shooting damage (max 90%). Only the newest cloud is kept at a time. Unlimited uses."
 			},
 			"basic": {
-				"description": "{Stormcaller}\n\nCalls a storm cloud over a hex and the ring around it for 3 rounds: at the start of each round, stacks in the cloud take 9 x Storm Lords Air damage (10 in H5, converted to equivalent damage), and shooters in the cloud deal -Storm Lords % shooting damage (max 90%). Only the newest cloud is kept at a time. Unlimited uses."
+				"description": "{Stormcaller}\n\nCalls a storm cloud over a hex and the ring around it for 3 rounds: at the start of each round, stacks in the cloud take 9 x Storm Lords Air damage, and shooters in the cloud deal -Storm Lords % shooting damage (max 90%). Only the newest cloud is kept at a time. Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Stormcaller}\n\nCalls a storm cloud over a hex and the ring around it for 3 rounds: at the start of each round, stacks in the cloud take 9 x Storm Lords Air damage (10 in H5, converted to equivalent damage), and shooters in the cloud deal -Storm Lords % shooting damage (max 90%). Only the newest cloud is kept at a time. Unlimited uses."
+				"description": "{Stormcaller}\n\nCalls a storm cloud over a hex and the ring around it for 3 rounds: at the start of each round, stacks in the cloud take 9 x Storm Lords Air damage, and shooters in the cloud deal -Storm Lords % shooting damage (max 90%). Only the newest cloud is kept at a time. Unlimited uses."
 			},
 			"expert": {
-				"description": "{Stormcaller}\n\nCalls a storm cloud over a hex and the ring around it for 3 rounds: at the start of each round, stacks in the cloud take 9 x Storm Lords Air damage (10 in H5, converted to equivalent damage), and shooters in the cloud deal -Storm Lords % shooting damage (max 90%). Only the newest cloud is kept at a time. Unlimited uses."
+				"description": "{Stormcaller}\n\nCalls a storm cloud over a hex and the ring around it for 3 rounds: at the start of each round, stacks in the cloud take 9 x Storm Lords Air damage, and shooters in the cloud deal -Storm Lords % shooting damage (max 90%). Only the newest cloud is kept at a time. Unlimited uses."
 			}
 		},
 		"animation": {
@@ -448,16 +448,16 @@
 				}
 			},
 			"none": {
-				"description": "{Dash}\n\nGives up this action to gather strength; Speed +100% for the next 3 rounds (in H5: Initiative x2). Unlimited uses."
+				"description": "{Dash}\n\nGives up this action to gather strength; Speed +100% for the next 3 rounds. Unlimited uses."
 			},
 			"basic": {
-				"description": "{Dash}\n\nGives up this action to gather strength; Speed +100% for the next 3 rounds (in H5: Initiative x2). Unlimited uses."
+				"description": "{Dash}\n\nGives up this action to gather strength; Speed +100% for the next 3 rounds. Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Dash}\n\nGives up this action to gather strength; Speed +100% for the next 3 rounds (in H5: Initiative x2). Unlimited uses."
+				"description": "{Dash}\n\nGives up this action to gather strength; Speed +100% for the next 3 rounds. Unlimited uses."
 			},
 			"expert": {
-				"description": "{Dash}\n\nGives up this action to gather strength; Speed +100% for the next 3 rounds (in H5: Initiative x2). Unlimited uses."
+				"description": "{Dash}\n\nGives up this action to gather strength; Speed +100% for the next 3 rounds. Unlimited uses."
 			}
 		},
 		"animation": {}
@@ -513,16 +513,16 @@
 				}
 			},
 			"none": {
-				"description": "{Death Wail}\n\nLiving enemies within 3 hexes take 1.87 x (10 - target Morale) x Banshees damage (factor 2 in H5, converted to equivalent damage); at 1/2/3 hexes they take full, 1/2 and 1/4 respectively. Undead, elementals and mechanical creatures are unaffected. Unlimited uses."
+				"description": "{Death Wail}\n\nLiving enemies within 3 hexes take 1.87 x (10 - target Morale) x Banshees damage; at 1/2/3 hexes they take full, 1/2 and 1/4 respectively. Undead, elementals and mechanical creatures are unaffected. Unlimited uses."
 			},
 			"basic": {
-				"description": "{Death Wail}\n\nLiving enemies within 3 hexes take 1.87 x (10 - target Morale) x Banshees damage (factor 2 in H5, converted to equivalent damage); at 1/2/3 hexes they take full, 1/2 and 1/4 respectively. Undead, elementals and mechanical creatures are unaffected. Unlimited uses."
+				"description": "{Death Wail}\n\nLiving enemies within 3 hexes take 1.87 x (10 - target Morale) x Banshees damage; at 1/2/3 hexes they take full, 1/2 and 1/4 respectively. Undead, elementals and mechanical creatures are unaffected. Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Death Wail}\n\nLiving enemies within 3 hexes take 1.87 x (10 - target Morale) x Banshees damage (factor 2 in H5, converted to equivalent damage); at 1/2/3 hexes they take full, 1/2 and 1/4 respectively. Undead, elementals and mechanical creatures are unaffected. Unlimited uses."
+				"description": "{Death Wail}\n\nLiving enemies within 3 hexes take 1.87 x (10 - target Morale) x Banshees damage; at 1/2/3 hexes they take full, 1/2 and 1/4 respectively. Undead, elementals and mechanical creatures are unaffected. Unlimited uses."
 			},
 			"expert": {
-				"description": "{Death Wail}\n\nLiving enemies within 3 hexes take 1.87 x (10 - target Morale) x Banshees damage (factor 2 in H5, converted to equivalent damage); at 1/2/3 hexes they take full, 1/2 and 1/4 respectively. Undead, elementals and mechanical creatures are unaffected. Unlimited uses."
+				"description": "{Death Wail}\n\nLiving enemies within 3 hexes take 1.87 x (10 - target Morale) x Banshees damage; at 1/2/3 hexes they take full, 1/2 and 1/4 respectively. Undead, elementals and mechanical creatures are unaffected. Unlimited uses."
 			}
 		},
 		"animation": {
@@ -578,16 +578,16 @@
 				}
 			},
 			"none": {
-				"description": "{Defile Magic}\n\nCast on one enemy stack that can cast spells: its casts -1, and its Spell Power is halved for 2 rounds. In H5 it could also target the enemy hero (doubling mana cost, halving power or making spells fail); this version cannot. Unlimited uses."
+				"description": "{Defile Magic}\n\nCast on one enemy stack that can cast spells: its casts -1, and its Spell Power is halved for 2 rounds. Unlimited uses."
 			},
 			"basic": {
-				"description": "{Defile Magic}\n\nCast on one enemy stack that can cast spells: its casts -1, and its Spell Power is halved for 2 rounds. In H5 it could also target the enemy hero (doubling mana cost, halving power or making spells fail); this version cannot. Unlimited uses."
+				"description": "{Defile Magic}\n\nCast on one enemy stack that can cast spells: its casts -1, and its Spell Power is halved for 2 rounds. Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Defile Magic}\n\nCast on one enemy stack that can cast spells: its casts -1, and its Spell Power is halved for 2 rounds. In H5 it could also target the enemy hero (doubling mana cost, halving power or making spells fail); this version cannot. Unlimited uses."
+				"description": "{Defile Magic}\n\nCast on one enemy stack that can cast spells: its casts -1, and its Spell Power is halved for 2 rounds. Unlimited uses."
 			},
 			"expert": {
-				"description": "{Defile Magic}\n\nCast on one enemy stack that can cast spells: its casts -1, and its Spell Power is halved for 2 rounds. In H5 it could also target the enemy hero (doubling mana cost, halving power or making spells fail); this version cannot. Unlimited uses."
+				"description": "{Defile Magic}\n\nCast on one enemy stack that can cast spells: its casts -1, and its Spell Power is halved for 2 rounds. Unlimited uses."
 			}
 		},
 		"animation": {
@@ -905,16 +905,16 @@
 				}
 			},
 			"none": {
-				"description": "{Harm Touch}\n\nTouches an enemy stack, killing at least 1 of its creatures and dispelling all its beneficial spells. Unlimited uses."
+				"description": "{Harm Touch}\n\nTouches an enemy stack, killing at least 1 of its creatures (no effect on commanders) and dispelling all its beneficial spells. Unlimited uses."
 			},
 			"basic": {
-				"description": "{Harm Touch}\n\nTouches an enemy stack, killing at least 1 of its creatures and dispelling all its beneficial spells. Unlimited uses."
+				"description": "{Harm Touch}\n\nTouches an enemy stack, killing at least 1 of its creatures (no effect on commanders) and dispelling all its beneficial spells. Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Harm Touch}\n\nTouches an enemy stack, killing at least 1 of its creatures and dispelling all its beneficial spells. Unlimited uses."
+				"description": "{Harm Touch}\n\nTouches an enemy stack, killing at least 1 of its creatures (no effect on commanders) and dispelling all its beneficial spells. Unlimited uses."
 			},
 			"expert": {
-				"description": "{Harm Touch}\n\nTouches an enemy stack, killing at least 1 of its creatures and dispelling all its beneficial spells. Unlimited uses."
+				"description": "{Harm Touch}\n\nTouches an enemy stack, killing at least 1 of its creatures (no effect on commanders) and dispelling all its beneficial spells. Unlimited uses."
 			}
 		},
 		"targetCondition": {
@@ -1174,16 +1174,16 @@
 				}
 			},
 			"none": {
-				"description": "{Invisibility}\n\nInvisible for 3 rounds: cannot be attacked or targeted by spells; while invisible, its attacks cannot be retaliated against, and it is revealed after attacking or when enemies are next to it. Unlimited uses. (In H5, area damage spells could hit invisible stacks; in this version they cannot.)"
+				"description": "{Invisibility}\n\nInvisible for 3 rounds: cannot be attacked or targeted by spells; while invisible, its attacks cannot be retaliated against, and it is revealed after attacking or when enemies are next to it. Unlimited uses. Area damage spells cannot hit it either."
 			},
 			"basic": {
-				"description": "{Invisibility}\n\nInvisible for 3 rounds: cannot be attacked or targeted by spells; while invisible, its attacks cannot be retaliated against, and it is revealed after attacking or when enemies are next to it. Unlimited uses. (In H5, area damage spells could hit invisible stacks; in this version they cannot.)"
+				"description": "{Invisibility}\n\nInvisible for 3 rounds: cannot be attacked or targeted by spells; while invisible, its attacks cannot be retaliated against, and it is revealed after attacking or when enemies are next to it. Unlimited uses. Area damage spells cannot hit it either."
 			},
 			"advanced": {
-				"description": "{Invisibility}\n\nInvisible for 3 rounds: cannot be attacked or targeted by spells; while invisible, its attacks cannot be retaliated against, and it is revealed after attacking or when enemies are next to it. Unlimited uses. (In H5, area damage spells could hit invisible stacks; in this version they cannot.)"
+				"description": "{Invisibility}\n\nInvisible for 3 rounds: cannot be attacked or targeted by spells; while invisible, its attacks cannot be retaliated against, and it is revealed after attacking or when enemies are next to it. Unlimited uses. Area damage spells cannot hit it either."
 			},
 			"expert": {
-				"description": "{Invisibility}\n\nInvisible for 3 rounds: cannot be attacked or targeted by spells; while invisible, its attacks cannot be retaliated against, and it is revealed after attacking or when enemies are next to it. Unlimited uses. (In H5, area damage spells could hit invisible stacks; in this version they cannot.)"
+				"description": "{Invisibility}\n\nInvisible for 3 rounds: cannot be attacked or targeted by spells; while invisible, its attacks cannot be retaliated against, and it is revealed after attacking or when enemies are next to it. Unlimited uses. Area damage spells cannot hit it either."
 			}
 		},
 		"animation": {
@@ -1457,16 +1457,16 @@
 				}
 			},
 			"none": {
-				"description": "{Mana Feed}\n\nIn H5, gives all of its stored mana to the hero. This version approximates it: gives up its remaining casts, and for the rest of the battle each of the friendly hero's spells costs that many points less (at least 1); the Elder Druids can no longer cast spells."
+				"description": "{Mana Feed}\n\nGives up its remaining casts, and for the rest of the battle each of the friendly hero's spells costs that many points less (at least 1); the Elder Druids can no longer cast spells."
 			},
 			"basic": {
-				"description": "{Mana Feed}\n\nIn H5, gives all of its stored mana to the hero. This version approximates it: gives up its remaining casts, and for the rest of the battle each of the friendly hero's spells costs that many points less (at least 1); the Elder Druids can no longer cast spells."
+				"description": "{Mana Feed}\n\nGives up its remaining casts, and for the rest of the battle each of the friendly hero's spells costs that many points less (at least 1); the Elder Druids can no longer cast spells."
 			},
 			"advanced": {
-				"description": "{Mana Feed}\n\nIn H5, gives all of its stored mana to the hero. This version approximates it: gives up its remaining casts, and for the rest of the battle each of the friendly hero's spells costs that many points less (at least 1); the Elder Druids can no longer cast spells."
+				"description": "{Mana Feed}\n\nGives up its remaining casts, and for the rest of the battle each of the friendly hero's spells costs that many points less (at least 1); the Elder Druids can no longer cast spells."
 			},
 			"expert": {
-				"description": "{Mana Feed}\n\nIn H5, gives all of its stored mana to the hero. This version approximates it: gives up its remaining casts, and for the rest of the battle each of the friendly hero's spells costs that many points less (at least 1); the Elder Druids can no longer cast spells."
+				"description": "{Mana Feed}\n\nGives up its remaining casts, and for the rest of the battle each of the friendly hero's spells costs that many points less (at least 1); the Elder Druids can no longer cast spells."
 			}
 		},
 		"animation": {
@@ -1524,16 +1524,16 @@
 				}
 			},
 			"none": {
-				"description": "{Word of the Chief}\n\nDeals Chieftains damage to one friendly stack, then raises its Speed by Chieftains % (max 60%) until its next action (in H5: Initiative +Chieftains x 1%, max 60%). Unlimited uses."
+				"description": "{Word of the Chief}\n\nDeals Chieftains damage to one friendly stack, then raises its Speed by Chieftains % (max 60%) until its next action. Unlimited uses."
 			},
 			"basic": {
-				"description": "{Word of the Chief}\n\nDeals Chieftains damage to one friendly stack, then raises its Speed by Chieftains % (max 60%) until its next action (in H5: Initiative +Chieftains x 1%, max 60%). Unlimited uses."
+				"description": "{Word of the Chief}\n\nDeals Chieftains damage to one friendly stack, then raises its Speed by Chieftains % (max 60%) until its next action. Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Word of the Chief}\n\nDeals Chieftains damage to one friendly stack, then raises its Speed by Chieftains % (max 60%) until its next action (in H5: Initiative +Chieftains x 1%, max 60%). Unlimited uses."
+				"description": "{Word of the Chief}\n\nDeals Chieftains damage to one friendly stack, then raises its Speed by Chieftains % (max 60%) until its next action. Unlimited uses."
 			},
 			"expert": {
-				"description": "{Word of the Chief}\n\nDeals Chieftains damage to one friendly stack, then raises its Speed by Chieftains % (max 60%) until its next action (in H5: Initiative +Chieftains x 1%, max 60%). Unlimited uses."
+				"description": "{Word of the Chief}\n\nDeals Chieftains damage to one friendly stack, then raises its Speed by Chieftains % (max 60%) until its next action. Unlimited uses."
 			}
 		},
 		"targetCondition": {
@@ -1717,16 +1717,16 @@
 				}
 			},
 			"none": {
-				"description": "{Rage of the Forest}\n\nDefense is halved and the lost Defense is added to Attack; Speed +50% (in H5: Initiative +5); no longer entangles enemies with roots. Lasts until the battle ends. Once per battle."
+				"description": "{Rage of the Forest}\n\nDefense is halved and the lost Defense is added to Attack; Speed +50%; no longer entangles enemies with roots. Lasts until the battle ends. Once per battle."
 			},
 			"basic": {
-				"description": "{Rage of the Forest}\n\nDefense is halved and the lost Defense is added to Attack; Speed +50% (in H5: Initiative +5); no longer entangles enemies with roots. Lasts until the battle ends. Once per battle."
+				"description": "{Rage of the Forest}\n\nDefense is halved and the lost Defense is added to Attack; Speed +50%; no longer entangles enemies with roots. Lasts until the battle ends. Once per battle."
 			},
 			"advanced": {
-				"description": "{Rage of the Forest}\n\nDefense is halved and the lost Defense is added to Attack; Speed +50% (in H5: Initiative +5); no longer entangles enemies with roots. Lasts until the battle ends. Once per battle."
+				"description": "{Rage of the Forest}\n\nDefense is halved and the lost Defense is added to Attack; Speed +50%; no longer entangles enemies with roots. Lasts until the battle ends. Once per battle."
 			},
 			"expert": {
-				"description": "{Rage of the Forest}\n\nDefense is halved and the lost Defense is added to Attack; Speed +50% (in H5: Initiative +5); no longer entangles enemies with roots. Lasts until the battle ends. Once per battle."
+				"description": "{Rage of the Forest}\n\nDefense is halved and the lost Defense is added to Attack; Speed +50%; no longer entangles enemies with roots. Lasts until the battle ends. Once per battle."
 			}
 		},
 		"animation": {
@@ -1942,16 +1942,16 @@
 				}
 			},
 			"none": {
-				"description": "{Mend}\n\nOne friendly mechanical creature (Golems, etc.) or war machine restores 4 x Gremlins Hit Points (5 in H5, converted to equivalent Hit Points), and can be revived (permanently). Unlimited uses."
+				"description": "{Mend}\n\nOne friendly mechanical creature (Golems, etc.) or war machine restores 4 x Gremlins Hit Points, and can be revived (permanently). Unlimited uses."
 			},
 			"basic": {
-				"description": "{Mend}\n\nOne friendly mechanical creature (Golems, etc.) or war machine restores 4 x Gremlins Hit Points (5 in H5, converted to equivalent Hit Points), and can be revived (permanently). Unlimited uses."
+				"description": "{Mend}\n\nOne friendly mechanical creature (Golems, etc.) or war machine restores 4 x Gremlins Hit Points, and can be revived (permanently). Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Mend}\n\nOne friendly mechanical creature (Golems, etc.) or war machine restores 4 x Gremlins Hit Points (5 in H5, converted to equivalent Hit Points), and can be revived (permanently). Unlimited uses."
+				"description": "{Mend}\n\nOne friendly mechanical creature (Golems, etc.) or war machine restores 4 x Gremlins Hit Points, and can be revived (permanently). Unlimited uses."
 			},
 			"expert": {
-				"description": "{Mend}\n\nOne friendly mechanical creature (Golems, etc.) or war machine restores 4 x Gremlins Hit Points (5 in H5, converted to equivalent Hit Points), and can be revived (permanently). Unlimited uses."
+				"description": "{Mend}\n\nOne friendly mechanical creature (Golems, etc.) or war machine restores 4 x Gremlins Hit Points, and can be revived (permanently). Unlimited uses."
 			}
 		},
 		"animation": {
@@ -2012,16 +2012,16 @@
 				}
 			},
 			"none": {
-				"description": "{Resurrect Allies}\n\nOne friendly stack (alive or dead, with its corpse not covered) restores 101 x Archangels Hit Points (100 in H5, converted to equivalent Hit Points) and can be revived (permanently); cannot revive Archangels. Once per battle (twice from stack experience Rank 7)."
+				"description": "{Resurrect Allies}\n\nOne friendly stack (alive or dead, with its corpse not covered) restores 101 x Archangels Hit Points and can be revived (permanently); cannot revive Archangels. Once per battle (twice from stack experience Rank 7)."
 			},
 			"basic": {
-				"description": "{Resurrect Allies}\n\nOne friendly stack (alive or dead, with its corpse not covered) restores 101 x Archangels Hit Points (100 in H5, converted to equivalent Hit Points) and can be revived (permanently); cannot revive Archangels. Once per battle (twice from stack experience Rank 7)."
+				"description": "{Resurrect Allies}\n\nOne friendly stack (alive or dead, with its corpse not covered) restores 101 x Archangels Hit Points and can be revived (permanently); cannot revive Archangels. Once per battle (twice from stack experience Rank 7)."
 			},
 			"advanced": {
-				"description": "{Resurrect Allies}\n\nOne friendly stack (alive or dead, with its corpse not covered) restores 101 x Archangels Hit Points (100 in H5, converted to equivalent Hit Points) and can be revived (permanently); cannot revive Archangels. Once per battle (twice from stack experience Rank 7)."
+				"description": "{Resurrect Allies}\n\nOne friendly stack (alive or dead, with its corpse not covered) restores 101 x Archangels Hit Points and can be revived (permanently); cannot revive Archangels. Once per battle (twice from stack experience Rank 7)."
 			},
 			"expert": {
-				"description": "{Resurrect Allies}\n\nOne friendly stack (alive or dead, with its corpse not covered) restores 101 x Archangels Hit Points (100 in H5, converted to equivalent Hit Points) and can be revived (permanently); cannot revive Archangels. Once per battle (twice from stack experience Rank 7)."
+				"description": "{Resurrect Allies}\n\nOne friendly stack (alive or dead, with its corpse not covered) restores 101 x Archangels Hit Points and can be revived (permanently); cannot revive Archangels. Once per battle (twice from stack experience Rank 7)."
 			}
 		},
 		"animation": {
@@ -2144,16 +2144,16 @@
 				}
 			},
 			"none": {
-				"description": "{Sacrifice Goblin}\n\nSacrifices an adjacent friendly Goblin; gains +1 Attack, Defense and Morale each (max +5) until the battle ends; casts +1 (in H5: restores 2 x Goblin Hit Points of mana, can exceed the maximum). Unlimited uses."
+				"description": "{Sacrifice Goblin}\n\nSacrifices an adjacent friendly Goblin; gains +1 Attack, Defense and Morale each (max +5) until the battle ends; casts +1. Unlimited uses."
 			},
 			"basic": {
-				"description": "{Sacrifice Goblin}\n\nSacrifices an adjacent friendly Goblin; gains +1 Attack, Defense and Morale each (max +5) until the battle ends; casts +1 (in H5: restores 2 x Goblin Hit Points of mana, can exceed the maximum). Unlimited uses."
+				"description": "{Sacrifice Goblin}\n\nSacrifices an adjacent friendly Goblin; gains +1 Attack, Defense and Morale each (max +5) until the battle ends; casts +1. Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Sacrifice Goblin}\n\nSacrifices an adjacent friendly Goblin; gains +1 Attack, Defense and Morale each (max +5) until the battle ends; casts +1 (in H5: restores 2 x Goblin Hit Points of mana, can exceed the maximum). Unlimited uses."
+				"description": "{Sacrifice Goblin}\n\nSacrifices an adjacent friendly Goblin; gains +1 Attack, Defense and Morale each (max +5) until the battle ends; casts +1. Unlimited uses."
 			},
 			"expert": {
-				"description": "{Sacrifice Goblin}\n\nSacrifices an adjacent friendly Goblin; gains +1 Attack, Defense and Morale each (max +5) until the battle ends; casts +1 (in H5: restores 2 x Goblin Hit Points of mana, can exceed the maximum). Unlimited uses."
+				"description": "{Sacrifice Goblin}\n\nSacrifices an adjacent friendly Goblin; gains +1 Attack, Defense and Morale each (max +5) until the battle ends; casts +1. Unlimited uses."
 			}
 		},
 		"animation": {
@@ -2438,16 +2438,16 @@
 				}
 			},
 			"none": {
-				"description": "{Set Snares}\n\nPlaces a trap invisible to the enemy on a hex (only one at a time; placing another moves it), and enemies stepping on it stop. (In H5, it had a chance to stop them or shorten their movement, and on failure the trapper's ATB was reset; in this version they always stop.) Unlimited uses."
+				"description": "{Set Snares}\n\nPlaces a trap invisible to the enemy on a hex (only one at a time; placing another moves it), and enemies stepping on it stop. Unlimited uses."
 			},
 			"basic": {
-				"description": "{Set Snares}\n\nPlaces a trap invisible to the enemy on a hex (only one at a time; placing another moves it), and enemies stepping on it stop. (In H5, it had a chance to stop them or shorten their movement, and on failure the trapper's ATB was reset; in this version they always stop.) Unlimited uses."
+				"description": "{Set Snares}\n\nPlaces a trap invisible to the enemy on a hex (only one at a time; placing another moves it), and enemies stepping on it stop. Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Set Snares}\n\nPlaces a trap invisible to the enemy on a hex (only one at a time; placing another moves it), and enemies stepping on it stop. (In H5, it had a chance to stop them or shorten their movement, and on failure the trapper's ATB was reset; in this version they always stop.) Unlimited uses."
+				"description": "{Set Snares}\n\nPlaces a trap invisible to the enemy on a hex (only one at a time; placing another moves it), and enemies stepping on it stop. Unlimited uses."
 			},
 			"expert": {
-				"description": "{Set Snares}\n\nPlaces a trap invisible to the enemy on a hex (only one at a time; placing another moves it), and enemies stepping on it stop. (In H5, it had a chance to stop them or shorten their movement, and on failure the trapper's ATB was reset; in this version they always stop.) Unlimited uses."
+				"description": "{Set Snares}\n\nPlaces a trap invisible to the enemy on a hex (only one at a time; placing another moves it), and enemies stepping on it stop. Unlimited uses."
 			}
 		},
 		"animation": {
@@ -2714,16 +2714,16 @@
 				}
 			},
 			"none": {
-				"description": "{Siphon Mana}\n\nIn H5 it steals Vermin / 8 (rounded up) mana from the enemy hero and splits it evenly among your spellcasting stacks. This version approximates it: each of your other spellcasting stacks gets +1 cast, and the target (an enemy spellcasting stack) gets -1 cast. Once per battle."
+				"description": "{Siphon Mana}\n\nEach of your other spellcasting stacks gets +1 cast, and the target (an enemy spellcasting stack) gets -1 cast. Once per battle."
 			},
 			"basic": {
-				"description": "{Siphon Mana}\n\nIn H5 it steals Vermin / 8 (rounded up) mana from the enemy hero and splits it evenly among your spellcasting stacks. This version approximates it: each of your other spellcasting stacks gets +1 cast, and the target (an enemy spellcasting stack) gets -1 cast. Once per battle."
+				"description": "{Siphon Mana}\n\nEach of your other spellcasting stacks gets +1 cast, and the target (an enemy spellcasting stack) gets -1 cast. Once per battle."
 			},
 			"advanced": {
-				"description": "{Siphon Mana}\n\nIn H5 it steals Vermin / 8 (rounded up) mana from the enemy hero and splits it evenly among your spellcasting stacks. This version approximates it: each of your other spellcasting stacks gets +1 cast, and the target (an enemy spellcasting stack) gets -1 cast. Once per battle."
+				"description": "{Siphon Mana}\n\nEach of your other spellcasting stacks gets +1 cast, and the target (an enemy spellcasting stack) gets -1 cast. Once per battle."
 			},
 			"expert": {
-				"description": "{Siphon Mana}\n\nIn H5 it steals Vermin / 8 (rounded up) mana from the enemy hero and splits it evenly among your spellcasting stacks. This version approximates it: each of your other spellcasting stacks gets +1 cast, and the target (an enemy spellcasting stack) gets -1 cast. Once per battle."
+				"description": "{Siphon Mana}\n\nEach of your other spellcasting stacks gets +1 cast, and the target (an enemy spellcasting stack) gets -1 cast. Once per battle."
 			}
 		},
 		"targetCondition": {
@@ -2787,16 +2787,16 @@
 				}
 			},
 			"none": {
-				"description": "{Symbiosis}\n\nOne friendly Treant stack regains 17 x Dryads Hit Points (can resurrect, permanent), and the Dryads themselves regain 3 x Dryads Hit Points (20 and 4 in H5, converted to equivalent Hit Points). Any range. Once per battle."
+				"description": "{Symbiosis}\n\nOne friendly Treant stack regains 17 x Dryads Hit Points (can resurrect, permanent), and the Dryads themselves regain 3 x Dryads Hit Points. Any range. Once per battle."
 			},
 			"basic": {
-				"description": "{Symbiosis}\n\nOne friendly Treant stack regains 17 x Dryads Hit Points (can resurrect, permanent), and the Dryads themselves regain 3 x Dryads Hit Points (20 and 4 in H5, converted to equivalent Hit Points). Any range. Once per battle."
+				"description": "{Symbiosis}\n\nOne friendly Treant stack regains 17 x Dryads Hit Points (can resurrect, permanent), and the Dryads themselves regain 3 x Dryads Hit Points. Any range. Once per battle."
 			},
 			"advanced": {
-				"description": "{Symbiosis}\n\nOne friendly Treant stack regains 17 x Dryads Hit Points (can resurrect, permanent), and the Dryads themselves regain 3 x Dryads Hit Points (20 and 4 in H5, converted to equivalent Hit Points). Any range. Once per battle."
+				"description": "{Symbiosis}\n\nOne friendly Treant stack regains 17 x Dryads Hit Points (can resurrect, permanent), and the Dryads themselves regain 3 x Dryads Hit Points. Any range. Once per battle."
 			},
 			"expert": {
-				"description": "{Symbiosis}\n\nOne friendly Treant stack regains 17 x Dryads Hit Points (can resurrect, permanent), and the Dryads themselves regain 3 x Dryads Hit Points (20 and 4 in H5, converted to equivalent Hit Points). Any range. Once per battle."
+				"description": "{Symbiosis}\n\nOne friendly Treant stack regains 17 x Dryads Hit Points (can resurrect, permanent), and the Dryads themselves regain 3 x Dryads Hit Points. Any range. Once per battle."
 			}
 		},
 		"animation": {

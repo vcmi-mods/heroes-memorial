@@ -2,8 +2,8 @@
 {
 	"h6HavenSentinel": {
 		"name": {
-			"singular": "Sentinel",
-			"plural": "Sentinels"
+			"singular": "Sentinel (H6)",
+			"plural": "Sentinels (H6)"
 		},
 		"description": "These mighty Sentinels are the Empire's first line of defense. They are volunteers who have proven their loyalty to the Empire and to Elrath, and they swear to protect their comrades with their great shields and even their lives, and to protect themselves with their faith.",
 		"faction": "castle",
@@ -1465,8 +1465,8 @@
 	},
 	"h6HavenGriffin": {
 		"name": {
-			"singular": "Griffin",
-			"plural": "Griffins"
+			"singular": "Griffin (H6)",
+			"plural": "Griffins (H6)"
 		},
 		"description": "Griffins were born in the Mythic Age, a miraculous natural fusion of lion and eagle. That was the time of the wars of the Dragon Gods, when the surface of Ashan was soaked in dragon blood and animals that drank from rivers carrying it were forever touched by its magic. It is said that this wondrous species came to be when an eagle, out of a moment's pity, saved a lion while under the influence of dragon blood.",
 		"faction": "castle",
@@ -1715,8 +1715,8 @@
 	},
 	"h6HavenImperialGriffin": {
 		"name": {
-			"singular": "Imperial Griffin",
-			"plural": "Imperial Griffins"
+			"singular": "Imperial Griffin (H6)",
+			"plural": "Imperial Griffins (H6)"
 		},
 		"description": "Before the elves of Tuidhana and the Holy Empire went to war, both kingdoms enjoyed a long time of peace. In the Age of Healing, it is said, the elven smiths were so moved by the harmony between humans and griffins that they told the humans the secret of starsilver. This metal is light and very hard, and when worked properly it makes excellent armor for flying beasts. Mysterious elven runes found on Imperial Griffin armor record that long-forgotten friendship.",
 		"faction": "castle",
@@ -3024,8 +3024,8 @@
 	},
 	"h6HavenSeraph": {
 		"name": {
-			"singular": "Seraph",
-			"plural": "Seraphs"
+			"singular": "Seraph (H6)",
+			"plural": "Seraphs (H6)"
 		},
 		"description": "Angels are the envoys, and the shock troops, of Elrath, the Dragon of Light, on the surface of Ashan. They have perfect, extraordinary bodies, taller and more beautiful than ordinary humans, radiating strength and trust. Seraphs are smaller in build and look more human; they appeared after the founding of the Falcon Empire. Their true origin remains a mystery, but their absolute loyalty to Elrath is certain. In battle they wield the Blade of Judgment and the Blade of Mercy.",
 		"faction": "castle",
@@ -3288,8 +3288,8 @@
 	},
 	"h6HavenCelestial": {
 		"name": {
-			"singular": "Celestial",
-			"plural": "Celestials"
+			"singular": "Celestial (H6)",
+			"plural": "Celestials (H6)"
 		},
 		"description": "Celestials are the champions among the Seraphs. They bear the names of legendary angels who fell in the ancient wars, and some priests even believe they are the reborn souls of those ancient angels, called back by Elrath in these troubled times. Whatever their true origin, their flawless fighting skill and fearless courage are worthy of the heroes of a legendary age.",
 		"faction": "castle",

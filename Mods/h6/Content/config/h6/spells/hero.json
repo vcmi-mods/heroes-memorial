@@ -43,16 +43,16 @@
 					"2main": {
 						"type": "heroes-memorial:h5Damage",
 						"base": [
-							127,
-							127,
-							146,
-							168
+							45,
+							45,
+							52,
+							60
 						],
 						"perPower": [
-							13,
-							13,
-							15,
-							17
+							16,
+							16,
+							18,
+							21
 						]
 					},
 					"3status": {
@@ -70,22 +70,22 @@
 			"none": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Ice Bolt (H6)}\n\nWater damage: 127 + 13×Spell Power\nThe target is Frozen (H6 original status)\nCooldown: cannot be cast again for 3 rounds after casting."
+				"description": "{Ice Bolt (H6)}\n\nWater damage: 45 + 16×Spell Power\nThe target is Frozen\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"basic": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Basic Ice Bolt (H6)}\n\nWater damage: 127 + 13×Spell Power\nThe target is Frozen (H6 original status)\nCooldown: cannot be cast again for 3 rounds after casting."
+				"description": "{Basic Ice Bolt (H6)}\n\nWater damage: 45 + 16×Spell Power\nThe target is Frozen\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"advanced": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Advanced Ice Bolt (H6)}\n\nWater damage: 146 + 15×Spell Power\nThe target is Frozen (H6 original status)\nCooldown: cannot be cast again for 3 rounds after casting."
+				"description": "{Advanced Ice Bolt (H6)}\n\nWater damage: 52 + 18×Spell Power\nThe target is Frozen\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"expert": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Expert Ice Bolt (H6)}\n\nWater damage: 168 + 17×Spell Power\nThe target is Frozen (H6 original status)\nCooldown: cannot be cast again for 3 rounds after casting."
+				"description": "{Expert Ice Bolt (H6)}\n\nWater damage: 60 + 21×Spell Power\nThe target is Frozen\nCooldown: cannot be cast again for 3 rounds after casting."
 			}
 		}
 	},
@@ -184,22 +184,22 @@
 			"none": {
 				"cost": 4,
 				"power": 1000,
-				"description": "{Ice Armor (H6)}\n\n+6 Defense\nStacks attacking it in melee are Chilled (H6 original status: -1 Speed, +20% attack damage taken, 1 round)\nLasts 4 rounds\nCooldown: cannot be cast again for 1 round after casting."
+				"description": "{Ice Armor (H6)}\n\n+6 Defense\nStacks attacking it in melee are Chilled (-1 Speed, +20% attack damage taken, 1 round)\nLasts 4 rounds\nCooldown: cannot be cast again for 1 round after casting."
 			},
 			"basic": {
 				"cost": 4,
 				"power": 1000,
-				"description": "{Basic Ice Armor (H6)}\n\n+6 Defense\nStacks attacking it in melee are Chilled (H6 original status: -1 Speed, +20% attack damage taken, 1 round)\nLasts 4 rounds\nCooldown: cannot be cast again for 1 round after casting."
+				"description": "{Basic Ice Armor (H6)}\n\n+6 Defense\nStacks attacking it in melee are Chilled (-1 Speed, +20% attack damage taken, 1 round)\nLasts 4 rounds\nCooldown: cannot be cast again for 1 round after casting."
 			},
 			"advanced": {
 				"cost": 4,
 				"power": 1000,
-				"description": "{Advanced Ice Armor (H6)}\n\n+7 Defense\nStacks attacking it in melee are Chilled (H6 original status: -1 Speed, +20% attack damage taken, 1 round)\nLasts 4 rounds\nCooldown: cannot be cast again for 1 round after casting."
+				"description": "{Advanced Ice Armor (H6)}\n\n+7 Defense\nStacks attacking it in melee are Chilled (-1 Speed, +20% attack damage taken, 1 round)\nLasts 4 rounds\nCooldown: cannot be cast again for 1 round after casting."
 			},
 			"expert": {
 				"cost": 4,
 				"power": 1000,
-				"description": "{Expert Ice Armor (H6)}\n\n+8 Defense\nStacks attacking it in melee are Chilled (H6 original status: -1 Speed, +20% attack damage taken, 1 round)\nLasts 4 rounds\nCooldown: cannot be cast again for 1 round after casting."
+				"description": "{Expert Ice Armor (H6)}\n\n+8 Defense\nStacks attacking it in melee are Chilled (-1 Speed, +20% attack damage taken, 1 round)\nLasts 4 rounds\nCooldown: cannot be cast again for 1 round after casting."
 			}
 		}
 	},
@@ -265,22 +265,22 @@
 			"none": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Dispel (H6)}\n\nRemoves all magic effects from one stack (friend or foe)\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Dispel (H6)}\n\nRemoves all magic effects from one stack (friend or foe)\nCooldown: cannot be cast again for 2 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Basic Dispel (H6)}\n\nRemoves all magic effects from one stack (friend or foe)\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Basic Dispel (H6)}\n\nRemoves all magic effects from one stack (friend or foe)\nCooldown: cannot be cast again for 2 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Advanced Dispel (H6)}\n\nRemoves all magic effects from one stack (friend or foe)\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Advanced Dispel (H6)}\n\nRemoves all magic effects from one stack (friend or foe)\nCooldown: cannot be cast again for 2 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Expert Dispel (H6)}\n\nRemoves all magic effects from one stack (friend or foe)\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Expert Dispel (H6)}\n\nRemoves all magic effects from one stack (friend or foe)\nCooldown: cannot be cast again for 2 rounds after casting.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -356,22 +356,22 @@
 			"none": {
 				"cost": 8,
 				"power": 1000,
-				"description": "{Ice Wall (H6)}\n\nPlaces a 3-hex ice wall on the target hex (blocks movement) for 3 rounds\nStacks next to the wall (friend or foe) are Chilled: once when it is placed and again at the start of each round\nCooldown: cannot be cast again for 4 rounds after casting."
+				"description": "{Ice Wall (H6)}\n\nPlaces a 3-hex ice wall on the target hex (blocks movement) for 3 rounds\nStacks next to the wall (friend or foe) are Chilled: once when it is placed and again at the start of each round\nCooldown: cannot be cast again for 4 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 8,
 				"power": 1000,
-				"description": "{Basic Ice Wall (H6)}\n\nPlaces a 3-hex ice wall on the target hex (blocks movement) for 3 rounds\nStacks next to the wall (friend or foe) are Chilled: once when it is placed and again at the start of each round\nCooldown: cannot be cast again for 4 rounds after casting."
+				"description": "{Basic Ice Wall (H6)}\n\nPlaces a 3-hex ice wall on the target hex (blocks movement) for 3 rounds\nStacks next to the wall (friend or foe) are Chilled: once when it is placed and again at the start of each round\nCooldown: cannot be cast again for 4 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 8,
 				"power": 1000,
-				"description": "{Advanced Ice Wall (H6)}\n\nPlaces a 3-hex ice wall on the target hex (blocks movement) for 3 rounds\nStacks next to the wall (friend or foe) are Chilled: once when it is placed and again at the start of each round\nCooldown: cannot be cast again for 4 rounds after casting."
+				"description": "{Advanced Ice Wall (H6)}\n\nPlaces a 3-hex ice wall on the target hex (blocks movement) for 3 rounds\nStacks next to the wall (friend or foe) are Chilled: once when it is placed and again at the start of each round\nCooldown: cannot be cast again for 4 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 8,
 				"power": 1000,
-				"description": "{Expert Ice Wall (H6)}\n\nPlaces a 3-hex ice wall on the target hex (blocks movement) for 3 rounds\nStacks next to the wall (friend or foe) are Chilled: once when it is placed and again at the start of each round\nCooldown: cannot be cast again for 4 rounds after casting."
+				"description": "{Expert Ice Wall (H6)}\n\nPlaces a 3-hex ice wall on the target hex (blocks movement) for 3 rounds\nStacks next to the wall (friend or foe) are Chilled: once when it is placed and again at the start of each round\nCooldown: cannot be cast again for 4 rounds after casting.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -445,22 +445,22 @@
 			"none": {
 				"cost": 8,
 				"power": 1000,
-				"description": "{Frozen Ground (H6)}\n\nFreezes the ground on the target hex and one ring around it, unseen by the enemy, for 2 rounds\nA stack that enters a frozen hex stops there, and that hex is then revealed\nCooldown: cannot be cast again for 4 rounds after casting."
+				"description": "{Frozen Ground (H6)}\n\nFreezes the ground on the target hex and one ring around it, unseen by the enemy, for 2 rounds\nA stack that enters a frozen hex stops there, and that hex is then revealed\nCooldown: cannot be cast again for 4 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 8,
 				"power": 1000,
-				"description": "{Basic Frozen Ground (H6)}\n\nFreezes the ground on the target hex and one ring around it, unseen by the enemy, for 2 rounds\nA stack that enters a frozen hex stops there, and that hex is then revealed\nCooldown: cannot be cast again for 4 rounds after casting."
+				"description": "{Basic Frozen Ground (H6)}\n\nFreezes the ground on the target hex and one ring around it, unseen by the enemy, for 2 rounds\nA stack that enters a frozen hex stops there, and that hex is then revealed\nCooldown: cannot be cast again for 4 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 8,
 				"power": 1000,
-				"description": "{Advanced Frozen Ground (H6)}\n\nFreezes the ground on the target hex and one ring around it, unseen by the enemy, for 2 rounds\nA stack that enters a frozen hex stops there, and that hex is then revealed\nCooldown: cannot be cast again for 4 rounds after casting."
+				"description": "{Advanced Frozen Ground (H6)}\n\nFreezes the ground on the target hex and one ring around it, unseen by the enemy, for 2 rounds\nA stack that enters a frozen hex stops there, and that hex is then revealed\nCooldown: cannot be cast again for 4 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 8,
 				"power": 1000,
-				"description": "{Expert Frozen Ground (H6)}\n\nFreezes the ground on the target hex and one ring around it, unseen by the enemy, for 2 rounds\nA stack that enters a frozen hex stops there, and that hex is then revealed\nCooldown: cannot be cast again for 4 rounds after casting."
+				"description": "{Expert Frozen Ground (H6)}\n\nFreezes the ground on the target hex and one ring around it, unseen by the enemy, for 2 rounds\nA stack that enters a frozen hex stops there, and that hex is then revealed\nCooldown: cannot be cast again for 4 rounds after casting.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -666,22 +666,22 @@
 			"none": {
 				"cost": 16,
 				"power": 1000,
-				"description": "{Mass Ice Armor (H6)}\n\nDefense +2\nUnits that attack it in melee become Chilled (an H6 status: Speed -1, attack damage taken +20%, 1 round)\nLasts 4 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Mass Ice Armor (H6)}\n\nDefense +2\nUnits that attack it in melee become Chilled (Speed -1, attack damage taken +20%, 1 round)\nLasts 4 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"basic": {
 				"cost": 16,
 				"power": 1000,
-				"description": "{Basic Mass Ice Armor (H6)}\n\nDefense +2\nUnits that attack it in melee become Chilled (an H6 status: Speed -1, attack damage taken +20%, 1 round)\nLasts 4 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Basic Mass Ice Armor (H6)}\n\nDefense +2\nUnits that attack it in melee become Chilled (Speed -1, attack damage taken +20%, 1 round)\nLasts 4 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"advanced": {
 				"cost": 16,
 				"power": 1000,
-				"description": "{Advanced Mass Ice Armor (H6)}\n\nDefense +3\nUnits that attack it in melee become Chilled (an H6 status: Speed -1, attack damage taken +20%, 1 round)\nLasts 4 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Advanced Mass Ice Armor (H6)}\n\nDefense +3\nUnits that attack it in melee become Chilled (Speed -1, attack damage taken +20%, 1 round)\nLasts 4 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"expert": {
 				"cost": 16,
 				"power": 1000,
-				"description": "{Expert Mass Ice Armor (H6)}\n\nDefense +3\nUnits that attack it in melee become Chilled (an H6 status: Speed -1, attack damage taken +20%, 1 round)\nLasts 4 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Expert Mass Ice Armor (H6)}\n\nDefense +3\nUnits that attack it in melee become Chilled (Speed -1, attack damage taken +20%, 1 round)\nLasts 4 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds."
 			}
 		}
 	},
@@ -747,22 +747,22 @@
 			"none": {
 				"cost": 12,
 				"power": 1000,
-				"description": "{Mass Dispel (H6)}\n\nRemoves all spell effects from every unit on the target hex and the ring around it (both friend and foe)\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Mass Dispel (H6)}\n\nRemoves all spell effects from every unit on the target hex and the ring around it (both friend and foe)\nCooldown: cannot be cast again for 3 rounds.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 12,
 				"power": 1000,
-				"description": "{Basic Mass Dispel (H6)}\n\nRemoves all spell effects from every unit on the target hex and the ring around it (both friend and foe)\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Basic Mass Dispel (H6)}\n\nRemoves all spell effects from every unit on the target hex and the ring around it (both friend and foe)\nCooldown: cannot be cast again for 3 rounds.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 12,
 				"power": 1000,
-				"description": "{Advanced Mass Dispel (H6)}\n\nRemoves all spell effects from every unit on the target hex and the ring around it (both friend and foe)\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Advanced Mass Dispel (H6)}\n\nRemoves all spell effects from every unit on the target hex and the ring around it (both friend and foe)\nCooldown: cannot be cast again for 3 rounds.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 12,
 				"power": 1000,
-				"description": "{Expert Mass Dispel (H6)}\n\nRemoves all spell effects from every unit on the target hex and the ring around it (both friend and foe)\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Expert Mass Dispel (H6)}\n\nRemoves all spell effects from every unit on the target hex and the ring around it (both friend and foe)\nCooldown: cannot be cast again for 3 rounds.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -819,22 +819,22 @@
 			"none": {
 				"cost": 18,
 				"power": 1000,
-				"description": "{Teleport (H6)}\n\nTeleports an allied unit to any empty hex on the battlefield\nCooldown: cannot be cast again for 4 rounds."
+				"description": "{Teleport (H6)}\n\nTeleports an allied unit to any empty hex on the battlefield\nCooldown: cannot be cast again for 4 rounds.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 18,
 				"power": 1000,
-				"description": "{Basic Teleport (H6)}\n\nTeleports an allied unit to any empty hex on the battlefield\nCooldown: cannot be cast again for 4 rounds."
+				"description": "{Basic Teleport (H6)}\n\nTeleports an allied unit to any empty hex on the battlefield\nCooldown: cannot be cast again for 4 rounds.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 18,
 				"power": 1000,
-				"description": "{Advanced Teleport (H6)}\n\nTeleports an allied unit to any empty hex on the battlefield\nCooldown: cannot be cast again for 4 rounds."
+				"description": "{Advanced Teleport (H6)}\n\nTeleports an allied unit to any empty hex on the battlefield\nCooldown: cannot be cast again for 4 rounds.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 18,
 				"power": 1000,
-				"description": "{Expert Teleport (H6)}\n\nTeleports an allied unit to any empty hex on the battlefield\nCooldown: cannot be cast again for 4 rounds."
+				"description": "{Expert Teleport (H6)}\n\nTeleports an allied unit to any empty hex on the battlefield\nCooldown: cannot be cast again for 4 rounds.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -993,22 +993,22 @@
 			"none": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Ring of Winter (H6)}\n\nWater damage: 175 + 18×Spell Power\nHits only the ring around the target hex, not the center\nStacks hit are Chilled (H6 original status)\nCooldown: cannot be cast again for 3 rounds after casting."
+				"description": "{Ring of Winter (H6)}\n\nWater damage: 175 + 18×Spell Power\nHits only the ring around the target hex, not the center\nStacks hit are Chilled\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"basic": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Basic Ring of Winter (H6)}\n\nWater damage: 175 + 18×Spell Power\nHits only the ring around the target hex, not the center\nStacks hit are Chilled (H6 original status)\nCooldown: cannot be cast again for 3 rounds after casting."
+				"description": "{Basic Ring of Winter (H6)}\n\nWater damage: 175 + 18×Spell Power\nHits only the ring around the target hex, not the center\nStacks hit are Chilled\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"advanced": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Advanced Ring of Winter (H6)}\n\nWater damage: 200 + 20×Spell Power\nHits only the ring around the target hex, not the center\nStacks hit are Chilled (H6 original status)\nCooldown: cannot be cast again for 3 rounds after casting."
+				"description": "{Advanced Ring of Winter (H6)}\n\nWater damage: 200 + 20×Spell Power\nHits only the ring around the target hex, not the center\nStacks hit are Chilled\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"expert": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Expert Ring of Winter (H6)}\n\nWater damage: 225 + 23×Spell Power\nHits only the ring around the target hex, not the center\nStacks hit are Chilled (H6 original status)\nCooldown: cannot be cast again for 3 rounds after casting."
+				"description": "{Expert Ring of Winter (H6)}\n\nWater damage: 225 + 23×Spell Power\nHits only the ring around the target hex, not the center\nStacks hit are Chilled\nCooldown: cannot be cast again for 3 rounds after casting."
 			}
 		}
 	},
@@ -1322,16 +1322,16 @@
 					"2main": {
 						"type": "heroes-memorial:h5Damage",
 						"base": [
-							163,
-							163,
-							188,
-							216
+							60,
+							60,
+							70,
+							80
 						],
 						"perPower": [
-							16,
-							16,
-							19,
-							22
+							20,
+							20,
+							24,
+							28
 						]
 					},
 					"1cd": {
@@ -1344,22 +1344,22 @@
 			"none": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Fire Bolt (H6)}\n\nFire damage: 163 + 16×Spell Power\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Fire Bolt (H6)}\n\nFire damage: 60 + 20×Spell Power\nCooldown: cannot be cast again for 2 rounds after casting."
 			},
 			"basic": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Basic Fire Bolt (H6)}\n\nFire damage: 163 + 16×Spell Power\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Basic Fire Bolt (H6)}\n\nFire damage: 60 + 20×Spell Power\nCooldown: cannot be cast again for 2 rounds after casting."
 			},
 			"advanced": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Advanced Fire Bolt (H6)}\n\nFire damage: 188 + 19×Spell Power\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Advanced Fire Bolt (H6)}\n\nFire damage: 70 + 24×Spell Power\nCooldown: cannot be cast again for 2 rounds after casting."
 			},
 			"expert": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Expert Fire Bolt (H6)}\n\nFire damage: 216 + 22×Spell Power\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Expert Fire Bolt (H6)}\n\nFire damage: 80 + 28×Spell Power\nCooldown: cannot be cast again for 2 rounds after casting."
 			}
 		}
 	},
@@ -1461,22 +1461,22 @@
 			"none": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Burning Determination (H6)}\n\n+3 Morale\nDispels Morale-lowering magic from the target; while active, its Morale cannot be lowered by magic\nLasts 2 rounds\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Burning Determination (H6)}\n\n+3 Morale\nDispels Morale-lowering magic from the target; while active, its Morale cannot be lowered by magic\nLasts 2 rounds\nCooldown: cannot be cast again for 2 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Basic Burning Determination (H6)}\n\n+3 Morale\nDispels Morale-lowering magic from the target; while active, its Morale cannot be lowered by magic\nLasts 2 rounds\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Basic Burning Determination (H6)}\n\n+3 Morale\nDispels Morale-lowering magic from the target; while active, its Morale cannot be lowered by magic\nLasts 2 rounds\nCooldown: cannot be cast again for 2 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Advanced Burning Determination (H6)}\n\n+3 Morale\nDispels Morale-lowering magic from the target; while active, its Morale cannot be lowered by magic\nLasts 2 rounds\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Advanced Burning Determination (H6)}\n\n+3 Morale\nDispels Morale-lowering magic from the target; while active, its Morale cannot be lowered by magic\nLasts 2 rounds\nCooldown: cannot be cast again for 2 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Expert Burning Determination (H6)}\n\n+3 Morale\nDispels Morale-lowering magic from the target; while active, its Morale cannot be lowered by magic\nLasts 2 rounds\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Expert Burning Determination (H6)}\n\n+3 Morale\nDispels Morale-lowering magic from the target; while active, its Morale cannot be lowered by magic\nLasts 2 rounds\nCooldown: cannot be cast again for 2 rounds after casting.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -2399,22 +2399,22 @@
 			"none": {
 				"cost": 4,
 				"power": 1000,
-				"description": "{Slow (H6)}\n\nSpeed -2\nLasts 3 rounds\nCooldown: cannot be cast again for 1 rounds."
+				"description": "{Slow (H6)}\n\nSpeed -2\nLasts 3 rounds\nCooldown: cannot be cast again for 1 rounds.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 4,
 				"power": 1000,
-				"description": "{Basic Slow (H6)}\n\nSpeed -2\nLasts 3 rounds\nCooldown: cannot be cast again for 1 rounds."
+				"description": "{Basic Slow (H6)}\n\nSpeed -2\nLasts 3 rounds\nCooldown: cannot be cast again for 1 rounds.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 4,
 				"power": 1000,
-				"description": "{Advanced Slow (H6)}\n\nSpeed -2\nLasts 3 rounds\nCooldown: cannot be cast again for 1 rounds."
+				"description": "{Advanced Slow (H6)}\n\nSpeed -2\nLasts 3 rounds\nCooldown: cannot be cast again for 1 rounds.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 4,
 				"power": 1000,
-				"description": "{Expert Slow (H6)}\n\nSpeed -2\nLasts 3 rounds\nCooldown: cannot be cast again for 1 rounds."
+				"description": "{Expert Slow (H6)}\n\nSpeed -2\nLasts 3 rounds\nCooldown: cannot be cast again for 1 rounds.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -2925,22 +2925,22 @@
 			"none": {
 				"cost": 16,
 				"power": 1000,
-				"description": "{Mass Slow (H6)}\n\nSpeed -1\nLasts 3 rounds\nAffects all enemy units\nCooldown: cannot be cast again for 1 rounds."
+				"description": "{Mass Slow (H6)}\n\nSpeed -1\nLasts 3 rounds\nAffects all enemy units\nCooldown: cannot be cast again for 1 rounds.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 16,
 				"power": 1000,
-				"description": "{Basic Mass Slow (H6)}\n\nSpeed -1\nLasts 3 rounds\nAffects all enemy units\nCooldown: cannot be cast again for 1 rounds."
+				"description": "{Basic Mass Slow (H6)}\n\nSpeed -1\nLasts 3 rounds\nAffects all enemy units\nCooldown: cannot be cast again for 1 rounds.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 16,
 				"power": 1000,
-				"description": "{Advanced Mass Slow (H6)}\n\nSpeed -1\nLasts 3 rounds\nAffects all enemy units\nCooldown: cannot be cast again for 1 rounds."
+				"description": "{Advanced Mass Slow (H6)}\n\nSpeed -1\nLasts 3 rounds\nAffects all enemy units\nCooldown: cannot be cast again for 1 rounds.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 16,
 				"power": 1000,
-				"description": "{Expert Mass Slow (H6)}\n\nSpeed -1\nLasts 3 rounds\nAffects all enemy units\nCooldown: cannot be cast again for 1 rounds."
+				"description": "{Expert Mass Slow (H6)}\n\nSpeed -1\nLasts 3 rounds\nAffects all enemy units\nCooldown: cannot be cast again for 1 rounds.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -3461,22 +3461,22 @@
 			"none": {
 				"cost": 4,
 				"power": 1000,
-				"description": "{Haste (H6)}\n\n+2 Speed\nLasts 3 rounds\nCooldown: cannot be cast again for 1 round after casting."
+				"description": "{Haste (H6)}\n\n+2 Speed\nLasts 3 rounds\nCooldown: cannot be cast again for 1 round after casting.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 4,
 				"power": 1000,
-				"description": "{Basic Haste (H6)}\n\n+2 Speed\nLasts 3 rounds\nCooldown: cannot be cast again for 1 round after casting."
+				"description": "{Basic Haste (H6)}\n\n+2 Speed\nLasts 3 rounds\nCooldown: cannot be cast again for 1 round after casting.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 4,
 				"power": 1000,
-				"description": "{Advanced Haste (H6)}\n\n+2 Speed\nLasts 3 rounds\nCooldown: cannot be cast again for 1 round after casting."
+				"description": "{Advanced Haste (H6)}\n\n+2 Speed\nLasts 3 rounds\nCooldown: cannot be cast again for 1 round after casting.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 4,
 				"power": 1000,
-				"description": "{Expert Haste (H6)}\n\n+2 Speed\nLasts 3 rounds\nCooldown: cannot be cast again for 1 round after casting."
+				"description": "{Expert Haste (H6)}\n\n+2 Speed\nLasts 3 rounds\nCooldown: cannot be cast again for 1 round after casting.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -3664,22 +3664,22 @@
 			"none": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Grounded (H6)}\n\nAll enemy flying stacks have their Speed reduced to 1 (grounded) for 3 rounds\nCooldown: cannot be cast again for 1 round after casting."
+				"description": "{Grounded (H6)}\n\nAll enemy flying stacks have their Speed reduced to 1 (grounded) for 3 rounds\nCooldown: cannot be cast again for 1 round after casting.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Basic Grounded (H6)}\n\nAll enemy flying stacks have their Speed reduced to 1 (grounded) for 3 rounds\nCooldown: cannot be cast again for 1 round after casting."
+				"description": "{Basic Grounded (H6)}\n\nAll enemy flying stacks have their Speed reduced to 1 (grounded) for 3 rounds\nCooldown: cannot be cast again for 1 round after casting.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Advanced Grounded (H6)}\n\nAll enemy flying stacks have their Speed reduced to 1 (grounded) for 3 rounds\nCooldown: cannot be cast again for 1 round after casting."
+				"description": "{Advanced Grounded (H6)}\n\nAll enemy flying stacks have their Speed reduced to 1 (grounded) for 3 rounds\nCooldown: cannot be cast again for 1 round after casting.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Expert Grounded (H6)}\n\nAll enemy flying stacks have their Speed reduced to 1 (grounded) for 3 rounds\nCooldown: cannot be cast again for 1 round after casting."
+				"description": "{Expert Grounded (H6)}\n\nAll enemy flying stacks have their Speed reduced to 1 (grounded) for 3 rounds\nCooldown: cannot be cast again for 1 round after casting.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -3886,22 +3886,22 @@
 			"none": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Storm Arrows (H6)}\n\nRanged attacks have no range penalty, ranged damage +25%\nLasts 2 rounds\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Storm Arrows (H6)}\n\nRanged attacks have no range penalty, ranged damage +25%\nLasts 2 rounds\nCooldown: cannot be cast again for 3 rounds.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Basic Storm Arrows (H6)}\n\nRanged attacks have no range penalty, ranged damage +25%\nLasts 2 rounds\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Basic Storm Arrows (H6)}\n\nRanged attacks have no range penalty, ranged damage +25%\nLasts 2 rounds\nCooldown: cannot be cast again for 3 rounds.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Advanced Storm Arrows (H6)}\n\nRanged attacks have no range penalty, ranged damage +25%\nLasts 2 rounds\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Advanced Storm Arrows (H6)}\n\nRanged attacks have no range penalty, ranged damage +25%\nLasts 2 rounds\nCooldown: cannot be cast again for 3 rounds.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Expert Storm Arrows (H6)}\n\nRanged attacks have no range penalty, ranged damage +25%\nLasts 2 rounds\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Expert Storm Arrows (H6)}\n\nRanged attacks have no range penalty, ranged damage +25%\nLasts 2 rounds\nCooldown: cannot be cast again for 3 rounds.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -3993,22 +3993,22 @@
 			"none": {
 				"cost": 16,
 				"power": 1000,
-				"description": "{Mass Haste (H6)}\n\nSpeed +1\nLasts 3 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Mass Haste (H6)}\n\nSpeed +1\nLasts 3 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 16,
 				"power": 1000,
-				"description": "{Basic Mass Haste (H6)}\n\nSpeed +1\nLasts 3 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Basic Mass Haste (H6)}\n\nSpeed +1\nLasts 3 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 16,
 				"power": 1000,
-				"description": "{Advanced Mass Haste (H6)}\n\nSpeed +1\nLasts 3 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Advanced Mass Haste (H6)}\n\nSpeed +1\nLasts 3 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 16,
 				"power": 1000,
-				"description": "{Expert Mass Haste (H6)}\n\nSpeed +1\nLasts 3 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Expert Mass Haste (H6)}\n\nSpeed +1\nLasts 3 rounds\nAffects all allied units\nCooldown: cannot be cast again for 3 rounds.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -4514,28 +4514,28 @@
 					"2main": {
 						"type": "heroes-memorial.h6:h6SpHolyHeal",
 						"base": [
-							145,
-							145,
-							167,
-							192
+							50,
+							50,
+							60,
+							70
 						],
 						"per": [
-							15,
-							15,
-							17,
-							19
+							18,
+							18,
+							20,
+							23
 						],
 						"dmgBase": [
-							145,
-							145,
-							167,
-							192
+							50,
+							50,
+							60,
+							70
 						],
 						"dmgPer": [
-							15,
-							15,
-							17,
-							19
+							18,
+							18,
+							20,
+							23
 						]
 					},
 					"1cd": {
@@ -4548,22 +4548,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Heal (H6)}\n\nRestores 145 + 15×Spell Power Hit Points to a friendly stack (can resurrect, permanent)\nEnemy Undead, Demons and Orcs instead take 145 + 15×Spell Power Light damage\nCooldown: cannot be cast again for 3 rounds after casting."
+				"description": "{Heal (H6)}\n\nRestores 50 + 18×Spell Power Hit Points to a friendly stack (can resurrect, permanent)\nEnemy Undead, Demons and Orcs instead take 50 + 18×Spell Power Light damage\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Heal (H6)}\n\nRestores 145 + 15×Spell Power Hit Points to a friendly stack (can resurrect, permanent)\nEnemy Undead, Demons and Orcs instead take 145 + 15×Spell Power Light damage\nCooldown: cannot be cast again for 3 rounds after casting."
+				"description": "{Basic Heal (H6)}\n\nRestores 50 + 18×Spell Power Hit Points to a friendly stack (can resurrect, permanent)\nEnemy Undead, Demons and Orcs instead take 50 + 18×Spell Power Light damage\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Heal (H6)}\n\nRestores 167 + 17×Spell Power Hit Points to a friendly stack (can resurrect, permanent)\nEnemy Undead, Demons and Orcs instead take 167 + 17×Spell Power Light damage\nCooldown: cannot be cast again for 3 rounds after casting."
+				"description": "{Advanced Heal (H6)}\n\nRestores 60 + 20×Spell Power Hit Points to a friendly stack (can resurrect, permanent)\nEnemy Undead, Demons and Orcs instead take 60 + 20×Spell Power Light damage\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Heal (H6)}\n\nRestores 192 + 19×Spell Power Hit Points to a friendly stack (can resurrect, permanent)\nEnemy Undead, Demons and Orcs instead take 192 + 19×Spell Power Light damage\nCooldown: cannot be cast again for 3 rounds after casting."
+				"description": "{Expert Heal (H6)}\n\nRestores 70 + 23×Spell Power Hit Points to a friendly stack (can resurrect, permanent)\nEnemy Undead, Demons and Orcs instead take 70 + 23×Spell Power Light damage\nCooldown: cannot be cast again for 3 rounds after casting."
 			}
 		}
 	},
@@ -4919,22 +4919,22 @@
 			"none": {
 				"cost": 12,
 				"power": 1000,
-				"description": "{Meditation (H6)}\n\nFor 4 rounds, all enemy units take +20% magic damage (in H6 it gives the hero +4 Spell Power and instantly restores 50% of Spell Points; VCMI cannot change hero Spell Power or Spell Points in battle, so it is a magic damage bonus here)\nCan be cast only once per battle."
+				"description": "{Meditation (H6)}\n\nFor 4 rounds, all enemy units take +20% magic damage\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 12,
 				"power": 1000,
-				"description": "{Basic Meditation (H6)}\n\nFor 4 rounds, all enemy units take +20% magic damage (in H6 it gives the hero +4 Spell Power and instantly restores 50% of Spell Points; VCMI cannot change hero Spell Power or Spell Points in battle, so it is a magic damage bonus here)\nCan be cast only once per battle."
+				"description": "{Basic Meditation (H6)}\n\nFor 4 rounds, all enemy units take +20% magic damage\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 12,
 				"power": 1000,
-				"description": "{Advanced Meditation (H6)}\n\nFor 4 rounds, all enemy units take +20% magic damage (in H6 it gives the hero +4 Spell Power and instantly restores 50% of Spell Points; VCMI cannot change hero Spell Power or Spell Points in battle, so it is a magic damage bonus here)\nCan be cast only once per battle."
+				"description": "{Advanced Meditation (H6)}\n\nFor 4 rounds, all enemy units take +20% magic damage\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 12,
 				"power": 1000,
-				"description": "{Expert Meditation (H6)}\n\nFor 4 rounds, all enemy units take +20% magic damage (in H6 it gives the hero +4 Spell Power and instantly restores 50% of Spell Points; VCMI cannot change hero Spell Power or Spell Points in battle, so it is a magic damage bonus here)\nCan be cast only once per battle."
+				"description": "{Expert Meditation (H6)}\n\nFor 4 rounds, all enemy units take +20% magic damage\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -5540,22 +5540,22 @@
 			"none": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Despair (H6)}\n\n-3 Morale\nDispels Morale-raising magic from the target\nLasts 4 rounds\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Despair (H6)}\n\n-3 Morale\nDispels Morale-raising magic from the target\nLasts 4 rounds\nCooldown: cannot be cast again for 2 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Basic Despair (H6)}\n\n-3 Morale\nDispels Morale-raising magic from the target\nLasts 4 rounds\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Basic Despair (H6)}\n\n-3 Morale\nDispels Morale-raising magic from the target\nLasts 4 rounds\nCooldown: cannot be cast again for 2 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Advanced Despair (H6)}\n\n-3 Morale\nDispels Morale-raising magic from the target\nLasts 4 rounds\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Advanced Despair (H6)}\n\n-3 Morale\nDispels Morale-raising magic from the target\nLasts 4 rounds\nCooldown: cannot be cast again for 2 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 6,
 				"power": 1000,
-				"description": "{Expert Despair (H6)}\n\n-3 Morale\nDispels Morale-raising magic from the target\nLasts 4 rounds\nCooldown: cannot be cast again for 2 rounds after casting."
+				"description": "{Expert Despair (H6)}\n\n-3 Morale\nDispels Morale-raising magic from the target\nLasts 4 rounds\nCooldown: cannot be cast again for 2 rounds after casting.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -6300,22 +6300,22 @@
 			"none": {
 				"cost": 12,
 				"power": 1000,
-				"description": "{Mana Leech (H6)}\n\nThe enemy hero loses Spell Points equal to 10% of your hero's maximum Spell Points (Knowledge×10), deducted once when another of your units starts its turn (no more than the enemy currently has)\n(In H6 the drained Spell Points go to your own hero; VCMI cannot change hero Spell Points in battle, so here they are only taken from the enemy)\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Mana Leech (H6)}\n\nThe enemy hero loses Spell Points equal to 10% of your hero's maximum Spell Points (Knowledge×10), deducted once when another of your units starts its turn (no more than the enemy currently has)\n\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"basic": {
 				"cost": 12,
 				"power": 1000,
-				"description": "{Basic Mana Leech (H6)}\n\nThe enemy hero loses Spell Points equal to 10% of your hero's maximum Spell Points (Knowledge×10), deducted once when another of your units starts its turn (no more than the enemy currently has)\n(In H6 the drained Spell Points go to your own hero; VCMI cannot change hero Spell Points in battle, so here they are only taken from the enemy)\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Basic Mana Leech (H6)}\n\nThe enemy hero loses Spell Points equal to 10% of your hero's maximum Spell Points (Knowledge×10), deducted once when another of your units starts its turn (no more than the enemy currently has)\n\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"advanced": {
 				"cost": 12,
 				"power": 1000,
-				"description": "{Advanced Mana Leech (H6)}\n\nThe enemy hero loses Spell Points equal to 15% of your hero's maximum Spell Points (Knowledge×10), deducted once when another of your units starts its turn (no more than the enemy currently has)\n(In H6 the drained Spell Points go to your own hero; VCMI cannot change hero Spell Points in battle, so here they are only taken from the enemy)\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Advanced Mana Leech (H6)}\n\nThe enemy hero loses Spell Points equal to 15% of your hero's maximum Spell Points (Knowledge×10), deducted once when another of your units starts its turn (no more than the enemy currently has)\n\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"expert": {
 				"cost": 12,
 				"power": 1000,
-				"description": "{Expert Mana Leech (H6)}\n\nThe enemy hero loses Spell Points equal to 20% of your hero's maximum Spell Points (Knowledge×10), deducted once when another of your units starts its turn (no more than the enemy currently has)\n(In H6 the drained Spell Points go to your own hero; VCMI cannot change hero Spell Points in battle, so here they are only taken from the enemy)\nCooldown: cannot be cast again for 3 rounds."
+				"description": "{Expert Mana Leech (H6)}\n\nThe enemy hero loses Spell Points equal to 20% of your hero's maximum Spell Points (Knowledge×10), deducted once when another of your units starts its turn (no more than the enemy currently has)\n\nCooldown: cannot be cast again for 3 rounds."
 			}
 		}
 	},
@@ -6408,22 +6408,22 @@
 			"none": {
 				"cost": 18,
 				"power": 1000,
-				"description": "{Puppet Master (H6)}\n\nTakes control of an enemy unit for 1 round; ends when it is attacked\nCooldown: cannot be cast again for 4 rounds."
+				"description": "{Puppet Master (H6)}\n\nTakes control of an enemy unit for 1 round; ends when it is attacked\nCooldown: cannot be cast again for 4 rounds.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 18,
 				"power": 1000,
-				"description": "{Basic Puppet Master (H6)}\n\nTakes control of an enemy unit for 1 round; ends when it is attacked\nCooldown: cannot be cast again for 4 rounds."
+				"description": "{Basic Puppet Master (H6)}\n\nTakes control of an enemy unit for 1 round; ends when it is attacked\nCooldown: cannot be cast again for 4 rounds.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 18,
 				"power": 1000,
-				"description": "{Advanced Puppet Master (H6)}\n\nTakes control of an enemy unit for 1 round; ends when it is attacked\nCooldown: cannot be cast again for 4 rounds."
+				"description": "{Advanced Puppet Master (H6)}\n\nTakes control of an enemy unit for 1 round; ends when it is attacked\nCooldown: cannot be cast again for 4 rounds.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 18,
 				"power": 1000,
-				"description": "{Expert Puppet Master (H6)}\n\nTakes control of an enemy unit for 1 round; ends when it is attacked\nCooldown: cannot be cast again for 4 rounds."
+				"description": "{Expert Puppet Master (H6)}\n\nTakes control of an enemy unit for 1 round; ends when it is attacked\nCooldown: cannot be cast again for 4 rounds.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -7182,22 +7182,22 @@
 			"none": {
 				"cost": 28,
 				"power": 1000,
-				"description": "{Abyss Gate (H6)}\n\nOne friendly stack returns to the Abyss for 1 round: it stays in place, cannot act and takes no damage\nAt the start of the next round it returns, bringing a stack of the same creatures beside it as reinforcements (summoned, gone after battle), with 468 + 47×Spell Power total Hit Points\n(In the H6 original the gate can be attacked 3 times; VCMI obstacles cannot be attacked, so that part is left out)\nCan be cast only once per battle."
+				"description": "{Abyss Gate (H6)}\n\nOne friendly stack returns to the Abyss for 1 round: it stays in place, cannot act and takes no damage\nAt the start of the next round it returns, bringing a stack of the same creatures beside it as reinforcements (summoned, gone after battle), with 468 + 47×Spell Power total Hit Points\n\nCan be cast only once per battle."
 			},
 			"basic": {
 				"cost": 28,
 				"power": 1000,
-				"description": "{Basic Abyss Gate (H6)}\n\nOne friendly stack returns to the Abyss for 1 round: it stays in place, cannot act and takes no damage\nAt the start of the next round it returns, bringing a stack of the same creatures beside it as reinforcements (summoned, gone after battle), with 468 + 47×Spell Power total Hit Points\n(In the H6 original the gate can be attacked 3 times; VCMI obstacles cannot be attacked, so that part is left out)\nCan be cast only once per battle."
+				"description": "{Basic Abyss Gate (H6)}\n\nOne friendly stack returns to the Abyss for 1 round: it stays in place, cannot act and takes no damage\nAt the start of the next round it returns, bringing a stack of the same creatures beside it as reinforcements (summoned, gone after battle), with 468 + 47×Spell Power total Hit Points\n\nCan be cast only once per battle."
 			},
 			"advanced": {
 				"cost": 28,
 				"power": 1000,
-				"description": "{Advanced Abyss Gate (H6)}\n\nOne friendly stack returns to the Abyss for 1 round: it stays in place, cannot act and takes no damage\nAt the start of the next round it returns, bringing a stack of the same creatures beside it as reinforcements (summoned, gone after battle), with 539 + 54×Spell Power total Hit Points\n(In the H6 original the gate can be attacked 3 times; VCMI obstacles cannot be attacked, so that part is left out)\nCan be cast only once per battle."
+				"description": "{Advanced Abyss Gate (H6)}\n\nOne friendly stack returns to the Abyss for 1 round: it stays in place, cannot act and takes no damage\nAt the start of the next round it returns, bringing a stack of the same creatures beside it as reinforcements (summoned, gone after battle), with 539 + 54×Spell Power total Hit Points\n\nCan be cast only once per battle."
 			},
 			"expert": {
 				"cost": 28,
 				"power": 1000,
-				"description": "{Expert Abyss Gate (H6)}\n\nOne friendly stack returns to the Abyss for 1 round: it stays in place, cannot act and takes no damage\nAt the start of the next round it returns, bringing a stack of the same creatures beside it as reinforcements (summoned, gone after battle), with 619 + 62×Spell Power total Hit Points\n(In the H6 original the gate can be attacked 3 times; VCMI obstacles cannot be attacked, so that part is left out)\nCan be cast only once per battle."
+				"description": "{Expert Abyss Gate (H6)}\n\nOne friendly stack returns to the Abyss for 1 round: it stays in place, cannot act and takes no damage\nAt the start of the next round it returns, bringing a stack of the same creatures beside it as reinforcements (summoned, gone after battle), with 619 + 62×Spell Power total Hit Points\n\nCan be cast only once per battle."
 			}
 		}
 	},
@@ -7448,22 +7448,22 @@
 			"none": {
 				"cost": 32,
 				"power": 1000,
-				"description": "{Sacrifice (H6)}\n\nFirst choose the allied unit to protect, then the allied unit to sacrifice\nFor 2 rounds (or until the sacrificed unit is wiped out), damage to the protected unit is taken by the sacrificed unit instead, reduced by 33%\nCan be cast only once per battle."
+				"description": "{Sacrifice (H6)}\n\nFirst choose the allied unit to protect, then the allied unit to sacrifice\nFor 2 rounds (or until the sacrificed unit is wiped out), damage to the protected unit is taken by the sacrificed unit instead, reduced by 33%\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 32,
 				"power": 1000,
-				"description": "{Basic Sacrifice (H6)}\n\nFirst choose the allied unit to protect, then the allied unit to sacrifice\nFor 2 rounds (or until the sacrificed unit is wiped out), damage to the protected unit is taken by the sacrificed unit instead, reduced by 33%\nCan be cast only once per battle."
+				"description": "{Basic Sacrifice (H6)}\n\nFirst choose the allied unit to protect, then the allied unit to sacrifice\nFor 2 rounds (or until the sacrificed unit is wiped out), damage to the protected unit is taken by the sacrificed unit instead, reduced by 33%\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 32,
 				"power": 1000,
-				"description": "{Advanced Sacrifice (H6)}\n\nFirst choose the allied unit to protect, then the allied unit to sacrifice\nFor 2 rounds (or until the sacrificed unit is wiped out), damage to the protected unit is taken by the sacrificed unit instead, reduced by 33%\nCan be cast only once per battle."
+				"description": "{Advanced Sacrifice (H6)}\n\nFirst choose the allied unit to protect, then the allied unit to sacrifice\nFor 2 rounds (or until the sacrificed unit is wiped out), damage to the protected unit is taken by the sacrificed unit instead, reduced by 33%\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 32,
 				"power": 1000,
-				"description": "{Expert Sacrifice (H6)}\n\nFirst choose the allied unit to protect, then the allied unit to sacrifice\nFor 2 rounds (or until the sacrificed unit is wiped out), damage to the protected unit is taken by the sacrificed unit instead, reduced by 33%\nCan be cast only once per battle."
+				"description": "{Expert Sacrifice (H6)}\n\nFirst choose the allied unit to protect, then the allied unit to sacrifice\nFor 2 rounds (or until the sacrificed unit is wiped out), damage to the protected unit is taken by the sacrificed unit instead, reduced by 33%\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -7534,22 +7534,22 @@
 			"none": {
 				"cost": 28,
 				"power": 1000,
-				"description": "{Nether Curse (H6)}\n\nAll living units on the battlefield (friend and foe) share 331 + 33×Spell Power Dark damage\nHalf of the actual damage is shared among all Undead units on the battlefield as healing (no resurrection)\nCan be cast only once per battle."
+				"description": "{Nether Curse (H6)}\n\nAll living units on the battlefield (friend and foe) share 331 + 33×Spell Power Dark damage\nHalf of the actual damage is shared among all Undead units on the battlefield as healing (no resurrection)\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 28,
 				"power": 1000,
-				"description": "{Basic Nether Curse (H6)}\n\nAll living units on the battlefield (friend and foe) share 331 + 33×Spell Power Dark damage\nHalf of the actual damage is shared among all Undead units on the battlefield as healing (no resurrection)\nCan be cast only once per battle."
+				"description": "{Basic Nether Curse (H6)}\n\nAll living units on the battlefield (friend and foe) share 331 + 33×Spell Power Dark damage\nHalf of the actual damage is shared among all Undead units on the battlefield as healing (no resurrection)\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 28,
 				"power": 1000,
-				"description": "{Advanced Nether Curse (H6)}\n\nAll living units on the battlefield (friend and foe) share 331 + 33×Spell Power Dark damage\nHalf of the actual damage is shared among all Undead units on the battlefield as healing (no resurrection)\nCan be cast only once per battle."
+				"description": "{Advanced Nether Curse (H6)}\n\nAll living units on the battlefield (friend and foe) share 331 + 33×Spell Power Dark damage\nHalf of the actual damage is shared among all Undead units on the battlefield as healing (no resurrection)\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 28,
 				"power": 1000,
-				"description": "{Expert Nether Curse (H6)}\n\nAll living units on the battlefield (friend and foe) share 331 + 33×Spell Power Dark damage\nHalf of the actual damage is shared among all Undead units on the battlefield as healing (no resurrection)\nCan be cast only once per battle."
+				"description": "{Expert Nether Curse (H6)}\n\nAll living units on the battlefield (friend and foe) share 331 + 33×Spell Power Dark damage\nHalf of the actual damage is shared among all Undead units on the battlefield as healing (no resurrection)\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -7791,22 +7791,22 @@
 			"none": {
 				"cost": 28,
 				"power": 1000,
-				"description": "{Earth Blessing (H6)}\n\nThis round, all your Stronghold (incl. Horde) troops deal +23% damage and gain an absorb shield = 23% of their current total Hit Points\n(In the H6 original it was +23% creature count, with damage taken first by the extra creatures; VCMI cannot add creatures temporarily, so it is replaced by these two effects)\nCooldown: cannot be cast again for 5 rounds after casting."
+				"description": "{Earth Blessing (H6)}\n\nThis round, all your Stronghold (incl. Horde) troops deal +23% damage and gain an absorb shield = 23% of their current total Hit Points\n\nCooldown: cannot be cast again for 5 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 28,
 				"power": 1000,
-				"description": "{Basic Earth Blessing (H6)}\n\nThis round, all your Stronghold (incl. Horde) troops deal +23% damage and gain an absorb shield = 23% of their current total Hit Points\n(In the H6 original it was +23% creature count, with damage taken first by the extra creatures; VCMI cannot add creatures temporarily, so it is replaced by these two effects)\nCooldown: cannot be cast again for 5 rounds after casting."
+				"description": "{Basic Earth Blessing (H6)}\n\nThis round, all your Stronghold (incl. Horde) troops deal +23% damage and gain an absorb shield = 23% of their current total Hit Points\n\nCooldown: cannot be cast again for 5 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 28,
 				"power": 1000,
-				"description": "{Advanced Earth Blessing (H6)}\n\nThis round, all your Stronghold (incl. Horde) troops deal +23% damage and gain an absorb shield = 23% of their current total Hit Points\n(In the H6 original it was +23% creature count, with damage taken first by the extra creatures; VCMI cannot add creatures temporarily, so it is replaced by these two effects)\nCooldown: cannot be cast again for 5 rounds after casting."
+				"description": "{Advanced Earth Blessing (H6)}\n\nThis round, all your Stronghold (incl. Horde) troops deal +23% damage and gain an absorb shield = 23% of their current total Hit Points\n\nCooldown: cannot be cast again for 5 rounds after casting.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 28,
 				"power": 1000,
-				"description": "{Expert Earth Blessing (H6)}\n\nThis round, all your Stronghold (incl. Horde) troops deal +23% damage and gain an absorb shield = 23% of their current total Hit Points\n(In the H6 original it was +23% creature count, with damage taken first by the extra creatures; VCMI cannot add creatures temporarily, so it is replaced by these two effects)\nCooldown: cannot be cast again for 5 rounds after casting."
+				"description": "{Expert Earth Blessing (H6)}\n\nThis round, all your Stronghold (incl. Horde) troops deal +23% damage and gain an absorb shield = 23% of their current total Hit Points\n\nCooldown: cannot be cast again for 5 rounds after casting.\nMagic school skill does not change this spell."
 			}
 		}
 	},
@@ -8078,22 +8078,22 @@
 			"none": {
 				"cost": 24,
 				"power": 1000,
-				"description": "{Soul Mark (H6)}\n\nMarks an enemy unit for 1 round: it takes +50% melee and ranged damage\n(In H6: “your units deal an extra 50% Dark damage when attacking it”)\nCooldown: cannot be cast again for 4 rounds."
+				"description": "{Soul Mark (H6)}\n\nMarks an enemy unit for 1 round: it takes +50% melee and ranged damage\n\nCooldown: cannot be cast again for 4 rounds.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 24,
 				"power": 1000,
-				"description": "{Basic Soul Mark (H6)}\n\nMarks an enemy unit for 1 round: it takes +50% melee and ranged damage\n(In H6: “your units deal an extra 50% Dark damage when attacking it”)\nCooldown: cannot be cast again for 4 rounds."
+				"description": "{Basic Soul Mark (H6)}\n\nMarks an enemy unit for 1 round: it takes +50% melee and ranged damage\n\nCooldown: cannot be cast again for 4 rounds.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 24,
 				"power": 1000,
-				"description": "{Advanced Soul Mark (H6)}\n\nMarks an enemy unit for 1 round: it takes +50% melee and ranged damage\n(In H6: “your units deal an extra 50% Dark damage when attacking it”)\nCooldown: cannot be cast again for 4 rounds."
+				"description": "{Advanced Soul Mark (H6)}\n\nMarks an enemy unit for 1 round: it takes +50% melee and ranged damage\n\nCooldown: cannot be cast again for 4 rounds.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 24,
 				"power": 1000,
-				"description": "{Expert Soul Mark (H6)}\n\nMarks an enemy unit for 1 round: it takes +50% melee and ranged damage\n(In H6: “your units deal an extra 50% Dark damage when attacking it”)\nCooldown: cannot be cast again for 4 rounds."
+				"description": "{Expert Soul Mark (H6)}\n\nMarks an enemy unit for 1 round: it takes +50% melee and ranged damage\n\nCooldown: cannot be cast again for 4 rounds.\nMagic school skill does not change this spell."
 			}
 		}
 	},

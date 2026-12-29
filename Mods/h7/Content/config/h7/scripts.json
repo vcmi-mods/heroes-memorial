@@ -706,7 +706,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Deadly Strike}\nAny damage dealt kills at least one enemy."
+		"description": "{Deadly Strike}\nHits kill at least 1 foe, except commanders and bosses."
 	},
 	"h7Backstab": {
 		"implements": "battleEvent",
@@ -775,6 +775,15 @@
 			"type": "object",
 			"properties": {
 				"fire": {
+					"type": "boolean"
+				},
+				"max": {
+					"type": "number"
+				},
+				"behind": {
+					"type": "boolean"
+				},
+				"artillery": {
 					"type": "boolean"
 				}
 			},
@@ -2112,6 +2121,18 @@
 						"type": "number"
 					}
 				},
+				"dmgCapBase": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
+				"dmgCapPer": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				},
 				"pullRange": {
 					"type": "number"
 				},
@@ -2128,6 +2149,12 @@
 					"type": "number"
 				},
 				"echoCap": {
+					"type": "number"
+				},
+				"echoDmgBase": {
+					"type": "number"
+				},
+				"echoDmgPer": {
 					"type": "number"
 				},
 				"icon": {
@@ -2296,6 +2323,9 @@
 			"type": "object",
 			"properties": {
 				"bonus": {
+					"type": "number"
+				},
+				"cap": {
 					"type": "number"
 				},
 				"side": {
@@ -3511,7 +3541,6 @@
 		},
 		"description": ""
 	},
-	// Mobile shooter: the two actions and three patches
 	"h7MobilePhase": {
 		"implements": "battleEvent",
 		"script": "combat/h7MobilePhase",
@@ -3600,7 +3629,6 @@
 		},
 		"description": ""
 	},
-	// The same script under a second name: two abilities of one creature need different subtypes, otherwise only one is listed
 	"h7InfTraitB": {
 		"implements": "battleEvent",
 		"script": "combat/h7InfTrait",
@@ -5013,5 +5041,143 @@
 			"additionalProperties": false
 		},
 		"description": "{Healing Spring (H7)}\nRestores ${val} HP each round; can resurrect."
+	},
+	"h7CovTrait": {
+		"implements": "battleEvent",
+		"script": "combat/h7CovTrait",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"cross",
+						"scavenge",
+						"command",
+						"morale",
+						"blast",
+						"hunter",
+						"abyss",
+						"siren",
+						"absorb",
+						"bulwark",
+						"pearls"
+					]
+				},
+				"max": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7CovTraitB": {
+		"implements": "battleEvent",
+		"script": "combat/h7CovTrait",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"cross",
+						"scavenge",
+						"command",
+						"morale",
+						"blast",
+						"hunter",
+						"abyss",
+						"siren",
+						"absorb",
+						"bulwark",
+						"pearls"
+					]
+				},
+				"max": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7CovState": {
+		"implements": "battleEvent",
+		"script": "combat/h7CovState",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string",
+					"enum": [
+						"prison",
+						"mist",
+						"charmed"
+					]
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h7CovPower": {
+		"implements": "spellEffect",
+		"script": "spells/h7CovPower",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"kind": {
+					"type": "string"
+				},
+				"val": {
+					"type": "number"
+				},
+				"more": {
+					"type": "number"
+				},
+				"extra": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"heal": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h7CovRecruit": {
+		"implements": "spellEffect",
+		"script": "spells/h7CovRecruit",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {}
+			},
+			"additionalProperties": false
+		}
 	}
 }

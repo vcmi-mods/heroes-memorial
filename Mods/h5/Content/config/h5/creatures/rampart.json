@@ -1344,7 +1344,7 @@
 					"ignore": 50,
 					"pf": 2.0
 				},
-				"description": "{Piercing Arrow}\nIgnores 50% Defense; may\nknock target back 1 hex"
+				"description": "{Piercing Arrow}\nIgnores 50% Defense; about\n40%: knock back 1 hex\n(likelier with more total health)"
 			},
 			"noDistancePenalty": {
 				"type": "NO_DISTANCE_PENALTY",
@@ -1609,7 +1609,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Blinding Attack}\nMelee attacks may\nBlind the target"
+				"description": "{Blinding Attack}\nMelee, about 20%:\nBlinds the target\n(likelier with more total health)"
 			},
 			"h5BondOfLight": {
 				"type": "H5_BOND_OF_LIGHT_H5C",
@@ -2964,7 +2964,7 @@
 					"melee": false,
 					"ranged": true
 				},
-				"description": "{Warding Arrows}\nShots may delay target\nATB by 20%"
+				"description": "{Warding Arrows}\nShots, about 20%: target\nSpeed -20% for a round\n(likelier with more total health)"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5000,7 +5000,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Blinding Attack}\nMelee attacks may\nBlind the target"
+				"description": "{Blinding Attack}\nMelee, about 20%:\nBlinds the target\n(likelier with more total health)"
 			},
 			"h5AreaZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
