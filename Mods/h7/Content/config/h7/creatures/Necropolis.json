@@ -1,8 +1,8 @@
 {
 	"h7NecropolisArchLich": {
 		"name": {
-			"singular": "Arch Lich",
-			"plural": "Arch Liches"
+			"singular": "Arch Lich (H7)",
+			"plural": "Arch Liches (H7)"
 		},
 		"description": "When a Lich outlives the years its body can bear, it is granted the title of Arch Lich. The process may seem too arbitrary, but it is not, for Liches can feel when their end is coming. In compensation, Arch Liches gain even greater power, and some can even drain the life force of the living.\nHard to believe, but there are things that crave power as much as Liches and Arch Liches do. Sandro, the so-called \"super Lich\", comes to mind at once. But he abandoned his faith in the Spider Goddess to pursue another kind of power. I fear there is nothing in all of Heresh more dangerous than Sandro is now. But would I call him \"evil\" for that? Only the Church of Elrath has such notions of good and evil...",
 		"faction": "necropolis",
@@ -44,11 +44,11 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7HexOfDisruption",
 				"icon": "h7/abilities/h7HexOfDisruption",
-				"description": "{Hex of Disruption}\nShot: target & neighbors -16 Defense, 2 rounds",
+				"description": "{Hex of Disruption}\nShot: target & neighbors -4 Defense, 2 rounds,\ncannot be dispelled",
 				"addInfo": {
 					"turns": 2
 				},
-				"val": 16
+				"val": 4
 			},
 			"h7NecroRaise": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1147,8 +1147,8 @@
 	},
 	"h7NecropolisGhost": {
 		"name": {
-			"singular": "Phantom",
-			"plural": "Phantoms"
+			"singular": "Phantom (H7)",
+			"plural": "Phantoms (H7)"
 		},
 		"description": "After death, the dragon gods' children are called forth and travel to the Moon as spirits, where they await rebirth under the guidance of Asha's hand. But trauma and suffering can give birth to Phantoms, spirits bound to the material world by powerful negative emotions. Through a special ritual, necromancers can turn these Phantoms into loyal servants under their absolute control.\nNecromancers hire soul hunters to round up lost souls all across Ashan. The soul hunters cannot control the Phantoms themselves; their job is to contain and lock them up with warding runes, soul cages and sometimes even magic chains.",
 		"faction": "necropolis",
@@ -1404,13 +1404,13 @@
 					},
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Nightmare}\nNearby enemy stacks lose 30 Morale."
+				"description": "{Nightmare}\nAdjacent enemy stacks get -2 Morale."
 			},
 			"h7FatalStrike": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7FatalStrike",
 				"icon": "h7/abilities/h7FatalStrike",
-				"description": "{Deadly Strike}\nAny damage dealt kills at least one enemy."
+				"description": "{Deadly Strike}\nHits kill at least 1 foe, except commanders and bosses."
 			},
 			"h7NecroRaise": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1655,7 +1655,7 @@
 					},
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Nightmare}\nNearby enemy stacks lose 30 Morale."
+				"description": "{Nightmare}\nAdjacent enemy stacks get -2 Morale."
 			},
 			"h7NecroRaise": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1842,8 +1842,8 @@
 	},
 	"h7NecropolisLamasu": {
 		"name": {
-			"singular": "Lamasu",
-			"plural": "Lamasus"
+			"singular": "Lamasu (H7)",
+			"plural": "Lamasus (H7)"
 		},
 		"description": "Lamasus are a failed product of the mages' attempts to create powerful beastmen through unnatural experiments mixing humans (usually slaves and criminals) with magical creatures (in this case, Manticores). The result was very unstable and short-lived, until a humble embalmer saw its true potential.\nMy good friend Yashar, known as \"the Humble Embalmer\", is also the one who discovered how to raise mummified Lamasus. In the war of the Second Eclipse, they did much to drive back the demons.",
 		"faction": "necropolis",
@@ -2068,8 +2068,8 @@
 	},
 	"h7NecropolisLich": {
 		"name": {
-			"singular": "Lich",
-			"plural": "Liches"
+			"singular": "Lich (H7)",
+			"plural": "Liches (H7)"
 		},
 		"description": "High-ranking necromancers are given an elixir of immortality laced with the venom of the Goddess's sacred spider. This change turns them into Asakku, or Liches: their bodies slowly wither, and they are no longer troubled by bodily emotions. They still age, until they come to look like mummies. The elixir also slowly turns their eyes bright green.\nThe Inquisition will tell you that Liches are evil sorcerers who twist Asha's laws for their own gain. Yet I myself am a Lich. Asha's creations are so wondrous and mysterious that I longed for more time to understand them and to become a better healer, and so I took the path of undeath.",
 		"faction": "necropolis",
@@ -2954,8 +2954,8 @@
 	},
 	"h7NecropolisSpectralDragon": {
 		"name": {
-			"singular": "Phantom Dragon",
-			"plural": "Phantom Dragons"
+			"singular": "Phantom Dragon (H7)",
+			"plural": "Phantom Dragons (H7)"
 		},
 		"description": "When dragons feel their death approaching, they fly to the Moon and return to Asha's resting place, where they sleep forever. Yet there is a very rare chance that their spirits become trapped in the material world. When such a Phantom Dragon appears on the surface of Ashan, necromancers perform special rituals to find and capture it, binding it under their control.\nThe Angel of Death, Archon Belketh, was the first to bind Phantom Dragons with the \"Ring of Submission\".",
 		"faction": "necropolis",
@@ -3230,8 +3230,8 @@
 	},
 	"h7NecropolisVampire": {
 		"name": {
-			"singular": "Vampire",
-			"plural": "Vampires"
+			"singular": "Vampire (H7)",
+			"plural": "Vampires (H7)"
 		},
 		"description": "As a Lich grows stronger, it may receive the Spider Goddess's own embrace and be reborn as an Akhkharu, or Vampire. Vampires do not eat, drink or sleep. But they must regularly drink human blood to dilute the venom, keeping it from eating away their bodies from within.\nTo become a Vampire, one must drink Namtaru venom, but there is another way. The \"Rite of the Deep Night\", known only to the highest and most powerful necromancers (in the old world, the rite that turned necromancers into Liches), can force a soul back into a recently dead body. But the soul must be willing to return; otherwise, the reborn Akhkharu may become a bloodthirsty monster.",
 		"faction": "necropolis",

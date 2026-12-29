@@ -1,8 +1,8 @@
 {
 	"h7DungeonAssassin": {
 		"name": {
-			"singular": "Assassin",
-			"plural": "Assassins"
+			"singular": "Assassin (H7)",
+			"plural": "Assassins (H7)"
 		},
 		"description": "Dark Elf Assassins are like Malassa's shadows. Moving in darkness, they have mastered the art of the stab in the back. Assassins usually dress in black, and their favorite weapons are a pair of sharp serrated daggers.\nYoung dark elves must master many skills to survive in Ygg-Chall, including magic, alchemy, swordsmanship and, of course, assassination.",
 		"faction": "dungeon",
@@ -193,8 +193,8 @@
 	},
 	"h7DungeonBlackDragon": {
 		"name": {
-			"singular": "Black Dragon",
-			"plural": "Black Dragons"
+			"singular": "Black Dragon (H7)",
+			"plural": "Black Dragons (H7)"
 		},
 		"description": "The final form of the Shade Dragon is the legendary Black Dragon. On its wings, the Eyes of Malassa are replaced by intricate patterns of fading light, like galaxies being swallowed by endless dark space.\nSo, who wins: a Black Dragon or a Titan?",
 		"faction": "dungeon",
@@ -1652,8 +1652,8 @@
 	},
 	"h7DungeonMinotaur": {
 		"name": {
-			"singular": "Taurian",
-			"plural": "Taurians"
+			"singular": "Taurian (H7)",
+			"plural": "Taurians (H7)"
 		},
 		"description": "The Scarlet Mages of Al-Rubit gave the dark elves a thousand loyal Taurians as a diplomatic gift, a move that surprised and angered their neighbors in the Silver League. Before long, the Taurians swore loyalty to the dark elves and to Malassa.\nMost dark elves admire the Taurians' strength and reliability and see them as important allies. But a few clans, notably the Soulscar clan, see Taurians as little more than slaves.",
 		"faction": "dungeon",
@@ -2049,8 +2049,8 @@
 	},
 	"h7DungeonShade": {
 		"name": {
-			"singular": "Shade",
-			"plural": "Shades"
+			"singular": "Shade (H7)",
+			"plural": "Shades (H7)"
 		},
 		"description": "Shades are Assassins who have mastered the black art of poison. Their daggers are usually coated with a mysterious soul poison that slowly eats away the victim's life.\nAlchemy is a passion of the dark elves, especially the making of new poisons.",
 		"faction": "dungeon",
@@ -2249,8 +2249,8 @@
 	},
 	"h7DungeonShadowDragon": {
 		"name": {
-			"singular": "Shade Dragon",
-			"plural": "Shade Dragons"
+			"singular": "Shade Dragon (H7)",
+			"plural": "Shade Dragons (H7)"
 		},
 		"description": "Shade Dragons are incarnations of Malassa, the Dragon of Darkness. They take the form of onyx dragons, with purple orbs set in their wings: the Eyes of Malassa, which see every shadow, whether real shadows or what they symbolize. Shadow Stalkers are said to be born from these glowing orbs.\nShade Dragons are worshipped by dark elf society. They tolerate their worshippers and sometimes ally with them. But their help always comes at a price...",
 		"faction": "dungeon",
@@ -2568,7 +2568,7 @@
 					},
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Heart of Darkness}\nAllies near it take less Light, foes more Dark"
+				"description": "{Heart of Darkness}\nSelf, adjacent allies: -50% Light damage taken\nAdjacent foes: +25% Dark damage taken"
 			},
 			"immDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2759,8 +2759,8 @@
 	},
 	"h7DungeonStalker": {
 		"name": {
-			"singular": "Pursuer",
-			"plural": "Pursuers"
+			"singular": "Pursuer (H7)",
+			"plural": "Pursuers (H7)"
 		},
 		"description": "Pursuers are typical dark elves: their words are as smooth as silk soaked in poisoned perfume. Fearless and deeply feared, Pursuers inspire dread not through long speeches but through swift action. In the decades before the War Under the Mountain, Pursuers fought with ring blades. Today, they prefer crossbows.\nDark elves always fight dirty, and the Pursuers are the perfect example.",
 		"faction": "dungeon",
@@ -3611,8 +3611,8 @@
 	},
 	"h7DungeonScorpicore": {
 		"name": {
-			"singular": "Scorpicore",
-			"plural": "Scorpicores"
+			"singular": "Scorpicore (H7)",
+			"plural": "Scorpicores (H7)"
 		},
 		"description": "The Scorpicore is a Manticore that the Dark Elves exposed to an underground Nexus of dragonblood crystals attuned to the elemental powers of Darkness. This made the magical beast not only more powerful and more receptive to its master's commands, but also gave it an ability to fly thanks to the strong bat-like wings. Its poison corrodes the hardest materials like acid and cripples the muscles, inducing a progressive paralysis.",
 		"faction": "dungeon",
@@ -3644,8 +3644,8 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7CorrodingVenom",
 				"icon": "h7/abilities/h7CorrodingVenom",
-				"description": "{Corroding Venom}\nTarget of its attack -24 Defense for 1 turn.",
-				"val": 24
+				"description": "{Corroding Venom}\nTarget of its attack -6 Defense for 1 turn, cannot be dispelled.",
+				"val": 6
 			},
 			"cast_h7AbCripplingSting": {
 				"type": "SPELLCASTER",

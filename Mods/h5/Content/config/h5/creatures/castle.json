@@ -1494,7 +1494,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Shield Bash}\nMelee may stun: no\nretaliation, ATB reset"
+				"description": "{Shield Bash}\nMelee, about 30%: no retaliation,\nloses its turn if still due\n(likelier with more total health)"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2237,7 +2237,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Shield Bash}\nMelee may stun: no\nretaliation, ATB reset"
+				"description": "{Shield Bash}\nMelee, about 30%: no retaliation,\nloses its turn if still due\n(likelier with more total health)"
 			},
 			"h5Taxpayer": {
 				"type": "GENERATE_RESOURCE",
@@ -3852,7 +3852,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Brutality}\nMelee may strike twice"
+				"description": "{Brutality}\nMelee, about 20%: strike twice\n(likelier with more total health)"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4907,7 +4907,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Purge}\nAttacks may dispel the\ntarget's beneficial spells"
+				"description": "{Purge}\nAttacks, about 40%: dispel\nthe target's good spells\n(likelier with more total health)"
 			},
 			"cast_h5AbDispel": {
 				"type": "SPELLCASTER",
@@ -5555,7 +5555,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Shield Bash}\nMelee may stun: no\nretaliation, ATB reset"
+				"description": "{Shield Bash}\nMelee, about 30%: no retaliation,\nloses its turn if still due\n(likelier with more total health)"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",

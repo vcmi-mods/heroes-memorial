@@ -1622,7 +1622,7 @@
 			},
 			"fireResistance": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
-				"description": "{Fire Resistance}\nImmune to Fire magic,\nhalf damage from fire attacks",
+				"description": "{Fire Resistance}\nImmune to Fire magic; H4 Efreet, Fire\nElementals, Phoenixes deal it half damage",
 				"subtype": "spellSchool.fire"
 			},
 			"breath": {

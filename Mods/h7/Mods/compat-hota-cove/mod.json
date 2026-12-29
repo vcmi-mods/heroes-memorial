@@ -1,0 +1,23 @@
+{
+	"name": "Heroes VII Memorial: Cove",
+	"description": "Takes effect when the Cove town of Horn of the Abyss is enabled: the Heroes VII Cove creatures belong to that faction, the exchanges swap them with the town's creatures, and Captains and Navigators receive the Pirate Cannon and the Haven Catapult at the Memorial Blacksmith.",
+	"chinese": {
+		"name": "英雄无敌7纪念版：港口",
+		"description": "开着深渊号角的港口时生效：英雄无敌7的港湾兵归入港口种族，换兵所能和港口的兵互换，船长和领航员能在纪念铁匠铺领到海盗火炮和圣堂投石车。"
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"depends": [
+		"hota.cove"
+	],
+	"creatures": [
+		"config/compat/creatures.json"
+	],
+	"objects": [
+		"config/compat/objects.json"
+	]
+}

@@ -248,8 +248,8 @@
 	},
 	"h6StrongholdCrusher": {
 		"name": {
-			"singular": "Crusher",
-			"plural": "Crushers"
+			"singular": "Crusher (H6)",
+			"plural": "Crushers (H6)"
 		},
 		"description": "Crushers are hammer warriors who have gained a kind of battle instinct. In combat they receive revelations that let them see through the enemy's intent to strike. Some claim it is a gift from the Sky Father; others believe it is the power of Chaos, born of the demon blood within them.",
 		"faction": "stronghold",
@@ -1536,8 +1536,8 @@
 	},
 	"h6StrongholdDreamwalker": {
 		"name": {
-			"singular": "Dreamwalker",
-			"plural": "Dreamwalkers"
+			"singular": "Dreamwalker (H6)",
+			"plural": "Dreamwalkers (H6)"
 		},
 		"description": "Orcs pray to Mother Earth and the Sky Father, but the Dreamwalkers speak with the voice of the tribe's ancestors. To become a Dreamwalker, a shaman must travel in dreams to the spirit world and meet the souls of his forefathers. On this journey of the mind, the Dreamwalker must face the demonic heritage within himself and defeat this source of Chaos from the inside. Countless Dreamwalkers have died in this trial. Those who survive are changed beyond recognition: the struggle with their own chaotic blood has twisted their bodies, but at the price of this deformity they gain a deeper understanding of blood magic and the realm of spirits.",
 		"faction": "stronghold",
@@ -2090,8 +2090,8 @@
 	},
 	"h6StrongholdCentaur": {
 		"name": {
-			"singular": "Centaur",
-			"plural": "Centaurs"
+			"singular": "Centaur (H6)",
+			"plural": "Centaurs (H6)"
 		},
 		"description": "Like the harpies (Kite Harpies), centaurs are beastmen, created by the wizards of the Seven Cities in the year 512 YSD. Half man and half horse, they served in the armies as scouts and mounted archers. But their days of glory came to an end when the wizards replaced them with animated constructs. Golems, gargoyles, titans and other constructs of every kind were far easier to manage, cheaper to maintain and more obedient. The centaurs were given ever more menial work, until they were reduced to carrying messages and pulling carts. Stripped of their status, they were filled with rage, which led them to join the beastmen's uprising of their own accord and then scatter across Ashan in search of living space, dignity and freedom. They soon met the orc tribes and became their allies, for they shared common interests and temperament.",
 		"faction": "stronghold",
@@ -2358,8 +2358,8 @@
 	},
 	"h6StrongholdMarauderCentaur": {
 		"name": {
-			"singular": "Centaur Marauder",
-			"plural": "Centaur Marauders"
+			"singular": "Centaur Marauder (H6)",
+			"plural": "Centaur Marauders (H6)"
 		},
 		"description": "Centaur Marauders are centaurs who have devoted their lives to the art of war. They have sworn to wipe out slavery for good, and those who join their ranks must renounce the bonds of marriage. This does not mean they cannot have or adopt children, and other members of the tribe may seek mates, but Centaur Marauders are forbidden to do so.",
 		"faction": "stronghold",
@@ -3174,8 +3174,8 @@
 	},
 	"h6StrongholdCyclops": {
 		"name": {
-			"singular": "Cyclops",
-			"plural": "Cyclopes"
+			"singular": "Cyclops (H6)",
+			"plural": "Cyclopes (H6)"
 		},
 		"description": "Cyclopes are the opposite of goblins. They too are \"failures\" of the orc experiments, but the cause lies in the blood of greater demons. The demonic half of their blood became dominant, and they turned into misshapen giants, twisted in body and mind by chaotic urges. Cyclopes usually stand over ten feet tall and look far more demon than human. One curious trait they all share is that they have only one eye: a huge, pupilless eye that glows red. No one knows where this mutation comes from; a theory widely accepted among wizards holds that it comes from the \"Sign of Chaos\", the ring-shaped serpent devouring itself, emblem of the Dragon God Urgash. Although they are peaceful by nature and as simple-minded as children, when they are hurt (in body or in spirit) they fall into an explosive, terrifying rage. This makes them a danger to everyone, their own kind included. Although many novels love tales of harnessing their power, in truth only the orcs have the strength, patience and courage to \"tame\" them, and to give them their rightful place in the villages as \"laborers\", and on the battlefield as heavy shock troops and \"siege weapons\".",
 		"faction": "stronghold",
@@ -3462,8 +3462,8 @@
 	},
 	"h6StrongholdEnragedCyclops": {
 		"name": {
-			"singular": "Enraged Cyclops",
-			"plural": "Enraged Cyclopes"
+			"singular": "Enraged Cyclops (H6)",
+			"plural": "Enraged Cyclopes (H6)"
 		},
 		"description": "Although Cyclopes are gentle by nature and as innocent as children, when they are hurt (in body or in spirit), the tainted blood of Chaos within them sparks a terrible, explosive rage. They then become extremely dangerous, even to their own kind. A few Cyclopes can instinctively channel this rage through their \"evil eye\", burning distant enemies to ashes.",
 		"faction": "stronghold",

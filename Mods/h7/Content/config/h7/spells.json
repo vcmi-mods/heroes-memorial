@@ -319,16 +319,16 @@
 				}
 			},
 			"none": {
-				"description": "{Magma Pond}\n\nCreates a Magma Pond under itself and in the ring around it, lasting until the end of the next round. Units (friend or foe) standing in the pond at the start of each round, or walking into it, take 12×Magma Elemental count Fire damage (10 in the original, scaled by level 5 damage), at most once per unit per round. Unlimited uses."
+				"description": "{Magma Pond}\n\nCreates a Magma Pond under itself and in the ring around it, lasting until the end of the next round. Units (friend or foe) standing in the pond at the start of each round, or walking into it, take 12×Magma Elemental count Fire damage, at most once per unit per round. Unlimited uses."
 			},
 			"basic": {
-				"description": "{Magma Pond}\n\nCreates a Magma Pond under itself and in the ring around it, lasting until the end of the next round. Units (friend or foe) standing in the pond at the start of each round, or walking into it, take 12×Magma Elemental count Fire damage (10 in the original, scaled by level 5 damage), at most once per unit per round. Unlimited uses."
+				"description": "{Magma Pond}\n\nCreates a Magma Pond under itself and in the ring around it, lasting until the end of the next round. Units (friend or foe) standing in the pond at the start of each round, or walking into it, take 12×Magma Elemental count Fire damage, at most once per unit per round. Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Magma Pond}\n\nCreates a Magma Pond under itself and in the ring around it, lasting until the end of the next round. Units (friend or foe) standing in the pond at the start of each round, or walking into it, take 12×Magma Elemental count Fire damage (10 in the original, scaled by level 5 damage), at most once per unit per round. Unlimited uses."
+				"description": "{Magma Pond}\n\nCreates a Magma Pond under itself and in the ring around it, lasting until the end of the next round. Units (friend or foe) standing in the pond at the start of each round, or walking into it, take 12×Magma Elemental count Fire damage, at most once per unit per round. Unlimited uses."
 			},
 			"expert": {
-				"description": "{Magma Pond}\n\nCreates a Magma Pond under itself and in the ring around it, lasting until the end of the next round. Units (friend or foe) standing in the pond at the start of each round, or walking into it, take 12×Magma Elemental count Fire damage (10 in the original, scaled by level 5 damage), at most once per unit per round. Unlimited uses."
+				"description": "{Magma Pond}\n\nCreates a Magma Pond under itself and in the ring around it, lasting until the end of the next round. Units (friend or foe) standing in the pond at the start of each round, or walking into it, take 12×Magma Elemental count Fire damage, at most once per unit per round. Unlimited uses."
 			}
 		},
 		"animation": {}
@@ -439,16 +439,16 @@
 				}
 			},
 			"none": {
-				"description": "{Thorns}\n\nCan be cast only once per battle. Lays thorns on the target hex, the hex east of it and the two hexes below (2×2) for 3 rounds. Enemies in the thorns get Speed -3 (on casting and at the start of each round, until the start of the next round); enemies that start moving from the thorns, or stop in them after moving, take 9×Druid Elder count Earth damage (10 in the original, scaled by level 4 damage), at most once per unit per round, and moving cannot kill the whole stack."
+				"description": "{Thorns}\n\nCan be cast only once per battle. Lays thorns on the target hex, the hex east of it and the two hexes below (2×2) for 3 rounds. Enemies in the thorns get Speed -3 (on casting and at the start of each round, until the start of the next round); enemies that start moving from the thorns, or stop in them after moving, take 9×Druid Elder count Earth damage, at most once per unit per round, and moving cannot kill the whole stack."
 			},
 			"basic": {
-				"description": "{Thorns}\n\nCan be cast only once per battle. Lays thorns on the target hex, the hex east of it and the two hexes below (2×2) for 3 rounds. Enemies in the thorns get Speed -3 (on casting and at the start of each round, until the start of the next round); enemies that start moving from the thorns, or stop in them after moving, take 9×Druid Elder count Earth damage (10 in the original, scaled by level 4 damage), at most once per unit per round, and moving cannot kill the whole stack."
+				"description": "{Thorns}\n\nCan be cast only once per battle. Lays thorns on the target hex, the hex east of it and the two hexes below (2×2) for 3 rounds. Enemies in the thorns get Speed -3 (on casting and at the start of each round, until the start of the next round); enemies that start moving from the thorns, or stop in them after moving, take 9×Druid Elder count Earth damage, at most once per unit per round, and moving cannot kill the whole stack."
 			},
 			"advanced": {
-				"description": "{Thorns}\n\nCan be cast only once per battle. Lays thorns on the target hex, the hex east of it and the two hexes below (2×2) for 3 rounds. Enemies in the thorns get Speed -3 (on casting and at the start of each round, until the start of the next round); enemies that start moving from the thorns, or stop in them after moving, take 9×Druid Elder count Earth damage (10 in the original, scaled by level 4 damage), at most once per unit per round, and moving cannot kill the whole stack."
+				"description": "{Thorns}\n\nCan be cast only once per battle. Lays thorns on the target hex, the hex east of it and the two hexes below (2×2) for 3 rounds. Enemies in the thorns get Speed -3 (on casting and at the start of each round, until the start of the next round); enemies that start moving from the thorns, or stop in them after moving, take 9×Druid Elder count Earth damage, at most once per unit per round, and moving cannot kill the whole stack."
 			},
 			"expert": {
-				"description": "{Thorns}\n\nCan be cast only once per battle. Lays thorns on the target hex, the hex east of it and the two hexes below (2×2) for 3 rounds. Enemies in the thorns get Speed -3 (on casting and at the start of each round, until the start of the next round); enemies that start moving from the thorns, or stop in them after moving, take 9×Druid Elder count Earth damage (10 in the original, scaled by level 4 damage), at most once per unit per round, and moving cannot kill the whole stack."
+				"description": "{Thorns}\n\nCan be cast only once per battle. Lays thorns on the target hex, the hex east of it and the two hexes below (2×2) for 3 rounds. Enemies in the thorns get Speed -3 (on casting and at the start of each round, until the start of the next round); enemies that start moving from the thorns, or stop in them after moving, take 9×Druid Elder count Earth damage, at most once per unit per round, and moving cannot kill the whole stack."
 			}
 		},
 		"animation": {}
@@ -661,16 +661,16 @@
 				}
 			},
 			"none": {
-				"description": "{Revival}\n\nCan be cast only once per battle. One allied stack (alive or dead; no other unit may stand on the corpse) restores 114 × Celestial count HP and can be resurrected (permanently). No effect on undead, constructs or war machines. (250 per creature in the original, scaled by the level 7 Hit Points ratio)"
+				"description": "{Revival}\n\nCan be cast only once per battle. One allied stack (alive or dead; no other unit may stand on the corpse) restores 114 × Celestial count HP and can be resurrected (permanently). No effect on undead, constructs or war machines."
 			},
 			"basic": {
-				"description": "{Revival}\n\nCan be cast only once per battle. One allied stack (alive or dead; no other unit may stand on the corpse) restores 114 × Celestial count HP and can be resurrected (permanently). No effect on undead, constructs or war machines. (250 per creature in the original, scaled by the level 7 Hit Points ratio)"
+				"description": "{Revival}\n\nCan be cast only once per battle. One allied stack (alive or dead; no other unit may stand on the corpse) restores 114 × Celestial count HP and can be resurrected (permanently). No effect on undead, constructs or war machines."
 			},
 			"advanced": {
-				"description": "{Revival}\n\nCan be cast only once per battle. One allied stack (alive or dead; no other unit may stand on the corpse) restores 114 × Celestial count HP and can be resurrected (permanently). No effect on undead, constructs or war machines. (250 per creature in the original, scaled by the level 7 Hit Points ratio)"
+				"description": "{Revival}\n\nCan be cast only once per battle. One allied stack (alive or dead; no other unit may stand on the corpse) restores 114 × Celestial count HP and can be resurrected (permanently). No effect on undead, constructs or war machines."
 			},
 			"expert": {
-				"description": "{Revival}\n\nCan be cast only once per battle. One allied stack (alive or dead; no other unit may stand on the corpse) restores 114 × Celestial count HP and can be resurrected (permanently). No effect on undead, constructs or war machines. (250 per creature in the original, scaled by the level 7 Hit Points ratio)"
+				"description": "{Revival}\n\nCan be cast only once per battle. One allied stack (alive or dead; no other unit may stand on the corpse) restores 114 × Celestial count HP and can be resurrected (permanently). No effect on undead, constructs or war machines."
 			}
 		}
 	},
@@ -727,16 +727,16 @@
 				}
 			},
 			"none": {
-				"description": "{Soldering Hands}\n\nCan be cast only once per battle. One allied construct (alive or destroyed) is repaired for 6 × Cabir Master count HP and can be resurrected (permanently). (5 per creature in the original, scaled by the level 2 Hit Points ratio)"
+				"description": "{Soldering Hands}\n\nCan be cast only once per battle. One allied construct (alive or destroyed) is repaired for 6 × Cabir Master count HP and can be resurrected (permanently)."
 			},
 			"basic": {
-				"description": "{Soldering Hands}\n\nCan be cast only once per battle. One allied construct (alive or destroyed) is repaired for 6 × Cabir Master count HP and can be resurrected (permanently). (5 per creature in the original, scaled by the level 2 Hit Points ratio)"
+				"description": "{Soldering Hands}\n\nCan be cast only once per battle. One allied construct (alive or destroyed) is repaired for 6 × Cabir Master count HP and can be resurrected (permanently)."
 			},
 			"advanced": {
-				"description": "{Soldering Hands}\n\nCan be cast only once per battle. One allied construct (alive or destroyed) is repaired for 6 × Cabir Master count HP and can be resurrected (permanently). (5 per creature in the original, scaled by the level 2 Hit Points ratio)"
+				"description": "{Soldering Hands}\n\nCan be cast only once per battle. One allied construct (alive or destroyed) is repaired for 6 × Cabir Master count HP and can be resurrected (permanently)."
 			},
 			"expert": {
-				"description": "{Soldering Hands}\n\nCan be cast only once per battle. One allied construct (alive or destroyed) is repaired for 6 × Cabir Master count HP and can be resurrected (permanently). (5 per creature in the original, scaled by the level 2 Hit Points ratio)"
+				"description": "{Soldering Hands}\n\nCan be cast only once per battle. One allied construct (alive or destroyed) is repaired for 6 × Cabir Master count HP and can be resurrected (permanently)."
 			}
 		}
 	},
@@ -832,16 +832,16 @@
 				}
 			},
 			"none": {
-				"description": "{Savage Charge}\n\nCan be cast only once per battle. Choose an enemy stack and charge next to it at any distance (in a straight line); after landing it cannot move again this turn. Its following attack gets Attack +10 and suffers no retaliation; its Defense drops to 0 this round. (Does not end the turn; after charging, click a target to attack. Attack +5 in the original, scaled by the level 3 Attack ratio)"
+				"description": "{Savage Charge}\n\nCan be cast only once per battle. Choose an enemy stack and charge next to it at any distance (in a straight line); after landing it cannot move again this turn. Its following attack gets Attack +10 and suffers no retaliation; its Defense drops to 0 this round. (Does not end the turn; after charging, click a target to attack.)"
 			},
 			"basic": {
-				"description": "{Savage Charge}\n\nCan be cast only once per battle. Choose an enemy stack and charge next to it at any distance (in a straight line); after landing it cannot move again this turn. Its following attack gets Attack +10 and suffers no retaliation; its Defense drops to 0 this round. (Does not end the turn; after charging, click a target to attack. Attack +5 in the original, scaled by the level 3 Attack ratio)"
+				"description": "{Savage Charge}\n\nCan be cast only once per battle. Choose an enemy stack and charge next to it at any distance (in a straight line); after landing it cannot move again this turn. Its following attack gets Attack +10 and suffers no retaliation; its Defense drops to 0 this round. (Does not end the turn; after charging, click a target to attack.)"
 			},
 			"advanced": {
-				"description": "{Savage Charge}\n\nCan be cast only once per battle. Choose an enemy stack and charge next to it at any distance (in a straight line); after landing it cannot move again this turn. Its following attack gets Attack +10 and suffers no retaliation; its Defense drops to 0 this round. (Does not end the turn; after charging, click a target to attack. Attack +5 in the original, scaled by the level 3 Attack ratio)"
+				"description": "{Savage Charge}\n\nCan be cast only once per battle. Choose an enemy stack and charge next to it at any distance (in a straight line); after landing it cannot move again this turn. Its following attack gets Attack +10 and suffers no retaliation; its Defense drops to 0 this round. (Does not end the turn; after charging, click a target to attack.)"
 			},
 			"expert": {
-				"description": "{Savage Charge}\n\nCan be cast only once per battle. Choose an enemy stack and charge next to it at any distance (in a straight line); after landing it cannot move again this turn. Its following attack gets Attack +10 and suffers no retaliation; its Defense drops to 0 this round. (Does not end the turn; after charging, click a target to attack. Attack +5 in the original, scaled by the level 3 Attack ratio)"
+				"description": "{Savage Charge}\n\nCan be cast only once per battle. Choose an enemy stack and charge next to it at any distance (in a straight line); after landing it cannot move again this turn. Its following attack gets Attack +10 and suffers no retaliation; its Defense drops to 0 this round. (Does not end the turn; after charging, click a target to attack.)"
 			}
 		},
 		"canCastWithoutSkip": true
@@ -997,16 +997,16 @@
 				}
 			},
 			"none": {
-				"description": "{Nova}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it (3×3 in H7), friend or foe, each taking the damage of one normal shot. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
+				"description": "{Nova}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it, friend or foe, each taking the damage of one normal shot. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
 			},
 			"basic": {
-				"description": "{Nova}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it (3×3 in H7), friend or foe, each taking the damage of one normal shot. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
+				"description": "{Nova}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it, friend or foe, each taking the damage of one normal shot. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
 			},
 			"advanced": {
-				"description": "{Nova}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it (3×3 in H7), friend or foe, each taking the damage of one normal shot. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
+				"description": "{Nova}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it, friend or foe, each taking the damage of one normal shot. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
 			},
 			"expert": {
-				"description": "{Nova}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it (3×3 in H7), friend or foe, each taking the damage of one normal shot. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
+				"description": "{Nova}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it, friend or foe, each taking the damage of one normal shot. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
 			}
 		},
 		"canCastWithoutSkip": true
@@ -1063,16 +1063,16 @@
 				}
 			},
 			"none": {
-				"description": "{Throwing Hammer}\n\nOnce prepared, its next shot this turn gets Attack +7 and no range penalty. After one use, it cannot be used again until a creature in this stack dies. Cannot be used while an enemy is adjacent. (Attack +10 in the original, scaled by the level 7 Attack ratio) (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
+				"description": "{Throwing Hammer}\n\nOnce prepared, its next shot this turn gets Attack +7 and no range penalty. After one use, it cannot be used again until a creature in this stack dies. Cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
 			},
 			"basic": {
-				"description": "{Throwing Hammer}\n\nOnce prepared, its next shot this turn gets Attack +7 and no range penalty. After one use, it cannot be used again until a creature in this stack dies. Cannot be used while an enemy is adjacent. (Attack +10 in the original, scaled by the level 7 Attack ratio) (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
+				"description": "{Throwing Hammer}\n\nOnce prepared, its next shot this turn gets Attack +7 and no range penalty. After one use, it cannot be used again until a creature in this stack dies. Cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
 			},
 			"advanced": {
-				"description": "{Throwing Hammer}\n\nOnce prepared, its next shot this turn gets Attack +7 and no range penalty. After one use, it cannot be used again until a creature in this stack dies. Cannot be used while an enemy is adjacent. (Attack +10 in the original, scaled by the level 7 Attack ratio) (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
+				"description": "{Throwing Hammer}\n\nOnce prepared, its next shot this turn gets Attack +7 and no range penalty. After one use, it cannot be used again until a creature in this stack dies. Cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
 			},
 			"expert": {
-				"description": "{Throwing Hammer}\n\nOnce prepared, its next shot this turn gets Attack +7 and no range penalty. After one use, it cannot be used again until a creature in this stack dies. Cannot be used while an enemy is adjacent. (Attack +10 in the original, scaled by the level 7 Attack ratio) (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
+				"description": "{Throwing Hammer}\n\nOnce prepared, its next shot this turn gets Attack +7 and no range penalty. After one use, it cannot be used again until a creature in this stack dies. Cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
 			}
 		},
 		"canCastWithoutSkip": true
@@ -1193,16 +1193,16 @@
 				}
 			},
 			"none": {
-				"description": "{Imploding Arrow}\n\nCan be cast only once per battle. Once prepared, when its next shot this turn hits, all units within 3 hexes of the target (friend or foe, except war machines and the shooter itself) are pulled 1 hex toward the target. (In H7 they turn to face the target; VCMI has no facing, so they are pulled closer instead) Cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round. If an enemy attacks it before it shoots, or the round ends, this use does not count.)"
+				"description": "{Imploding Arrow}\n\nCan be cast only once per battle. Once prepared, when its next shot this turn hits, all units within 3 hexes of the target (friend or foe, except war machines and the shooter itself) are pulled 1 hex toward the target. Cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round. If an enemy attacks it before it shoots, or the round ends, this use does not count.)"
 			},
 			"basic": {
-				"description": "{Imploding Arrow}\n\nCan be cast only once per battle. Once prepared, when its next shot this turn hits, all units within 3 hexes of the target (friend or foe, except war machines and the shooter itself) are pulled 1 hex toward the target. (In H7 they turn to face the target; VCMI has no facing, so they are pulled closer instead) Cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round. If an enemy attacks it before it shoots, or the round ends, this use does not count.)"
+				"description": "{Imploding Arrow}\n\nCan be cast only once per battle. Once prepared, when its next shot this turn hits, all units within 3 hexes of the target (friend or foe, except war machines and the shooter itself) are pulled 1 hex toward the target. Cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round. If an enemy attacks it before it shoots, or the round ends, this use does not count.)"
 			},
 			"advanced": {
-				"description": "{Imploding Arrow}\n\nCan be cast only once per battle. Once prepared, when its next shot this turn hits, all units within 3 hexes of the target (friend or foe, except war machines and the shooter itself) are pulled 1 hex toward the target. (In H7 they turn to face the target; VCMI has no facing, so they are pulled closer instead) Cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round. If an enemy attacks it before it shoots, or the round ends, this use does not count.)"
+				"description": "{Imploding Arrow}\n\nCan be cast only once per battle. Once prepared, when its next shot this turn hits, all units within 3 hexes of the target (friend or foe, except war machines and the shooter itself) are pulled 1 hex toward the target. Cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round. If an enemy attacks it before it shoots, or the round ends, this use does not count.)"
 			},
 			"expert": {
-				"description": "{Imploding Arrow}\n\nCan be cast only once per battle. Once prepared, when its next shot this turn hits, all units within 3 hexes of the target (friend or foe, except war machines and the shooter itself) are pulled 1 hex toward the target. (In H7 they turn to face the target; VCMI has no facing, so they are pulled closer instead) Cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round. If an enemy attacks it before it shoots, or the round ends, this use does not count.)"
+				"description": "{Imploding Arrow}\n\nCan be cast only once per battle. Once prepared, when its next shot this turn hits, all units within 3 hexes of the target (friend or foe, except war machines and the shooter itself) are pulled 1 hex toward the target. Cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round. If an enemy attacks it before it shoots, or the round ends, this use does not count.)"
 			}
 		},
 		"canCastWithoutSkip": true
@@ -1257,16 +1257,16 @@
 				}
 			},
 			"none": {
-				"description": "{Scatter Shot}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it (3×3 in H7), friend or foe, each taking 50% of normal shot damage. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
+				"description": "{Scatter Shot}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it, friend or foe, each taking 50% of normal shot damage. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
 			},
 			"basic": {
-				"description": "{Scatter Shot}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it (3×3 in H7), friend or foe, each taking 50% of normal shot damage. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
+				"description": "{Scatter Shot}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it, friend or foe, each taking 50% of normal shot damage. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
 			},
 			"advanced": {
-				"description": "{Scatter Shot}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it (3×3 in H7), friend or foe, each taking 50% of normal shot damage. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
+				"description": "{Scatter Shot}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it, friend or foe, each taking 50% of normal shot damage. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
 			},
 			"expert": {
-				"description": "{Scatter Shot}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it (3×3 in H7), friend or foe, each taking 50% of normal shot damage. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
+				"description": "{Scatter Shot}\n\nOnce prepared, its next shot this turn hits all units on the target hex and the ring around it, friend or foe, each taking 50% of normal shot damage. Unlimited uses; cannot be used while an enemy is adjacent. (Cast on itself; does not end the turn. Once prepared, click a target to shoot; that shot is a normal shot, and the preparation is wasted if it does not shoot this round.)"
 			}
 		},
 		"canCastWithoutSkip": true
@@ -1321,16 +1321,16 @@
 				}
 			},
 			"none": {
-				"description": "{Ink Spray}\n\nOnce prepared, its next melee attack this turn also hits the enemies on both sides next to the target, at only 30% damage; enemies hit deal half damage with melee attacks and retaliations until the end of the next round (in H7 it is a 50% chance to miss; converted to half damage by expected value), and this retaliation is halved too. Unlimited uses. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round.)"
+				"description": "{Ink Spray}\n\nOnce prepared, its next melee attack this turn also hits the enemies on both sides next to the target, at only 30% damage; enemies hit deal half damage with melee attacks and retaliations until the end of the next round, and this retaliation is halved too. Unlimited uses. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round.)"
 			},
 			"basic": {
-				"description": "{Ink Spray}\n\nOnce prepared, its next melee attack this turn also hits the enemies on both sides next to the target, at only 30% damage; enemies hit deal half damage with melee attacks and retaliations until the end of the next round (in H7 it is a 50% chance to miss; converted to half damage by expected value), and this retaliation is halved too. Unlimited uses. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round.)"
+				"description": "{Ink Spray}\n\nOnce prepared, its next melee attack this turn also hits the enemies on both sides next to the target, at only 30% damage; enemies hit deal half damage with melee attacks and retaliations until the end of the next round, and this retaliation is halved too. Unlimited uses. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round.)"
 			},
 			"advanced": {
-				"description": "{Ink Spray}\n\nOnce prepared, its next melee attack this turn also hits the enemies on both sides next to the target, at only 30% damage; enemies hit deal half damage with melee attacks and retaliations until the end of the next round (in H7 it is a 50% chance to miss; converted to half damage by expected value), and this retaliation is halved too. Unlimited uses. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round.)"
+				"description": "{Ink Spray}\n\nOnce prepared, its next melee attack this turn also hits the enemies on both sides next to the target, at only 30% damage; enemies hit deal half damage with melee attacks and retaliations until the end of the next round, and this retaliation is halved too. Unlimited uses. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round.)"
 			},
 			"expert": {
-				"description": "{Ink Spray}\n\nOnce prepared, its next melee attack this turn also hits the enemies on both sides next to the target, at only 30% damage; enemies hit deal half damage with melee attacks and retaliations until the end of the next round (in H7 it is a 50% chance to miss; converted to half damage by expected value), and this retaliation is halved too. Unlimited uses. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round.)"
+				"description": "{Ink Spray}\n\nOnce prepared, its next melee attack this turn also hits the enemies on both sides next to the target, at only 30% damage; enemies hit deal half damage with melee attacks and retaliations until the end of the next round, and this retaliation is halved too. Unlimited uses. (Cast on itself; does not end the turn. Once prepared, click a target to attack; that attack is a normal attack, and the preparation is wasted if it does not attack this round.)"
 			}
 		},
 		"canCastWithoutSkip": true
@@ -1452,16 +1452,16 @@
 				}
 			},
 			"none": {
-				"description": "{Swoop Attack}\n\nPick a hex on the battlefield and take to the air, leaving the field (it cannot be attacked meanwhile). At the start of the next round it swoops onto the 2×2 area starting at that hex, attacking all units in it with Attack +20 (friend or foe, no retaliation), then lands on that hex or the nearest free hex, using up its action for that round. Unlimited uses. (Attack +10 in the original, scaled by the level 3 Attack ratio)"
+				"description": "{Swoop Attack}\n\nPick a hex on the battlefield and take to the air, leaving the field (it cannot be attacked meanwhile). At the start of the next round it swoops onto the 2×2 area starting at that hex, attacking all units in it with Attack +20 (friend or foe, no retaliation), then lands on that hex or the nearest free hex, using up its action for that round. Unlimited uses."
 			},
 			"basic": {
-				"description": "{Swoop Attack}\n\nPick a hex on the battlefield and take to the air, leaving the field (it cannot be attacked meanwhile). At the start of the next round it swoops onto the 2×2 area starting at that hex, attacking all units in it with Attack +20 (friend or foe, no retaliation), then lands on that hex or the nearest free hex, using up its action for that round. Unlimited uses. (Attack +10 in the original, scaled by the level 3 Attack ratio)"
+				"description": "{Swoop Attack}\n\nPick a hex on the battlefield and take to the air, leaving the field (it cannot be attacked meanwhile). At the start of the next round it swoops onto the 2×2 area starting at that hex, attacking all units in it with Attack +20 (friend or foe, no retaliation), then lands on that hex or the nearest free hex, using up its action for that round. Unlimited uses."
 			},
 			"advanced": {
-				"description": "{Swoop Attack}\n\nPick a hex on the battlefield and take to the air, leaving the field (it cannot be attacked meanwhile). At the start of the next round it swoops onto the 2×2 area starting at that hex, attacking all units in it with Attack +20 (friend or foe, no retaliation), then lands on that hex or the nearest free hex, using up its action for that round. Unlimited uses. (Attack +10 in the original, scaled by the level 3 Attack ratio)"
+				"description": "{Swoop Attack}\n\nPick a hex on the battlefield and take to the air, leaving the field (it cannot be attacked meanwhile). At the start of the next round it swoops onto the 2×2 area starting at that hex, attacking all units in it with Attack +20 (friend or foe, no retaliation), then lands on that hex or the nearest free hex, using up its action for that round. Unlimited uses."
 			},
 			"expert": {
-				"description": "{Swoop Attack}\n\nPick a hex on the battlefield and take to the air, leaving the field (it cannot be attacked meanwhile). At the start of the next round it swoops onto the 2×2 area starting at that hex, attacking all units in it with Attack +20 (friend or foe, no retaliation), then lands on that hex or the nearest free hex, using up its action for that round. Unlimited uses. (Attack +10 in the original, scaled by the level 3 Attack ratio)"
+				"description": "{Swoop Attack}\n\nPick a hex on the battlefield and take to the air, leaving the field (it cannot be attacked meanwhile). At the start of the next round it swoops onto the 2×2 area starting at that hex, attacking all units in it with Attack +20 (friend or foe, no retaliation), then lands on that hex or the nearest free hex, using up its action for that round. Unlimited uses."
 			}
 		}
 	},
@@ -2276,18 +2276,19 @@
 						"values": {
 							"attack": {
 								"base": [
-									6,
-									9,
-									14,
-									23
+									2,
+									3,
+									4,
+									6
 								],
 								"per": [
-									1,
-									1,
-									1,
-									1
+									0.3,
+									0.3,
+									0.3,
+									0.3
 								],
-								"scale": 1
+								"scale": 1,
+								"max": 12
 							}
 						}
 					}
@@ -2296,22 +2297,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Tempest Arrows (H7)}\n\nIncreases the Attack of the selected allied ranged stack for 3 rounds.\n\nAttack +(6 + 1×Spell Power)"
+				"description": "{Tempest Arrows (H7)}\n\nIncreases the Attack of the selected allied ranged stack for 3 rounds.\n\nAttack +(2 + 0.3×Spell Power) (rounded down, max 12)"
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Tempest Arrows (H7)}\n\nIncreases the Attack of the selected allied ranged stack for 3 rounds.\n\nAttack +(9 + 1×Spell Power)"
+				"description": "{Basic Tempest Arrows (H7)}\n\nIncreases the Attack of the selected allied ranged stack for 3 rounds.\n\nAttack +(3 + 0.3×Spell Power) (rounded down, max 12)"
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Tempest Arrows (H7)}\n\nIncreases the Attack of the selected allied ranged stack for 3 rounds.\n\nAttack +(14 + 1×Spell Power)"
+				"description": "{Advanced Tempest Arrows (H7)}\n\nIncreases the Attack of the selected allied ranged stack for 3 rounds.\n\nAttack +(4 + 0.3×Spell Power) (rounded down, max 12)"
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Tempest Arrows (H7)}\n\nIncreases the Attack of allied ranged stacks around the target (the center and the adjacent ring, matching the 4×4 area in H7) and removes their range penalty, for 3 rounds.\n\nAttack +(23 + 1×Spell Power)",
+				"description": "{Expert Tempest Arrows (H7)}\n\nIncreases the Attack of the target and allied ranged stacks in the ring around it and removes their range penalty, for 3 rounds.\n\nAttack +(6 + 0.3×Spell Power) (rounded down, max 12)",
 				"range": "0,1",
 				"battleEffects": {
 					"timed": {
@@ -2382,22 +2383,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Lightning Burst (H7)}\n\nCharges the chosen stack with lightning: when its turn comes, it deals Air damage to all adjacent stacks (friend or foe); if no stack is adjacent, the effect is kept until its next action.\n\nDamage: 50 + 10×Spell Power (H7: 10×M to 100+10×M)"
+				"description": "{Lightning Burst (H7)}\n\nCharges the chosen stack with lightning: when its turn comes, it deals Air damage to all adjacent stacks (friend or foe); if no stack is adjacent, the effect is kept until its next action.\n\nDamage: 50 + 10×Spell Power"
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Lightning Burst (H7)}\n\nCharges the chosen stack with lightning: when its turn comes, it deals Air damage to all adjacent stacks (friend or foe); if no stack is adjacent, the effect is kept until its next action.\n\nDamage: 60 + 12×Spell Power (H7: 12×M to 120+12×M)"
+				"description": "{Basic Lightning Burst (H7)}\n\nCharges the chosen stack with lightning: when its turn comes, it deals Air damage to all adjacent stacks (friend or foe); if no stack is adjacent, the effect is kept until its next action.\n\nDamage: 60 + 12×Spell Power"
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Lightning Burst (H7)}\n\nCharges the chosen stack with lightning: when its turn comes, it deals Air damage to all adjacent stacks (friend or foe); if no stack is adjacent, the effect is kept until its next action.\n\nDamage: 75 + 15×Spell Power (H7: 15×M to 150+15×M)"
+				"description": "{Advanced Lightning Burst (H7)}\n\nCharges the chosen stack with lightning: when its turn comes, it deals Air damage to all adjacent stacks (friend or foe); if no stack is adjacent, the effect is kept until its next action.\n\nDamage: 75 + 15×Spell Power"
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Lightning Burst (H7)}\n\nCharges the chosen stack with lightning: when its turn comes, it deals Air damage to adjacent stacks hostile to the caster and drops their Speed to 1 for 3 rounds (H7: Initiative drops to 1); if no enemy is adjacent, the effect is kept until its next action.\n\nDamage: 100 + 20×Spell Power (H7: 20×M to 200+20×M)"
+				"description": "{Expert Lightning Burst (H7)}\n\nCharges the chosen stack with lightning: when its turn comes, it deals Air damage to adjacent stacks hostile to the caster and drops their Speed to 1 for 3 rounds; if no enemy is adjacent, the effect is kept until its next action.\n\nDamage: 100 + 20×Spell Power"
 			}
 		},
 		"targetCondition": {
@@ -2542,7 +2543,7 @@
 			"expert": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Expert Gust of Wind (H7)}\n\nA gust of wind pushes the chosen stack away from the caster (in a straight line first, or diagonally if it cannot move straight or the diagonal goes farther; it stops at stacks, obstacles, walls or the battlefield edge; war machines cannot be pushed).\n\nPushed 4 hexes straight or 2 hexes diagonally.\nAlso deals Air damage: 100 + 20×Spell Power (H7: 20×M to 200+20×M).",
+				"description": "{Expert Gust of Wind (H7)}\n\nA gust of wind pushes the chosen stack away from the caster (in a straight line first, or diagonally if it cannot move straight or the diagonal goes farther; it stops at stacks, obstacles, walls or the battlefield edge; war machines cannot be pushed).\n\nPushed 4 hexes straight or 2 hexes diagonally.\nAlso deals Air damage: 100 + 20×Spell Power.",
 				"battleEffects": {
 					"directDamage": {
 						"type": "heroes-memorial:h5Damage",
@@ -2628,22 +2629,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Lightning Bolt (H7)}\n\nDeals Air damage to the chosen enemy stack.\n\nDamage: 50 + 10×Spell Power (H7: 10×M to 100+10×M)"
+				"description": "{Lightning Bolt (H7)}\n\nDeals Air damage to the chosen enemy stack.\n\nDamage: 50 + 10×Spell Power"
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Lightning Bolt (H7)}\n\nDeals Air damage to the chosen enemy stack.\n\nDamage: 65 + 13×Spell Power (H7: 13×M to 130+13×M)"
+				"description": "{Basic Lightning Bolt (H7)}\n\nDeals Air damage to the chosen enemy stack.\n\nDamage: 65 + 13×Spell Power"
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Lightning Bolt (H7)}\n\nDeals Air damage to the chosen enemy stack.\n\nDamage: 85 + 17×Spell Power (H7: 17×M to 170+17×M)"
+				"description": "{Advanced Lightning Bolt (H7)}\n\nDeals Air damage to the chosen enemy stack.\n\nDamage: 85 + 17×Spell Power"
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Lightning Bolt (H7)}\n\nDeals Air damage to the chosen enemy stack. The target's Speed drops to 1 for 1 round (H7: Initiative drops to 1); other enemy stacks adjacent to the target take 75 + 15×Spell Power Air damage (H7: 15×M to 150+15×M).\n\nDamage: 130 + 26×Spell Power (H7: 26×M to 260+26×M)",
+				"description": "{Expert Lightning Bolt (H7)}\n\nDeals Air damage to the chosen enemy stack. The target's Speed drops to 1 for 1 round; other enemy stacks adjacent to the target take 75 + 15×Spell Power Air damage.\n\nDamage: 130 + 26×Spell Power",
 				"battleEffects": {
 					"aSplash": {
 						"type": "h7AirSplash",
@@ -2751,22 +2752,22 @@
 			"none": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Cyclone (H7)}\n\nSummons a cyclone: all stacks in the area (friend or foe) take Air damage, and survivors are hurled to a random free hex within 4 hexes of the cast center (war machines are not moved).\n\nDamage: 45 + 9×Spell Power (H7: 9×M to 90+9×M)"
+				"description": "{Cyclone (H7)}\n\nSummons a cyclone: all stacks in the area (friend or foe) take Air damage, and survivors are hurled to a random free hex within 4 hexes of the cast center (war machines are not moved).\n\nDamage: 45 + 9×Spell Power"
 			},
 			"basic": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Basic Cyclone (H7)}\n\nSummons a cyclone: all stacks in the area (friend or foe) take Air damage, and survivors are hurled to a random free hex within 4 hexes of the cast center (war machines are not moved).\n\nDamage: 65 + 13×Spell Power (H7: 13×M to 130+13×M)"
+				"description": "{Basic Cyclone (H7)}\n\nSummons a cyclone: all stacks in the area (friend or foe) take Air damage, and survivors are hurled to a random free hex within 4 hexes of the cast center (war machines are not moved).\n\nDamage: 65 + 13×Spell Power"
 			},
 			"advanced": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Advanced Cyclone (H7)}\n\nSummons a cyclone: all stacks in the area (friend or foe) take Air damage, and survivors are hurled to a random free hex within 4 hexes of the cast center (war machines are not moved).\n\nDamage: 90 + 18×Spell Power (H7: 18×M to 180+18×M)"
+				"description": "{Advanced Cyclone (H7)}\n\nSummons a cyclone: all stacks in the area (friend or foe) take Air damage, and survivors are hurled to a random free hex within 4 hexes of the cast center (war machines are not moved).\n\nDamage: 90 + 18×Spell Power"
 			},
 			"expert": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Expert Cyclone (H7)}\n\nSummons a cyclone: all stacks in the area (friend or foe) take Air damage, and survivors are hurled to a random free hex within 4 hexes of the cast center (war machines are not moved). The area grows to the center and the adjacent ring (H7: 3×3), and single-hex stacks take double damage.\n\nDamage: 180 + 36×Spell Power (H7: 36×M to 360+36×M)",
+				"description": "{Expert Cyclone (H7)}\n\nSummons a cyclone: all stacks in the area (friend or foe) take Air damage, and survivors are hurled to a random free hex within 4 hexes of the cast center (war machines are not moved). The area grows to the center and the adjacent ring, and single-hex stacks take double damage.\n\nDamage: 180 + 36×Spell Power",
 				"range": "0,1"
 			}
 		}
@@ -2882,7 +2883,7 @@
 			"expert": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Expert Lightning Reflexes (H7)}\n\nThe chosen allied stack strikes one extra time in melee (after the enemy's retaliation); the extra strike gets +10 Attack, for 3 rounds.\n(In H7, the Expert extra strike comes before the retaliation; in this engine extra attacks always come after it.)"
+				"description": "{Expert Lightning Reflexes (H7)}\n\nThe chosen allied stack strikes one extra time in melee (after the enemy's retaliation); the extra strike gets +10 Attack, for 3 rounds."
 			}
 		},
 		"targetCondition": {
@@ -3017,22 +3018,22 @@
 			"none": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Chain Lightning (H7)}\n\nLightning strikes the chosen stack, then jumps to the stack nearest the previous target, hitting 4 stacks in total; damage halves with each jump. Each stack is hit only once, ties are chosen at random, and your own stacks can be hit too.\n\nFirst target damage: 45 + 9×Spell Power (H7: 9×M to 90+9×M)"
+				"description": "{Chain Lightning (H7)}\n\nLightning strikes the chosen stack, then jumps to the stack nearest the previous target, hitting 4 stacks in total; damage halves with each jump. Each stack is hit only once, ties are chosen at random, and your own stacks can be hit too.\n\nFirst target damage: 45 + 9×Spell Power"
 			},
 			"basic": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Basic Chain Lightning (H7)}\n\nLightning strikes the chosen unit, then the unit nearest to the previous target, 4 units in all, with damage halved on each jump; each unit is hit only once, ties are chosen at random, and friendly units can be hit too.\n\nFirst target damage: 65 + 13×Spell Power (H7: 13×M ~ 130+13×M)"
+				"description": "{Basic Chain Lightning (H7)}\n\nLightning strikes the chosen unit, then the unit nearest to the previous target, 4 units in all, with damage halved on each jump; each unit is hit only once, ties are chosen at random, and friendly units can be hit too.\n\nFirst target damage: 65 + 13×Spell Power"
 			},
 			"advanced": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Advanced Chain Lightning (H7)}\n\nLightning strikes the chosen unit, then the unit nearest to the previous target, 4 units in all, with damage halved on each jump; each unit is hit only once, ties are chosen at random, and friendly units can be hit too.\n\nFirst target damage: 135 + 27×Spell Power (H7: 27×M ~ 270+27×M)"
+				"description": "{Advanced Chain Lightning (H7)}\n\nLightning strikes the chosen unit, then the unit nearest to the previous target, 4 units in all, with damage halved on each jump; each unit is hit only once, ties are chosen at random, and friendly units can be hit too.\n\nFirst target damage: 135 + 27×Spell Power"
 			},
 			"expert": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Expert Chain Lightning (H7)}\n\nLightning strikes the chosen unit, then the unit nearest to the previous target, 4 units in all, with damage halved on each jump; each unit is hit only once, ties are chosen at random, and friendly units can be hit too.\n\nFirst target damage: 270 + 54×Spell Power (H7: 54×M ~ 540+54×M)"
+				"description": "{Expert Chain Lightning (H7)}\n\nLightning strikes the chosen unit, then the unit nearest to the previous target, 4 units in all, with damage halved on each jump; each unit is hit only once, ties are chosen at random, and friendly units can be hit too.\n\nFirst target damage: 270 + 54×Spell Power"
 			}
 		}
 	},
@@ -3095,22 +3096,22 @@
 			"none": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Erratic Storm (H7)}\n\nRaises an Erratic Storm within 2 hexes of the chosen location (4×4 area in H7) for 3 rounds: stacks shooting from inside the area lose Attack, and ranged attacks whose path crosses the storm (including targets inside it) deal only 10% damage.\n\nAttack reduction: 10 + 1.0×Spell Power"
+				"description": "{Erratic Storm (H7)}\n\nRaises an Erratic Storm within 2 hexes of the chosen location for 3 rounds: stacks shooting from inside the area lose Attack, and ranged attacks whose path crosses the storm (including targets inside it) deal only 10% damage.\n\nAttack reduction: 10 + 1.0×Spell Power"
 			},
 			"basic": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Basic Erratic Storm (H7)}\n\nRaises an Erratic Storm within 2 hexes of the chosen location (4×4 area in H7) for 3 rounds: stacks shooting from inside the area lose Attack, and ranged attacks whose path crosses the storm (including targets inside it) deal only 10% damage.\n\nAttack reduction: 12 + 1.1×Spell Power"
+				"description": "{Basic Erratic Storm (H7)}\n\nRaises an Erratic Storm within 2 hexes of the chosen location for 3 rounds: stacks shooting from inside the area lose Attack, and ranged attacks whose path crosses the storm (including targets inside it) deal only 10% damage.\n\nAttack reduction: 12 + 1.1×Spell Power"
 			},
 			"advanced": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Advanced Erratic Storm (H7)}\n\nRaises an Erratic Storm within 2 hexes of the chosen location (4×4 area in H7) for 3 rounds: stacks shooting from inside the area lose Attack, and ranged attacks whose path crosses the storm (including targets inside it) deal only 10% damage.\n\nAttack reduction: 18 + 1.2×Spell Power"
+				"description": "{Advanced Erratic Storm (H7)}\n\nRaises an Erratic Storm within 2 hexes of the chosen location for 3 rounds: stacks shooting from inside the area lose Attack, and ranged attacks whose path crosses the storm (including targets inside it) deal only 10% damage.\n\nAttack reduction: 18 + 1.2×Spell Power"
 			},
 			"expert": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Expert Erratic Storm (H7)}\n\nRaises an Erratic Storm within 2 hexes of the chosen location (4×4 area in H7) for 3 rounds: stacks shooting from inside the area lose Attack, and ranged attacks whose path crosses the storm (including targets inside it) deal only 10% damage.\n\nAttack reduction: 30 + 1.3×Spell Power"
+				"description": "{Expert Erratic Storm (H7)}\n\nRaises an Erratic Storm within 2 hexes of the chosen location for 3 rounds: stacks shooting from inside the area lose Attack, and ranged attacks whose path crosses the storm (including targets inside it) deal only 10% damage.\n\nAttack reduction: 30 + 1.3×Spell Power"
 			}
 		}
 	},
@@ -3168,22 +3169,22 @@
 			"none": {
 				"cost": 5,
 				"power": 1000,
-				"description": "{Time Control (H7)}\n\nIncreases the Speed of your stacks and reduces the Speed of enemy stacks for 3 rounds (Initiative ±5 in H7, converted to Speed ±2 by this mod's conversion). The slow has no effect on stacks immune to negative effects or with Prime Immunity.\n\nSpeed ±2"
+				"description": "{Time Control (H7)}\n\nIncreases the Speed of your stacks and reduces the Speed of enemy stacks for 3 rounds (Speed ±2). The slow has no effect on stacks immune to negative effects or with Prime Immunity.\n\nSpeed ±2"
 			},
 			"basic": {
 				"cost": 5,
 				"power": 1000,
-				"description": "{Basic Time Control (H7)}\n\nIncreases the Speed of your stacks and reduces the Speed of enemy stacks for 3 rounds (Initiative ±7 in H7, converted to Speed ±2 by this mod's conversion). The slow has no effect on stacks immune to negative effects or with Prime Immunity.\n\nSpeed ±2"
+				"description": "{Basic Time Control (H7)}\n\nIncreases the Speed of your stacks and reduces the Speed of enemy stacks for 3 rounds (Speed ±2). The slow has no effect on stacks immune to negative effects or with Prime Immunity.\n\nSpeed ±2"
 			},
 			"advanced": {
 				"cost": 5,
 				"power": 1000,
-				"description": "{Advanced Time Control (H7)}\n\nIncreases the Speed of your stacks and reduces the Speed of enemy stacks for 3 rounds (Initiative ±10 in H7, converted to Speed ±3 by this mod's conversion). The slow has no effect on stacks immune to negative effects or with Prime Immunity.\n\nSpeed ±3"
+				"description": "{Advanced Time Control (H7)}\n\nIncreases the Speed of your stacks and reduces the Speed of enemy stacks for 3 rounds (Speed ±3). The slow has no effect on stacks immune to negative effects or with Prime Immunity.\n\nSpeed ±3"
 			},
 			"expert": {
 				"cost": 5,
 				"power": 1000,
-				"description": "{Expert Time Control (H7)}\n\nIncreases the Speed of your stacks and reduces the Speed of enemy stacks for 3 rounds (Initiative ±15 in H7, converted to Speed ±5 by this mod's conversion). The slow has no effect on stacks immune to negative effects or with Prime Immunity.\nThe area expands to the center and the adjacent ring (H7: 4×4); stacks in it are hasted or slowed according to their side.\n\nSpeed ±5",
+				"description": "{Expert Time Control (H7)}\n\nIncreases the Speed of your stacks and reduces the Speed of enemy stacks for 3 rounds (Speed ±5). The slow has no effect on stacks immune to negative effects or with Prime Immunity.\nThe area expands to the center and the adjacent ring; stacks in it are hasted or slowed according to their side.\n\nSpeed ±5",
 				"range": "0,1"
 			}
 		},
@@ -3276,22 +3277,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Fortune (H7)}\n\nRaises the Luck of the chosen allied stack for 3 rounds (every 10 points of H7 Luck become +1 Luck here, rounded).\n\nLuck +(10 + 1.0×Spell Power)÷10"
+				"description": "{Fortune (H7)}\n\nRaises the Luck of the chosen allied stack for 3 rounds.\n\nLuck +(10 + 1.0×Spell Power)÷10"
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Fortune (H7)}\n\nRaises the Luck of the chosen allied stack for 3 rounds (every 10 points of H7 Luck become +1 Luck here, rounded).\n\nLuck +(12 + 1.1×Spell Power)÷10"
+				"description": "{Basic Fortune (H7)}\n\nRaises the Luck of the chosen allied stack for 3 rounds.\n\nLuck +(12 + 1.1×Spell Power)÷10"
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Fortune (H7)}\n\nRaises the Luck of the chosen allied stack for 3 rounds (every 10 points of H7 Luck become +1 Luck here, rounded).\n\nLuck +(15 + 1.3×Spell Power)÷10"
+				"description": "{Advanced Fortune (H7)}\n\nRaises the Luck of the chosen allied stack for 3 rounds.\n\nLuck +(15 + 1.3×Spell Power)÷10"
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Fortune (H7)}\n\nRaises the Luck of the chosen allied stack for 3 rounds (every 10 points of H7 Luck become +1 Luck here, rounded). The area grows to the center and the adjacent ring (H7: 4×4).\n\nLuck +(20 + 1.5×Spell Power)÷10",
+				"description": "{Expert Fortune (H7)}\n\nRaises the Luck of the chosen allied stack for 3 rounds. The area grows to the center and the adjacent ring.\n\nLuck +(20 + 1.5×Spell Power)÷10",
 				"range": "0,1"
 			}
 		},
@@ -3365,18 +3366,19 @@
 						"values": {
 							"stoneSkin": {
 								"base": [
-									3.0,
-									4.0,
-									6.0,
-									8.0
+									1,
+									2,
+									3,
+									4
 								],
 								"per": [
-									1.0,
-									1.1,
-									1.2,
-									1.3
+									0.3,
+									0.3,
+									0.3,
+									0.3
 								],
-								"scale": 1
+								"scale": 1,
+								"max": 12
 							}
 						}
 					}
@@ -3385,22 +3387,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Stone Skin (H7)}\n\nIncreases the Defense of the target allied stack.\n\nDefense +(3 + 1×Spell Power) (rounded) for 3 rounds."
+				"description": "{Stone Skin (H7)}\n\nIncreases the Defense of the target allied stack.\n\nDefense +(1 + 0.3×Spell Power) (rounded down, max 12) for 3 rounds."
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Stone Skin (H7)}\n\nIncreases the Defense of the target allied stack.\n\nDefense +(4 + 1.1×Spell Power) (rounded) for 3 rounds."
+				"description": "{Basic Stone Skin (H7)}\n\nIncreases the Defense of the target allied stack.\n\nDefense +(2 + 0.3×Spell Power) (rounded down, max 12) for 3 rounds."
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Stone Skin (H7)}\n\nIncreases the Defense of the target allied stack.\n\nDefense +(6 + 1.2×Spell Power) (rounded) for 3 rounds."
+				"description": "{Advanced Stone Skin (H7)}\n\nIncreases the Defense of the target allied stack.\n\nDefense +(3 + 0.3×Spell Power) (rounded down, max 12) for 3 rounds."
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Stone Skin (H7)}\n\nIncreases the Defense of the target allied stack.\n\nDefense +(8 + 1.3×Spell Power) (rounded) for 3 rounds.\nExpert (with Earth Understanding I): affects the target and all allied stacks within 2 hexes (4×4 area in H7).",
+				"description": "{Expert Stone Skin (H7)}\n\nIncreases the Defense of the target allied stack.\n\nDefense +(4 + 0.3×Spell Power) (rounded down, max 12) for 3 rounds.\nExpert: affects the target and all allied stacks within 2 hexes.",
 				"range": "0-2",
 				"targetModifier": {
 					"smart": true
@@ -3450,7 +3452,9 @@
 					"dropSpring": {
 						"type": "h7Guild75",
 						"kind": "drop",
-						"drops": [ "heroes-memorial.h7:h7HealingSpring" ]
+						"drops": [
+							"heroes-memorial.h7:h7HealingSpring"
+						]
 					},
 					"regen": {
 						"type": "h7EarthAttach",
@@ -3484,22 +3488,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (in H7 it heals on its turn; here at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines. Replaces Healing Spring (H7).\n\nFor the next 3 rounds, restores 10 + 3×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat)."
+				"description": "{Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines. Replaces Healing Spring (H7).\n\nFor the next 3 rounds, restores 10 + 3×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat)."
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (in H7 it heals on its turn; here at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines. Replaces Healing Spring (H7).\n\nFor the next 3 rounds, restores 25 + 3×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat)."
+				"description": "{Basic Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines. Replaces Healing Spring (H7).\n\nFor the next 3 rounds, restores 25 + 3×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat)."
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (in H7 it heals on its turn; here at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines. Replaces Healing Spring (H7).\n\nFor the next 3 rounds, restores 40 + 4×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat)."
+				"description": "{Advanced Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines. Replaces Healing Spring (H7).\n\nFor the next 3 rounds, restores 40 + 4×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat)."
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (in H7 it heals on its turn; here at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines. Replaces Healing Spring (H7).\n\nFor the next 3 rounds, restores 55 + 5×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat).\nExpert (with Earth Understanding I): affects the target and all allied stacks within 3 hexes (6×6 area in H7).",
+				"description": "{Expert Regeneration (H7)}\n\nThe chosen allied stack regenerates Hit Points over time and can resurrect creatures (at the start of each round). With the Ring of Oblivion it only heals, without resurrecting. No effect on war machines. Replaces Healing Spring (H7).\n\nFor the next 3 rounds, restores 55 + 5×Spell Power Hit Points at the start of each round and can resurrect the stack's fallen creatures (kept after combat).\nExpert: affects the target and all allied stacks within 3 hexes.",
 				"range": "0-3",
 				"targetModifier": {
 					"smart": true
@@ -3600,22 +3604,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Entangle (H7)}\n\nReduces the Speed of the target enemy stack (H7 movement points carried over as Speed) and prevents movement-based abilities.\n\nSpeed -2 for 3 rounds; during this time it cannot use Charge, Swoop, Pounce or other movement abilities."
+				"description": "{Entangle (H7)}\n\nReduces the Speed of the target enemy stack and prevents movement-based abilities.\n\nSpeed -2 for 3 rounds; during this time it cannot use Charge, Swoop, Pounce or other movement abilities."
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Entangle (H7)}\n\nReduces the Speed of the target enemy stack (H7 movement points carried over as Speed) and prevents movement-based abilities.\n\nSpeed -3 for 3 rounds; during this time it cannot use Charge, Swoop, Pounce or other movement abilities."
+				"description": "{Basic Entangle (H7)}\n\nReduces the Speed of the target enemy stack and prevents movement-based abilities.\n\nSpeed -3 for 3 rounds; during this time it cannot use Charge, Swoop, Pounce or other movement abilities."
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Entangle (H7)}\n\nReduces the Speed of the target enemy stack (H7 movement points carried over as Speed) and prevents movement-based abilities.\n\nSpeed -4 for 3 rounds; during this time it cannot use Charge, Swoop, Pounce or other movement abilities."
+				"description": "{Advanced Entangle (H7)}\n\nReduces the Speed of the target enemy stack and prevents movement-based abilities.\n\nSpeed -4 for 3 rounds; during this time it cannot use Charge, Swoop, Pounce or other movement abilities."
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Entangle (H7)}\n\nReduces the Speed of the target enemy stack (H7 movement points carried over as Speed) and prevents movement-based abilities.\n\nSpeed -6 for 3 rounds; during this time it cannot use Charge, Swoop, Pounce or other movement abilities.\nExpert (with Earth Understanding II): for 3 rounds, it takes 45 + 25×Spell Power Earth damage after each move (ignores resistance in the H7 original); no effect on creatures that teleport in H7, such as Simurghs and Vampires.",
+				"description": "{Expert Entangle (H7)}\n\nReduces the Speed of the target enemy stack and prevents movement-based abilities.\n\nSpeed -6 for 3 rounds; during this time it cannot use Charge, Swoop, Pounce or other movement abilities.\nExpert: for 3 rounds, it takes 45 + 25×Spell Power Earth damage after each move; no effect on creatures that teleport, such as Simurghs and Vampires.",
 				"battleEffects": {
 					"moveDamage": {
 						"type": "h7EarthAttach",
@@ -3715,22 +3719,22 @@
 			"none": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Poison Spray (H7)}\n\nPoisons the target enemy stack, dealing Earth damage over time (in H7 the damage is taken on its turn; here at the start of each round). The damage is fixed when cast, based on the target's resistances and school reductions.\n\nFor the next 3 rounds, takes 35 + 7×Spell Power Earth damage at the start of each round."
+				"description": "{Poison Spray (H7)}\n\nPoisons the target enemy stack, dealing Earth damage over time (at the start of each round). The damage is fixed when cast, based on the target's resistances and school reductions.\n\nFor the next 3 rounds, takes 35 + 7×Spell Power Earth damage at the start of each round."
 			},
 			"basic": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Basic Poison Spray (H7)}\n\nPoisons the target enemy stack, dealing Earth damage over time (in H7 the damage is taken on its turn; here at the start of each round). The damage is fixed when cast, based on the target's resistances and school reductions.\n\nFor the next 3 rounds, takes 40 + 8×Spell Power Earth damage at the start of each round."
+				"description": "{Basic Poison Spray (H7)}\n\nPoisons the target enemy stack, dealing Earth damage over time (at the start of each round). The damage is fixed when cast, based on the target's resistances and school reductions.\n\nFor the next 3 rounds, takes 40 + 8×Spell Power Earth damage at the start of each round."
 			},
 			"advanced": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Advanced Poison Spray (H7)}\n\nPoisons the target enemy stack, dealing Earth damage over time (in H7 the damage is taken on its turn; here at the start of each round). The damage is fixed when cast, based on the target's resistances and school reductions.\n\nFor the next 3 rounds, takes 50 + 10×Spell Power Earth damage at the start of each round."
+				"description": "{Advanced Poison Spray (H7)}\n\nPoisons the target enemy stack, dealing Earth damage over time (at the start of each round). The damage is fixed when cast, based on the target's resistances and school reductions.\n\nFor the next 3 rounds, takes 50 + 10×Spell Power Earth damage at the start of each round."
 			},
 			"expert": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Expert Poison Spray (H7)}\n\nPoisons the target enemy stack, dealing Earth damage over time (in H7 the damage is taken on its turn; here at the start of each round). The damage is fixed when cast, based on the target's resistances and school reductions.\n\nTakes 80 + 16×Spell Power Earth damage at the start of each round.\nExpert (with Earth Understanding II): lasts until the end of combat."
+				"description": "{Expert Poison Spray (H7)}\n\nPoisons the target enemy stack, dealing Earth damage over time (at the start of each round). The damage is fixed when cast, based on the target's resistances and school reductions.\n\nTakes 80 + 16×Spell Power Earth damage at the start of each round.\nExpert: lasts until the end of combat."
 			}
 		}
 	},
@@ -3800,22 +3804,22 @@
 			"none": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Rock Spikes (H7)}\n\nAll stacks (friend or foe) on the target hex and the ring around it (a cross-shaped area in H7) take Earth damage.\n\nEarth damage: 40 + 8×Spell Power"
+				"description": "{Rock Spikes (H7)}\n\nAll stacks (friend or foe) on the target hex and the ring around it take Earth damage.\n\nEarth damage: 40 + 8×Spell Power"
 			},
 			"basic": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Basic Rock Spikes (H7)}\n\nAll stacks (friend or foe) on the target hex and the ring around it (a cross-shaped area in H7) take Earth damage.\n\nEarth damage: 60 + 12×Spell Power"
+				"description": "{Basic Rock Spikes (H7)}\n\nAll stacks (friend or foe) on the target hex and the ring around it take Earth damage.\n\nEarth damage: 60 + 12×Spell Power"
 			},
 			"advanced": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Advanced Rock Spikes (H7)}\n\nAll stacks (friend or foe) on the target hex and the ring around it (a cross-shaped area in H7) take Earth damage.\n\nEarth damage: 80 + 16×Spell Power"
+				"description": "{Advanced Rock Spikes (H7)}\n\nAll stacks (friend or foe) on the target hex and the ring around it take Earth damage.\n\nEarth damage: 80 + 16×Spell Power"
 			},
 			"expert": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Expert Rock Spikes (H7)}\n\nAll stacks (friend or foe) on the target hex and the ring around it (a cross-shaped area in H7) take Earth damage.\n\nEarth damage: 160 + 32×Spell Power\nExpert (with Earth Understanding III): the stack on the target hex takes double damage."
+				"description": "{Expert Rock Spikes (H7)}\n\nAll stacks (friend or foe) on the target hex and the ring around it take Earth damage.\n\nEarth damage: 160 + 32×Spell Power\nExpert: the stack on the target hex takes double damage."
 			}
 		}
 	},
@@ -3886,22 +3890,22 @@
 			"none": {
 				"cost": 25,
 				"power": 1000,
-				"description": "{Earthquake (H7)}\n\nAll non-flying stacks on the battlefield (both sides, except arrow towers) take Earth damage. In a siege, each wall section, arrow tower, gate and keep takes 1 point of damage, or 2 if already damaged (H7 doubles damage to damaged defenses).\n\nDeals 20 + 4×Spell Power Earth damage to stacks."
+				"description": "{Earthquake (H7)}\n\nAll non-flying stacks on the battlefield (both sides, except arrow towers) take Earth damage. In a siege, each wall section, arrow tower, gate and keep takes 1 point of damage, or 2 if already damaged.\n\nDeals 20 + 4×Spell Power Earth damage to stacks."
 			},
 			"basic": {
 				"cost": 25,
 				"power": 1000,
-				"description": "{Basic Earthquake (H7)}\n\nAll non-flying stacks on the battlefield (both sides, except arrow towers) take Earth damage. In a siege, each wall section, arrow tower, gate and keep takes 1 point of damage, or 2 if already damaged (H7 doubles damage to damaged defenses).\n\nDeals 30 + 6×Spell Power Earth damage to stacks."
+				"description": "{Basic Earthquake (H7)}\n\nAll non-flying stacks on the battlefield (both sides, except arrow towers) take Earth damage. In a siege, each wall section, arrow tower, gate and keep takes 1 point of damage, or 2 if already damaged.\n\nDeals 30 + 6×Spell Power Earth damage to stacks."
 			},
 			"advanced": {
 				"cost": 25,
 				"power": 1000,
-				"description": "{Advanced Earthquake (H7)}\n\nAll non-flying stacks on the battlefield (both sides, except arrow towers) take Earth damage. In a siege, each wall section, arrow tower, gate and keep takes 1 point of damage, or 2 if already damaged (H7 doubles damage to damaged defenses).\n\nDeals 40 + 8×Spell Power Earth damage to stacks."
+				"description": "{Advanced Earthquake (H7)}\n\nAll non-flying stacks on the battlefield (both sides, except arrow towers) take Earth damage. In a siege, each wall section, arrow tower, gate and keep takes 1 point of damage, or 2 if already damaged.\n\nDeals 40 + 8×Spell Power Earth damage to stacks."
 			},
 			"expert": {
 				"cost": 25,
 				"power": 1000,
-				"description": "{Expert Earthquake (H7)}\n\nAll non-flying stacks on the battlefield (both sides, except arrow towers) take Earth damage. In a siege, each wall section, arrow tower, gate and keep takes 1 point of damage, or 2 if already damaged (H7 doubles damage to damaged defenses).\n\nDeals 80 + 16×Spell Power Earth damage to stacks.\nExpert (with Earth Understanding III): enemies take double damage."
+				"description": "{Expert Earthquake (H7)}\n\nAll non-flying stacks on the battlefield (both sides, except arrow towers) take Earth damage. In a siege, each wall section, arrow tower, gate and keep takes 1 point of damage, or 2 if already damaged.\n\nDeals 80 + 16×Spell Power Earth damage to stacks.\nExpert: enemies take double damage."
 			}
 		}
 	},
@@ -3966,22 +3970,22 @@
 			"none": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Poison Cloud (H7)}\n\nPlaces a poison cloud on the target hex and the ring around it (3×3 in H7) for 3 rounds; at the start of each later round it grows by one ring (max 7×7). Stacks in the cloud when it is cast or at the start of each round, and stacks that end a move in it, take Earth damage (both sides); each stack is hit at most once per round. Undead, non-living and mechanical creatures and war machines are immune.\n\nCloud damage: 30 + 6×Spell Power (Earth)"
+				"description": "{Poison Cloud (H7)}\n\nPlaces a poison cloud on the target hex and the ring around it for 3 rounds; at the start of each later round it grows by one ring (max 7×7). Stacks in the cloud when it is cast or at the start of each round, and stacks that end a move in it, take Earth damage (both sides); each stack is hit at most once per round. Undead, non-living and mechanical creatures and war machines are immune.\n\nCloud damage: 30 + 6×Spell Power (Earth)"
 			},
 			"basic": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Basic Poison Cloud (H7)}\n\nPlaces a poison cloud on the target hex and the ring around it (3×3 in H7) for 3 rounds; at the start of each later round it grows by one ring (max 7×7). Stacks in the cloud when it is cast or at the start of each round, and stacks that end a move in it, take Earth damage (both sides); each stack is hit at most once per round. Undead, non-living and mechanical creatures and war machines are immune.\n\nCloud damage: 45 + 9×Spell Power (Earth)"
+				"description": "{Basic Poison Cloud (H7)}\n\nPlaces a poison cloud on the target hex and the ring around it for 3 rounds; at the start of each later round it grows by one ring (max 7×7). Stacks in the cloud when it is cast or at the start of each round, and stacks that end a move in it, take Earth damage (both sides); each stack is hit at most once per round. Undead, non-living and mechanical creatures and war machines are immune.\n\nCloud damage: 45 + 9×Spell Power (Earth)"
 			},
 			"advanced": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Advanced Poison Cloud (H7)}\n\nPlaces a poison cloud on the target hex and the ring around it (3×3 in H7) for 3 rounds; at the start of each later round it grows by one ring (max 7×7). Stacks in the cloud when it is cast or at the start of each round, and stacks that end a move in it, take Earth damage (both sides); each stack is hit at most once per round. Undead, non-living and mechanical creatures and war machines are immune.\n\nCloud damage: 90 + 18×Spell Power (Earth)"
+				"description": "{Advanced Poison Cloud (H7)}\n\nPlaces a poison cloud on the target hex and the ring around it for 3 rounds; at the start of each later round it grows by one ring (max 7×7). Stacks in the cloud when it is cast or at the start of each round, and stacks that end a move in it, take Earth damage (both sides); each stack is hit at most once per round. Undead, non-living and mechanical creatures and war machines are immune.\n\nCloud damage: 90 + 18×Spell Power (Earth)"
 			},
 			"expert": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Expert Poison Cloud (H7)}\n\nPlaces a poison cloud on the target hex and the ring around it (3×3 in H7) for 3 rounds; at the start of each later round it grows by one ring (max 7×7). Stacks in the cloud when it is cast or at the start of each round, and stacks that end a move in it, take Earth damage (both sides); each stack is hit at most once per round. Undead, non-living and mechanical creatures and war machines are immune.\n\nCloud damage: 150 + 30×Spell Power (Earth)"
+				"description": "{Expert Poison Cloud (H7)}\n\nPlaces a poison cloud on the target hex and the ring around it for 3 rounds; at the start of each later round it grows by one ring (max 7×7). Stacks in the cloud when it is cast or at the start of each round, and stacks that end a move in it, take Earth damage (both sides); each stack is hit at most once per round. Undead, non-living and mechanical creatures and war machines are immune.\n\nCloud damage: 150 + 30×Spell Power (Earth)"
 			}
 		}
 	},
@@ -4049,22 +4053,22 @@
 			"none": {
 				"cost": 40,
 				"power": 1000,
-				"description": "{Wasp Swarm (H7)}\n\nSends a Wasp Swarm at the target enemy stack: it immediately takes physical damage (Magic Resistance does not apply) and gets Luck -2 (-30 in H7) until the end of its current action. When it finishes acting, the swarm moves to another stack on its side (preferring ones not yet stung), dealing the same damage to the new target and lowering its Luck.\n\nEach sting deals 45 + 9×Spell Power physical damage, striking enemy targets 3 times in total."
+				"description": "{Wasp Swarm (H7)}\n\nSends a Wasp Swarm at the target enemy stack: it immediately takes physical damage (Magic Resistance does not apply) and gets Luck -2 until the end of its current action. When it finishes acting, the swarm moves to another stack on its side (preferring ones not yet stung), dealing the same damage to the new target and lowering its Luck.\n\nEach sting deals 45 + 9×Spell Power physical damage, striking enemy targets 3 times in total."
 			},
 			"basic": {
 				"cost": 40,
 				"power": 1000,
-				"description": "{Basic Wasp Swarm (H7)}\n\nSends a Wasp Swarm at the target enemy stack: it immediately takes physical damage (Magic Resistance does not apply) and gets Luck -2 (-30 in H7) until the end of its current action. When it finishes acting, the swarm moves to another stack on its side (preferring ones not yet stung), dealing the same damage to the new target and lowering its Luck.\n\nEach sting deals 50 + 10×Spell Power physical damage, striking enemy targets 4 times in total."
+				"description": "{Basic Wasp Swarm (H7)}\n\nSends a Wasp Swarm at the target enemy stack: it immediately takes physical damage (Magic Resistance does not apply) and gets Luck -2 until the end of its current action. When it finishes acting, the swarm moves to another stack on its side (preferring ones not yet stung), dealing the same damage to the new target and lowering its Luck.\n\nEach sting deals 50 + 10×Spell Power physical damage, striking enemy targets 4 times in total."
 			},
 			"advanced": {
 				"cost": 40,
 				"power": 1000,
-				"description": "{Advanced Wasp Swarm (H7)}\n\nSends a Wasp Swarm at the target enemy stack: it immediately takes physical damage (Magic Resistance does not apply) and gets Luck -2 (-30 in H7) until the end of its current action. When it finishes acting, the swarm moves to another stack on its side (preferring ones not yet stung), dealing the same damage to the new target and lowering its Luck.\n\nEach sting deals 65 + 14×Spell Power physical damage, striking enemy targets 6 times in total."
+				"description": "{Advanced Wasp Swarm (H7)}\n\nSends a Wasp Swarm at the target enemy stack: it immediately takes physical damage (Magic Resistance does not apply) and gets Luck -2 until the end of its current action. When it finishes acting, the swarm moves to another stack on its side (preferring ones not yet stung), dealing the same damage to the new target and lowering its Luck.\n\nEach sting deals 65 + 14×Spell Power physical damage, striking enemy targets 6 times in total."
 			},
 			"expert": {
 				"cost": 40,
 				"power": 1000,
-				"description": "{Expert Wasp Swarm (H7)}\n\nSends a Wasp Swarm at the target enemy stack: it immediately takes physical damage (Magic Resistance does not apply) and gets Luck -2 (-30 in H7) until the end of its current action. When it finishes acting, the swarm moves to another stack on its side (preferring ones not yet stung), dealing the same damage to the new target and lowering its Luck.\n\nEach sting deals 85 + 19×Spell Power physical damage, striking enemy targets 8 times in total."
+				"description": "{Expert Wasp Swarm (H7)}\n\nSends a Wasp Swarm at the target enemy stack: it immediately takes physical damage (Magic Resistance does not apply) and gets Luck -2 until the end of its current action. When it finishes acting, the swarm moves to another stack on its side (preferring ones not yet stung), dealing the same damage to the new target and lowering its Luck.\n\nEach sting deals 85 + 19×Spell Power physical damage, striking enemy targets 8 times in total."
 			}
 		}
 	},
@@ -4128,34 +4132,48 @@
 							60.0,
 							75.0
 						],
+						"dmgCapBase": [
+							150,
+							200,
+							250,
+							300
+						],
+						"dmgCapPer": [
+							60,
+							75,
+							90,
+							100
+						],
 						"pullRange": 3,
 						"icon": "h7/spells/h7Implosion/Effect",
 						"echoScript": "heroes-memorial.h7:h7ImplosionEcho",
 						"echoBase": 3.0,
 						"echoPer": 1.5,
-						"echoCap": 60.0
+						"echoCap": 60.0,
+						"echoDmgBase": 150,
+						"echoDmgPer": 50
 					}
 				}
 			},
 			"none": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Implosion (H7)}\n\nSingle-target damage spell (a Prime spell in H7) that deals a percentage of the target's current total Hit Points as damage; other stacks within 3 hexes of the target (both sides, except war machines) are pulled 1 hex closer. Creatures with Prime Immunity take half damage, are not pulled and suffer no aftershock.\n\nDamage: 1% + 1%×Spell Power of the target's current total Hit Points, max 30%."
+				"description": "{Implosion (H7)}\n\nDeals a percentage of the target's current total Hit Points as damage; other stacks within 3 hexes of the target (both sides, except war machines) are pulled 1 hex closer. Bosses take half damage; so do creatures with Prime Immunity, which are also not pulled and suffer no aftershock.\n\nDamage: 1% + 1%×Spell Power of the target's current total Hit Points (max 30%), up to 150 + 60×Spell Power points."
 			},
 			"basic": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Basic Implosion (H7)}\n\nSingle-target damage spell (a Prime spell in H7) that deals a percentage of the target's current total Hit Points as damage; other stacks within 3 hexes of the target (both sides, except war machines) are pulled 1 hex closer. Creatures with Prime Immunity take half damage, are not pulled and suffer no aftershock.\n\nDamage: 2% + 1.25%×Spell Power of the target's current total Hit Points, max 45%."
+				"description": "{Basic Implosion (H7)}\n\nDeals a percentage of the target's current total Hit Points as damage; other stacks within 3 hexes of the target (both sides, except war machines) are pulled 1 hex closer. Bosses take half damage; so do creatures with Prime Immunity, which are also not pulled and suffer no aftershock.\n\nDamage: 2% + 1.25%×Spell Power of the target's current total Hit Points (max 45%), up to 200 + 75×Spell Power points."
 			},
 			"advanced": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Advanced Implosion (H7)}\n\nSingle-target damage spell (a Prime spell in H7) that deals a percentage of the target's current total Hit Points as damage; other stacks within 3 hexes of the target (both sides, except war machines) are pulled 1 hex closer. Creatures with Prime Immunity take half damage, are not pulled and suffer no aftershock.\n\nDamage: 3% + 1.5%×Spell Power of the target's current total Hit Points, max 60%."
+				"description": "{Advanced Implosion (H7)}\n\nDeals a percentage of the target's current total Hit Points as damage; other stacks within 3 hexes of the target (both sides, except war machines) are pulled 1 hex closer. Bosses take half damage; so do creatures with Prime Immunity, which are also not pulled and suffer no aftershock.\n\nDamage: 3% + 1.5%×Spell Power of the target's current total Hit Points (max 60%), up to 250 + 90×Spell Power points."
 			},
 			"expert": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Expert Implosion (H7)}\n\nSingle-target damage spell (a Prime spell in H7) that deals a percentage of the target's current total Hit Points as damage; other stacks within 3 hexes of the target (both sides, except war machines) are pulled 1 hex closer. Creatures with Prime Immunity take half damage, are not pulled and suffer no aftershock.\n\nDamage: 5% + 2%×Spell Power of the target's current total Hit Points, max 75%.\nExpert (with Prime Understanding III): at the start of the next round the target takes damage again, equal to 3% + 1.5%×Spell Power of its total Hit Points at that time, max 60%.",
+				"description": "{Expert Implosion (H7)}\n\nDeals a percentage of the target's current total Hit Points as damage; other stacks within 3 hexes of the target (both sides, except war machines) are pulled 1 hex closer. Bosses take half damage; so do creatures with Prime Immunity, which are also not pulled and suffer no aftershock.\n\nDamage: 5% + 2%×Spell Power of the target's current total Hit Points (max 75%), up to 300 + 100×Spell Power points.\nExpert: at the start of the next round the target takes damage again, equal to 3% + 1.5%×Spell Power of its total Hit Points at that time (max 60%), up to 150 + 50×Spell Power points.",
 				"battleEffects": {
 					"directDamage": {
 						"echo": true
@@ -4215,17 +4233,17 @@
 			"basic": {
 				"cost": 75,
 				"power": 1000,
-				"description": "{Basic Time Stasis (H7)}\n\nThe target stack (friend or foe) temporarily leaves the battlefield and returns to its place at the start of the next round: it loses any actions it has not yet taken this round, and meanwhile cannot be attacked and is unaffected by spells or any other effects. Cannot be cast on a side's last stack; no effect on enemy creatures with Prime Immunity or on war machines.\n\nCosts 75 Spell Points (H7 Novice: -5)."
+				"description": "{Basic Time Stasis (H7)}\n\nThe target stack (friend or foe) temporarily leaves the battlefield and returns to its place at the start of the next round: it loses any actions it has not yet taken this round, and meanwhile cannot be attacked and is unaffected by spells or any other effects. Cannot be cast on a side's last stack; no effect on enemy creatures with Prime Immunity or on war machines.\n\nCosts 75 Spell Points."
 			},
 			"advanced": {
 				"cost": 55,
 				"power": 1000,
-				"description": "{Advanced Time Stasis (H7)}\n\nThe target stack (friend or foe) temporarily leaves the battlefield and returns to its place at the start of the next round: it loses any actions it has not yet taken this round, and meanwhile cannot be attacked and is unaffected by spells or any other effects. Cannot be cast on a side's last stack; no effect on enemy creatures with Prime Immunity or on war machines.\n\nCosts 55 Spell Points (H7 Expert: -25)."
+				"description": "{Advanced Time Stasis (H7)}\n\nThe target stack (friend or foe) temporarily leaves the battlefield and returns to its place at the start of the next round: it loses any actions it has not yet taken this round, and meanwhile cannot be attacked and is unaffected by spells or any other effects. Cannot be cast on a side's last stack; no effect on enemy creatures with Prime Immunity or on war machines.\n\nCosts 55 Spell Points."
 			},
 			"expert": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Expert Time Stasis (H7)}\n\nThe target stack (friend or foe) temporarily leaves the battlefield and returns to its place at the start of the next round: it loses any actions it has not yet taken this round, and meanwhile cannot be attacked and is unaffected by spells or any other effects. Cannot be cast on a side's last stack; no effect on enemy creatures with Prime Immunity or on war machines.\n\nCosts 30 Spell Points (H7 Master: -50)."
+				"description": "{Expert Time Stasis (H7)}\n\nThe target stack (friend or foe) temporarily leaves the battlefield and returns to its place at the start of the next round: it loses any actions it has not yet taken this round, and meanwhile cannot be attacked and is unaffected by spells or any other effects. Cannot be cast on a side's last stack; no effect on enemy creatures with Prime Immunity or on war machines.\n\nCosts 30 Spell Points."
 			}
 		},
 		"targetCondition": {
@@ -4294,22 +4312,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Fire Bolt (H7)}\n\nSingle-target Fire damage spell (H7 damage is a range; the average is used here).\n\nFire damage: 30 + 10×Spell Power"
+				"description": "{Fire Bolt (H7)}\n\nSingle-target Fire damage spell.\n\nFire damage: 30 + 10×Spell Power"
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Fire Bolt (H7)}\n\nSingle-target Fire damage spell (H7 damage is a range; the average is used here).\n\nFire damage: 36 + 12×Spell Power"
+				"description": "{Basic Fire Bolt (H7)}\n\nSingle-target Fire damage spell.\n\nFire damage: 36 + 12×Spell Power"
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Fire Bolt (H7)}\n\nSingle-target Fire damage spell (H7 damage is a range; the average is used here).\n\nFire damage: 45 + 15×Spell Power"
+				"description": "{Advanced Fire Bolt (H7)}\n\nSingle-target Fire damage spell.\n\nFire damage: 45 + 15×Spell Power"
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Fire Bolt (H7)}\n\nSingle-target Fire damage spell (H7 damage is a range; the average is used here).\n\nFire damage: 60 + 20×Spell Power\nExpert (with Fire Understanding I): Burning for 3 rounds: takes 30 + 10×Spell Power Fire damage after its first action each round (average of H7's 10 to 50 + 10×Magic)",
+				"description": "{Expert Fire Bolt (H7)}\n\nSingle-target Fire damage spell.\n\nFire damage: 60 + 20×Spell Power\nExpert: Burning for 3 rounds: takes 30 + 10×Spell Power Fire damage after its first action each round",
 				"battleEffects": {
 					"burn": {
 						"type": "heroes-memorial:h5Attach",
@@ -4431,22 +4449,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Burning Resolve (H7)}\n\nRaises allies' Morale. H7 Morale points convert at 10 points ≈ 1 VCMI Morale (VCMI Morale is capped at +3).\n\nMorale +(10 + 1×Spell Power) ÷ 10 (rounded down), for 3 rounds"
+				"description": "{Burning Resolve (H7)}\n\nRaises allies' Morale.\n\nMorale +(10 + 1×Spell Power) ÷ 10 (rounded down), for 3 rounds"
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Burning Resolve (H7)}\n\nRaises allies' Morale. H7 Morale points convert at 10 points ≈ 1 VCMI Morale (VCMI Morale is capped at +3).\n\nMorale +(12 + 1.1×Spell Power) ÷ 10 (rounded down), for 3 rounds"
+				"description": "{Basic Burning Resolve (H7)}\n\nRaises allies' Morale.\n\nMorale +(12 + 1.1×Spell Power) ÷ 10 (rounded down), for 3 rounds"
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Burning Resolve (H7)}\n\nRaises allies' Morale. H7 Morale points convert at 10 points ≈ 1 VCMI Morale (VCMI Morale is capped at +3).\n\nMorale +(15 + 1.3×Spell Power) ÷ 10 (rounded down), for 3 rounds"
+				"description": "{Advanced Burning Resolve (H7)}\n\nRaises allies' Morale.\n\nMorale +(15 + 1.3×Spell Power) ÷ 10 (rounded down), for 3 rounds"
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Burning Resolve (H7)}\n\nRaises allies' Morale. H7 Morale points convert at 10 points ≈ 1 VCMI Morale (VCMI Morale is capped at +3).\n\nMorale +(20 + 1.5×Spell Power) ÷ 10 (rounded down), for 3 rounds\nExpert (including Fire Understanding I): affects the target and the allies in the ring around it (4×4 in H7)",
+				"description": "{Expert Burning Resolve (H7)}\n\nRaises allies' Morale.\n\nMorale +(20 + 1.5×Spell Power) ÷ 10 (rounded down), for 3 rounds\nExpert: affects the target and the allies in the ring around it",
 				"range": "0-1"
 			}
 		}
@@ -4522,7 +4540,7 @@
 									"L"
 								]
 							],
-							"animation": "h7/fx/sfFireWall",
+							"animation": "h7/fx/sfFireWall_loop",
 							"appearAnimation": "h7/fx/sfFireWallAppear",
 							"removalAnimation": "h7/fx/sfFireWallRemoval"
 						},
@@ -4555,7 +4573,7 @@
 									"L"
 								]
 							],
-							"animation": "h7/fx/sfFireWall",
+							"animation": "h7/fx/sfFireWall_loop",
 							"appearAnimation": "h7/fx/sfFireWallAppear",
 							"removalAnimation": "h7/fx/sfFireWallRemoval"
 						}
@@ -4580,7 +4598,7 @@
 			"expert": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Expert Fire Wall (H7)}\n\nPlaces a vertical Fire Wall 5 hexes long on the target hex (the target hex, two above and two below; hexes occupied by stacks or obstacles are skipped), lasting until the end of this round.\n\nStacks entering, passing through or standing on the Fire Wall take 56.5 + 26×Spell Power Fire damage (flying stacks are hurt only where they land)\nExpert (with Fire Understanding II): stacks passing through are stopped on the wall; damaged stacks also Burn for 3 rounds: 30 + 10×Spell Power Fire damage after their first action each round (average of H7's 10 to 50 + 10×Magic)",
+				"description": "{Expert Fire Wall (H7)}\n\nPlaces a vertical Fire Wall 5 hexes long on the target hex (the target hex, two above and two below; hexes occupied by stacks or obstacles are skipped), lasting until the end of this round.\n\nStacks entering, passing through or standing on the Fire Wall take 56.5 + 26×Spell Power Fire damage (flying stacks are hurt only where they land)\nExpert: stacks passing through are stopped on the wall; damaged stacks also Burn for 3 rounds: 30 + 10×Spell Power Fire damage after their first action each round",
 				"battleEffects": {
 					"obstacle": {
 						"trap": true
@@ -4760,31 +4778,32 @@
 						"values": {
 							"attack": {
 								"base": [
-									3.0,
-									4.0,
-									6.0,
-									8.0
+									1,
+									2,
+									3,
+									4
 								],
 								"per": [
-									1.0,
-									1.1,
-									1.2,
-									1.3
+									0.3,
+									0.3,
+									0.3,
+									0.3
 								],
-								"scale": 1
+								"scale": 1,
+								"max": 12
 							},
 							"speed": {
 								"base": [
-									1.0,
-									2.0,
-									3.0,
-									5.0
+									1,
+									1,
+									2,
+									2
 								],
 								"per": [
-									0.0,
-									0.0,
-									0.0,
-									0.0
+									0,
+									0,
+									0,
+									0
 								],
 								"scale": 1
 							}
@@ -4795,22 +4814,22 @@
 			"none": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Inner Fire (H7)}\n\nRaises the Attack and Speed of an allied stack (+1 H7 Initiative converted to +1 Speed).\n\nAttack +3 + 1×Spell Power (rounded), Speed +1, for 3 rounds"
+				"description": "{Inner Fire (H7)}\n\nRaises the Attack and Speed of an allied stack.\n\nAttack +(1 + 0.3×Spell Power) (rounded down, max 12), Speed +1, for 3 rounds"
 			},
 			"basic": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Basic Inner Fire (H7)}\n\nRaises the Attack and Speed of an allied stack (+1 H7 Initiative converted to +1 Speed).\n\nAttack +4 + 1.1×Spell Power (rounded), Speed +2, for 3 rounds"
+				"description": "{Basic Inner Fire (H7)}\n\nRaises the Attack and Speed of an allied stack.\n\nAttack +(2 + 0.3×Spell Power) (rounded down, max 12), Speed +1, for 3 rounds"
 			},
 			"advanced": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Advanced Inner Fire (H7)}\n\nRaises the Attack and Speed of an allied stack (+1 H7 Initiative converted to +1 Speed).\n\nAttack +6 + 1.2×Spell Power (rounded), Speed +3, for 3 rounds"
+				"description": "{Advanced Inner Fire (H7)}\n\nRaises the Attack and Speed of an allied stack.\n\nAttack +(3 + 0.3×Spell Power) (rounded down, max 12), Speed +2, for 3 rounds"
 			},
 			"expert": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Expert Inner Fire (H7)}\n\nRaises the Attack and Speed of an allied stack (+1 H7 Initiative converted to +1 Speed).\n\nAttack +8 + 1.3×Spell Power (rounded), Speed +5, for 3 rounds\nExpert (with Fire Understanding II): affects the target and the allies in the ring around it (H7 4×4)",
+				"description": "{Expert Inner Fire (H7)}\n\nRaises the Attack and Speed of an allied stack.\n\nAttack +(4 + 0.3×Spell Power) (rounded down, max 12), Speed +2, for 3 rounds\nExpert: affects the target and the allies in the ring around it",
 				"range": "0-1"
 			}
 		}
@@ -4890,7 +4909,7 @@
 			"expert": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Expert Frenzy (H7)}\n\nThe target stack immediately makes one melee attack against a random adjacent stack (friend or foe) without using its own action; this strike uses the normal attack formula and cannot be retaliated against. Cannot be cast if no stack is adjacent.\n\nAttack modifier for this strike: 6×Spell Power - 50, plus 20, and it prefers enemies of the target (with Fire Understanding III)"
+				"description": "{Expert Frenzy (H7)}\n\nThe target stack immediately makes one melee attack against a random adjacent stack (friend or foe) without using its own action; this strike uses the normal attack formula and cannot be retaliated against. Cannot be cast if no stack is adjacent.\n\nAttack modifier for this strike: 6×Spell Power - 50, plus 20, and it prefers enemies of the target"
 			}
 		}
 	},
@@ -4954,22 +4973,22 @@
 			"none": {
 				"cost": 25,
 				"power": 1000,
-				"description": "{Fireball (H7)}\n\nDeals Fire damage to all stacks on the target hex and the ring around it (3×3 in H7), friend or foe (H7 damage is a range; the average is used here).\n\nFire damage: 24 + 10×Spell Power"
+				"description": "{Fireball (H7)}\n\nDeals Fire damage to all stacks on the target hex and the ring around it, friend or foe.\n\nFire damage: 24 + 10×Spell Power"
 			},
 			"basic": {
 				"cost": 25,
 				"power": 1000,
-				"description": "{Basic Fireball (H7)}\n\nDeals Fire damage to all stacks on the target hex and the ring around it (3×3 in H7), friend or foe (H7 damage is a range; the average is used here).\n\nFire damage: 33 + 14×Spell Power"
+				"description": "{Basic Fireball (H7)}\n\nDeals Fire damage to all stacks on the target hex and the ring around it, friend or foe.\n\nFire damage: 33 + 14×Spell Power"
 			},
 			"advanced": {
 				"cost": 25,
 				"power": 1000,
-				"description": "{Advanced Fireball (H7)}\n\nDeals Fire damage to all stacks on the target hex and the ring around it (3×3 in H7), friend or foe (H7 damage is a range; the average is used here).\n\nFire damage: 42 + 20×Spell Power"
+				"description": "{Advanced Fireball (H7)}\n\nDeals Fire damage to all stacks on the target hex and the ring around it, friend or foe.\n\nFire damage: 42 + 20×Spell Power"
 			},
 			"expert": {
 				"cost": 25,
 				"power": 1000,
-				"description": "{Expert Fireball (H7)}\n\nDeals Fire damage to all stacks on the target hex and the ring around it (3×3 in H7), friend or foe (H7 damage is a range; the average is used here).\n\nFire damage: 84 + 40×Spell Power\nExpert (with Fire Understanding III): Burning for 3 rounds: takes 30 + 10×Spell Power Fire damage after its first action each round (average of H7's 10 to 50 + 10×Magic)",
+				"description": "{Expert Fireball (H7)}\n\nDeals Fire damage to all stacks on the target hex and the ring around it, friend or foe.\n\nFire damage: 84 + 40×Spell Power\nExpert: Burning for 3 rounds: takes 30 + 10×Spell Power Fire damage after its first action each round",
 				"battleEffects": {
 					"burn": {
 						"type": "heroes-memorial:h5Attach",
@@ -5068,22 +5087,22 @@
 			"none": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Armageddon (H7)}\n\nDeals Fire damage to all units on the battlefield, friend or foe (a damage range in H7; the average is used here).\n\nFire damage: 21 + 7×Spell Power"
+				"description": "{Armageddon (H7)}\n\nDeals Fire damage to all units on the battlefield, friend or foe.\n\nFire damage: 21 + 7×Spell Power"
 			},
 			"basic": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Basic Armageddon (H7)}\n\nDeals Fire damage to all units on the battlefield, friend or foe (a damage range in H7; the average is used here).\n\nFire damage: 36 + 12×Spell Power"
+				"description": "{Basic Armageddon (H7)}\n\nDeals Fire damage to all units on the battlefield, friend or foe.\n\nFire damage: 36 + 12×Spell Power"
 			},
 			"advanced": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Advanced Armageddon (H7)}\n\nDeals Fire damage to all units on the battlefield, friend or foe (a damage range in H7; the average is used here).\n\nFire damage: 75 + 25×Spell Power"
+				"description": "{Advanced Armageddon (H7)}\n\nDeals Fire damage to all units on the battlefield, friend or foe.\n\nFire damage: 75 + 25×Spell Power"
 			},
 			"expert": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Expert Armageddon (H7)}\n\nDeals Fire damage to all units on the battlefield, friend or foe (a damage range in H7; the average is used here).\n\nFire damage: 150 + 40×Spell Power"
+				"description": "{Expert Armageddon (H7)}\n\nDeals Fire damage to all units on the battlefield, friend or foe.\n\nFire damage: 150 + 40×Spell Power"
 			}
 		}
 	},
@@ -5152,22 +5171,22 @@
 			"none": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Fire Sentry (H7)}\n\nSummons a one-hex Fire Sentry on the chosen empty hex (a summoned unit that cannot act or retaliate; its count is its remaining Hit Points). It lasts until the end of the 2nd round after casting or until destroyed. At the end of each round (start of the next) it fires one shot at each of the two nearest enemy stacks; after an enemy stack's first ranged attack each round, the sentry fires back at that shooter (H7 damage is a range; the average is used here).\n\nSentry Hit Points 200; each shot deals 17.5 + 9×Spell Power Fire damage"
+				"description": "{Fire Sentry (H7)}\n\nSummons a one-hex Fire Sentry on the chosen empty hex (a summoned unit that cannot act or retaliate; its count is its remaining Hit Points). It lasts until the end of the 2nd round after casting or until destroyed. At the end of each round (start of the next) it fires one shot at each of the two nearest enemy stacks; after an enemy stack's first ranged attack each round, the sentry fires back at that shooter.\n\nSentry Hit Points 200; each shot deals 17.5 + 9×Spell Power Fire damage"
 			},
 			"basic": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Basic Fire Sentry (H7)}\n\nSummons a one-hex Fire Sentry on the chosen empty hex (a summoned unit that cannot act or retaliate; its count is its remaining Hit Points). It lasts until the end of the 2nd round after casting or until destroyed. At the end of each round (start of the next) it fires one shot at each of the two nearest enemy stacks; after an enemy stack's first ranged attack each round, the sentry fires back at that shooter (H7 damage is a range; the average is used here).\n\nSentry Hit Points 350; each shot deals 40 + 15×Spell Power Fire damage"
+				"description": "{Basic Fire Sentry (H7)}\n\nSummons a one-hex Fire Sentry on the chosen empty hex (a summoned unit that cannot act or retaliate; its count is its remaining Hit Points). It lasts until the end of the 2nd round after casting or until destroyed. At the end of each round (start of the next) it fires one shot at each of the two nearest enemy stacks; after an enemy stack's first ranged attack each round, the sentry fires back at that shooter.\n\nSentry Hit Points 350; each shot deals 40 + 15×Spell Power Fire damage"
 			},
 			"advanced": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Advanced Fire Sentry (H7)}\n\nSummons a one-hex Fire Sentry on the chosen empty hex (a summoned unit that cannot act or retaliate; its count is its remaining Hit Points). It lasts until the end of the 2nd round after casting or until destroyed. At the end of each round (start of the next) it fires one shot at each of the two nearest enemy stacks; after an enemy stack's first ranged attack each round, the sentry fires back at that shooter (H7 damage is a range; the average is used here).\n\nSentry Hit Points 550; each shot deals 77.5 + 29×Spell Power Fire damage"
+				"description": "{Advanced Fire Sentry (H7)}\n\nSummons a one-hex Fire Sentry on the chosen empty hex (a summoned unit that cannot act or retaliate; its count is its remaining Hit Points). It lasts until the end of the 2nd round after casting or until destroyed. At the end of each round (start of the next) it fires one shot at each of the two nearest enemy stacks; after an enemy stack's first ranged attack each round, the sentry fires back at that shooter.\n\nSentry Hit Points 550; each shot deals 77.5 + 29×Spell Power Fire damage"
 			},
 			"expert": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Expert Fire Sentry (H7)}\n\nSummons a one-hex Fire Sentry on the chosen empty hex (a summoned unit that cannot act or retaliate; its count is its remaining Hit Points). It lasts until the end of the 2nd round after casting or until destroyed. At the end of each round (start of the next) it fires one shot at each of the two nearest enemy stacks; after an enemy stack's first ranged attack each round, the sentry fires back at that shooter (H7 damage is a range; the average is used here).\n\nSentry Hit Points 800; each shot deals 182.5 + 55×Spell Power Fire damage"
+				"description": "{Expert Fire Sentry (H7)}\n\nSummons a one-hex Fire Sentry on the chosen empty hex (a summoned unit that cannot act or retaliate; its count is its remaining Hit Points). It lasts until the end of the 2nd round after casting or until destroyed. At the end of each round (start of the next) it fires one shot at each of the two nearest enemy stacks; after an enemy stack's first ranged attack each round, the sentry fires back at that shooter.\n\nSentry Hit Points 800; each shot deals 182.5 + 55×Spell Power Fire damage"
 			}
 		}
 	},
@@ -5240,22 +5259,22 @@
 			"none": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Summon Elemental (H7)}\n\nSummons a random elemental (Air, Earth, Fire, Water, Light or Darkness Elemental; the neutral elementals of H7) to fight for you; it vanishes after combat. Can be cast several times to summon different elementals. Originally a Prime spell.\n\nSummoned: 2 + 0.1×Spell Power (rounded)"
+				"description": "{Summon Elemental (H7)}\n\nSummons a random elemental (Air, Earth, Fire, Water, Light or Darkness Elemental) to fight for you; it vanishes after combat. Can be cast several times to summon different elementals. Originally a Prime spell.\n\nSummoned: 2 + 0.1×Spell Power (rounded)"
 			},
 			"basic": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Basic Summon Elemental (H7)}\n\nSummons a random elemental (Air, Earth, Fire, Water, Light or Darkness Elemental; the neutral elementals of H7) to fight for you; it vanishes after combat. Can be cast several times to summon different elementals. Originally a Prime spell.\n\nSummoned: 2 + 0.15×Spell Power (rounded)"
+				"description": "{Basic Summon Elemental (H7)}\n\nSummons a random elemental (Air, Earth, Fire, Water, Light or Darkness Elemental) to fight for you; it vanishes after combat. Can be cast several times to summon different elementals. Originally a Prime spell.\n\nSummoned: 2 + 0.15×Spell Power (rounded)"
 			},
 			"advanced": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Advanced Summon Elemental (H7)}\n\nSummons a random elemental (Air, Earth, Fire, Water, Light or Darkness Elemental; the neutral elementals of H7) to fight for you; it vanishes after combat. Can be cast several times to summon different elementals. Originally a Prime spell.\n\nSummoned: 2 + 0.25×Spell Power (rounded)"
+				"description": "{Advanced Summon Elemental (H7)}\n\nSummons a random elemental (Air, Earth, Fire, Water, Light or Darkness Elemental) to fight for you; it vanishes after combat. Can be cast several times to summon different elementals. Originally a Prime spell.\n\nSummoned: 2 + 0.25×Spell Power (rounded)"
 			},
 			"expert": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Expert Summon Elemental (H7)}\n\nSummons a random elemental (Air, Earth, Fire, Water, Light or Darkness Elemental; the neutral elementals of H7) to fight for you; it vanishes after combat. Can be cast several times to summon different elementals. Originally a Prime spell.\n\nSummoned: 2 + 0.5×Spell Power (rounded)\nExpert (with Prime Understanding III): if the summoned stack is alive at the start of each later round, it gains +4 creatures"
+				"description": "{Expert Summon Elemental (H7)}\n\nSummons a random elemental (Air, Earth, Fire, Water, Light or Darkness Elemental) to fight for you; it vanishes after combat. Can be cast several times to summon different elementals. Originally a Prime spell.\n\nSummoned: 2 + 0.5×Spell Power (rounded)\nExpert: if the summoned stack is alive at the start of each later round, it gains +4 creatures"
 			}
 		}
 	},
@@ -5328,22 +5347,22 @@
 			"none": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Soul Conflagration (H7)}\n\nAll enemy stacks on the target hex and the ring around it (4×4 in H7) take damage; each of your own stacks in the area adds another share of damage. Your own stacks are unharmed. Originally a Prime spell: stacks immune to Prime take half damage.\n\nEach enemy stack takes (5 + 4×Spell Power) × (1 + 0.4 × your stacks in the area) damage"
+				"description": "{Soul Conflagration (H7)}\n\nAll enemy stacks on the target hex and the ring around it take damage; each of your own stacks in the area adds another share of damage. Your own stacks are unharmed. Originally a Prime spell: stacks immune to Prime take half damage.\n\nEach enemy stack takes (5 + 4×Spell Power) × (1 + 0.4 × your stacks in the area) damage"
 			},
 			"basic": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Basic Soul Conflagration (H7)}\n\nAll enemy stacks on the target hex and the ring around it (4×4 in H7) take damage; each of your own stacks in the area adds another share of damage. Your own stacks are unharmed. Originally a Prime spell: stacks immune to Prime take half damage.\n\nEach enemy stack takes (10 + 5×Spell Power) × (1 + 0.6 × your stacks in the area) damage"
+				"description": "{Basic Soul Conflagration (H7)}\n\nAll enemy stacks on the target hex and the ring around it take damage; each of your own stacks in the area adds another share of damage. Your own stacks are unharmed. Originally a Prime spell: stacks immune to Prime take half damage.\n\nEach enemy stack takes (10 + 5×Spell Power) × (1 + 0.6 × your stacks in the area) damage"
 			},
 			"advanced": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Advanced Soul Conflagration (H7)}\n\nAll enemy stacks on the target hex and the ring around it (4×4 in H7) take damage; each of your own stacks in the area adds another share of damage. Your own stacks are unharmed. Originally a Prime spell: stacks immune to Prime take half damage.\n\nEach enemy stack takes (20 + 8×Spell Power) × (1 + 1 × your stacks in the area) damage"
+				"description": "{Advanced Soul Conflagration (H7)}\n\nAll enemy stacks on the target hex and the ring around it take damage; each of your own stacks in the area adds another share of damage. Your own stacks are unharmed. Originally a Prime spell: stacks immune to Prime take half damage.\n\nEach enemy stack takes (20 + 8×Spell Power) × (1 + 1 × your stacks in the area) damage"
 			},
 			"expert": {
 				"cost": 50,
 				"power": 1000,
-				"description": "{Expert Soul Conflagration (H7)}\n\nAll enemy stacks on the target hex and the ring around it (4×4 in H7) take damage; each of your own stacks in the area adds another share of damage. Your own stacks are unharmed. Originally a Prime spell: stacks immune to Prime take half damage.\n\nEach enemy stack takes (40 + 14×Spell Power) × (1 + 1.6 × your stacks in the area) damage"
+				"description": "{Expert Soul Conflagration (H7)}\n\nAll enemy stacks on the target hex and the ring around it take damage; each of your own stacks in the area adds another share of damage. Your own stacks are unharmed. Originally a Prime spell: stacks immune to Prime take half damage.\n\nEach enemy stack takes (40 + 14×Spell Power) × (1 + 1.6 × your stacks in the area) damage"
 			}
 		}
 	},
@@ -5425,22 +5444,22 @@
 			"none": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Heal (H7)}\n\nHeals and resurrects the target allied stack (permanently); can also be used to damage enemy Undead. No effect on constructs (non-living and mechanical).\n\nHealing: 10 + 3×Spell Power (can resurrect); deals 45 + 15×Spell Power Light damage to enemy Undead (a random range in H7; the average is used)."
+				"description": "{Heal (H7)}\n\nHeals and resurrects the target allied stack (permanently); can also be used to damage enemy Undead. No effect on constructs (non-living and mechanical).\n\nHealing: 10 + 3×Spell Power (can resurrect); deals 45 + 15×Spell Power Light damage to enemy Undead."
 			},
 			"basic": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Basic Heal (H7)}\n\nHeals and resurrects the target allied stack (permanently); can also be used to damage enemy Undead. No effect on constructs (non-living and mechanical).\n\nHealing: 15 + 5×Spell Power (can resurrect); deals 54 + 18×Spell Power Light damage to enemy Undead (a random range in H7; the average is used)."
+				"description": "{Basic Heal (H7)}\n\nHeals and resurrects the target allied stack (permanently); can also be used to damage enemy Undead. No effect on constructs (non-living and mechanical).\n\nHealing: 15 + 5×Spell Power (can resurrect); deals 54 + 18×Spell Power Light damage to enemy Undead."
 			},
 			"advanced": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Advanced Heal (H7)}\n\nHeals and resurrects the target allied stack (permanently); can also be used to damage enemy Undead. No effect on constructs (non-living and mechanical).\n\nHealing: 20 + 7×Spell Power (can resurrect); deals 66 + 22×Spell Power Light damage to enemy Undead (a random range in H7; the average is used)."
+				"description": "{Advanced Heal (H7)}\n\nHeals and resurrects the target allied stack (permanently); can also be used to damage enemy Undead. No effect on constructs (non-living and mechanical).\n\nHealing: 20 + 7×Spell Power (can resurrect); deals 66 + 22×Spell Power Light damage to enemy Undead."
 			},
 			"expert": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Expert Heal (H7)}\n\nHeals and resurrects the target allied stack (permanently); can also be used to damage enemy Undead. No effect on constructs (non-living and mechanical).\n\nHealing: 30 + 10×Spell Power (can resurrect); deals 90 + 30×Spell Power Light damage to enemy Undead (a random range in H7; the average is used).\nExpert (with Light Understanding I): affects all stacks within 2 hexes of the target (4×4 area in H7): allies are healed, enemy Undead are damaged, others are unaffected.",
+				"description": "{Expert Heal (H7)}\n\nHeals and resurrects the target allied stack (permanently); can also be used to damage enemy Undead. No effect on constructs (non-living and mechanical).\n\nHealing: 30 + 10×Spell Power (can resurrect); deals 90 + 30×Spell Power Light damage to enemy Undead.\nExpert: affects all stacks within 2 hexes of the target: allies are healed, enemy Undead are damaged, others are unaffected.",
 				"range": "0-2",
 				"targetModifier": {
 					"smart": false
@@ -5509,22 +5528,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Sunbeam (H7)}\n\nFires a beam of sunlight that deals Light damage to the target enemy stack.\n\nDeals 30 + 10×Spell Power Light damage (H7 damage is a range; the average is used here)."
+				"description": "{Sunbeam (H7)}\n\nFires a beam of sunlight that deals Light damage to the target enemy stack.\n\nDeals 30 + 10×Spell Power Light damage."
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Sunbeam (H7)}\n\nFires a beam of sunlight that deals Light damage to the target enemy stack.\n\nDeals 36 + 12×Spell Power Light damage (H7 damage is a range; the average is used here)."
+				"description": "{Basic Sunbeam (H7)}\n\nFires a beam of sunlight that deals Light damage to the target enemy stack.\n\nDeals 36 + 12×Spell Power Light damage."
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Sunbeam (H7)}\n\nFires a beam of sunlight that deals Light damage to the target enemy stack.\n\nDeals 45 + 15×Spell Power Light damage (H7 damage is a range; the average is used here)."
+				"description": "{Advanced Sunbeam (H7)}\n\nFires a beam of sunlight that deals Light damage to the target enemy stack.\n\nDeals 45 + 15×Spell Power Light damage."
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Sunbeam (H7)}\n\nFires a beam of sunlight that deals Light damage to the target enemy stack.\n\nDeals 60 + 20×Spell Power Light damage (H7 damage is a range; the average is used here).\nExpert (with Light Understanding I): the target's Attack and Defense are each reduced by 0.5×Spell Power (rounded) for 3 rounds.",
+				"description": "{Expert Sunbeam (H7)}\n\nFires a beam of sunlight that deals Light damage to the target enemy stack.\n\nDeals 60 + 20×Spell Power Light damage.\nExpert: the target's Attack and Defense are each reduced by 0.5×Spell Power (rounded) for 3 rounds.",
 				"battleEffects": {
 					"debuff": {
 						"type": "heroes-memorial:h5Timed",
@@ -5711,7 +5730,7 @@
 						}
 					}
 				},
-				"description": "{Expert Celestial Armor (H7)}\n\nThe target ally gains Celestial Armor: damage it takes is absorbed by the armor first, which vanishes after absorbing a set total or after 3 rounds. Attacks (melee, ranged, retaliation) and actively cast damage spells are all absorbed.\n\nTotal absorbed: 54 + 14×Spell Power.\nExpert (including Light Understanding II): affects the target and all allies within 1 hex (the 3×3 area in H7).",
+				"description": "{Expert Celestial Armor (H7)}\n\nThe target ally gains Celestial Armor: damage it takes is absorbed by the armor first, which vanishes after absorbing a set total or after 3 rounds. Attacks (melee, ranged, retaliation) and actively cast damage spells are all absorbed.\n\nTotal absorbed: 54 + 14×Spell Power.\nExpert: affects the target and all allies within 1 hex.",
 				"range": "0,1",
 				"targetModifier": {
 					"smart": true
@@ -5789,7 +5808,7 @@
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Cleansing Light (H7)}\n\nRemoves negative spells from the target allied stack (all effects left by the same spell are removed together).\n\nRemoves 3 random negative spells.\nExpert (with Light Understanding II): affects the target and all allied stacks within 2 hexes (4×4 area in H7).",
+				"description": "{Expert Cleansing Light (H7)}\n\nRemoves negative spells from the target allied stack (all effects left by the same spell are removed together).\n\nRemoves 3 random negative spells.\nExpert: affects the target and all allied stacks within 2 hexes.",
 				"range": "0-2",
 				"targetModifier": {
 					"smart": true
@@ -5871,22 +5890,22 @@
 			"none": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Retribution (H7)}\n\nWhen the target allied stack is attacked (melee, ranged or retaliation) and loses Hit Points, the attacker takes Light damage in return, for 3 rounds. Attackers immune to Light are unaffected.\n\nEach reflection deals 20 + 5×Spell Power Light damage (rounded; a random range in H7, the average is used), adjusted by the attacker's Light resistance."
+				"description": "{Retribution (H7)}\n\nWhen the target allied stack is attacked (melee, ranged or retaliation) and loses Hit Points, the attacker takes Light damage in return, for 3 rounds. Attackers immune to Light are unaffected.\n\nEach reflection deals 20 + 5×Spell Power Light damage (rounded), adjusted by the attacker's Light resistance."
 			},
 			"basic": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Basic Retribution (H7)}\n\nWhen the target allied stack is attacked (melee, ranged or retaliation) and loses Hit Points, the attacker takes Light damage in return, for 3 rounds. Attackers immune to Light are unaffected.\n\nEach reflection deals 32.5 + 8×Spell Power Light damage (rounded; a random range in H7, the average is used), adjusted by the attacker's Light resistance."
+				"description": "{Basic Retribution (H7)}\n\nWhen the target allied stack is attacked (melee, ranged or retaliation) and loses Hit Points, the attacker takes Light damage in return, for 3 rounds. Attackers immune to Light are unaffected.\n\nEach reflection deals 32.5 + 8×Spell Power Light damage (rounded), adjusted by the attacker's Light resistance."
 			},
 			"advanced": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Advanced Retribution (H7)}\n\nWhen the target allied stack is attacked (melee, ranged or retaliation) and loses Hit Points, the attacker takes Light damage in return, for 3 rounds. Attackers immune to Light are unaffected.\n\nEach reflection deals 45 + 12×Spell Power Light damage (rounded; a random range in H7, the average is used), adjusted by the attacker's Light resistance."
+				"description": "{Advanced Retribution (H7)}\n\nWhen the target allied stack is attacked (melee, ranged or retaliation) and loses Hit Points, the attacker takes Light damage in return, for 3 rounds. Attackers immune to Light are unaffected.\n\nEach reflection deals 45 + 12×Spell Power Light damage (rounded), adjusted by the attacker's Light resistance."
 			},
 			"expert": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Expert Retribution (H7)}\n\nWhen the target allied stack is attacked (melee, ranged or retaliation) and loses Hit Points, the attacker takes Light damage in return, for 3 rounds. Attackers immune to Light are unaffected.\n\nEach reflection deals 81.5 + 18×Spell Power Light damage (rounded; a random range in H7, the average is used), adjusted by the attacker's Light resistance.\nExpert (with Light Understanding III): affects the target and all allied stacks within 2 hexes (4×4 area in H7).",
+				"description": "{Expert Retribution (H7)}\n\nWhen the target allied stack is attacked (melee, ranged or retaliation) and loses Hit Points, the attacker takes Light damage in return, for 3 rounds. Attackers immune to Light are unaffected.\n\nEach reflection deals 81.5 + 18×Spell Power Light damage (rounded), adjusted by the attacker's Light resistance.\nExpert: affects the target and all allied stacks within 2 hexes.",
 				"range": "0-2",
 				"targetModifier": {
 					"smart": true
@@ -5965,22 +5984,22 @@
 			"none": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Sunburst (H7)}\n\nFires beams in six directions from the chosen hex (eight in H7, but hexes allow only six); each beam hits the first enemy stack it meets. Allies do not block the beams; obstacles and walls do. An enemy on the center hex is also hurt.\n\nEach enemy stack hit takes 21 + 7×Spell Power Light damage (H7 damage is a range; the average is used here)."
+				"description": "{Sunburst (H7)}\n\nFires beams in six directions from the chosen hex; each beam hits the first enemy stack it meets. Allies do not block the beams; obstacles and walls do. An enemy on the center hex is also hurt.\n\nEach enemy stack hit takes 21 + 7×Spell Power Light damage."
 			},
 			"basic": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Basic Sunburst (H7)}\n\nFires beams in six directions from the chosen hex (eight in H7, but hexes allow only six); each beam hits the first enemy stack it meets. Allies do not block the beams; obstacles and walls do. An enemy on the center hex is also hurt.\n\nEach enemy stack hit takes 27 + 9×Spell Power Light damage (H7 damage is a range; the average is used here)."
+				"description": "{Basic Sunburst (H7)}\n\nFires beams in six directions from the chosen hex; each beam hits the first enemy stack it meets. Allies do not block the beams; obstacles and walls do. An enemy on the center hex is also hurt.\n\nEach enemy stack hit takes 27 + 9×Spell Power Light damage."
 			},
 			"advanced": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Advanced Sunburst (H7)}\n\nFires beams in six directions from the chosen hex (eight in H7, but hexes allow only six); each beam hits the first enemy stack it meets. Allies do not block the beams; obstacles and walls do. An enemy on the center hex is also hurt.\n\nEach enemy stack hit takes 39 + 13×Spell Power Light damage (H7 damage is a range; the average is used here)."
+				"description": "{Advanced Sunburst (H7)}\n\nFires beams in six directions from the chosen hex; each beam hits the first enemy stack it meets. Allies do not block the beams; obstacles and walls do. An enemy on the center hex is also hurt.\n\nEach enemy stack hit takes 39 + 13×Spell Power Light damage."
 			},
 			"expert": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Expert Sunburst (H7)}\n\nFires beams in six directions from the chosen hex (eight in H7, but hexes allow only six); each beam hits the first enemy stack it meets. Allies do not block the beams; obstacles and walls do. An enemy on the center hex is also hurt.\n\nEach enemy stack hit takes 78 + 26×Spell Power Light damage (H7 damage is a range; the average is used here).\nExpert (with Light Understanding III): struck enemies have their Attack and Defense each reduced by 0.5×Spell Power (rounded) for 3 rounds."
+				"description": "{Expert Sunburst (H7)}\n\nFires beams in six directions from the chosen hex; each beam hits the first enemy stack it meets. Allies do not block the beams; obstacles and walls do. An enemy on the center hex is also hurt.\n\nEach enemy stack hit takes 78 + 26×Spell Power Light damage.\nExpert: struck enemies have their Attack and Defense each reduced by 0.5×Spell Power (rounded) for 3 rounds."
 			}
 		}
 	},
@@ -6155,22 +6174,22 @@
 			"none": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Martyr (H7)}\n\nThe target allied stack becomes the Martyr for 3 rounds or until it dies: it takes on part of the damage dealt to all other allied stacks (attacks and actively cast damage spells), and those allies get +1 Morale (+10 in H7). Each side has only one Martyr; recasting moves the role to the new target.\n\nTakes on 70% of the damage; if the Martyr runs out of Hit Points, the rest still goes to the original target."
+				"description": "{Martyr (H7)}\n\nThe target allied stack becomes the Martyr for 3 rounds or until it dies: it takes on part of the damage dealt to all other allied stacks (attacks and actively cast damage spells), and those allies get +1 Morale. Each side has only one Martyr; recasting moves the role to the new target.\n\nTakes on 70% of the damage; if the Martyr runs out of Hit Points, the rest still goes to the original target."
 			},
 			"basic": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Basic Martyr (H7)}\n\nThe target allied stack becomes the Martyr for 3 rounds or until it dies: it takes on part of the damage dealt to all other allied stacks (attacks and actively cast damage spells), and those allies get +1 Morale (+10 in H7). Each side has only one Martyr; recasting moves the role to the new target.\n\nTakes on 80% of the damage; if the Martyr runs out of Hit Points, the rest still goes to the original target."
+				"description": "{Basic Martyr (H7)}\n\nThe target allied stack becomes the Martyr for 3 rounds or until it dies: it takes on part of the damage dealt to all other allied stacks (attacks and actively cast damage spells), and those allies get +1 Morale. Each side has only one Martyr; recasting moves the role to the new target.\n\nTakes on 80% of the damage; if the Martyr runs out of Hit Points, the rest still goes to the original target."
 			},
 			"advanced": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Advanced Martyr (H7)}\n\nThe target allied stack becomes the Martyr for 3 rounds or until it dies: it takes on part of the damage dealt to all other allied stacks (attacks and actively cast damage spells), and those allies get +1 Morale (+10 in H7). Each side has only one Martyr; recasting moves the role to the new target.\n\nTakes on 90% of the damage; if the Martyr runs out of Hit Points, the rest still goes to the original target."
+				"description": "{Advanced Martyr (H7)}\n\nThe target allied stack becomes the Martyr for 3 rounds or until it dies: it takes on part of the damage dealt to all other allied stacks (attacks and actively cast damage spells), and those allies get +1 Morale. Each side has only one Martyr; recasting moves the role to the new target.\n\nTakes on 90% of the damage; if the Martyr runs out of Hit Points, the rest still goes to the original target."
 			},
 			"expert": {
 				"cost": 35,
 				"power": 1000,
-				"description": "{Expert Martyr (H7)}\n\nThe target allied stack becomes the Martyr for 3 rounds or until it dies: it takes on part of the damage dealt to all other allied stacks (attacks and actively cast damage spells), and those allies get +1 Morale (+10 in H7). Each side has only one Martyr; recasting moves the role to the new target.\n\nTakes on 100% of the damage; if the Martyr runs out of Hit Points, the rest still goes to the original target."
+				"description": "{Expert Martyr (H7)}\n\nThe target allied stack becomes the Martyr for 3 rounds or until it dies: it takes on part of the damage dealt to all other allied stacks (attacks and actively cast damage spells), and those allies get +1 Morale. Each side has only one Martyr; recasting moves the role to the new target.\n\nTakes on 100% of the damage; if the Martyr runs out of Hit Points, the rest still goes to the original target."
 			}
 		},
 		"targetCondition": {
@@ -6263,22 +6282,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Despair (H7)}\n\nLowers the Morale of the target enemy stack for 3 rounds.\n\nMorale -(1 + 0.1×Spell Power) (rounded; in H7 it is -(10 + 1×Spell Power) points, every 10 points converted to 1), for 3 rounds."
+				"description": "{Despair (H7)}\n\nLowers the Morale of the target enemy stack for 3 rounds.\n\nMorale -(1 + 0.1×Spell Power) (rounded), for 3 rounds."
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Despair (H7)}\n\nLowers the Morale of the target enemy stack for 3 rounds.\n\nMorale -(1.2 + 0.11×Spell Power) (rounded; in H7 it is -(12 + 1.1×Spell Power) points, every 10 points converted to 1), for 3 rounds."
+				"description": "{Basic Despair (H7)}\n\nLowers the Morale of the target enemy stack for 3 rounds.\n\nMorale -(1.2 + 0.11×Spell Power) (rounded), for 3 rounds."
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Despair (H7)}\n\nLowers the Morale of the target enemy stack for 3 rounds.\n\nMorale -(1.5 + 0.13×Spell Power) (rounded; in H7 it is -(15 + 1.3×Spell Power) points, every 10 points converted to 1), for 3 rounds."
+				"description": "{Advanced Despair (H7)}\n\nLowers the Morale of the target enemy stack for 3 rounds.\n\nMorale -(1.5 + 0.13×Spell Power) (rounded), for 3 rounds."
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Despair (H7)}\n\nLowers the Morale of the target enemy stack for 3 rounds.\n\nMorale -(2 + 0.15×Spell Power) (rounded; in H7 it is -(20 + 1.5×Spell Power) points, every 10 points converted to 1), for 3 rounds.\nExpert (with Dark Understanding I): affects the target and all enemy stacks within 2 hexes (4×4 area in H7).",
+				"description": "{Expert Despair (H7)}\n\nLowers the Morale of the target enemy stack for 3 rounds.\n\nMorale -(2 + 0.15×Spell Power) (rounded), for 3 rounds.\nExpert: affects the target and all enemy stacks within 2 hexes.",
 				"range": "0-2",
 				"targetModifier": {
 					"smart": true
@@ -6339,18 +6358,19 @@
 						"values": {
 							"attack": {
 								"base": [
+									0.001,
+									1.001,
 									2.001,
-									3.001,
-									5.001,
-									7.001
+									3.001
 								],
 								"per": [
-									1.0,
-									1.1,
-									1.2,
-									1.3
+									0.3,
+									0.3,
+									0.3,
+									0.3
 								],
-								"scale": -1
+								"scale": -1,
+								"max": 12
 							}
 						},
 						"durBase": [
@@ -6371,22 +6391,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Weakness (H7)}\n\nReduces the Attack of the target enemy stack for 3 rounds.\n\nAttack -(3 + 1×Spell Power) (rounded) for 3 rounds."
+				"description": "{Weakness (H7)}\n\nReduces the Attack of the target enemy stack.\n\nAttack -(1 + 0.3×Spell Power) (rounded down, max 12) for 3 rounds."
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Weakness (H7)}\n\nReduces the Attack of the target enemy stack for 3 rounds.\n\nAttack -(4 + 1.1×Spell Power) (rounded) for 3 rounds."
+				"description": "{Basic Weakness (H7)}\n\nReduces the Attack of the target enemy stack.\n\nAttack -(2 + 0.3×Spell Power) (rounded down, max 12) for 3 rounds."
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Weakness (H7)}\n\nReduces the Attack of the target enemy stack for 3 rounds.\n\nAttack -(6 + 1.2×Spell Power) (rounded) for 3 rounds."
+				"description": "{Advanced Weakness (H7)}\n\nReduces the Attack of the target enemy stack.\n\nAttack -(3 + 0.3×Spell Power) (rounded down, max 12) for 3 rounds."
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Weakness (H7)}\n\nReduces the Attack of the target enemy stack for 3 rounds.\n\nAttack -(8 + 1.3×Spell Power) (rounded) for 3 rounds.\nExpert (with Dark Understanding I): affects the target and all enemy stacks within 2 hexes (4×4 area in H7).",
+				"description": "{Expert Weakness (H7)}\n\nReduces the Attack of the target enemy stack.\n\nAttack -(4 + 0.3×Spell Power) (rounded down, max 12) for 3 rounds.\nExpert: affects the target and all enemy stacks within 2 hexes.",
 				"range": "0-2",
 				"targetModifier": {
 					"smart": true
@@ -6474,22 +6494,22 @@
 			"none": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Face of Fear (H7)}\n\nFor 3 rounds, the target allied stack frightens the enemies it attacks (not retaliations): after a melee attack the target is pushed 2 hexes away from the attacker (only if there is free space behind it; in H7 ranged attacks also frighten), and the struck enemy becomes Feared (Morale reduced for 3 rounds; repeat hits only refresh the duration). Enemies with Mind Immunity or unaffected by Morale cannot be Feared.\n\nFear: Morale -(0.5 + 0.05×Spell Power) (rounded, at least 1; in H7 -(5 + 0.5×Spell Power) points), for 3 rounds."
+				"description": "{Face of Fear (H7)}\n\nFor 3 rounds, the target allied stack frightens the enemies it attacks (not retaliations): after a melee attack the target is pushed 2 hexes away from the attacker (only if there is free space behind it), and the struck enemy becomes Feared (Morale reduced for 3 rounds; repeat hits only refresh the duration). Enemies with Mind Immunity or unaffected by Morale cannot be Feared.\n\nFear: Morale -(0.5 + 0.05×Spell Power) (rounded, at least 1), for 3 rounds."
 			},
 			"basic": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Basic Face of Fear (H7)}\n\nFor 3 rounds, the target allied stack frightens the enemies it attacks (not retaliations): after a melee attack the target is pushed 2 hexes away from the attacker (only if there is free space behind it; in H7 ranged attacks also frighten), and the struck enemy becomes Feared (Morale reduced for 3 rounds; repeat hits only refresh the duration). Enemies with Mind Immunity or unaffected by Morale cannot be Feared.\n\nFear: Morale -(0.6 + 0.06×Spell Power) (rounded, at least 1; in H7 -(6 + 0.6×Spell Power) points), for 3 rounds."
+				"description": "{Basic Face of Fear (H7)}\n\nFor 3 rounds, the target allied stack frightens the enemies it attacks (not retaliations): after a melee attack the target is pushed 2 hexes away from the attacker (only if there is free space behind it), and the struck enemy becomes Feared (Morale reduced for 3 rounds; repeat hits only refresh the duration). Enemies with Mind Immunity or unaffected by Morale cannot be Feared.\n\nFear: Morale -(0.6 + 0.06×Spell Power) (rounded, at least 1), for 3 rounds."
 			},
 			"advanced": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Advanced Face of Fear (H7)}\n\nFor 3 rounds, the target allied stack frightens the enemies it attacks (not retaliations): after a melee attack the target is pushed 2 hexes away from the attacker (only if there is free space behind it; in H7 ranged attacks also frighten), and the struck enemy becomes Feared (Morale reduced for 3 rounds; repeat hits only refresh the duration). Enemies with Mind Immunity or unaffected by Morale cannot be Feared.\n\nFear: Morale -(0.8 + 0.07×Spell Power) (rounded, at least 1; in H7 -(8 + 0.7×Spell Power) points), for 3 rounds."
+				"description": "{Advanced Face of Fear (H7)}\n\nFor 3 rounds, the target allied stack frightens the enemies it attacks (not retaliations): after a melee attack the target is pushed 2 hexes away from the attacker (only if there is free space behind it), and the struck enemy becomes Feared (Morale reduced for 3 rounds; repeat hits only refresh the duration). Enemies with Mind Immunity or unaffected by Morale cannot be Feared.\n\nFear: Morale -(0.8 + 0.07×Spell Power) (rounded, at least 1), for 3 rounds."
 			},
 			"expert": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Expert Face of Fear (H7)}\n\nFor 3 rounds, the target allied stack frightens the enemies it attacks (not retaliations): after a melee attack the target is pushed 2 hexes away from the attacker (only if there is free space behind it; in H7 ranged attacks also frighten), and the struck enemy becomes Feared (Morale reduced for 3 rounds; repeat hits only refresh the duration). Enemies with Mind Immunity or unaffected by Morale cannot be Feared.\n\nFear: Morale -(1 + 0.08×Spell Power) (rounded, at least 1; in H7 -(10 + 0.8×Spell Power) points), for 3 rounds.\nExpert (with Dark Understanding II): the attacked enemy cannot retaliate this round.",
+				"description": "{Expert Face of Fear (H7)}\n\nFor 3 rounds, the target allied stack frightens the enemies it attacks (not retaliations): after a melee attack the target is pushed 2 hexes away from the attacker (only if there is free space behind it), and the struck enemy becomes Feared (Morale reduced for 3 rounds; repeat hits only refresh the duration). Enemies with Mind Immunity or unaffected by Morale cannot be Feared.\n\nFear: Morale -(1 + 0.08×Spell Power) (rounded, at least 1), for 3 rounds.\nExpert: the attacked enemy cannot retaliate this round.",
 				"battleEffects": {
 					"attach": {
 						"type": "heroes-memorial:h5Attach",
@@ -6605,7 +6625,7 @@
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Expunge (H7)}\n\nRemoves beneficial spells from the target enemy stack (all effects left by the same spell are removed together).\n\nRemoves 3 random beneficial spells.\nExpert (with Dark Understanding II): also curses it for 3 rounds: beneficial spells actively cast on it are removed at once (spells cast by attacks are not blocked).",
+				"description": "{Expert Expunge (H7)}\n\nRemoves beneficial spells from the target enemy stack (all effects left by the same spell are removed together).\n\nRemoves 3 random beneficial spells.\nExpert: also curses it for 3 rounds: beneficial spells actively cast on it are removed at once (spells cast by attacks are not blocked).",
 				"battleEffects": {
 					"curse": {
 						"type": "heroes-memorial:h5Attach",
@@ -6714,22 +6734,22 @@
 			"none": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Agony (H7)}\n\nThe target enemy takes Dark damage after each of its actions (attacking, moving, waiting and defending all count) for 3 rounds.\n\nEach time: 21 + 7×Spell Power Dark damage (a random range in H7; the average is used), adjusted by the target's Dark resistance."
+				"description": "{Agony (H7)}\n\nThe target enemy takes Dark damage after each of its actions (attacking, moving, waiting and defending all count) for 3 rounds.\n\nEach time: 21 + 7×Spell Power Dark damage, adjusted by the target's Dark resistance."
 			},
 			"basic": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Basic Agony (H7)}\n\nThe target enemy takes Dark damage after each of its actions (attacking, moving, waiting and defending all count) for 3 rounds.\n\nEach time: 30 + 10×Spell Power Dark damage (a random range in H7; the average is used), adjusted by the target's Dark resistance."
+				"description": "{Basic Agony (H7)}\n\nThe target enemy takes Dark damage after each of its actions (attacking, moving, waiting and defending all count) for 3 rounds.\n\nEach time: 30 + 10×Spell Power Dark damage, adjusted by the target's Dark resistance."
 			},
 			"advanced": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Advanced Agony (H7)}\n\nThe target enemy takes Dark damage after each of its actions (attacking, moving, waiting and defending all count) for 3 rounds.\n\nEach time: 42 + 14×Spell Power Dark damage (a random range in H7; the average is used), adjusted by the target's Dark resistance."
+				"description": "{Advanced Agony (H7)}\n\nThe target enemy takes Dark damage after each of its actions (attacking, moving, waiting and defending all count) for 3 rounds.\n\nEach time: 42 + 14×Spell Power Dark damage, adjusted by the target's Dark resistance."
 			},
 			"expert": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Expert Agony (H7)}\n\nThe target enemy takes Dark damage after each of its actions (attacking, moving, waiting and defending all count) for 3 rounds.\n\nEach time: 84 + 28×Spell Power Dark damage (a random range in H7; the average is used), adjusted by the target's Dark resistance.\nExpert (including Dark Understanding III): affects the target and all enemies within 2 hexes (the 4×4 area in H7).",
+				"description": "{Expert Agony (H7)}\n\nThe target enemy takes Dark damage after each of its actions (attacking, moving, waiting and defending all count) for 3 rounds.\n\nEach time: 84 + 28×Spell Power Dark damage, adjusted by the target's Dark resistance.\nExpert: affects the target and all enemies within 2 hexes.",
 				"range": "0-2",
 				"targetModifier": {
 					"smart": true
@@ -6814,7 +6834,7 @@
 			"expert": {
 				"cost": 40,
 				"power": 1000,
-				"description": "{Expert Shadow Image (H7)}\n\nSummons a mirror image (clone) of the target allied stack next to it. The image vanishes as soon as it takes any damage, but otherwise lasts until the end of combat. Stacks that already have an image, or are images themselves, cannot be copied.\n\nImage count = target count × 5% × Spell Power (rounded, at least 1).\nExpert (with Dark Understanding III): within 3 rounds, the image does not vanish the first time it is attacked (spell damage still makes it vanish)."
+				"description": "{Expert Shadow Image (H7)}\n\nSummons a mirror image (clone) of the target allied stack next to it. The image vanishes as soon as it takes any damage, but otherwise lasts until the end of combat. Stacks that already have an image, or are images themselves, cannot be copied.\n\nImage count = target count × 5% × Spell Power (rounded, at least 1).\nExpert: within 3 rounds, the image does not vanish the first time it is attacked (spell damage still makes it vanish)."
 			}
 		},
 		"targetCondition": {
@@ -6967,22 +6987,22 @@
 			"none": {
 				"cost": 60,
 				"power": 1000,
-				"description": "{Haunting Plague (H7)}\n\nAt the start of each of the two rounds after casting, several random enemy stacks are possessed by spirits: -10 Attack this round, and Dark damage at round end (resolved at the start of the next round). Enemies immune to this spell when it is cast are not chosen.\n\n2 stacks possessed per round; each takes 35 + 6×Spell Power Dark damage (a random range in H7; the average is used), adjusted by the target's Dark resistance."
+				"description": "{Haunting Plague (H7)}\n\nAt the start of each of the two rounds after casting, several random enemy stacks are possessed by spirits: -10 Attack this round, and Dark damage at round end (resolved at the start of the next round). Enemies immune to this spell when it is cast are not chosen.\n\n2 stacks possessed per round; each takes 35 + 6×Spell Power Dark damage, adjusted by the target's Dark resistance."
 			},
 			"basic": {
 				"cost": 60,
 				"power": 1000,
-				"description": "{Basic Haunting Plague (H7)}\n\nAt the start of each of the two rounds after casting, several random enemy stacks are possessed by spirits: -10 Attack this round, and Dark damage at round end (resolved at the start of the next round). Enemies immune to this spell when it is cast are not chosen.\n\n3 stacks possessed per round; each takes 40 + 7×Spell Power Dark damage (a random range in H7; the average is used), adjusted by the target's Dark resistance."
+				"description": "{Basic Haunting Plague (H7)}\n\nAt the start of each of the two rounds after casting, several random enemy stacks are possessed by spirits: -10 Attack this round, and Dark damage at round end (resolved at the start of the next round). Enemies immune to this spell when it is cast are not chosen.\n\n3 stacks possessed per round; each takes 40 + 7×Spell Power Dark damage, adjusted by the target's Dark resistance."
 			},
 			"advanced": {
 				"cost": 60,
 				"power": 1000,
-				"description": "{Advanced Haunting Plague (H7)}\n\nAt the start of each of the two rounds after casting, several random enemy stacks are possessed by spirits: -10 Attack this round, and Dark damage at round end (resolved at the start of the next round). Enemies immune to this spell when it is cast are not chosen.\n\n4 stacks possessed per round; each takes 60 + 11×Spell Power Dark damage (a random range in H7; the average is used), adjusted by the target's Dark resistance."
+				"description": "{Advanced Haunting Plague (H7)}\n\nAt the start of each of the two rounds after casting, several random enemy stacks are possessed by spirits: -10 Attack this round, and Dark damage at round end (resolved at the start of the next round). Enemies immune to this spell when it is cast are not chosen.\n\n4 stacks possessed per round; each takes 60 + 11×Spell Power Dark damage, adjusted by the target's Dark resistance."
 			},
 			"expert": {
 				"cost": 60,
 				"power": 1000,
-				"description": "{Expert Haunting Plague (H7)}\n\nAt the start of each of the two rounds after casting, several random enemy stacks are possessed by spirits: -10 Attack this round, and Dark damage at round end (resolved at the start of the next round). Enemies immune to this spell when it is cast are not chosen.\n\n5 stacks possessed per round; each takes 95 + 18×Spell Power Dark damage (a random range in H7; the average is used), adjusted by the target's Dark resistance."
+				"description": "{Expert Haunting Plague (H7)}\n\nAt the start of each of the two rounds after casting, several random enemy stacks are possessed by spirits: -10 Attack this round, and Dark damage at round end (resolved at the start of the next round). Enemies immune to this spell when it is cast are not chosen.\n\n5 stacks possessed per round; each takes 95 + 18×Spell Power Dark damage, adjusted by the target's Dark resistance."
 			}
 		}
 	},
@@ -7317,7 +7337,7 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Blizzard (H7)}\n\nRaises a blizzard within 2 hexes of the target hex (about 4×4); all units in the area get Speed -1, until the end of this round.",
+				"description": "{Blizzard (H7)}\n\nRaises a blizzard within 2 hexes of the target hex; all units in the area get Speed -1, until the end of this round.",
 				"battleEffects": {
 					"blizzard": {
 						"type": "core:timed",
@@ -7340,7 +7360,7 @@
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Blizzard (H7)}\n\nRaises a blizzard within 2 hexes of the target hex (about 4×4); all units in the area get Speed -2, until the end of this round.",
+				"description": "{Basic Blizzard (H7)}\n\nRaises a blizzard within 2 hexes of the target hex; all units in the area get Speed -2, until the end of this round.",
 				"battleEffects": {
 					"blizzard": {
 						"type": "core:timed",
@@ -7363,7 +7383,7 @@
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Blizzard (H7)}\n\nRaises a blizzard within 2 hexes of the target hex (about 4×4); all units in the area get Speed -3, until the end of this round.",
+				"description": "{Advanced Blizzard (H7)}\n\nRaises a blizzard within 2 hexes of the target hex; all units in the area get Speed -3, until the end of this round.",
 				"battleEffects": {
 					"blizzard": {
 						"type": "core:timed",
@@ -7386,7 +7406,7 @@
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Blizzard (H7)}\n\nRaises a blizzard within 2 hexes of the target hex (about 4×4); all units in the area get Speed -5, for 3 rounds.\nExpert: the slow lasts 3 rounds.",
+				"description": "{Expert Blizzard (H7)}\n\nRaises a blizzard within 2 hexes of the target hex; all units in the area get Speed -5, for 3 rounds.\nExpert: the slow lasts 3 rounds.",
 				"battleEffects": {
 					"blizzard": {
 						"type": "core:timed",
@@ -8855,16 +8875,16 @@
 				}
 			},
 			"none": {
-				"description": "{Fire Nova}\n\nOnce per combat: all units within 2 hexes of the chosen hex (4×4 in H7), friend or foe, take 3-4 Fire damage per Lilim and burn for 2 rounds (2 Fire damage per Lilim after each of their actions). Cannot be used in melee."
+				"description": "{Fire Nova}\n\nOnce per combat: all units within 2 hexes of the chosen hex, friend or foe, take 3-4 Fire damage per Lilim and burn for 2 rounds (2 Fire damage per Lilim after each of their actions). Cannot be used in melee."
 			},
 			"basic": {
-				"description": "{Fire Nova}\n\nOnce per combat: all units within 2 hexes of the chosen hex (4×4 in H7), friend or foe, take 3-4 Fire damage per Lilim and burn for 2 rounds (2 Fire damage per Lilim after each of their actions). Cannot be used in melee."
+				"description": "{Fire Nova}\n\nOnce per combat: all units within 2 hexes of the chosen hex, friend or foe, take 3-4 Fire damage per Lilim and burn for 2 rounds (2 Fire damage per Lilim after each of their actions). Cannot be used in melee."
 			},
 			"advanced": {
-				"description": "{Fire Nova}\n\nOnce per combat: all units within 2 hexes of the chosen hex (4×4 in H7), friend or foe, take 3-4 Fire damage per Lilim and burn for 2 rounds (2 Fire damage per Lilim after each of their actions). Cannot be used in melee."
+				"description": "{Fire Nova}\n\nOnce per combat: all units within 2 hexes of the chosen hex, friend or foe, take 3-4 Fire damage per Lilim and burn for 2 rounds (2 Fire damage per Lilim after each of their actions). Cannot be used in melee."
 			},
 			"expert": {
-				"description": "{Fire Nova}\n\nOnce per combat: all units within 2 hexes of the chosen hex (4×4 in H7), friend or foe, take 3-4 Fire damage per Lilim and burn for 2 rounds (2 Fire damage per Lilim after each of their actions). Cannot be used in melee."
+				"description": "{Fire Nova}\n\nOnce per combat: all units within 2 hexes of the chosen hex, friend or foe, take 3-4 Fire damage per Lilim and burn for 2 rounds (2 Fire damage per Lilim after each of their actions). Cannot be used in melee."
 			}
 		}
 	},
@@ -9307,16 +9327,16 @@
 				}
 			},
 			"none": {
-				"description": "{Fireball}\n\nThe shot hits all foes in a 3×2 area around the point of impact."
+				"description": "{Fireball}\n\nThe shot hits all foes on the target hex, one hex to its left and right, and three hexes in the next row."
 			},
 			"basic": {
-				"description": "{Fireball}\n\nThe shot hits all foes in a 3×2 area around the point of impact."
+				"description": "{Fireball}\n\nThe shot hits all foes on the target hex, one hex to its left and right, and three hexes in the next row."
 			},
 			"advanced": {
-				"description": "{Fireball}\n\nThe shot hits all foes in a 3×2 area around the point of impact."
+				"description": "{Fireball}\n\nThe shot hits all foes on the target hex, one hex to its left and right, and three hexes in the next row."
 			},
 			"expert": {
-				"description": "{Fireball}\n\nThe shot hits all foes in a 3×2 area around the point of impact."
+				"description": "{Fireball}\n\nThe shot hits all foes on the target hex, one hex to its left and right, and three hexes in the next row."
 			}
 		},
 		"animation": {
@@ -9369,22 +9389,22 @@
 				}
 			},
 			"none": {
-				"description": "{Summon Abyssal Worm (H7)}\n\nOnce per combat: summons an Abyssal Worm to fight for you; it leaves after combat.\nAttack damage 10 × hero level (then Attack and Defense apply); at round start it heals adjacent allies for 68 HP each, and after acting it deals 15 × hero level Fire damage to adjacent foes.\nExtra health 20 + 35 × hero level fades after 3 rounds, leaving 1 HP. Teleports; immune to Fire.",
+				"description": "{Summon Abyssal Worm (H7)}\n\nOnce per combat: summons an Abyssal Worm to fight for you; it leaves after combat.\nAttack damage 10 × hero level (then Attack and Defense apply); at round start it heals adjacent allies for 68 HP each, and after acting it deals 15 × hero level Fire damage to adjacent foes.\nExtra health 20 + 35 × hero level fades after 3 rounds, leaving 1 HP. Teleports; immune to Fire.\nMagic school skill does not change this spell.",
 				"cost": 20,
 				"power": 1000
 			},
 			"basic": {
-				"description": "{Summon Abyssal Worm (H7)}\n\nOnce per combat: summons an Abyssal Worm to fight for you; it leaves after combat.\nAttack damage 10 × hero level (then Attack and Defense apply); at round start it heals adjacent allies for 68 HP each, and after acting it deals 15 × hero level Fire damage to adjacent foes.\nExtra health 20 + 35 × hero level fades after 3 rounds, leaving 1 HP. Teleports; immune to Fire.",
+				"description": "{Summon Abyssal Worm (H7)}\n\nOnce per combat: summons an Abyssal Worm to fight for you; it leaves after combat.\nAttack damage 10 × hero level (then Attack and Defense apply); at round start it heals adjacent allies for 68 HP each, and after acting it deals 15 × hero level Fire damage to adjacent foes.\nExtra health 20 + 35 × hero level fades after 3 rounds, leaving 1 HP. Teleports; immune to Fire.\nMagic school skill does not change this spell.",
 				"cost": 20,
 				"power": 1000
 			},
 			"advanced": {
-				"description": "{Summon Abyssal Worm (H7)}\n\nOnce per combat: summons an Abyssal Worm to fight for you; it leaves after combat.\nAttack damage 10 × hero level (then Attack and Defense apply); at round start it heals adjacent allies for 68 HP each, and after acting it deals 15 × hero level Fire damage to adjacent foes.\nExtra health 20 + 35 × hero level fades after 3 rounds, leaving 1 HP. Teleports; immune to Fire.",
+				"description": "{Summon Abyssal Worm (H7)}\n\nOnce per combat: summons an Abyssal Worm to fight for you; it leaves after combat.\nAttack damage 10 × hero level (then Attack and Defense apply); at round start it heals adjacent allies for 68 HP each, and after acting it deals 15 × hero level Fire damage to adjacent foes.\nExtra health 20 + 35 × hero level fades after 3 rounds, leaving 1 HP. Teleports; immune to Fire.\nMagic school skill does not change this spell.",
 				"cost": 20,
 				"power": 1000
 			},
 			"expert": {
-				"description": "{Summon Abyssal Worm (H7)}\n\nOnce per combat: summons an Abyssal Worm to fight for you; it leaves after combat.\nAttack damage 10 × hero level (then Attack and Defense apply); at round start it heals adjacent allies for 68 HP each, and after acting it deals 15 × hero level Fire damage to adjacent foes.\nExtra health 20 + 35 × hero level fades after 3 rounds, leaving 1 HP. Teleports; immune to Fire.",
+				"description": "{Summon Abyssal Worm (H7)}\n\nOnce per combat: summons an Abyssal Worm to fight for you; it leaves after combat.\nAttack damage 10 × hero level (then Attack and Defense apply); at round start it heals adjacent allies for 68 HP each, and after acting it deals 15 × hero level Fire damage to adjacent foes.\nExtra health 20 + 35 × hero level fades after 3 rounds, leaving 1 HP. Teleports; immune to Fire.\nMagic school skill does not change this spell.",
 				"cost": 20,
 				"power": 1000
 			}
@@ -9758,7 +9778,7 @@
 			"expert": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Expert Healing Freeze (H7)}\n\nDeals Water damage to a foe; it cannot be healed or raised for 2 rounds (constructs only take the damage).\n\nDamage: 1 + 16 × Power\nExpert: affects all foes within 2 hexes of the target (4×4 in H7).",
+				"description": "{Expert Healing Freeze (H7)}\n\nDeals Water damage to a foe; it cannot be healed or raised for 2 rounds (constructs only take the damage).\n\nDamage: 1 + 16 × Power\nExpert: affects all foes within 2 hexes of the target.",
 				"range": "0-2"
 			}
 		}
@@ -9913,22 +9933,22 @@
 			"none": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Bless (H7)}\n\nThe target ally always deals maximum damage for 3 rounds. No effect on undead and constructs."
+				"description": "{Bless (H7)}\n\nThe target ally always deals maximum damage for 3 rounds. No effect on undead and constructs.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Basic Bless (H7)}\n\nThe target ally always deals maximum damage for 3 rounds. No effect on undead and constructs."
+				"description": "{Basic Bless (H7)}\n\nThe target ally always deals maximum damage for 3 rounds. No effect on undead and constructs.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Advanced Bless (H7)}\n\nThe target ally always deals maximum damage for 3 rounds. No effect on undead and constructs."
+				"description": "{Advanced Bless (H7)}\n\nThe target ally always deals maximum damage for 3 rounds. No effect on undead and constructs.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Expert Bless (H7)}\n\nThe target ally always deals maximum damage for 3 rounds. No effect on undead and constructs."
+				"description": "{Expert Bless (H7)}\n\nThe target ally always deals maximum damage for 3 rounds. No effect on undead and constructs.\nMagic school skill does not change this spell."
 			}
 		},
 		"counters": {
@@ -10000,22 +10020,22 @@
 			"none": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Curse (H7)}\n\nThe target foe always deals minimum damage for 3 rounds. No effect on undead and constructs."
+				"description": "{Curse (H7)}\n\nThe target foe always deals minimum damage for 3 rounds. No effect on undead and constructs.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Basic Curse (H7)}\n\nThe target foe always deals minimum damage for 3 rounds. No effect on undead and constructs."
+				"description": "{Basic Curse (H7)}\n\nThe target foe always deals minimum damage for 3 rounds. No effect on undead and constructs.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Advanced Curse (H7)}\n\nThe target foe always deals minimum damage for 3 rounds. No effect on undead and constructs."
+				"description": "{Advanced Curse (H7)}\n\nThe target foe always deals minimum damage for 3 rounds. No effect on undead and constructs.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Expert Curse (H7)}\n\nThe target foe always deals minimum damage for 3 rounds. No effect on undead and constructs."
+				"description": "{Expert Curse (H7)}\n\nThe target foe always deals minimum damage for 3 rounds. No effect on undead and constructs.\nMagic school skill does not change this spell."
 			}
 		},
 		"counters": {
@@ -10176,22 +10196,22 @@
 			"none": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 1 round. A Prime spell in H7.\n\nDamage: 40 + 10 × Power"
+				"description": "{Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 1 round.\n\nDamage: 40 + 10 × Power"
 			},
 			"basic": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Basic Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 1 round. A Prime spell in H7.\n\nDamage: 60 + 9 × Power"
+				"description": "{Basic Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 1 round.\n\nDamage: 60 + 9 × Power"
 			},
 			"advanced": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Advanced Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 2 rounds. A Prime spell in H7.\n\nDamage: 75 + 12 × Power"
+				"description": "{Advanced Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 2 rounds.\n\nDamage: 75 + 12 × Power"
 			},
 			"expert": {
 				"cost": 10,
 				"power": 1000,
-				"description": "{Expert Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 3 rounds. A Prime spell in H7.\n\nDamage: 140 + 16 × Power"
+				"description": "{Expert Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 3 rounds.\n\nDamage: 140 + 16 × Power"
 			}
 		}
 	},
@@ -13334,7 +13354,7 @@
 			"expert": {
 				"cost": 40,
 				"power": 1000,
-				"description": "{Expert Vampirism (H7)}\n\nEach time the target ally deals damage by attacking or retaliating, it restores 1 + 15 x Spell Power Hit Points to itself, for 2 rounds. Heals only the wounded top creature and cannot resurrect. Works on undead; no effect on constructs (non-living, mechanical) or war machines.\n\nExpert (with Dark Understanding III): affects the target and all allies within 3 hexes.",
+				"description": "{Expert Vampirism (H7)}\n\nEach time the target ally deals damage by attacking or retaliating, it restores 1 + 15 x Spell Power Hit Points to itself, for 2 rounds. Heals only the wounded top creature and cannot resurrect. Works on undead; no effect on constructs (non-living, mechanical) or war machines.\n\nExpert: affects the target and all allies within 3 hexes.",
 				"range": "0-3",
 				"targetModifier": {
 					"smart": true
@@ -13422,7 +13442,7 @@
 			"expert": {
 				"cost": 60,
 				"power": 1000,
-				"description": "{Expert Flower of Life (H7)}\n\nSummons a two-hex Flower of Life on the chosen empty space (a summoned unit that cannot act or retaliate and is immune to magic). It lasts until destroyed or until the battle ends. You can have only one at a time.\n\n1000 Hit Points. At the start of each following round it restores 15 x Spell Power Hit Points to every adjacent ally and can resurrect (kept after battle); no effect on undead, constructs (non-living, mechanical) or war machines. With the Ring of Oblivion it heals but does not resurrect.\nThe flower takes 30% of the melee and ranged damage dealt to adjacent allies. If only the flower remains, it leaves the battle.\nExpert (with Earth Understanding III): more Hit Points and stronger healing (already included above)."
+				"description": "{Expert Flower of Life (H7)}\n\nSummons a two-hex Flower of Life on the chosen empty space (a summoned unit that cannot act or retaliate and is immune to magic). It lasts until destroyed or until the battle ends. You can have only one at a time.\n\n1000 Hit Points. At the start of each following round it restores 15 x Spell Power Hit Points to every adjacent ally and can resurrect (kept after battle); no effect on undead, constructs (non-living, mechanical) or war machines. With the Ring of Oblivion it heals but does not resurrect.\nThe flower takes 30% of the melee and ranged damage dealt to adjacent allies. If only the flower remains, it leaves the battle.\nExpert: more Hit Points and stronger healing (already included above)."
 			}
 		}
 	},
@@ -13509,7 +13529,7 @@
 			"expert": {
 				"cost": 30,
 				"power": 1000,
-				"description": "{Expert Meteor Shower (H7)}\n\nMeteors strike all enemy units, war machines included, without harming allies.\n\nEach enemy unit takes 70-80 + 11 x Spell Power Fire damage.\nExpert (with Fire Understanding III): targets take +30% Fire damage for 2 rounds.",
+				"description": "{Expert Meteor Shower (H7)}\n\nMeteors strike all enemy units, war machines included, without harming allies.\n\nEach enemy unit takes 70-80 + 11 x Spell Power Fire damage.\nExpert: targets take +30% Fire damage for 2 rounds.",
 				"battleEffects": {
 					"zvuln": {
 						"type": "h7Guild75",
@@ -13573,7 +13593,8 @@
 					"a1heal": {
 						"type": "h7Guild75",
 						"kind": "heal",
-						"only": "any", "livingOnly": true,
+						"only": "any",
+						"livingOnly": true,
 						"base": [
 							150,
 							150,
@@ -13807,7 +13828,7 @@
 			"expert": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Expert Repair (H7)}\n\nRepairs a friendly construct (non-living, mechanical) or war machine, restoring 40 + 8 x Spell Power Hit Points; can resurrect (kept after battle). No effect on living or undead units. With the Ring of Oblivion it heals but does not resurrect.\n\nExpert (with Prime Understanding I): affects the target and all friendly constructs and war machines within 2 hexes.",
+				"description": "{Expert Repair (H7)}\n\nRepairs a friendly construct (non-living, mechanical) or war machine, restoring 40 + 8 x Spell Power Hit Points; can resurrect (kept after battle). No effect on living or undead units. With the Ring of Oblivion it heals but does not resurrect.\n\nExpert: affects the target and all friendly constructs and war machines within 2 hexes.",
 				"range": "0-2",
 				"targetModifier": {
 					"smart": true
@@ -13935,7 +13956,7 @@
 			"expert": {
 				"cost": 15,
 				"power": 1000,
-				"description": "{Expert Ice Armor (H7)}\n\nThe target ally gains +(1 + 0.5 x Spell Power) Defense (rounded down) for 3 rounds.\n\nEnemies that strike it in melee have a 50% chance to freeze: they lose 1 action, cannot retaliate and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds. Units immune to Water or ice magic cannot be frozen. No effect on war machines.\nExpert (with Water Understanding II): affects the target and all allies within 2 hexes.",
+				"description": "{Expert Ice Armor (H7)}\n\nThe target ally gains +(1 + 0.5 x Spell Power) Defense (rounded down) for 3 rounds.\n\nEnemies that strike it in melee have a 50% chance to freeze: they lose 1 action, cannot retaliate and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds. Units immune to Water or ice magic cannot be frozen. No effect on war machines.\nExpert: affects the target and all allies within 2 hexes.",
 				"range": "0-2",
 				"targetModifier": {
 					"smart": true
@@ -14047,11 +14068,453 @@
 			"expert": {
 				"cost": 20,
 				"power": 1000,
-				"description": "{Expert Healing Spring (H7)}\n\nRestores 10 x Spell Power Hit Points to the target ally at once, then 12 x Spell Power at the start of each of the next 2 rounds; can resurrect (kept after battle). Replaces Regeneration (H7).\n\nNo effect on undead, constructs (non-living, mechanical) or war machines. With the Ring of Oblivion it heals but does not resurrect.\nExpert (with Water Understanding III): affects the target and all allies within 1 hex.",
+				"description": "{Expert Healing Spring (H7)}\n\nRestores 10 x Spell Power Hit Points to the target ally at once, then 12 x Spell Power at the start of each of the next 2 rounds; can resurrect (kept after battle). Replaces Regeneration (H7).\n\nNo effect on undead, constructs (non-living, mechanical) or war machines. With the Ring of Oblivion it heals but does not resurrect.\nExpert: affects the target and all allies within 1 hex.",
 				"range": "0-1",
 				"targetModifier": {
 					"smart": true
 				}
+			}
+		}
+	},
+	"h7AbCovNoble": {
+		"type": "ability",
+		"name": "Noble Strike",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_earth_quake_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCovNoble/Book",
+			"iconScroll": "h7/spells/h7AbCovNoble/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCovNoble/Scenario",
+			"iconEffect": "h7/spells/h7AbCovNoble/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CovPower",
+						"kind": "noble",
+						"val": 5,
+						"extra": 6
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbCovNoble",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Noble Strike}\n\nOnce per combat: every 1-hex enemy takes 5 damage per unit. If the previous turn was an extra turn granted by Morale, all enemies, 2-hex ones included, take 6 more damage per unit."
+			},
+			"basic": {
+				"description": "{Noble Strike}\n\nOnce per combat: every 1-hex enemy takes 5 damage per unit. If the previous turn was an extra turn granted by Morale, all enemies, 2-hex ones included, take 6 more damage per unit."
+			},
+			"advanced": {
+				"description": "{Noble Strike}\n\nOnce per combat: every 1-hex enemy takes 5 damage per unit. If the previous turn was an extra turn granted by Morale, all enemies, 2-hex ones included, take 6 more damage per unit."
+			},
+			"expert": {
+				"description": "{Noble Strike}\n\nOnce per combat: every 1-hex enemy takes 5 damage per unit. If the previous turn was an extra turn granted by Morale, all enemies, 2-hex ones included, take 6 more damage per unit."
+			}
+		}
+	},
+	"h7AbCovHunt": {
+		"type": "ability",
+		"name": "Hunter's Mark",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_weakness_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCovHunt/Book",
+			"iconScroll": "h7/spells/h7AbCovHunt/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCovHunt/Scenario",
+			"iconEffect": "h7/spells/h7AbCovHunt/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CovPower",
+						"kind": "hunt",
+						"val": 30,
+						"more": 50,
+						"need": 10
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbCovHunt",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Hunter's Mark}\n\nOnce per combat: an enemy takes 30% more attack damage until the end of the battle, or 50% more if the hero has at least 10 Attack (God of the Hunt). No effect on enemies immune to harmful magic."
+			},
+			"basic": {
+				"description": "{Hunter's Mark}\n\nOnce per combat: an enemy takes 30% more attack damage until the end of the battle, or 50% more if the hero has at least 10 Attack (God of the Hunt). No effect on enemies immune to harmful magic."
+			},
+			"advanced": {
+				"description": "{Hunter's Mark}\n\nOnce per combat: an enemy takes 30% more attack damage until the end of the battle, or 50% more if the hero has at least 10 Attack (God of the Hunt). No effect on enemies immune to harmful magic."
+			},
+			"expert": {
+				"description": "{Hunter's Mark}\n\nOnce per combat: an enemy takes 30% more attack damage until the end of the battle, or 50% more if the hero has at least 10 Attack (God of the Hunt). No effect on enemies immune to harmful magic."
+			}
+		}
+	},
+	"h7AbCovMist": {
+		"type": "ability",
+		"name": "Mist Assassin",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_fog_shroud_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCovMist/Book",
+			"iconScroll": "h7/spells/h7AbCovMist/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCovMist/Scenario",
+			"iconEffect": "h7/spells/h7AbCovMist/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CovPower",
+						"kind": "mist",
+						"val": 100,
+						"more": 100,
+						"need": 10
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbCovMist",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Mist Assassin}\n\nOnce per combat: melts into the sea mist, taking no damage and dealing 100% more, until the end of its next turn. If the hero has at least 10 Power (Spirit of the Abyss), it deals another 100% more."
+			},
+			"basic": {
+				"description": "{Mist Assassin}\n\nOnce per combat: melts into the sea mist, taking no damage and dealing 100% more, until the end of its next turn. If the hero has at least 10 Power (Spirit of the Abyss), it deals another 100% more."
+			},
+			"advanced": {
+				"description": "{Mist Assassin}\n\nOnce per combat: melts into the sea mist, taking no damage and dealing 100% more, until the end of its next turn. If the hero has at least 10 Power (Spirit of the Abyss), it deals another 100% more."
+			},
+			"expert": {
+				"description": "{Mist Assassin}\n\nOnce per combat: melts into the sea mist, taking no damage and dealing 100% more, until the end of its next turn. If the hero has at least 10 Power (Spirit of the Abyss), it deals another 100% more."
+			}
+		}
+	},
+	"h7AbCovPrison": {
+		"type": "ability",
+		"name": "Abyssal Prison",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_liquid_membrane_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCovPrison/Book",
+			"iconScroll": "h7/spells/h7AbCovPrison/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCovPrison/Scenario",
+			"iconEffect": "h7/spells/h7AbCovPrison/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CovPower",
+						"kind": "prison",
+						"val": 30,
+						"heal": 27,
+						"turns": 3
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbCovPrison",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Abyssal Prison}\n\nOnce per combat: an enemy cannot move for 3 rounds and takes 30 Water damage per unit at the start of each round, while the Fangarms recover 27 HP per unit (this only heals the wounded top creature and never revives). If the Fangarms die, it ends at the start of the next round. No effect on undead, constructs or enemies immune to Water or harmful magic."
+			},
+			"basic": {
+				"description": "{Abyssal Prison}\n\nOnce per combat: an enemy cannot move for 3 rounds and takes 30 Water damage per unit at the start of each round, while the Fangarms recover 27 HP per unit (this only heals the wounded top creature and never revives). If the Fangarms die, it ends at the start of the next round. No effect on undead, constructs or enemies immune to Water or harmful magic."
+			},
+			"advanced": {
+				"description": "{Abyssal Prison}\n\nOnce per combat: an enemy cannot move for 3 rounds and takes 30 Water damage per unit at the start of each round, while the Fangarms recover 27 HP per unit (this only heals the wounded top creature and never revives). If the Fangarms die, it ends at the start of the next round. No effect on undead, constructs or enemies immune to Water or harmful magic."
+			},
+			"expert": {
+				"description": "{Abyssal Prison}\n\nOnce per combat: an enemy cannot move for 3 rounds and takes 30 Water damage per unit at the start of each round, while the Fangarms recover 27 HP per unit (this only heals the wounded top creature and never revives). If the Fangarms die, it ends at the start of the next round. No effect on undead, constructs or enemies immune to Water or harmful magic."
+			}
+		}
+	},
+	"h7AbCovControl": {
+		"type": "ability",
+		"name": "Mind Control",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"sounds": {
+			"cast": "h7/spell_despair_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCovControl/Book",
+			"iconScroll": "h7/spells/h7AbCovControl/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCovControl/Scenario",
+			"iconEffect": "h7/spells/h7AbCovControl/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"main": {
+						"type": "h7CovPower",
+						"kind": "control"
+					},
+					"count": {
+						"type": "h7AbUse",
+						"key": "h7AbCovControl",
+						"uses": 3
+					}
+				}
+			},
+			"none": {
+				"description": "{Mind Control}\n\nThree times per combat: an enemy immediately strikes a random unit next to it, without retaliation and without spending its own turn. No effect on undead, constructs or enemies immune to Mind magic or to all magic. Needs another unit beside the target."
+			},
+			"basic": {
+				"description": "{Mind Control}\n\nThree times per combat: an enemy immediately strikes a random unit next to it, without retaliation and without spending its own turn. No effect on undead, constructs or enemies immune to Mind magic or to all magic. Needs another unit beside the target."
+			},
+			"advanced": {
+				"description": "{Mind Control}\n\nThree times per combat: an enemy immediately strikes a random unit next to it, without retaliation and without spending its own turn. No effect on undead, constructs or enemies immune to Mind magic or to all magic. Needs another unit beside the target."
+			},
+			"expert": {
+				"description": "{Mind Control}\n\nThree times per combat: an enemy immediately strikes a random unit next to it, without retaliation and without spending its own turn. No effect on undead, constructs or enemies immune to Mind magic or to all magic. Needs another unit beside the target."
+			}
+		}
+	},
+	"h7AbCovBarrage": {
+		"type": "ability",
+		"name": "Barrage",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "LOCATION",
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"sounds": {
+			"cast": "h7/sf_fireball"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7AbCovBarrage/Book",
+			"iconScroll": "h7/spells/h7AbCovBarrage/Scroll",
+			"iconScenarioBonus": "h7/spells/h7AbCovBarrage/Scenario",
+			"iconEffect": "h7/spells/h7AbCovBarrage/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"shape": {
+						"type": "h7AbShape",
+						"mode": "area"
+					}
+				}
+			},
+			"none": {
+				"description": "{Barrage}\n\nShots hit every unit on the target hex and around it, friend or foe."
+			},
+			"basic": {
+				"description": "{Barrage}\n\nShots hit every unit on the target hex and around it, friend or foe."
+			},
+			"advanced": {
+				"description": "{Barrage}\n\nShots hit every unit on the target hex and around it, friend or foe."
+			},
+			"expert": {
+				"description": "{Barrage}\n\nShots hit every unit on the target hex and around it, friend or foe."
+			}
+		},
+		"animation": {
+			"hit": [
+				{
+					"defName": "h7/fx/h7CovBarrage"
+				}
+			]
+		}
+	},
+	"h7CovRecruitment": {
+		"type": "combat",
+		"name": "Recruitment (H7)",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true
+		},
+		"level": 4,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "CREATURE",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"sounds": {
+			"cast": "h7/spell_fortune_impact.ogg"
+		},
+		"graphics": {
+			"iconBook": "h7/spells/h7CovRecruitment/Book",
+			"iconScroll": "h7/spells/h7CovRecruitment/Scroll",
+			"iconScenarioBonus": "h7/spells/h7CovRecruitment/Scenario",
+			"iconEffect": "h7/spells/h7CovRecruitment/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"recruit": {
+						"type": "h7CovRecruit"
+					}
+				}
+			},
+			"none": {
+				"description": "{Recruitment (H7)}\n\nOnce per combat: spend Soul Pearls to add creatures to an allied stack; they stay after the battle.\nEach enemy stack destroyed gives 1 Soul Pearl (summons, clones and war machines do not count, nor do stacks brought back). Unused pearls are lost after the battle.\nLevel 1-3: 1 pearl, +15 creatures.\nLevel 4-6: 2 pearls, +3 creatures.\nLevel 7 or higher: 3 pearls, +1 creature.",
+				"cost": 0,
+				"power": 1000
+			},
+			"basic": {
+				"description": "{Recruitment (H7)}\n\nOnce per combat: spend Soul Pearls to add creatures to an allied stack; they stay after the battle.\nEach enemy stack destroyed gives 1 Soul Pearl (summons, clones and war machines do not count, nor do stacks brought back). Unused pearls are lost after the battle.\nLevel 1-3: 1 pearl, +15 creatures.\nLevel 4-6: 2 pearls, +3 creatures.\nLevel 7 or higher: 3 pearls, +1 creature.",
+				"cost": 0,
+				"power": 1000
+			},
+			"advanced": {
+				"description": "{Recruitment (H7)}\n\nOnce per combat: spend Soul Pearls to add creatures to an allied stack; they stay after the battle.\nEach enemy stack destroyed gives 1 Soul Pearl (summons, clones and war machines do not count, nor do stacks brought back). Unused pearls are lost after the battle.\nLevel 1-3: 1 pearl, +15 creatures.\nLevel 4-6: 2 pearls, +3 creatures.\nLevel 7 or higher: 3 pearls, +1 creature.",
+				"cost": 0,
+				"power": 1000
+			},
+			"expert": {
+				"description": "{Recruitment (H7)}\n\nOnce per combat: spend Soul Pearls to add creatures to an allied stack; they stay after the battle.\nEach enemy stack destroyed gives 1 Soul Pearl (summons, clones and war machines do not count, nor do stacks brought back). Unused pearls are lost after the battle.\nLevel 1-3: 1 pearl, +15 creatures.\nLevel 4-6: 2 pearls, +3 creatures.\nLevel 7 or higher: 3 pearls, +1 creature.",
+				"cost": 0,
+				"power": 1000
 			}
 		}
 	}

@@ -314,8 +314,8 @@
 	},
 	"h7StrongholdDreamwalker": {
 		"name": {
-			"singular": "Dreamwalker",
-			"plural": "Dreamwalkers"
+			"singular": "Dreamwalker (H7)",
+			"plural": "Dreamwalkers (H7)"
 		},
 		"description": "Dreamwalkers are the shamans of the Stronghold. They walk in dreams, can hurl the power of the earth, and can heal their companions.\n\nH7 Memorial: in the H7 original this is only a warfare unit; here it is a regular creature, with stats based on a similar creature (Dreamwalker). It cannot be recruited in towns and only appears as a random neutral stack.",
 		"faction": "stronghold",
@@ -792,8 +792,8 @@
 	},
 	"h7DungeonFaceless": {
 		"name": {
-			"singular": "Faceless",
-			"plural": "Faceless"
+			"singular": "Faceless (H7)",
+			"plural": "Faceless (H7)"
 		},
 		"description": "The Faceless are mysterious beings that walk in the shadows and can wrap their companions in a deadly Cloak of Death.\n\nH7 Memorial: in the H7 original this is only a Warfare Unit; here it is a regular creature, with stats based on a similar unit (the Faceless). It cannot be recruited in towns and appears only as a random wandering monster.",
 		"faction": "dungeon",

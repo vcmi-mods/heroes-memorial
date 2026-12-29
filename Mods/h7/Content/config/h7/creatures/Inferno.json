@@ -477,8 +477,8 @@
 	},
 	"h7InfernoLilim": {
 		"name": {
-			"singular": "Lilim",
-			"plural": "Lilims"
+			"singular": "Lilim (H7)",
+			"plural": "Lilims (H7)"
 		},
 		"description": "A Lilim sees a battle as a prelude to a passionate death, and one might find her kissing a fallen foe as the last glimmer of light leaves their enamoured eyes.",
 		"faction": "inferno",
@@ -551,7 +551,7 @@
 				"subtype": "h7AbInfNova",
 				"val": 0,
 				"icon": "h7/abilities/h7InfNova",
-				"description": "{Fire Nova}\nOnce: burns all units in 4×4; not in melee"
+				"description": "{Fire Nova}\nOnce: burns all units within 2 hexes; not in melee"
 			},
 			"casts_h7AbInfNova": {
 				"type": "CASTS",
@@ -762,8 +762,8 @@
 	},
 	"h7InfernoHellHound": {
 		"name": {
-			"singular": "Hell Hound",
-			"plural": "Hell Hounds"
+			"singular": "Hell Hound (H7)",
+			"plural": "Hell Hounds (H7)"
 		},
 		"description": "Chaos devours everything. The best example of this is the mighty wild hounds that have been captured by demons and exposed to Urgash's magic. Their uncontrolled power has made these beasts larger and more dangerous than ordinary dogs. Their only purpose is to tear apart all living things.",
 		"faction": "inferno",
@@ -1770,8 +1770,8 @@
 	},
 	"h7InfernoRavager": {
 		"name": {
-			"singular": "Ravager",
-			"plural": "Ravagers"
+			"singular": "Ravager (H7)",
+			"plural": "Ravagers (H7)"
 		},
 		"description": "Only few know the difference between the Rampager and the Ravager, because only few after meeting them are still alive. But those who have met them and can still speak, prefer to remain silent about them.",
 		"faction": "inferno",
@@ -1814,7 +1814,7 @@
 			"charge": {
 				"type": "JOUSTING",
 				"val": 10,
-				"description": "{Charge}\n+2 Attack for damage per hex (+4 at max rank).",
+				"description": "{Charge}\n+10% damage per hex moved (+20% at max rank).",
 				"stacking": "h7InfernoRavagerExpJousting"
 			},
 			"unfettered": {
@@ -4146,8 +4146,8 @@
 	},
 	"h7InfernoAbyssalWorm": {
 		"name": {
-			"singular": "Abyssal Worm",
-			"plural": "Abyssal Worms"
+			"singular": "Abyssal Worm (H7)",
+			"plural": "Abyssal Worms (H7)"
 		},
 		"description": "In the deepest pits of Urgash's prison, eyeless worms dwell in the molten rock. Only those who have mastered Demonology can call them: they burst from the ground, nourish nearby demons with magma and burn any foe that comes close.\n\nSummoned by \"Summon Abyssal Worm\", the Inferno ultimate skill of the H7 Memorial Shrine; it leaves after combat.",
 		"faction": "inferno",

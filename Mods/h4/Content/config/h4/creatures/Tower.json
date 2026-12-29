@@ -233,7 +233,7 @@
 			"singular": "Halfling",
 			"plural": "Halflings"
 		},
-		"description": "Halflings deal extra damage to the mightiest creatures.",
+		"description": "Halflings hunt big game: +20 Attack against level 7+ creatures.",
 		"faction": "tower",
 		"level": 1,
 		"cost": {

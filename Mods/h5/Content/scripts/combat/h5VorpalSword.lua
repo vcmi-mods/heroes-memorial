@@ -13,6 +13,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	if entry == nil or entry.unit == nil then return end
 	local t = entry.unit
 	if not t:isAlive() or t:isInvincible() or not battle:isHostile(unit, t) then return end
+	if t:isCommander() then return end   -- commanders are not affected: there is only one, so "kills at least one" would always be fatal; normal damage still applies
 	local need = (self.val or 1) - (entry.killed or 0)
 	if need <= 0 then return end
 	local amount = t:getFirstHPleft() + (need - 1) * t:getMaxHealth()

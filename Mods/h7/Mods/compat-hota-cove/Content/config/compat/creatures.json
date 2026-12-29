@@ -1,0 +1,63 @@
+// The Heroes VII Cove creatures join the Cove faction
+{
+	"heroes-memorial.h7:h7NeutralKraken": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7NeutralMermaidElite": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7NeutralLeviathan": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveBuccaneer": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CovePirate": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveFishShoal": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CovePiranhaShoal": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveCabinBoy": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveSeaCommander": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveCannoneer": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveMasterGunner": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveTamedCrab": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveRuthlessCrab": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveHarpooner": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveRuthlessHarpooner": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveReefDevourer": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveReefFury": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveTentacleHorror": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveElderTentacle": {
+		"faction": "hota.cove:cove"
+	},
+	"heroes-memorial.h7:h7CoveGiantOctopus": {
+		"faction": "hota.cove:cove"
+	}
+}

@@ -2,8 +2,8 @@
 {
 	"h6BossAbyssalWorm": {
 		"name": {
-			"singular": "Abyssal Worm",
-			"plural": "Abyssal Worms"
+			"singular": "Abyssal Worm (H6)",
+			"plural": "Abyssal Worms (H6)"
 		},
 		"description": "An avatar of Ur-Vomoc, Demon Lord of Greed, the Abyssal Worm is a gigantic worm-like creature whose soft body is protected by heavy, spiked, ring-shaped plates. Its mouth is lined with rows of fangs that let it bore swiftly through the half-molten rock of Sheogh. Greedy and insatiable, the Abyssal Worm feeds on the dying screams of its victims; some are sacrifices offered to it, others are poor souls unlucky enough to meet it on the battlefield. And the Abyssal Worm never seems to be full.",
 		"faction": "inferno",
@@ -217,11 +217,11 @@
 				"projectile": "h6/boss/fireBoltWorm.json",
 				"offset": {
 					"upperX": 53,
-					"upperY": -175,
+					"upperY": -137,
 					"middleX": 68,
-					"middleY": -170,
+					"middleY": -132,
 					"lowerX": 63,
-					"lowerY": -165
+					"lowerY": -127
 				}
 			}
 		},
@@ -1239,8 +1239,8 @@
 	},
 	"h6BossThunderbird": {
 		"name": {
-			"singular": "Thunderbird",
-			"plural": "Thunderbirds"
+			"singular": "Thunderbird (H6)",
+			"plural": "Thunderbirds (H6)"
 		},
 		"description": "The spirit world is divided into elemental planes, each with its own kinds of spirits and elementals, the mightiest of which are the dragons themselves. The Thunderbird, which the libraries of the Seven Cities also call the Roc, is the mightiest spirit of the elemental plane of Air. When it comes to the material plane, every beat of the Thunderbird's mighty wings raises storms and hurricanes. Most of the time they can only be summoned by wizards or priests of Ylath through complex rituals, but now and then, when lightning strikes the ground, it brings a Thunderbird egg.",
 		"faction": "neutral",

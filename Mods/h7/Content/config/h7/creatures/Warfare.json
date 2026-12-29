@@ -1020,8 +1020,8 @@
 	},
 	"h7WarfareDreamwalker": {
 		"name": {
-			"singular": "Dreamwalker",
-			"plural": "Dreamwalkers"
+			"singular": "Dreamwalker (H7)",
+			"plural": "Dreamwalkers (H7)"
 		},
 		"description": "The Stronghold's Dreamwalker, which shoots earth bolts and can heal allies.\n\nH7 Warfare Unit: when a Stronghold hero has received the Ammo Cart slot token at the H7 Memorial Blacksmith and has Artillery, it replaces the original Ammo Cart at the start of combat (level: Basic Artillery 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together, and Reaper Arts from Undead King counts as all three). Each round it can first cast Shaman Healing once, then shoot. When it dies, the original Ammo Cart is lost too.",
 		"faction": "neutral",
@@ -1644,8 +1644,8 @@
 	},
 	"h7WarfareShadowLurker": {
 		"name": {
-			"singular": "Shadow Lurker",
-			"plural": "Shadow Lurkers"
+			"singular": "Shadow Lurker (H7)",
+			"plural": "Shadow Lurkers (H7)"
 		},
 		"description": "The Dungeon's Shadow Lurker, which torments enemies with Horrid Visions.\n\nH7 Warfare Unit: when a Dungeon hero has received the Ballista slot token at the H7 Memorial Blacksmith and has Artillery, it replaces the original Ballista at the start of combat (level: Basic Artillery 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together, and Reaper Arts from Undead King counts as all three). Enemies it hits take Dark damage equal to 40% of that hit at the start of each of the next 2 rounds. When it dies, the original Ballista is lost too.",
 		"faction": "neutral",
@@ -1748,8 +1748,8 @@
 	},
 	"h7WarfareFaceless": {
 		"name": {
-			"singular": "Faceless",
-			"plural": "Faceless"
+			"singular": "Faceless (H7)",
+			"plural": "Faceless (H7)"
 		},
 		"description": "The Dungeon's Faceless, which wraps allies in a Cloak of Death.\n\nH7 Warfare Unit: when a Dungeon hero has received the First Aid Tent slot token at the H7 Memorial Blacksmith and has First Aid, it replaces the original First Aid Tent at the start of combat (level: Basic First Aid 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together, and Reaper Arts from Undead King counts as all three). Level 5: if the cloak is still there at the end of the round, it explodes against nearby enemies. When it dies, the original First Aid Tent is lost too.",
 		"faction": "neutral",
@@ -2317,8 +2317,8 @@
 	},
 	"h7WarfareBreeder": {
 		"name": {
-			"singular": "Breeder",
-			"plural": "Breeders"
+			"singular": "Breeder (H7)",
+			"plural": "Breeders (H7)"
 		},
 		"description": "The Breeder of the Inferno, which spits burning missiles.\n\nH7 Warfare Unit: when an Inferno hero has received the Ballista slot token at the H7 Memorial Blacksmith and knows Artillery, it replaces the standard Ballista at the start of combat (level: Basic Artillery 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together; the Undead King's Reaper Arts count as all three). At level 5 its shots become Hell Breath and hit all foes in a 3×3 area. If it dies, the standard Ballista is lost too.",
 		"faction": "neutral",
@@ -2417,8 +2417,8 @@
 	},
 	"h7WarfareBreeder5": {
 		"name": {
-			"singular": "Breeder",
-			"plural": "Breeders"
+			"singular": "Breeder (H7)",
+			"plural": "Breeders (H7)"
 		},
 		"description": "The Breeder of the Inferno, which spits burning missiles.\n\nH7 Warfare Unit: when an Inferno hero has received the Ballista slot token at the H7 Memorial Blacksmith and knows Artillery, it replaces the standard Ballista at the start of combat (level: Basic Artillery 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together; the Undead King's Reaper Arts count as all three). At level 5 its shots become Hell Breath and hit all foes in a 3×3 area. If it dies, the standard Ballista is lost too.",
 		"faction": "neutral",
@@ -3151,6 +3151,116 @@
 			"shoot": "h7/creature_hero_prime_magic_cast.ogg",
 			"wince": "h7/creature_golem_hit.ogg",
 			"killed": "h7/creature_golem_die.ogg"
+		},
+		"shots": 24
+	},
+	"h7WarfarePirateCannon": {
+		"name": {
+			"singular": "Pirate Cannon",
+			"plural": "Pirate Cannons"
+		},
+		"description": "A naval gun salvaged from a wreck and dragged ashore on a new carriage, its muzzle still crusted with sea salt.\n\nH7 Warfare Unit: when a Cove hero has received the Ammo Cart slot token at the H7 Memorial Blacksmith and knows Artillery, it replaces the standard Ammo Cart at the start of combat, and shooters still do not run out of ammunition (level: Basic Artillery 2, Advanced 3, Expert 4; level 5 with Artillery, Engineering and First Aid together; the Undead King's Reaper Arts count as all three). The Ballista and the Cannon still take the field. If it dies, the standard Ammo Cart is lost too. An upgraded Ammo Cart is not replaced.",
+		"faction": "neutral",
+		"special": true,
+		"excludeFromRandomization": true,
+		"level": 5,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 3,
+		"hitPoints": 292,
+		"attack": 17,
+		"defense": 21,
+		"damage": {
+			"min": 3,
+			"max": 4
+		},
+		"doubleWide": true,
+		"fightValue": 650,
+		"aiValue": 600,
+		"growth": 0,
+		"abilities": {
+			"siegeWeapon": {
+				"type": "SIEGE_WEAPON"
+			},
+			"h7WarfareLink": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7WarfareLink",
+				"hidden": true,
+				"description": "~"
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"cpuControlled": {
+				"type": "CPU_CONTROLLED",
+				"hidden": true
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"description": "{War Machine}\nWar machines cannot retaliate."
+			},
+			"noRangedRetaliation": {
+				"type": "BLOCKS_RANGED_RETALIATION",
+				"hidden": true
+			},
+			"h7wfBallistaK": {
+				"type": "heroes-memorial.h7:H7_WARFARE_MARK_H7C",
+				"stacking": "h7WfBallistaK",
+				"val": 5,
+				"valueType": "BASE_NUMBER",
+				"hidden": true
+			},
+			"pierce": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7PiercingShot",
+				"addInfo": {
+					"max": 1,
+					"behind": true,
+					"artillery": true
+				},
+				"icon": "h7/abilities/h7PiercingShot",
+				"description": "{Piercing Shot}\nAlso hits one enemy directly behind the target."
+			}
+		},
+		"graphics": {
+			"animation": "h7/cove/PirateCannon/battle.json",
+			"iconLarge": "h7/cove/icons/h7WarfarePirateCannon_large.png",
+			"iconSmall": "h7/cove/icons/h7WarfarePirateCannon_small.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 60,
+					"upperY": -64,
+					"middleX": 76,
+					"middleY": -46,
+					"lowerX": 35,
+					"lowerY": -30
+				},
+				"attackClimaxFrame": 4,
+				"projectile": "h7/projectiles/h7CovBall.json"
+			}
+		},
+		"sound": {
+			"shoot": "h7/warfare/building_fire_cannon_attack.ogg",
+			"wince": "h7/warfare/building_fire_cannon_hit.ogg",
+			"killed": "h7/warfare/building_fire_cannon_die.ogg"
 		},
 		"shots": 24
 	}

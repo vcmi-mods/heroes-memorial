@@ -350,6 +350,10 @@
 							{
 								"type": "CREATURE_TYPE_LIMITER",
 								"creature": "h7WarfareMagnifier"
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "h7WarfarePirateCannon"
 							}
 						]
 					]
@@ -413,6 +417,10 @@
 							{
 								"type": "CREATURE_TYPE_LIMITER",
 								"creature": "h7WarfareMagnifier"
+							},
+							{
+								"type": "CREATURE_TYPE_LIMITER",
+								"creature": "h7WarfarePirateCannon"
 							}
 						]
 					]
@@ -568,6 +576,44 @@
 							"creature": "h7WarfareMagnifier"
 						}
 					]
+				},
+				"h7WarfarePirateCannonCtrl": {
+					"type": "MANUAL_CONTROL",
+					"subtype": "h7WarfarePirateCannon",
+					"val": 100,
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfarePirateCannonChance": {
+					"type": "BONUS_DAMAGE_CHANCE",
+					"subtype": "h7WarfarePirateCannon",
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfarePirateCannonPower": {
+					"type": "BONUS_DAMAGE_PERCENTAGE",
+					"subtype": "h7WarfarePirateCannon",
+					"val": 100,
+					"valueType": "BASE_NUMBER"
+				},
+				"h7WarfarePirateCannonAttack": {
+					"type": "ADDITIONAL_ATTACK",
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfarePirateCannon"
+						}
+					]
+				},
+				"h7WarfarePirateCannonCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"propagator": "ARMY",
+					"valueType": "AT_MOST",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfarePirateCannon"
+						}
+					]
 				}
 			}
 		},
@@ -685,6 +731,16 @@
 				},
 				"h7WarfareMagnifierCap": {
 					"val": 40
+				},
+				"h7WarfarePirateCannonChance": {
+					"val": 50
+				},
+				"h7WarfarePirateCannonAttack": {
+					"val": 0,
+					"hidden": true
+				},
+				"h7WarfarePirateCannonCap": {
+					"val": 40
 				}
 			}
 		},
@@ -790,6 +846,15 @@
 					"val": 1
 				},
 				"h7WarfareMagnifierCap": {
+					"val": 40
+				},
+				"h7WarfarePirateCannonChance": {
+					"val": 75
+				},
+				"h7WarfarePirateCannonAttack": {
+					"val": 1
+				},
+				"h7WarfarePirateCannonCap": {
 					"val": 40
 				}
 			}
@@ -1028,6 +1093,27 @@
 					"val": 1
 				},
 				"h7WarfareMagnifierCap": {
+					"val": 40
+				},
+				"h7WarfarePirateCannonChance": {
+					"val": 100
+				},
+				"h7WarfarePirateCannonPower": {
+					"val": 150
+				},
+				"h7WarfarePirateCannonNoDist": {
+					"type": "NO_DISTANCE_PENALTY",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h7WarfarePirateCannon"
+						}
+					]
+				},
+				"h7WarfarePirateCannonAttack": {
+					"val": 1
+				},
+				"h7WarfarePirateCannonCap": {
 					"val": 40
 				}
 			}

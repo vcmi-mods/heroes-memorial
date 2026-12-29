@@ -48,6 +48,12 @@
 				"description": "{Fear Immunity}\nImmune to Fear, Terror and fear attacks",
 				"icon": "h4/abilities/fearImmune"
 			},
+			"kadFearProof": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0,
+				"hidden": true
+			},
 			"terrorImmune": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "spell.h4Terror",

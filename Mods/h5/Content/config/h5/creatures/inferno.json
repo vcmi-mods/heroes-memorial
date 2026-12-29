@@ -639,7 +639,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Fear Attack}\nAttacks may make target\nflee, ATB reset"
+				"description": "{Fear Attack}\nAbout 20%: target flees and\nloses its turn if still due\n(likelier with more total health)"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2345,7 +2345,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5VorpalSword",
 				"val": 1,
-				"description": "{Soul Stealer}\nEach attack or retaliation\nkills at least 1 enemy"
+				"description": "{Soul Stealer}\nEach attack or retaliation kills\nat least 1 enemy, except commanders"
 			},
 			"cast_h5AbFireball": {
 				"type": "SPELLCASTER",
@@ -3688,7 +3688,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Fear Attack}\nAttacks may make target\nflee, ATB reset"
+				"description": "{Fear Attack}\nAbout 20%: target flees and\nloses its turn if still due\n(likelier with more total health)"
 			},
 			"h5AreaZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -5084,7 +5084,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Fear Attack}\nAttacks may make target\nflee, ATB reset"
+				"description": "{Fear Attack}\nAbout 20%: target flees and\nloses its turn if still due\n(likelier with more total health)"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",

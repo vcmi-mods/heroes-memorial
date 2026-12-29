@@ -739,16 +739,16 @@
 				}
 			},
 			"none": {
-				"description": "{Stabbing Attack}\n\nStabs at an enemy stack: every stack on the straight line from the Breeder Queen through the target to the edge of the battlefield (friend or foe) takes normal ranged damage (no retaliation), and the enemies hit are Dazed (H6 Dazed). Cooldown: 1 round."
+				"description": "{Stabbing Attack}\n\nStabs at an enemy stack: every stack on the straight line from the Breeder Queen through the target to the edge of the battlefield (friend or foe) takes normal ranged damage (no retaliation), and the enemies hit are Dazed. Cooldown: 1 round."
 			},
 			"basic": {
-				"description": "{Stabbing Attack}\n\nStabs at an enemy stack: every stack on the straight line from the Breeder Queen through the target to the edge of the battlefield (friend or foe) takes normal ranged damage (no retaliation), and the enemies hit are Dazed (H6 Dazed). Cooldown: 1 round."
+				"description": "{Stabbing Attack}\n\nStabs at an enemy stack: every stack on the straight line from the Breeder Queen through the target to the edge of the battlefield (friend or foe) takes normal ranged damage (no retaliation), and the enemies hit are Dazed. Cooldown: 1 round."
 			},
 			"advanced": {
-				"description": "{Stabbing Attack}\n\nStabs at an enemy stack: every stack on the straight line from the Breeder Queen through the target to the edge of the battlefield (friend or foe) takes normal ranged damage (no retaliation), and the enemies hit are Dazed (H6 Dazed). Cooldown: 1 round."
+				"description": "{Stabbing Attack}\n\nStabs at an enemy stack: every stack on the straight line from the Breeder Queen through the target to the edge of the battlefield (friend or foe) takes normal ranged damage (no retaliation), and the enemies hit are Dazed. Cooldown: 1 round."
 			},
 			"expert": {
-				"description": "{Stabbing Attack}\n\nStabs at an enemy stack: every stack on the straight line from the Breeder Queen through the target to the edge of the battlefield (friend or foe) takes normal ranged damage (no retaliation), and the enemies hit are Dazed (H6 Dazed). Cooldown: 1 round."
+				"description": "{Stabbing Attack}\n\nStabs at an enemy stack: every stack on the straight line from the Breeder Queen through the target to the edge of the battlefield (friend or foe) takes normal ranged damage (no retaliation), and the enemies hit are Dazed. Cooldown: 1 round."
 			}
 		}
 	},
@@ -2320,16 +2320,16 @@
 				}
 			},
 			"none": {
-				"description": "{Great Tsunami}\n\nAll enemy stacks take 250 Water damage each and are Dazed (H6 Dazed); one-hex enemies are swept back 2 hexes. Cooldown: 5 rounds."
+				"description": "{Great Tsunami}\n\nAll enemy stacks take 250 Water damage each and are Dazed; one-hex enemies are swept back 2 hexes. Cooldown: 5 rounds."
 			},
 			"basic": {
-				"description": "{Great Tsunami}\n\nAll enemy stacks take 250 Water damage each and are Dazed (H6 Dazed); one-hex enemies are swept back 2 hexes. Cooldown: 5 rounds."
+				"description": "{Great Tsunami}\n\nAll enemy stacks take 250 Water damage each and are Dazed; one-hex enemies are swept back 2 hexes. Cooldown: 5 rounds."
 			},
 			"advanced": {
-				"description": "{Great Tsunami}\n\nAll enemy stacks take 250 Water damage each and are Dazed (H6 Dazed); one-hex enemies are swept back 2 hexes. Cooldown: 5 rounds."
+				"description": "{Great Tsunami}\n\nAll enemy stacks take 250 Water damage each and are Dazed; one-hex enemies are swept back 2 hexes. Cooldown: 5 rounds."
 			},
 			"expert": {
-				"description": "{Great Tsunami}\n\nAll enemy stacks take 250 Water damage each and are Dazed (H6 Dazed); one-hex enemies are swept back 2 hexes. Cooldown: 5 rounds."
+				"description": "{Great Tsunami}\n\nAll enemy stacks take 250 Water damage each and are Dazed; one-hex enemies are swept back 2 hexes. Cooldown: 5 rounds."
 			}
 		}
 	},
@@ -2579,16 +2579,16 @@
 				}
 			},
 			"none": {
-				"description": "{Fanaticism}\n\nAn allied stack gets +3 Morale for 2 rounds (+100 Morale in the H6 original). Cooldown: 2 rounds."
+				"description": "{Fanaticism}\n\nAn allied stack gets +3 Morale for 2 rounds. Cooldown: 2 rounds."
 			},
 			"basic": {
-				"description": "{Fanaticism}\n\nAn allied stack gets +3 Morale for 2 rounds (+100 Morale in the H6 original). Cooldown: 2 rounds."
+				"description": "{Fanaticism}\n\nAn allied stack gets +3 Morale for 2 rounds. Cooldown: 2 rounds."
 			},
 			"advanced": {
-				"description": "{Fanaticism}\n\nAn allied stack gets +3 Morale for 2 rounds (+100 Morale in the H6 original). Cooldown: 2 rounds."
+				"description": "{Fanaticism}\n\nAn allied stack gets +3 Morale for 2 rounds. Cooldown: 2 rounds."
 			},
 			"expert": {
-				"description": "{Fanaticism}\n\nAn allied stack gets +3 Morale for 2 rounds (+100 Morale in the H6 original). Cooldown: 2 rounds."
+				"description": "{Fanaticism}\n\nAn allied stack gets +3 Morale for 2 rounds. Cooldown: 2 rounds."
 			}
 		}
 	}

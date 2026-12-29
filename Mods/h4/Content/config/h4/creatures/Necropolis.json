@@ -1421,7 +1421,7 @@
 					"mode": "schoolWard",
 					"school": "lightSchool"
 				},
-				"description": "{Life Protection}\nHalf damage from Light magic",
+				"description": "{Life Protection}\nHalf damage from Light magic in total\n(Demonic Blood included)",
 				"icon": "h4/abilities/lifeWard"
 			},
 			"summonIceDemons": {

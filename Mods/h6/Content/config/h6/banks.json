@@ -56,7 +56,7 @@
 							}
 						],
 						"resources": {
-							"gold": 100000
+							"gold": 40000
 						},
 						"artifacts": [
 							{
@@ -94,7 +94,7 @@
 							}
 						],
 						"resources": {
-							"gold": 125000
+							"gold": 50000
 						},
 						"artifacts": [
 							{
@@ -132,7 +132,7 @@
 							}
 						],
 						"resources": {
-							"gold": 150000
+							"gold": 60000
 						},
 						"artifacts": [
 							{
@@ -170,7 +170,7 @@
 							}
 						],
 						"resources": {
-							"gold": 175000
+							"gold": 70000
 						},
 						"artifacts": [
 							{
@@ -208,7 +208,7 @@
 							}
 						],
 						"resources": {
-							"gold": 200000
+							"gold": 80000
 						},
 						"artifacts": [
 							{
@@ -288,7 +288,7 @@
 							}
 						],
 						"resources": {
-							"gold": 100000
+							"gold": 40000
 						},
 						"artifacts": [
 							{
@@ -326,7 +326,7 @@
 							}
 						],
 						"resources": {
-							"gold": 125000
+							"gold": 50000
 						},
 						"artifacts": [
 							{
@@ -364,7 +364,7 @@
 							}
 						],
 						"resources": {
-							"gold": 150000
+							"gold": 60000
 						},
 						"artifacts": [
 							{
@@ -402,7 +402,7 @@
 							}
 						],
 						"resources": {
-							"gold": 175000
+							"gold": 70000
 						},
 						"artifacts": [
 							{
@@ -440,7 +440,7 @@
 							}
 						],
 						"resources": {
-							"gold": 200000
+							"gold": 80000
 						},
 						"artifacts": [
 							{
@@ -520,7 +520,7 @@
 							}
 						],
 						"resources": {
-							"gold": 100000
+							"gold": 80000
 						},
 						"artifacts": [
 							{
@@ -558,7 +558,7 @@
 							}
 						],
 						"resources": {
-							"gold": 125000
+							"gold": 90000
 						},
 						"artifacts": [
 							{
@@ -596,7 +596,7 @@
 							}
 						],
 						"resources": {
-							"gold": 150000
+							"gold": 105000
 						},
 						"artifacts": [
 							{
@@ -634,7 +634,7 @@
 							}
 						],
 						"resources": {
-							"gold": 175000
+							"gold": 120000
 						},
 						"artifacts": [
 							{
@@ -672,7 +672,7 @@
 							}
 						],
 						"resources": {
-							"gold": 200000
+							"gold": 130000
 						},
 						"artifacts": [
 							{
@@ -992,7 +992,7 @@
 							}
 						],
 						"resources": {
-							"gold": 100000
+							"gold": 80000
 						},
 						"artifacts": [
 							{
@@ -1038,7 +1038,7 @@
 							}
 						],
 						"resources": {
-							"gold": 125000
+							"gold": 90000
 						},
 						"artifacts": [
 							{
@@ -1084,7 +1084,7 @@
 							}
 						],
 						"resources": {
-							"gold": 150000
+							"gold": 105000
 						},
 						"artifacts": [
 							{
@@ -1130,7 +1130,7 @@
 							}
 						],
 						"resources": {
-							"gold": 175000
+							"gold": 120000
 						},
 						"artifacts": [
 							{
@@ -1176,7 +1176,7 @@
 							}
 						],
 						"resources": {
-							"gold": 200000
+							"gold": 130000
 						},
 						"artifacts": [
 							{
@@ -1280,7 +1280,7 @@
 							}
 						],
 						"resources": {
-							"gold": 100000
+							"gold": 80000
 						},
 						"artifacts": [
 							{
@@ -1342,7 +1342,7 @@
 							}
 						],
 						"resources": {
-							"gold": 125000
+							"gold": 90000
 						},
 						"artifacts": [
 							{
@@ -1404,7 +1404,7 @@
 							}
 						],
 						"resources": {
-							"gold": 150000
+							"gold": 105000
 						},
 						"artifacts": [
 							{
@@ -1466,7 +1466,7 @@
 							}
 						],
 						"resources": {
-							"gold": 175000
+							"gold": 120000
 						},
 						"artifacts": [
 							{
@@ -1529,7 +1529,7 @@
 							}
 						],
 						"resources": {
-							"gold": 200000
+							"gold": 130000
 						},
 						"artifacts": [
 							{
@@ -1610,7 +1610,7 @@
 							}
 						],
 						"resources": {
-							"gold": 100000
+							"gold": 40000
 						},
 						"artifacts": [
 							{
@@ -1648,7 +1648,7 @@
 							}
 						],
 						"resources": {
-							"gold": 125000
+							"gold": 50000
 						},
 						"artifacts": [
 							{
@@ -1686,7 +1686,7 @@
 							}
 						],
 						"resources": {
-							"gold": 150000
+							"gold": 60000
 						},
 						"artifacts": [
 							{
@@ -1724,7 +1724,7 @@
 							}
 						],
 						"resources": {
-							"gold": 175000
+							"gold": 70000
 						},
 						"artifacts": [
 							{
@@ -1762,7 +1762,7 @@
 							}
 						],
 						"resources": {
-							"gold": 200000
+							"gold": 80000
 						},
 						"artifacts": [
 							{
@@ -1866,7 +1866,7 @@
 							}
 						],
 						"resources": {
-							"gold": 100000
+							"gold": 40000
 						},
 						"artifacts": [
 							{
@@ -1928,7 +1928,7 @@
 							}
 						],
 						"resources": {
-							"gold": 125000
+							"gold": 50000
 						},
 						"artifacts": [
 							{
@@ -1990,7 +1990,7 @@
 							}
 						],
 						"resources": {
-							"gold": 150000
+							"gold": 60000
 						},
 						"artifacts": [
 							{
@@ -2052,7 +2052,7 @@
 							}
 						],
 						"resources": {
-							"gold": 175000
+							"gold": 70000
 						},
 						"artifacts": [
 							{
@@ -2114,7 +2114,7 @@
 							}
 						],
 						"resources": {
-							"gold": 200000
+							"gold": 80000
 						},
 						"artifacts": [
 							{
@@ -2426,7 +2426,7 @@
 							}
 						],
 						"resources": {
-							"gold": 100000
+							"gold": 80000
 						},
 						"artifacts": [
 							{
@@ -2464,7 +2464,7 @@
 							}
 						],
 						"resources": {
-							"gold": 125000
+							"gold": 90000
 						},
 						"artifacts": [
 							{
@@ -2502,7 +2502,7 @@
 							}
 						],
 						"resources": {
-							"gold": 150000
+							"gold": 105000
 						},
 						"artifacts": [
 							{
@@ -2540,7 +2540,7 @@
 							}
 						],
 						"resources": {
-							"gold": 175000
+							"gold": 120000
 						},
 						"artifacts": [
 							{
@@ -2578,7 +2578,7 @@
 							}
 						],
 						"resources": {
-							"gold": 200000
+							"gold": 130000
 						},
 						"artifacts": [
 							{

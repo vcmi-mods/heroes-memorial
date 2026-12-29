@@ -2,8 +2,8 @@
 {
 	"h6NeutralWaterElemental": {
 		"name": {
-			"singular": "Water Elemental",
-			"plural": "Water Elementals"
+			"singular": "Water Elemental (H6)",
+			"plural": "Water Elementals (H6)"
 		},
 		"description": "Water Elementals can be born anywhere the power of Shalassa, the Dragon of Water, reaches: oceans, rivers, lakes or glaciers. The water magic flowing through the ley lines can also give rise to them. Their appearance varies widely with the region and the local water. Their bodies may be made of clear water, sea foam, mist and fog, snowflakes or sheets of ice. When born in deltas and marshes, they may even be made of mud and sewage. Their moods are just as changeable. The Nagas see them as expressions of Shalassa's silent joy, while sailors fear them, for they sometimes drag people off decks or docks and drown them. Larger Water Elementals are often blamed for the sinking of ships.",
 		"faction": "neutral",
@@ -303,8 +303,8 @@
 	},
 	"h6NeutralFireElemental": {
 		"name": {
-			"singular": "Fire Elemental",
-			"plural": "Fire Elementals"
+			"singular": "Fire Elemental (H6)",
+			"plural": "Fire Elementals (H6)"
 		},
 		"description": "When the wrath of Arkath, the Dragon God of Fire, grows strong enough to pierce the barrier between the elemental plane of Fire and the world of Ashan, fiery Fire Elementals spring from the elemental surge that this wrath creates. Most of them arise in spontaneous forest fires; others come from great lava flows or volcanic eruptions. Fire Elementals born deep in Ashan's crust near the gates of Sheogh are less stable and often tainted by the influence of Urgash, the Dragon of Chaos; yet Fire Elementals also arise in the hearths of families devoted to Arkath, or in braziers lit by the prayers of dwarven rune priests. Dwarven smiths often summon Fire Elementals to help them forge legendary weapons and armor.",
 		"faction": "neutral",
@@ -608,8 +608,8 @@
 	},
 	"h6NeutralEarthElemental": {
 		"name": {
-			"singular": "Earth Elemental",
-			"plural": "Earth Elementals"
+			"singular": "Earth Elemental (H6)",
+			"plural": "Earth Elementals (H6)"
 		},
 		"description": "Earth Elementals, commonly called \"Rockbreakers\" by the folk of Ashan, usually arise in ore deposits near dragon veins; the strongest of them always appear with earthquakes and landslides. Though at least part of the bodies of these nature spirits is stone, the kinds of stone differ, so these Earth Elementals often look different too. There are Earth Elementals made purely of gold, silver and other precious ores, while others are made of ordinary stuff: granite, quartz, even dust, mud and wood.",
 		"faction": "neutral",
@@ -881,8 +881,8 @@
 	},
 	"h6NeutralAirElemental": {
 		"name": {
-			"singular": "Air Elemental",
-			"plural": "Air Elementals"
+			"singular": "Air Elemental (H6)",
+			"plural": "Air Elementals (H6)"
 		},
 		"description": "Strong winds blowing along the dragon veins through deep valleys, cliffs, mountains and plains gather and carry dust charged with powerful elemental energy. It has been observed that this dust settles and coalesces, giving rise to Air Elementals. Other spontaneous births are linked with the storms, hurricanes and tornadoes that rage across Ashan. And a rare kind of Air Elemental is born from the last breath of a high priest of Ylath, the Dragon of Air; such elementals are uncommonly powerful and revered as leaders by their kind.",
 		"faction": "neutral",
@@ -1263,8 +1263,8 @@
 	},
 	"h6NeutralLightElemental": {
 		"name": {
-			"singular": "Light Elemental",
-			"plural": "Light Elementals"
+			"singular": "Light Elemental (H6)",
+			"plural": "Light Elementals (H6)"
 		},
 		"description": "Light Elementals usually appear at dawn. When dim, reddish rays are refracted by clouds and dew and woven into a visible shape, a Light Elemental is born. These beautiful spirits seem friendly and a little frivolous, and they often help lost travelers. They are wilder than the holy spirits summoned by the followers of Elrath, the Dragon of Light. Although they share the same essence, Light Elementals care nothing for loyalty; they judge by their own standards whether the heart of everyone they meet is pure. When angered, a Light Elemental can burst into a dazzling flash that blinds its enemies. Because of their love for Elrath, the priests of the Holy Empire share a natural affinity with Light Elementals. Among the priesthood there is an order of women knights known as the \"Lightweavers\", whose task is to seek out newborn Light Elementals. They weave the Light Elementals into holy cloth, used to make the garments worn by the Empire's heroes, or bind them into the stained glass that adorns the cathedrals.",
 		"faction": "neutral",
@@ -1586,8 +1586,8 @@
 	},
 	"h6NeutralDarknessElemental": {
 		"name": {
-			"singular": "Darkness Elemental",
-			"plural": "Darkness Elementals"
+			"singular": "Darkness Elemental (H6)",
+			"plural": "Darkness Elementals (H6)"
 		},
 		"description": "Most Darkness Elementals arise deep within Ashan: in caves, tunnels and every shadowed place strongly touched by Malassa, the Dragon of Darkness. Caverns, rock fissures and deep pits can all give birth to them. From sunrise to sunset they lie dormant; when night falls they grow stronger and larger. They come to the surface now and then, but never appear in sunlight, though the strongest of them can show themselves on foggy days. As vague and mysterious nature spirits, their exact shape is hard to make out. They look like moving shadows, or a patch of something that makes light grow strangely dim.",
 		"faction": "neutral",
@@ -2042,8 +2042,8 @@
 	},
 	"h6NeutralDireWolf": {
 		"name": {
-			"singular": "Dire Wolf",
-			"plural": "Dire Wolves"
+			"singular": "Dire Wolf (H6)",
+			"plural": "Dire Wolves (H6)"
 		},
 		"description": "In the lands of the Holy Empire, Dire Wolves are the most fearsome predators of the wilds. The iron warriors of the Duchy of the Wolf chose these bloodthirsty beasts as their coat of arms; they also know how to train them into strong (if sometimes unreliable) hunters, and warriors.",
 		"faction": "neutral",
@@ -2240,8 +2240,8 @@
 	},
 	"h6NeutralMermaid": {
 		"name": {
-			"singular": "Mermaid",
-			"plural": "Mermaids"
+			"singular": "Mermaid (H6)",
+			"plural": "Mermaids (H6)"
 		},
 		"description": "In 512 YSD the wizards of the Seven Cities began creating beast-men to serve as guards, servants and \"playthings\". The Mermaids, half human and half dolphin, were first made to guard, patrol and sail the mages' coasts; unfortunately the land of the wizards lies in the desert, so few Mermaids ever saw water, and most of them ended up as pets their masters showed off to astonished guests. So although the Mermaids took little part in the Orc Rebellion, they were very glad to slip quietly away in its aftermath. Since then they have lived in the sea, enjoying a measure of freedom, with few natural enemies and even less attention. Only one thing they cannot forget: their hatred of the wizards and their distrust of every creature of the land. Only the Naga and the wisest, most respected captains can hope that these fickle, dangerous creatures will squeeze out a drop of goodwill.",
 		"faction": "neutral",
@@ -2536,8 +2536,8 @@
 	},
 	"h6NeutralPhoenix": {
 		"name": {
-			"singular": "Phoenix",
-			"plural": "Phoenixes"
+			"singular": "Phoenix (H6)",
+			"plural": "Phoenixes (H6)"
 		},
 		"description": "The Phoenix is a primordial being tied to the \"Life\" aspect of Asha, and so also to the full moon. It is the primal life force, immortality and endless resurrection. When a Phoenix dies in the real world, its soul does not return straight to its \"Moon Nest\" but takes form again as a rejuvenated Phoenix, swift as a falling star. During this \"resurrection\", part of its essence instantly sublimates into pure light; so although the miracle is a wonder to behold, it is best watched from a safe distance.",
 		"faction": "neutral",
@@ -2782,8 +2782,8 @@
 	},
 	"h6NeutralSpectralDragon": {
 		"name": {
-			"singular": "Phantom Dragon",
-			"plural": "Phantom Dragons"
+			"singular": "Phantom Dragon (H6)",
+			"plural": "Phantom Dragons (H6)"
 		},
 		"description": "Usually, when a dragon senses its death approaching, it flies to the moon, where Asha dwells, to shed its mortal body and be reborn. Yet in very rare cases, a great and violent event at the moment of a dragon's death severs its spiritual essence from its physical form. Its body and soul then become prisoners of the world of Ashan: the former becomes a Bone Dragon, the latter a Phantom Dragon. Different manners and places of death give rise to different Phantom Dragons. Phantom Dragons are driven by an overwhelming need to devour other souls to sustain their form, which also affects their memories. Most Phantom Dragons have gone mad and cannot be controlled; only a few have been subdued by the Lords of Death. Under the guidance of their Archon Belketh, the necromancers have mastered ways to find, capture and bind these mighty undead dragons to serve their goals.",
 		"faction": "neutral",
@@ -3064,8 +3064,8 @@
 	},
 	"h6NeutralShadowPanther": {
 		"name": {
-			"singular": "Shadow Panther",
-			"plural": "Shadow Panthers"
+			"singular": "Shadow Panther (H6)",
+			"plural": "Shadow Panthers (H6)"
 		},
 		"description": "Among the orcs of the Pao Islands there has long been a tale of a legendary creature, the Shadow Panther, larger and more savage than even the mighty panthers of the Pao Islands. Shadow Panthers are real, but they are no ordinary felines. Touched by dark powers, they became the most fearsome predators on the island, until the orcs arrived on the Pao Islands and began hunting them as part of the rite of becoming a Panther Warrior. Shadow Panthers may also roam parts of Heresh, the Karthal Peninsula, and the distant Savage Isles far to the west.",
 		"faction": "neutral",

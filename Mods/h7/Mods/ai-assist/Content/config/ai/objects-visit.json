@@ -1068,6 +1068,113 @@
 									},
 									{
 										"heroLevel": 999
+									},
+									{
+										"allOf": [
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7CovePirate"
+															}
+														]
+													}
+												]
+											},
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7CovePiranhaShoal"
+															}
+														]
+													}
+												]
+											},
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7CoveSeaCommander"
+															}
+														]
+													}
+												]
+											},
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7CoveMasterGunner"
+															}
+														]
+													}
+												]
+											},
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7CoveRuthlessCrab"
+															}
+														]
+													}
+												]
+											},
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7CoveRuthlessHarpooner"
+															}
+														]
+													},
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7CoveReefFury"
+															}
+														]
+													}
+												]
+											},
+											{
+												"anyOf": [
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7CoveElderTentacle"
+															}
+														]
+													},
+													{
+														"creatures": [
+															{
+																"amount": 1,
+																"type": "heroes-memorial.h7:h7NeutralKraken"
+															}
+														]
+													}
+												]
+											}
+										]
+									},
+									{
+										"heroLevel": 999
 									}
 								]
 							},

@@ -145,6 +145,7 @@ function Script:incap(server, battle, unit, t, payload)
 end
 
 function Script:swallow(server, battle, unit, t)
+	if t:isCommander() then return end   -- commanders are not affected: there is only one, so "kills at least one" would always be fatal; normal damage still applies
 	if not roll(server, battle, unit, self.val or 0) then return end
 	local n = math.floor(t:getCount() * (self.amount or 0) / 100)
 	n = math.min(math.max(1, n), t:getCount())
