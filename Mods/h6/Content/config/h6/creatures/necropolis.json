@@ -1004,8 +1004,8 @@
 	},
 	"h6NecroGhost": {
 		"name": {
-			"singular": "Phantom",
-			"plural": "Phantoms"
+			"singular": "Phantom (H6)",
+			"plural": "Phantoms (H6)"
 		},
 		"description": "When the descendants of the Dragon Gods die, their souls go to the moon and, guided by Asha, become immortal. But some traumas give birth to Phantoms: souls bound to the material world by powerful negative emotions. Necromancers can turn these ghosts into utterly loyal servants through special rituals.",
 		"faction": "necropolis",
@@ -1572,8 +1572,8 @@
 	},
 	"h6NecroLich": {
 		"name": {
-			"singular": "Lich",
-			"plural": "Liches"
+			"singular": "Lich (H6)",
+			"plural": "Liches (H6)"
 		},
 		"description": "High-ranking necromancers (priests of the Spider Goddess) are granted an elixir of long life distilled from the venom of the sacred Spider Goddess, which they take mixed with their food. This turns them into Asakku, or Liches: their bodies wither and are freed from fleshly desires. They keep aging until they look little better than walking mummies, and the venom turns their eyes jade green.",
 		"faction": "necropolis",
@@ -1835,8 +1835,8 @@
 	},
 	"h6NecroArchlich": {
 		"name": {
-			"singular": "Archlich",
-			"plural": "Archliches"
+			"singular": "Archlich (H6)",
+			"plural": "Archliches (H6)"
 		},
 		"description": "Wizards who earn the title of Archlich go on \"living\" by transcending the limits of the flesh. This may seem cruel, but it is not, for to a Lich death no longer exists; all that is left is the endless passing of time. On their journey outside the sacred cycle of life, Archliches gain even greater powers, some of which can even drain the life force of creatures.",
 		"faction": "necropolis",
@@ -2163,8 +2163,8 @@
 	},
 	"h6NecroLamasu": {
 		"name": {
-			"singular": "Lamasu",
-			"plural": "Lamasu"
+			"singular": "Lamasu (H6)",
+			"plural": "Lamasu (H6)"
 		},
 		"description": "Lamasu are the failed results of mages trying to create higher beast-men, born of the unnatural fusion of humans (usually slaves or criminals) with magical creatures (in this case Manticores). The creatures that came out were too unstable and short-lived, but they proved very useful to necromancers. Raised from death and infected with plague, the Lamasu serve as sources of pestilence. These creatures are strong and highly mobile, which makes them perfect front-line troops for the undead.",
 		"faction": "necropolis",
@@ -2720,8 +2720,8 @@
 	},
 	"h6NecroVampire": {
 		"name": {
-			"singular": "Vampire",
-			"plural": "Vampires"
+			"singular": "Vampire (H6)",
+			"plural": "Vampires (H6)"
 		},
 		"description": "As Liches grow more powerful, they may be granted the Spider Goddess's embrace: they die and are reborn as Akhkharu, that is, Vampires. They must go through an extremely painful ritual, but it removes every flaw from their bodies and gives them young, vigorous ones. Vampires no longer need to eat, drink, sleep or breathe; their organs turn to stone, and they have no blood: the venom of the sacred Spider Goddess flows through their veins instead. Still, they must often drink human blood to dilute the venom and keep it from dissolving them from within.",
 		"faction": "necropolis",

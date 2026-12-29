@@ -10,7 +10,9 @@ Script.__index = Script
 
 function Script:onRoundStart(server, battle, unit, other, payload)
 	if not unit:isAlive() or unit:isGhost() or unit:isInvincible() then return end
-	local raw = unit:getAvailableHealth() * (self.val or 0) / 100 * (self.bonus or 100) / 100 -- H7 audit B1: multiplied by the hero's spell bonus at cast time
+	local raw = unit:getAvailableHealth() * (self.val or 0) / 100
+	if self.cap then raw = math.min(raw, self.cap) end
+	raw = raw * (self.bonus or 100) / 100 -- H7 audit B1: multiplied by the hero's spell bonus at cast time
 	local amount = E.spellDamage(battle, self.spell, self.side, unit, raw)
 	if amount <= 0 then return end
 	server:showBattleAnimation(battle, { { unit = unit } }, "h7/fx/h7eImplosionEcho", "h7/spell_implosion_impact.ogg", 1.0, true)

@@ -1,3 +1,4 @@
+--- Implosion (H7) (Prime magic in Heroes VII, Earth in the memorial): cast on an enemy stack.
 --- Implosion (H7) (an H7 Prime spell, put in Earth in the memorial): cast on an enemy stack.
 --- Damage = the target's current total health x min(cap, pctBase + pctPer x Spell Power)% (adjusted by the spell damage flow: school reduction, magic reduction, vulnerability, hero bonus).
 --- Then other stacks within 3 hexes of the target (friend or foe, arrow towers and war machines excluded) are each pulled 1 hex closer (those that cannot move stay).
@@ -8,6 +9,14 @@ local Lib = require("spells/h5SpellLib")
 local E = require("heroes-memorial.h7:combat/h7EarthLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
+
+--- Bosses (H6 and 7.5 bosses carry "h6BossWard") and capital guardians ("kadGuardian")
+local function isBoss(u)
+	local function tagged(t, tag)
+		return u:getBonuses({ type = t }):filter(function(b) return b:getStacking() == tag end):size() > 0
+	end
+	return tagged("BATTLE_EVENT_TRIGGER", "h6BossWard") or tagged("LUCK", "kadGuardian")
+end
 
 local function pick(arr, lvl, default)
 	if not arr then return default end
@@ -26,7 +35,11 @@ function Script:isValidTarget(mechanics, unit)
 end
 
 function Script:damageForTarget(targetIndex, mechanics, unit)
-	local raw = unit:getAvailableHealth() * self:percent(mechanics) / 100 * Lib.casterDamageFactor(mechanics)
+	local lvl, sp = Lib.level(mechanics), Lib.power(mechanics)
+	local raw = unit:getAvailableHealth() * self:percent(mechanics) / 100
+	raw = math.min(raw, pick(self.dmgCapBase, lvl, 300) + pick(self.dmgCapPer, lvl, 100) * sp)
+	if isBoss(unit) then raw = raw / 2 end
+	raw = raw * Lib.casterDamageFactor(mechanics)
 	return Lib.adjust(mechanics, unit, raw)
 end
 
@@ -104,7 +117,8 @@ function Script:apply(mechanics, server, target)
 					sourceID = spellKey,
 					stacking = "h7ImplosionEcho",
 					-- H7 audit B1: the casting hero's spell bonus (Sorcery, specialty etc.) is converted to a percentage at cast time and applied again when the aftershock is settled
-					addInfo = { side = mechanics:getCasterSide(), spell = spellKey, bonus = math.floor(mechanics:applySpellBonus(1000, unit) / 10 + 0.5) },
+					addInfo = { side = mechanics:getCasterSide(), spell = spellKey, bonus = math.floor(mechanics:applySpellBonus(1000, unit) / 10 + 0.5),
+						cap = math.floor(((self.echoDmgBase or 150) + (self.echoDmgPer or 50) * sp) * (isBoss(unit) and 0.5 or 1)) },
 					icon = self.icon
 				}, false)
 			end

@@ -1220,17 +1220,17 @@
 			"none": {
 				"cost": 5,
 				"power": 1000,
-				"description": "{Disrupting Ray (H5)}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -3 (stacks, cannot be dispelled), lasts Spell Power rounds"
+				"description": "{Disrupting Ray (H5)}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -3 (stacks, cannot be dispelled), lasts until the battle ends"
 			},
 			"basic": {
 				"cost": 5,
 				"power": 1000,
-				"description": "{Basic Disrupting Ray (H5)}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -4 (stacks, cannot be dispelled), lasts Spell Power rounds"
+				"description": "{Basic Disrupting Ray (H5)}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -4 (stacks, cannot be dispelled), lasts until the battle ends"
 			},
 			"advanced": {
 				"cost": 5,
 				"power": 1000,
-				"description": "{Advanced Disrupting Ray (H5)}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -5 (stacks, cannot be dispelled), lasts Spell Power rounds"
+				"description": "{Advanced Disrupting Ray (H5)}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -5 (stacks, cannot be dispelled), lasts until the battle ends"
 			},
 			"expert": {
 				"cost": 10,
@@ -1239,7 +1239,7 @@
 				"targetModifier": {
 					"smart": true
 				},
-				"description": "{Expert Disrupting Ray (H5)}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -6 (stacks, cannot be dispelled), lasts Spell Power rounds\nExpert: affects all enemy stacks."
+				"description": "{Expert Disrupting Ray (H5)}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -6 (stacks, cannot be dispelled), lasts until the battle ends\nExpert: affects all enemy stacks."
 			}
 		}
 	},

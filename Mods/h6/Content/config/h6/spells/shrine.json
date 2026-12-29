@@ -62,22 +62,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Divine Justice (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nTarget enemy takes 22% of \"the total damage its attacks have dealt this battle\"\nup to 750 + 75 × hero Attack (physical damage, unaffected by magic resistance or immunity)\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Divine Justice (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nTarget enemy takes 22% of \"the total damage its attacks have dealt this battle\"\nup to 750 + 75 × hero Attack (physical damage, unaffected by magic resistance or immunity)\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Divine Justice (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nTarget enemy takes 22% of \"the total damage its attacks have dealt this battle\"\nup to 750 + 75 × hero Attack (physical damage, unaffected by magic resistance or immunity)\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Divine Justice (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nTarget enemy takes 22% of \"the total damage its attacks have dealt this battle\"\nup to 750 + 75 × hero Attack (physical damage, unaffected by magic resistance or immunity)\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Divine Justice (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nTarget enemy takes 25% of \"the total damage its attacks have dealt this battle\"\nup to 750 + 75 × hero Attack (physical damage, unaffected by magic resistance or immunity)\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Divine Justice (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nTarget enemy takes 25% of \"the total damage its attacks have dealt this battle\"\nup to 750 + 75 × hero Attack (physical damage, unaffected by magic resistance or immunity)\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Divine Justice (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nTarget enemy takes 29% of \"the total damage its attacks have dealt this battle\"\nup to 750 + 75 × hero Attack (physical damage, unaffected by magic resistance or immunity)\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Divine Justice (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nTarget enemy takes 29% of \"the total damage its attacks have dealt this battle\"\nup to 750 + 75 × hero Attack (physical damage, unaffected by magic resistance or immunity)\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -138,22 +138,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Anathema (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nAll enemies for 3 rounds: -6% damage dealt, -6% Defense,\n-1 Morale and Luck; cannot be dispelled\nCooldown: cannot be cast again for 3 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Anathema (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nAll enemies for 3 rounds: -6% damage dealt, -6% Defense,\n-1 Morale and Luck; cannot be dispelled\nCooldown: cannot be cast again for 3 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Anathema (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nAll enemies for 3 rounds: -6% damage dealt, -6% Defense,\n-1 Morale and Luck; cannot be dispelled\nCooldown: cannot be cast again for 3 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Anathema (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nAll enemies for 3 rounds: -6% damage dealt, -6% Defense,\n-1 Morale and Luck; cannot be dispelled\nCooldown: cannot be cast again for 3 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Anathema (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nAll enemies for 3 rounds: -8% damage dealt, -8% Defense,\n-1 Morale and Luck; cannot be dispelled\nCooldown: cannot be cast again for 3 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Anathema (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nAll enemies for 3 rounds: -8% damage dealt, -8% Defense,\n-1 Morale and Luck; cannot be dispelled\nCooldown: cannot be cast again for 3 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Anathema (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nAll enemies for 3 rounds: -10% damage dealt, -10% Defense,\n-1 Morale and Luck; cannot be dispelled\nCooldown: cannot be cast again for 3 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Anathema (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nAll enemies for 3 rounds: -10% damage dealt, -10% Defense,\n-1 Morale and Luck; cannot be dispelled\nCooldown: cannot be cast again for 3 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -212,22 +212,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Hour of Judgement (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nThis turn, all allied stacks deal more damage against enemies with Anathema:\n+21%; Anathema is removed from enemies once they are hit\n(can only be cast if an enemy has Anathema)\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Hour of Judgement (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nThis turn, all allied stacks deal more damage against enemies with Anathema:\n+21%; Anathema is removed from enemies once they are hit\n(can only be cast if an enemy has Anathema)\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Hour of Judgement (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nThis turn, all allied stacks deal more damage against enemies with Anathema:\n+21%; Anathema is removed from enemies once they are hit\n(can only be cast if an enemy has Anathema)\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Hour of Judgement (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nThis turn, all allied stacks deal more damage against enemies with Anathema:\n+21%; Anathema is removed from enemies once they are hit\n(can only be cast if an enemy has Anathema)\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Hour of Judgement (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nThis turn, all allied stacks deal more damage against enemies with Anathema:\n+26%; Anathema is removed from enemies once they are hit\n(can only be cast if an enemy has Anathema)\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Hour of Judgement (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nThis turn, all allied stacks deal more damage against enemies with Anathema:\n+26%; Anathema is removed from enemies once they are hit\n(can only be cast if an enemy has Anathema)\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Hour of Judgement (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nThis turn, all allied stacks deal more damage against enemies with Anathema:\n+31%; Anathema is removed from enemies once they are hit\n(can only be cast if an enemy has Anathema)\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Hour of Judgement (H6)}\n\nH6 Memorial Shrine · Haven Might ability; no spellbook needed.\nThis turn, all allied stacks deal more damage against enemies with Anathema:\n+31%; Anathema is removed from enemies once they are hit\n(can only be cast if an enemy has Anathema)\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -286,22 +286,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Seal of Power (H6)}\n\nH6 Memorial Shrine: Inferno Might ability, no Spellbook needed.\nTarget: demons your side summoned with H6 Gating. Takes whole creatures from that stack, worth\nup to 313 + 31×hero's Attack Hit Points, to restore the source stack's losses\n(resurrected, they stay in your army after battle); the summoned demons are reduced accordingly\n(cannot be cast if the source stack has no losses)\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Seal of Power (H6)}\n\nH6 Memorial Shrine: Inferno Might ability, no Spellbook needed.\nTarget: demons your side summoned with H6 Gating. Takes whole creatures from that stack, worth\nup to 313 + 31×hero's Attack Hit Points, to restore the source stack's losses\n(resurrected, they stay in your army after battle); the summoned demons are reduced accordingly\n(cannot be cast if the source stack has no losses)\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Seal of Power (H6)}\n\nH6 Memorial Shrine: Inferno Might ability, no Spellbook needed.\nTarget: demons your side summoned with H6 Gating. Takes whole creatures from that stack, worth\nup to 313 + 31×hero's Attack Hit Points, to restore the source stack's losses\n(resurrected, they stay in your army after battle); the summoned demons are reduced accordingly\n(cannot be cast if the source stack has no losses)\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Seal of Power (H6)}\n\nH6 Memorial Shrine: Inferno Might ability, no Spellbook needed.\nTarget: demons your side summoned with H6 Gating. Takes whole creatures from that stack, worth\nup to 313 + 31×hero's Attack Hit Points, to restore the source stack's losses\n(resurrected, they stay in your army after battle); the summoned demons are reduced accordingly\n(cannot be cast if the source stack has no losses)\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Seal of Power (H6)}\n\nH6 Memorial Shrine: Inferno Might ability, no Spellbook needed.\nTarget: demons your side summoned with H6 Gating. Takes whole creatures from that stack, worth\nup to 360 + 36×hero's Attack Hit Points, to restore the source stack's losses\n(resurrected, they stay in your army after battle); the summoned demons are reduced accordingly\n(cannot be cast if the source stack has no losses)\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Seal of Power (H6)}\n\nH6 Memorial Shrine: Inferno Might ability, no Spellbook needed.\nTarget: demons your side summoned with H6 Gating. Takes whole creatures from that stack, worth\nup to 360 + 36×hero's Attack Hit Points, to restore the source stack's losses\n(resurrected, they stay in your army after battle); the summoned demons are reduced accordingly\n(cannot be cast if the source stack has no losses)\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Seal of Power (H6)}\n\nH6 Memorial Shrine: Inferno Might ability, no Spellbook needed.\nTarget: demons your side summoned with H6 Gating. Takes whole creatures from that stack, worth\nup to 414 + 41×hero's Attack Hit Points, to restore the source stack's losses\n(resurrected, they stay in your army after battle); the summoned demons are reduced accordingly\n(cannot be cast if the source stack has no losses)\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Seal of Power (H6)}\n\nH6 Memorial Shrine: Inferno Might ability, no Spellbook needed.\nTarget: demons your side summoned with H6 Gating. Takes whole creatures from that stack, worth\nup to 414 + 41×hero's Attack Hit Points, to restore the source stack's losses\n(resurrected, they stay in your army after battle); the summoned demons are reduced accordingly\n(cannot be cast if the source stack has no losses)\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -355,22 +355,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Mark of Chaos (H6)}\n\nH6 Memorial Shrine · Inferno Might ability; no spellbook needed.\nThe next 5 attacks (retaliation included) against the target enemy are critical hits:\n+100% damage, with no Luck roll for these\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Mark of Chaos (H6)}\n\nH6 Memorial Shrine · Inferno Might ability; no spellbook needed.\nThe next 5 attacks (retaliation included) against the target enemy are critical hits:\n+100% damage, with no Luck roll for these\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Mark of Chaos (H6)}\n\nH6 Memorial Shrine · Inferno Might ability; no spellbook needed.\nThe next 5 attacks (retaliation included) against the target enemy are critical hits:\n+100% damage, with no Luck roll for these\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Mark of Chaos (H6)}\n\nH6 Memorial Shrine · Inferno Might ability; no spellbook needed.\nThe next 5 attacks (retaliation included) against the target enemy are critical hits:\n+100% damage, with no Luck roll for these\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Mark of Chaos (H6)}\n\nH6 Memorial Shrine · Inferno Might ability; no spellbook needed.\nThe next 5 attacks (retaliation included) against the target enemy are critical hits:\n+100% damage, with no Luck roll for these\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Mark of Chaos (H6)}\n\nH6 Memorial Shrine · Inferno Might ability; no spellbook needed.\nThe next 5 attacks (retaliation included) against the target enemy are critical hits:\n+100% damage, with no Luck roll for these\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Mark of Chaos (H6)}\n\nH6 Memorial Shrine · Inferno Might ability; no spellbook needed.\nThe next 5 attacks (retaliation included) against the target enemy are critical hits:\n+100% damage, with no Luck roll for these\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Mark of Chaos (H6)}\n\nH6 Memorial Shrine · Inferno Might ability; no spellbook needed.\nThe next 5 attacks (retaliation included) against the target enemy are critical hits:\n+100% damage, with no Luck roll for these\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -431,22 +431,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Destruction (H6)}\n\nH6 Memorial Shrine · Necropolis Might ability; no spellbook needed.\nTarget enemy Core or Elite stack (levels 1-6) dies entirely after 14 rounds\nunless the battle ends first\n-1 round per 10 hero Attack, minimum 3 rounds\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Destruction (H6)}\n\nH6 Memorial Shrine · Necropolis Might ability; no spellbook needed.\nTarget enemy Core or Elite stack (levels 1-6) dies entirely after 14 rounds\nunless the battle ends first\n-1 round per 10 hero Attack, minimum 3 rounds\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Destruction (H6)}\n\nH6 Memorial Shrine · Necropolis Might ability; no spellbook needed.\nTarget enemy Core or Elite stack (levels 1-6) dies entirely after 14 rounds\nunless the battle ends first\n-1 round per 10 hero Attack, minimum 3 rounds\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Destruction (H6)}\n\nH6 Memorial Shrine · Necropolis Might ability; no spellbook needed.\nTarget enemy Core or Elite stack (levels 1-6) dies entirely after 14 rounds\nunless the battle ends first\n-1 round per 10 hero Attack, minimum 3 rounds\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Destruction (H6)}\n\nH6 Memorial Shrine · Necropolis Might ability; no spellbook needed.\nTarget enemy Core or Elite stack (levels 1-6) dies entirely after 12 rounds\nunless the battle ends first\n-1 round per 10 hero Attack, minimum 3 rounds\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Destruction (H6)}\n\nH6 Memorial Shrine · Necropolis Might ability; no spellbook needed.\nTarget enemy Core or Elite stack (levels 1-6) dies entirely after 12 rounds\nunless the battle ends first\n-1 round per 10 hero Attack, minimum 3 rounds\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Destruction (H6)}\n\nH6 Memorial Shrine · Necropolis Might ability; no spellbook needed.\nTarget enemy Core or Elite stack (levels 1-6) dies entirely after 10 rounds\nunless the battle ends first\n-1 round per 10 hero Attack, minimum 3 rounds\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Destruction (H6)}\n\nH6 Memorial Shrine · Necropolis Might ability; no spellbook needed.\nTarget enemy Core or Elite stack (levels 1-6) dies entirely after 10 rounds\nunless the battle ends first\n-1 round per 10 hero Attack, minimum 3 rounds\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -499,22 +499,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Unfettered (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDispels negative spells that lower Speed, Morale, Attack or Damage from all your\ntroops (the whole spell is removed)\nCooldown: cannot be cast again for 3 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Unfettered (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDispels negative spells that lower Speed, Morale, Attack or Damage from all your\ntroops (the whole spell is removed)\nCooldown: cannot be cast again for 3 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Unfettered (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDispels negative spells that lower Speed, Morale, Attack or Damage from all your\ntroops (the whole spell is removed)\nCooldown: cannot be cast again for 3 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Unfettered (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDispels negative spells that lower Speed, Morale, Attack or Damage from all your\ntroops (the whole spell is removed)\nCooldown: cannot be cast again for 3 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Unfettered (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDispels negative spells that lower Speed, Morale, Attack or Damage from all your\ntroops (the whole spell is removed)\nCooldown: cannot be cast again for 3 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Unfettered (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDispels negative spells that lower Speed, Morale, Attack or Damage from all your\ntroops (the whole spell is removed)\nCooldown: cannot be cast again for 3 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Unfettered (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDispels negative spells that lower Speed, Morale, Attack or Damage from all your\ntroops (the whole spell is removed)\nCooldown: cannot be cast again for 3 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Unfettered (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDispels negative spells that lower Speed, Morale, Attack or Damage from all your\ntroops (the whole spell is removed)\nCooldown: cannot be cast again for 3 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -575,22 +575,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Might over Magic (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nFor 2 rounds, magic damage taken by all your troops is reduced by (your hero's Attack\n+ Defense - enemy hero's Defense) × 1.7%, max -80%\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Might over Magic (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nFor 2 rounds, magic damage taken by all your troops is reduced by (your hero's Attack\n+ Defense - enemy hero's Defense) × 1.7%, max -80%\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Might over Magic (H6)}\n\nH6 Memorial Shrine · Stronghold Might ability; no spellbook needed.\nFor 2 rounds, all allied stacks take -(own hero Attack\n+ Defense - enemy hero Defense) × 1.7% magic damage, max -80%\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Might over Magic (H6)}\n\nH6 Memorial Shrine · Stronghold Might ability; no spellbook needed.\nFor 2 rounds, all allied stacks take -(own hero Attack\n+ Defense - enemy hero Defense) × 1.7% magic damage, max -80%\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Might over Magic (H6)}\n\nH6 Memorial Shrine · Stronghold Might ability; no spellbook needed.\nFor 2 rounds, all allied stacks take -(own hero Attack\n+ Defense - enemy hero Defense) × 2.0% magic damage, max -80%\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Might over Magic (H6)}\n\nH6 Memorial Shrine · Stronghold Might ability; no spellbook needed.\nFor 2 rounds, all allied stacks take -(own hero Attack\n+ Defense - enemy hero Defense) × 2.0% magic damage, max -80%\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Might over Magic (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nFor 2 rounds, magic damage taken by all your troops is reduced by (your hero's Attack\n+ Defense - enemy hero's Defense) × 2.3%, max -80%\nCan be cast only once per battle.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Might over Magic (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nFor 2 rounds, magic damage taken by all your troops is reduced by (your hero's Attack\n+ Defense - enemy hero's Defense) × 2.3%, max -80%\nCan be cast only once per battle.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -645,22 +645,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Blood Fury (H6)}\n\nH6 Memorial Shrine · Stronghold Might ability; no spellbook needed.\nTarget allied H6 Stronghold stack: H6 Blood Rage level +2\n(max IV), duration +2 rounds (2 rounds if it had no Blood Rage)\nBlood Rage I-IV: Speed, Attack, extra retaliation, unretaliated attacks; see Blood Rage I-IV\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Blood Fury (H6)}\n\nH6 Memorial Shrine · Stronghold Might ability; no spellbook needed.\nTarget allied H6 Stronghold stack: H6 Blood Rage level +2\n(max IV), duration +2 rounds (2 rounds if it had no Blood Rage)\nBlood Rage I-IV: Speed, Attack, extra retaliation, unretaliated attacks; see Blood Rage I-IV\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Blood Fury (H6)}\n\nH6 Memorial Shrine · Stronghold Might ability; no spellbook needed.\nTarget allied H6 Stronghold stack: H6 Blood Rage level +2\n(max IV), duration +2 rounds (2 rounds if it had no Blood Rage)\nBlood Rage I-IV: Speed, Attack, extra retaliation, unretaliated attacks; see Blood Rage I-IV\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Blood Fury (H6)}\n\nH6 Memorial Shrine · Stronghold Might ability; no spellbook needed.\nTarget allied H6 Stronghold stack: H6 Blood Rage level +2\n(max IV), duration +2 rounds (2 rounds if it had no Blood Rage)\nBlood Rage I-IV: Speed, Attack, extra retaliation, unretaliated attacks; see Blood Rage I-IV\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Blood Fury (H6)}\n\nH6 Memorial Shrine · Stronghold Might ability; no spellbook needed.\nTarget allied H6 Stronghold stack: H6 Blood Rage level +2\n(max IV), duration +2 rounds (2 rounds if it had no Blood Rage)\nBlood Rage I-IV: Speed, Attack, extra retaliation, unretaliated attacks; see Blood Rage I-IV\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Blood Fury (H6)}\n\nH6 Memorial Shrine · Stronghold Might ability; no spellbook needed.\nTarget allied H6 Stronghold stack: H6 Blood Rage level +2\n(max IV), duration +2 rounds (2 rounds if it had no Blood Rage)\nBlood Rage I-IV: Speed, Attack, extra retaliation, unretaliated attacks; see Blood Rage I-IV\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Blood Fury (H6)}\n\nH6 Memorial Shrine · Stronghold Might ability; no spellbook needed.\nTarget allied H6 Stronghold stack: H6 Blood Rage level +2\n(max IV), duration +2 rounds (2 rounds if it had no Blood Rage)\nBlood Rage I-IV: Speed, Attack, extra retaliation, unretaliated attacks; see Blood Rage I-IV\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Blood Fury (H6)}\n\nH6 Memorial Shrine · Stronghold Might ability; no spellbook needed.\nTarget allied H6 Stronghold stack: H6 Blood Rage level +2\n(max IV), duration +2 rounds (2 rounds if it had no Blood Rage)\nBlood Rage I-IV: Speed, Attack, extra retaliation, unretaliated attacks; see Blood Rage I-IV\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -720,22 +720,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Power of the Horde (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDeals physical damage to the target enemy stack = current total Hit Points of all your troops\n× 4.5% (ignores Magic Resistance and immunities)\nCooldown: cannot be cast again for 3 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Power of the Horde (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDeals physical damage to the target enemy stack = current total Hit Points of all your troops\n× 4.5% (ignores Magic Resistance and immunities)\nCooldown: cannot be cast again for 3 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Power of the Horde (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDeals physical damage to the target enemy stack = current total Hit Points of all your troops\n× 4.5% (ignores Magic Resistance and immunities)\nCooldown: cannot be cast again for 3 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Power of the Horde (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDeals physical damage to the target enemy stack = current total Hit Points of all your troops\n× 4.5% (ignores Magic Resistance and immunities)\nCooldown: cannot be cast again for 3 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Power of the Horde (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDeals physical damage to the target enemy stack = current total Hit Points of all your troops\n× 5.0% (ignores Magic Resistance and immunities)\nCooldown: cannot be cast again for 3 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Power of the Horde (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDeals physical damage to the target enemy stack = current total Hit Points of all your troops\n× 5.0% (ignores Magic Resistance and immunities)\nCooldown: cannot be cast again for 3 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Power of the Horde (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDeals physical damage to the target enemy stack = current total Hit Points of all your troops\n× 5.9% (ignores Magic Resistance and immunities)\nCooldown: cannot be cast again for 3 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Power of the Horde (H6)}\n\nH6 Memorial Shrine: Stronghold Might ability, no Spellbook needed.\nDeals physical damage to the target enemy stack = current total Hit Points of all your troops\n× 5.9% (ignores Magic Resistance and immunities)\nCooldown: cannot be cast again for 3 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -789,22 +789,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Feign Death (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nMarks an allied stack: it takes no damage from the first attack,\nthen falls and leaves the battlefield, rising at the start of the next round\nwith +4 Speed until it acts;\nit rises at once if all other allied stacks die\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Feign Death (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nMarks an allied stack: it takes no damage from the first attack,\nthen falls and leaves the battlefield, rising at the start of the next round\nwith +4 Speed until it acts;\nit rises at once if all other allied stacks die\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Feign Death (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nMarks an allied stack: it takes no damage from the first attack,\nthen falls and leaves the battlefield, rising at the start of the next round\nwith +4 Speed until it acts;\nit rises at once if all other allied stacks die\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Feign Death (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nMarks an allied stack: it takes no damage from the first attack,\nthen falls and leaves the battlefield, rising at the start of the next round\nwith +4 Speed until it acts;\nit rises at once if all other allied stacks die\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Feign Death (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nMarks an allied stack: it takes no damage from the first attack,\nthen falls and leaves the battlefield, rising at the start of the next round\nwith +4 Speed until it acts;\nit rises at once if all other allied stacks die\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Feign Death (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nMarks an allied stack: it takes no damage from the first attack,\nthen falls and leaves the battlefield, rising at the start of the next round\nwith +4 Speed until it acts;\nit rises at once if all other allied stacks die\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Feign Death (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nMarks an allied stack: it takes no damage from the first attack,\nthen falls and leaves the battlefield, rising at the start of the next round\nwith +4 Speed until it acts;\nit rises at once if all other allied stacks die\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Feign Death (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nMarks an allied stack: it takes no damage from the first attack,\nthen falls and leaves the battlefield, rising at the start of the next round\nwith +4 Speed until it acts;\nit rises at once if all other allied stacks die\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -858,22 +858,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Diversion (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nPlaces a Shadowsteel Lure on an empty hex (2 Hit Points, gone next round);\nenemies within one hex of the lure are drawn to it and lose their next action\n(Mind-immune stacks are unaffected)\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Diversion (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nPlaces a Shadowsteel Lure on an empty hex (2 Hit Points, gone next round);\nenemies within one hex of the lure are drawn to it and lose their next action\n(Mind-immune stacks are unaffected)\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Diversion (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nPlaces a Shadowsteel Lure on an empty hex (2 Hit Points, gone next round);\nenemies within one hex of the lure are drawn to it and lose their next action\n(Mind-immune stacks are unaffected)\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Diversion (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nPlaces a Shadowsteel Lure on an empty hex (2 Hit Points, gone next round);\nenemies within one hex of the lure are drawn to it and lose their next action\n(Mind-immune stacks are unaffected)\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Diversion (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nPlaces a Shadowsteel Lure on an empty hex (2 Hit Points, gone next round);\nenemies within one hex of the lure are drawn to it and lose their next action\n(Mind-immune stacks are unaffected)\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Diversion (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nPlaces a Shadowsteel Lure on an empty hex (2 Hit Points, gone next round);\nenemies within one hex of the lure are drawn to it and lose their next action\n(Mind-immune stacks are unaffected)\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Diversion (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nPlaces a Shadowsteel Lure on an empty hex (2 Hit Points, gone next round);\nenemies within one hex of the lure are drawn to it and lose their next action\n(Mind-immune stacks are unaffected)\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Diversion (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nPlaces a Shadowsteel Lure on an empty hex (2 Hit Points, gone next round);\nenemies within one hex of the lure are drawn to it and lose their next action\n(Mind-immune stacks are unaffected)\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -928,22 +928,22 @@
 			"none": {
 				"cost": 22,
 				"power": 0,
-				"description": "{Stalking Shade (H6)}\n\nH6 Memorial Shrine: Dungeon Might ability, no Spellbook needed.\nPlaces an illusion next to the target friendly stack: 15% of the original's size,\ndeals almost no damage and does not retaliate; enemies adjacent to the illusion\ndeal -30% damage; the illusion vanishes when the original stack dies\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Stalking Shade (H6)}\n\nH6 Memorial Shrine: Dungeon Might ability, no Spellbook needed.\nPlaces an illusion next to the target friendly stack: 15% of the original's size,\ndeals almost no damage and does not retaliate; enemies adjacent to the illusion\ndeal -30% damage; the illusion vanishes when the original stack dies\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 22,
 				"power": 0,
-				"description": "{Basic Stalking Shade (H6)}\n\nH6 Memorial Shrine: Dungeon Might ability, no Spellbook needed.\nPlaces an illusion next to the target friendly stack: 15% of the original's size,\ndeals almost no damage and does not retaliate; enemies adjacent to the illusion\ndeal -30% damage; the illusion vanishes when the original stack dies\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Stalking Shade (H6)}\n\nH6 Memorial Shrine: Dungeon Might ability, no Spellbook needed.\nPlaces an illusion next to the target friendly stack: 15% of the original's size,\ndeals almost no damage and does not retaliate; enemies adjacent to the illusion\ndeal -30% damage; the illusion vanishes when the original stack dies\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 22,
 				"power": 0,
-				"description": "{Advanced Stalking Shade (H6)}\n\nH6 Memorial Shrine: Dungeon Might ability, no Spellbook needed.\nPlaces an illusion next to the target friendly stack: 15% of the original's size,\ndeals almost no damage and does not retaliate; enemies adjacent to the illusion\ndeal -30% damage; the illusion vanishes when the original stack dies\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Stalking Shade (H6)}\n\nH6 Memorial Shrine: Dungeon Might ability, no Spellbook needed.\nPlaces an illusion next to the target friendly stack: 15% of the original's size,\ndeals almost no damage and does not retaliate; enemies adjacent to the illusion\ndeal -30% damage; the illusion vanishes when the original stack dies\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 22,
 				"power": 0,
-				"description": "{Expert Stalking Shade (H6)}\n\nH6 Memorial Shrine: Dungeon Might ability, no Spellbook needed.\nPlaces an illusion next to the target friendly stack: 15% of the original's size,\ndeals almost no damage and does not retaliate; enemies adjacent to the illusion\ndeal -30% damage; the illusion vanishes when the original stack dies\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Stalking Shade (H6)}\n\nH6 Memorial Shrine: Dungeon Might ability, no Spellbook needed.\nPlaces an illusion next to the target friendly stack: 15% of the original's size,\ndeals almost no damage and does not retaliate; enemies adjacent to the illusion\ndeal -30% damage; the illusion vanishes when the original stack dies\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	},
@@ -997,22 +997,22 @@
 			"none": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Dark Transfer (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nTarget allied stack acts next: if it has not acted this round, it acts\nright away; if it has, it acts first next round\n(movement range unchanged)\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Dark Transfer (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nTarget allied stack acts next: if it has not acted this round, it acts\nright away; if it has, it acts first next round\n(movement range unchanged)\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Basic Dark Transfer (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nTarget allied stack acts next: if it has not acted this round, it acts\nright away; if it has, it acts first next round\n(movement range unchanged)\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Basic Dark Transfer (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nTarget allied stack acts next: if it has not acted this round, it acts\nright away; if it has, it acts first next round\n(movement range unchanged)\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Advanced Dark Transfer (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nTarget allied stack acts next: if it has not acted this round, it acts\nright away; if it has, it acts first next round\n(movement range unchanged)\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Advanced Dark Transfer (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nTarget allied stack acts next: if it has not acted this round, it acts\nright away; if it has, it acts first next round\n(movement range unchanged)\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 0,
-				"description": "{Expert Dark Transfer (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nTarget allied stack acts next: if it has not acted this round, it acts\nright away; if it has, it acts first next round\n(movement range unchanged)\nCooldown: cannot be cast again for 4 rounds after casting.\nHero levels 1-9: tier 1; 10-19: tier 2; 20+: tier 3."
+				"description": "{Expert Dark Transfer (H6)}\n\nH6 Memorial Shrine · Dungeon Might ability; no spellbook needed.\nTarget allied stack acts next: if it has not acted this round, it acts\nright away; if it has, it acts first next round\n(movement range unchanged)\nCooldown: cannot be cast again for 4 rounds after casting.\nThe effect grows at hero levels 10 and 20."
 			}
 		}
 	}

@@ -520,8 +520,8 @@
 	},
 	"h6InfernoHellhound": {
 		"name": {
-			"singular": "Hellhound",
-			"plural": "Hellhounds"
+			"singular": "Hellhound (H6)",
+			"plural": "Hellhounds (H6)"
 		},
 		"description": "Hellhounds are servants of the Demon Lord of Greed, one of the six Demon Lords. They are fire-breathing two-headed mastiffs, larger, faster and fiercer than sabretooth tigers and Dire Wolves.",
 		"faction": "inferno",
@@ -1056,8 +1056,8 @@
 	},
 	"h6InfernoSuccubus": {
 		"name": {
-			"singular": "Temptress",
-			"plural": "Temptresses"
+			"singular": "Temptress (H6)",
+			"plural": "Temptresses (H6)"
 		},
 		"description": "Some of Asha's children (humans, elves, dwarves and others) pledge themselves to Urgash and the Demon Lords of Sheogh; after death the men are reborn as incubi and the women as Temptresses. Reborn as demon cultists, they hold a fairly high and unusual place in the demonic hierarchy. Yet although their wisdom, loyalty and power should be enough to earn them rank, many demon cultists end up as lowly incubi and Temptresses (as servants, sex slaves and the like). Because of their origins they usually serve as spies, infiltrators and diplomats, so they excel at illusion, enthrallment and shapeshifting. As beautiful and charming as angels, their sensual, physical allure lets them sway beings of weaker will. In the rise of any demon cult, incubi and Temptresses are bound to appear.",
 		"faction": "inferno",
@@ -1356,8 +1356,8 @@
 	},
 	"h6InfernoLilim": {
 		"name": {
-			"singular": "Lilim",
-			"plural": "Lilim"
+			"singular": "Lilim (H6)",
+			"plural": "Lilim (H6)"
 		},
 		"description": "The Lilim is a Temptress especially skilled in battle, and much sought after by every army of Sheogh. She uses the power of seduction to disarm her foes, which makes fighting her very hard. The Lilim sees battle as a passionate prelude to death. She is often seen kissing dying enemies as the light slowly fades from their eyes, leaving only infatuation behind.",
 		"faction": "inferno",
@@ -1691,8 +1691,8 @@
 	},
 	"h6InfernoBreeder": {
 		"name": {
-			"singular": "Breeder",
-			"plural": "Breeders"
+			"singular": "Breeder (H6)",
+			"plural": "Breeders (H6)"
 		},
 		"description": "Breeders are what Urgash got when he tried to create bodies infused with part of his own primal desires: among them the desire to devour magic, and the desire to drown Ashan in a tide of creatures loyal to the Lord of Chaos. Ruled over by Ur-Akkil, Demon Lord of Proliferation, the Breeder is a bloated creature whose huge, pulsing body never stops giving birth to Devil Spawn. The Spawn she bears spurt out of the many holes that open and close all over her body. Though this demon can barely move, she twitches and writhes constantly, driven by her endless urge to breed. This urge to give birth consumes her and tries to burst out of her body, and most of her energy must go into holding back her own mutations. Sometimes she eats the Spawn she has borne; the magic she devours is used to make herself fertile, to feed herself and to hold back the hideous deformities caused by her endless breeding.",
 		"faction": "inferno",
@@ -2896,8 +2896,8 @@
 	},
 	"h6InfernoJuggernaut": {
 		"name": {
-			"singular": "Rampager",
-			"plural": "Rampagers"
+			"singular": "Rampager (H6)",
+			"plural": "Rampagers (H6)"
 		},
 		"description": "Rampagers are servants of the Demon Lord of Destruction. They are easy to recognize by their huge horns and their fists and feet covered in basalt. They charge madly (sometimes even blindly) into the enemy ranks, goring foes on their horns, crushing them with their huge arms or trampling them to pulp. When needed, they can also serve as battering rams.",
 		"faction": "inferno",
@@ -3205,8 +3205,8 @@
 	},
 	"h6InfernoRavager": {
 		"name": {
-			"singular": "Ravager",
-			"plural": "Ravagers"
+			"singular": "Ravager (H6)",
+			"plural": "Ravagers (H6)"
 		},
 		"description": "No one would ever mistake a Ravager for a Rampager. When it appears on the battlefield it at once becomes the focus of every enemy. The crushing omen of destruction it brings has more than once driven an enemy commander to throw everything he had at the Ravager. It is hard to call such a decision rash in the heat of battle, for this creature is one of the mightiest and most destructive forces of the sulfur fields of Sheogh.",
 		"faction": "inferno",

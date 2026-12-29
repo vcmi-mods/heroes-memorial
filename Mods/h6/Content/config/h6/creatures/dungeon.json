@@ -2,8 +2,8 @@
 {
 	"h6DungeonAssassin": {
 		"name": {
-			"singular": "Assassin",
-			"plural": "Assassins"
+			"singular": "Assassin (H6)",
+			"plural": "Assassins (H6)"
 		},
 		"description": "Assassins are the shadows of Malassa. Just as wood elves are hard to spot in the forest, Assassins are all but invisible in the Underworld. They reveal themselves only at the instant they strike. Assassins usually dress in dark clothes, and their favored weapons are a pair of sharp, serrated daggers.",
 		"faction": "dungeon",
@@ -288,8 +288,8 @@
 	},
 	"h6DungeonShade": {
 		"name": {
-			"singular": "Shade",
-			"plural": "Shades"
+			"singular": "Shade (H6)",
+			"plural": "Shades (H6)"
 		},
 		"description": "Shades are elite assassins, strengthened by many enchantments tied to the powers of darkness. Their daggers carry a mysterious nerve poison that slowly eats away at the victim's life.",
 		"faction": "dungeon",
@@ -586,8 +586,8 @@
 	},
 	"h6DungeonStalker": {
 		"name": {
-			"singular": "Pursuer",
-			"plural": "Pursuers"
+			"singular": "Pursuer (H6)",
+			"plural": "Pursuers (H6)"
 		},
 		"description": "Pursuers are typical dark elves, their words as smooth as silk soaked in poisoned perfume. Pursuers fear nothing and are deeply feared, not for their long speeches but for their swift deeds. On the battlefields of the Underworld, traditional elven bows are very limited, so the dark elves developed a new weapon designed for tunnel fighting: the chakram. This exotic disc is very deadly at short range and can strike several targets at once.",
 		"faction": "dungeon",
@@ -1129,8 +1129,8 @@
 	},
 	"h6DungeonShadowLurker": {
 		"name": {
-			"singular": "Shadow Lurker",
-			"plural": "Shadow Lurkers"
+			"singular": "Shadow Lurker (H6)",
+			"plural": "Shadow Lurkers (H6)"
 		},
 		"description": "The Shadow Lurker is a kind of dark spirit. It looks like a floating ball of shadow with a single flickering purple eye in the middle, surrounded by eyestalks like tentacles, each tipped with a smaller eye. These creatures are said to be born under Malassa's dark wings; once separated from their mother, they begin to roam the Underworld. Those unlucky enough to see them find their own worst nightmares in that unblinking eye.",
 		"faction": "dungeon",
@@ -1996,8 +1996,8 @@
 	},
 	"h6DungeonScorpicore": {
 		"name": {
-			"singular": "Scorpicore",
-			"plural": "Scorpicores"
+			"singular": "Scorpicore (H6)",
+			"plural": "Scorpicores (H6)"
 		},
 		"description": "Scorpicores are a new breed of Stingtail Lion, attuned to dark magic, found by the dark elves at confluences of dragon-blood crystal in the Underworld. This makes them more powerful, and more willing to obey their masters.",
 		"faction": "dungeon",
@@ -2262,8 +2262,8 @@
 	},
 	"h6DungeonFaceless": {
 		"name": {
-			"singular": "Faceless",
-			"plural": "Faceless"
+			"singular": "Faceless (H6)",
+			"plural": "Faceless (H6)"
 		},
 		"description": "The Faceless are the children of Malassa, masters of espionage, intelligence and covert action. Of all the followers of the Dragon Gods, the Faceless are the most mysterious and unknown. The little that ordinary people hear of them is that they usually hide in shadow and mystery. Most people know them only as a flickering image glimpsed from the corner of the eye, something half-familiar, or the feeling of being watched... The Faceless walk in the shadows: they step into one shadow and come out of another. The Faceless need no words; they speak to one another by telepathy. They are seldom trusted by their allies, and always feared by their enemies.",
 		"faction": "dungeon",
@@ -2791,8 +2791,8 @@
 	},
 	"h6DungeonMinotaur": {
 		"name": {
-			"singular": "Taurian",
-			"plural": "Taurians"
+			"singular": "Taurian (H6)",
+			"plural": "Taurians (H6)"
 		},
 		"description": "Like the Harpies and Centaurs, the Taurians are beast-men created by the mages of the Seven Cities in 512 YSD. Half man, half bull, they were first designed as shock infantry to fight alongside the Centaur cavalry.",
 		"faction": "dungeon",
@@ -3278,8 +3278,8 @@
 	},
 	"h6DungeonShadowDragon": {
 		"name": {
-			"singular": "Shade Dragon",
-			"plural": "Shade Dragons"
+			"singular": "Shade Dragon (H6)",
+			"plural": "Shade Dragons (H6)"
 		},
 		"description": "Shade Dragons are avatars of Malassa, the Dragon God of Darkness. They take the form of onyx dragons with purple orbs set in their wings: the Eyes of Malassa, which can see every shadow, whether real shadows or what they stand for. The Shadow Lurkers are said to be born from these glowing orbs. When an angry Shade Dragon spreads its wings, the countless eyes bewilder its enemies and summon the most terrible nightmares to destroy their minds. When deadlier means are needed, Shade Dragons also use the strength of their bodies and their withering breath to burn away their enemies' lives, slowly but surely.",
 		"faction": "dungeon",
@@ -3579,8 +3579,8 @@
 	},
 	"h6DungeonBlackDragon": {
 		"name": {
-			"singular": "Black Dragon",
-			"plural": "Black Dragons"
+			"singular": "Black Dragon (H6)",
+			"plural": "Black Dragons (H6)"
 		},
 		"description": "The final evolution of the Shade Dragon is the legendary Black Dragon. On its wings, the Eyes of Malassa are replaced by intricate patterns of fading light, like galaxies being swallowed by the endless dark of space.",
 		"faction": "dungeon",

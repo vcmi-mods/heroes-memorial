@@ -219,7 +219,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Battle Rage}\nAfter taking damage: +${attack} Attack and +${initiative} Initiative for ${turns} rounds."
+		"description": "{Battle Rage}\nAfter taking damage: +${attack} Attack and +${initiative}0% Speed for ${turns} rounds."
 	},
 	"h5BattleFrenzy": {
 		"implements": "battleEvent",
@@ -231,7 +231,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Battle Frenzy}\nEach retaliation deals ${val}% of the previous retaliation's damage."
+		"description": "{Battle Frenzy}\nEach retaliation deals ${val}% of the previous retaliation's damage, adding up over the whole battle."
 	},
 	"h5FierceRetaliation": {
 		"implements": "battleEvent",
@@ -298,7 +298,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Soul Stealer}\nEach attack or retaliation kills at least ${val} enemy units."
+		"description": "{Soul Stealer}\nEach attack or retaliation kills at least ${val} enemy units, except commanders."
 	},
 	"h5DeadlyStrike": {
 		"implements": "battleEvent",

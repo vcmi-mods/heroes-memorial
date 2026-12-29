@@ -1,1 +1,19 @@
-{"basepath": "h4/fx/lightning/", "sequences": [{"group": 0, "frames": ["00.png", "01.png", "02.png", "03.png"]}]}
+{
+	"basepath": "h4/fx/lightning/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"00.png",
+				"01.png",
+				"02.png",
+				"03.png",
+				"03_fade1.png",
+				"03_fade2.png",
+				"03_fade3.png",
+				"03_fade4.png",
+				"03_fade5.png"
+			]
+		}
+	]
+}

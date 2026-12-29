@@ -4,7 +4,7 @@
 			"singular": "Bandit",
 			"plural": "Bandits"
 		},
-		"description": "Bandits are hard to spot on the adventure map; only skilled scouts can find them.",
+		"description": "Bandits lurk by the roads and rob lone travelers.",
 		"faction": "dungeon",
 		"level": 1,
 		"cost": {
@@ -955,7 +955,7 @@
 			},
 			"fireResistance": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
-				"description": "{Fire Resistance}\nImmune to Fire magic,\nhalf damage from fire attacks",
+				"description": "{Fire Resistance}\nImmune to Fire magic; H4 Efreet, Fire\nElementals, Phoenixes deal it half damage",
 				"subtype": "spellSchool.fire"
 			},
 			"fireShield": {

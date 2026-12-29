@@ -47,7 +47,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Shield Bash}\nMelee may stun: no\nretaliation, ATB reset"
+				"description": "{Shield Bash}\nMelee, about 30%: no retaliation,\nloses its turn if still due\n(likelier with more total health)"
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
@@ -286,7 +286,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Mark of Fire}\nMay make target take 2x\nFire spell dmg, 2 rounds"
+				"description": "{Mark of Fire}\nAbout 20%: target takes 2x\nFire spell dmg, 2 rounds\n(likelier with more total health)"
 			},
 			"cast_h5AbDeflectArrows": {
 				"type": "SPELLCASTER",
@@ -1792,7 +1792,7 @@
 					"morale": 1,
 					"health": 10
 				},
-				"description": "{Bear Roar}\nMay scare target, nearby\nfoes; +1 Morale, +10% HP"
+				"description": "{Bear Roar}\nAbout 20%: scares target and\nnear foes; +1 Morale, +10% HP\n(likelier with more total health)"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2012,7 +2012,7 @@
 			"singular": "Spearwielder",
 			"plural": "Spearwielders"
 		},
-		"description": "Spearwielders, Skirmishers and Harpooners are the level 2 units of the Heroes V Fortress (merged into Bulwark). All of them can shoot. Spearwielders have {Wound} (a chance to give the target -40% Speed for 2 rounds). Skirmishers also have {No Melee Penalty} and {Wound} (a chance to give the target -40% Speed for 2 rounds). Harpooners are also immune to {Armor Break} and have {Armored} (unaffected by any spell or effect that lowers Defense) and {Harpoon Strike} (damages the enemy it hits and pulls it one hex closer).\n\nSpearwielders are the trump card of the dwarven forces. Their powerful strikes and skill with double-bladed spears give them a chance to reduce the target's Speed and Initiative.\n\nSee also {Skirmisher}, {Harpooner}.",
+		"description": "Spearwielders, Skirmishers and Harpooners are the level 2 units of the Heroes V Fortress (merged into Bulwark). All of them can shoot. Spearwielders have {Wound} (a chance to give the target -40% Speed for 2 rounds). Skirmishers also have {No Melee Penalty} and {Wound} (a chance to give the target -40% Speed for 2 rounds). Harpooners are also immune to {Armor Break} and have {Armored} (unaffected by any spell or effect that lowers Defense) and {Harpoon Strike} (damages the enemy it hits and pulls it one hex closer).\n\nSpearwielders are the trump card of the dwarven forces. Their powerful strikes and skill with double-bladed spears give them a chance to reduce the target's Speed.\n\nSee also {Skirmisher}, {Harpooner}.",
 		"faction": "highlands-town.04modern:highlands",
 		"level": 2,
 		"cost": {
@@ -2049,7 +2049,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Wound}\nMay reduce target Speed\nby 40% for 2 rounds"
+				"description": "{Wound}\nAbout 15%: target Speed\n-40% for 2 rounds\n(likelier with more total health)"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2278,7 +2278,7 @@
 			"singular": "Skirmisher",
 			"plural": "Skirmishers"
 		},
-		"description": "Spearwielders, Skirmishers and Harpooners are the level 2 units of the Heroes V Fortress (merged into Bulwark). All of them can shoot. Spearwielders have {Wound} (a chance to give the target -40% Speed for 2 rounds). Skirmishers also have {No Melee Penalty} and {Wound} (a chance to give the target -40% Speed for 2 rounds). Harpooners are also immune to {Armor Break} and have {Armored} (unaffected by any spell or effect that lowers Defense) and {Harpoon Strike} (damages the enemy it hits and pulls it one hex closer).\n\nSpearwielders who master the art of throwing their weapons become Skirmishers. When they attack enemies from a distance, they can reduce the enemy's Speed and Initiative. They keep the same close-combat ability as Spearwielders but suffer no melee penalty.\n\nSee also {Spearwielder}, {Harpooner}.",
+		"description": "Spearwielders, Skirmishers and Harpooners are the level 2 units of the Heroes V Fortress (merged into Bulwark). All of them can shoot. Spearwielders have {Wound} (a chance to give the target -40% Speed for 2 rounds). Skirmishers also have {No Melee Penalty} and {Wound} (a chance to give the target -40% Speed for 2 rounds). Harpooners are also immune to {Armor Break} and have {Armored} (unaffected by any spell or effect that lowers Defense) and {Harpoon Strike} (damages the enemy it hits and pulls it one hex closer).\n\nSpearwielders who master the art of throwing their weapons become Skirmishers. When they attack enemies from a distance, they can reduce the enemy's Speed. They keep the same close-combat ability as Spearwielders but suffer no melee penalty.\n\nSee also {Spearwielder}, {Harpooner}.",
 		"faction": "highlands-town.04modern:highlands",
 		"level": 2,
 		"cost": {
@@ -2319,7 +2319,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Wound}\nMay reduce target Speed\nby 40% for 2 rounds"
+				"description": "{Wound}\nAbout 15%: target Speed\n-40% for 2 rounds\n(likelier with more total health)"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2992,7 +2992,7 @@
 			"singular": "Blackbear Rider",
 			"plural": "Blackbear Riders"
 		},
-		"description": "Bear Riders, Blackbear Riders and Whitebear Riders are the level 3 units of the Heroes V Fortress (merged into Bulwark). All of them have {Enrage} (Attack increases when an allied stack is destroyed). Blackbear Riders are also immune to {Armor Break} and have {Armored} (unaffected by any spell or effect that lowers Defense) and {Paw Strike} (a chance to knock the target back 1 hex and reset its ATB to 0). Whitebear Riders also have {Bear Roar} (a chance to drive off the target and adjacent enemies in fear; on success, +1 Morale and +10% Hit Points).\n\nBlackbear Riders are the elite of the dwarven cavalry. These mighty black bears wear heavy armor and gain greater stamina through rigorous training. What is more, the black bears can fly into a rage and swipe at enemies with their sharp claws, knocking them off balance and lowering their Initiative.\n\nSee also {Bear Rider}, {Whitebear Rider}.",
+		"description": "Bear Riders, Blackbear Riders and Whitebear Riders are the level 3 units of the Heroes V Fortress (merged into Bulwark). All of them have {Enrage} (Attack increases when an allied stack is destroyed). Blackbear Riders are also immune to {Armor Break} and have {Armored} (unaffected by any spell or effect that lowers Defense) and {Paw Strike} (a chance to knock the target back 1 hex and reset its ATB to 0). Whitebear Riders also have {Bear Roar} (a chance to drive off the target and adjacent enemies in fear; on success, +1 Morale and +10% Hit Points).\n\nBlackbear Riders are the elite of the dwarven cavalry. These mighty black bears wear heavy armor and gain greater stamina through rigorous training. What is more, the black bears can fly into a rage and swipe at enemies with their sharp claws, knocking them off balance and leaving them no time to act.\n\nSee also {Bear Rider}, {Whitebear Rider}.",
 		"faction": "highlands-town.04modern:highlands",
 		"level": 3,
 		"cost": {
@@ -3055,7 +3055,7 @@
 					"ranged": false,
 					"perCell": true
 				},
-				"description": "{Paw Strike}\nMay knock target back\n1 hex, ATB reset"
+				"description": "{Paw Strike}\nAfter moving: about 10% per hex\n(up to 4) to push target 1 hex;\nit loses its turn if still due"
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4089,7 +4089,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Mark of Fire}\nMay make target take 2x\nFire spell dmg, 2 rounds"
+				"description": "{Mark of Fire}\nAbout 20%: target takes 2x\nFire spell dmg, 2 rounds\n(likelier with more total health)"
 			},
 			"h5CrossAttack": {
 				"type": "SPELL_LIKE_ATTACK",
@@ -4786,7 +4786,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Mark of Fire}\nMay make target take 2x\nFire spell dmg, 2 rounds"
+				"description": "{Mark of Fire}\nAbout 20%: target takes 2x\nFire spell dmg, 2 rounds\n(likelier with more total health)"
 			},
 			"cast_h5AbDeflectArrows": {
 				"type": "SPELLCASTER",
@@ -5690,7 +5690,7 @@
 					"length": 5
 				},
 				"icon": "h5/abilities/h5Flamewave",
-				"description": "{Flamewave}\nMelee may unleash a wave:\nrow N of 5 behind takes 1/N"
+				"description": "{Flamewave}\nMelee, about 40%: fire wave,\nrow N of 5 behind takes 1/N\n(likelier with more total health)"
 			},
 			"cast_h5AbFlamestrike": {
 				"type": "SPELLCASTER",

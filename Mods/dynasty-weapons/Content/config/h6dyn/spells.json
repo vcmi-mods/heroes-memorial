@@ -1199,22 +1199,22 @@
 			"none": {
 				"cost": 0,
 				"power": 100,
-				"description": "{Life Drain (H6)}\n\nActive skill of Souldrinker, once per battle, needs no Spell Book and costs no Spell Points.\nDeals 100 + 10×Spell Power damage to one enemy stack, and each wounded friendly stack recovers as many Hit Points."
+				"description": "{Life Drain (H6)}\n\nActive skill of Souldrinker, once per battle, needs no Spell Book and costs no Spell Points.\nDeals 100 + 10×Spell Power damage to one enemy stack, and each wounded friendly stack recovers as many Hit Points (can revive)."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 100,
-				"description": "{Life Drain (H6)}\n\nActive skill of Souldrinker, once per battle, needs no Spell Book and costs no Spell Points.\nDeals 100 + 10×Spell Power damage to one enemy stack, and each wounded friendly stack recovers as many Hit Points."
+				"description": "{Life Drain (H6)}\n\nActive skill of Souldrinker, once per battle, needs no Spell Book and costs no Spell Points.\nDeals 100 + 10×Spell Power damage to one enemy stack, and each wounded friendly stack recovers as many Hit Points (can revive)."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 100,
-				"description": "{Life Drain (H6)}\n\nActive skill of Souldrinker, once per battle, needs no Spell Book and costs no Spell Points.\nDeals 100 + 10×Spell Power damage to one enemy stack, and each wounded friendly stack recovers as many Hit Points."
+				"description": "{Life Drain (H6)}\n\nActive skill of Souldrinker, once per battle, needs no Spell Book and costs no Spell Points.\nDeals 100 + 10×Spell Power damage to one enemy stack, and each wounded friendly stack recovers as many Hit Points (can revive)."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 100,
-				"description": "{Life Drain (H6)}\n\nActive skill of Souldrinker, once per battle, needs no Spell Book and costs no Spell Points.\nDeals 100 + 10×Spell Power damage to one enemy stack, and each wounded friendly stack recovers as many Hit Points."
+				"description": "{Life Drain (H6)}\n\nActive skill of Souldrinker, once per battle, needs no Spell Book and costs no Spell Points.\nDeals 100 + 10×Spell Power damage to one enemy stack, and each wounded friendly stack recovers as many Hit Points (can revive)."
 			}
 		}
 	},
@@ -1940,22 +1940,22 @@
 			"none": {
 				"cost": 0,
 				"power": 79,
-				"description": "{Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points."
+				"description": "{Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points (can resurrect, permanent)."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 79,
-				"description": "{Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points."
+				"description": "{Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points (can resurrect, permanent)."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 79,
-				"description": "{Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points."
+				"description": "{Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points (can resurrect, permanent)."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 79,
-				"description": "{Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points."
+				"description": "{Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points (can resurrect, permanent)."
 			}
 		}
 	},
@@ -2026,22 +2026,22 @@
 			"none": {
 				"cost": 0,
 				"power": 79,
-				"description": "{Greater Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points; enemy troops in the area are Charmed and skip their next action, which ends when they are attacked (they retaliate as usual). Mind-immune troops (including Undead, Unliving and Mechanical), Commanders, War Machines and Capital Guardians cannot be Charmed."
+				"description": "{Greater Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points (can resurrect, permanent); enemy troops in the area are Charmed and skip their next action, which ends when they are attacked (they retaliate as usual). Mind-immune troops (including Undead, Unliving and Mechanical), Commanders, War Machines and Capital Guardians cannot be Charmed."
 			},
 			"basic": {
 				"cost": 0,
 				"power": 79,
-				"description": "{Greater Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points; enemy troops in the area are Charmed and skip their next action, which ends when they are attacked (they retaliate as usual). Mind-immune troops (including Undead, Unliving and Mechanical), Commanders, War Machines and Capital Guardians cannot be Charmed."
+				"description": "{Greater Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points (can resurrect, permanent); enemy troops in the area are Charmed and skip their next action, which ends when they are attacked (they retaliate as usual). Mind-immune troops (including Undead, Unliving and Mechanical), Commanders, War Machines and Capital Guardians cannot be Charmed."
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 79,
-				"description": "{Greater Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points; enemy troops in the area are Charmed and skip their next action, which ends when they are attacked (they retaliate as usual). Mind-immune troops (including Undead, Unliving and Mechanical), Commanders, War Machines and Capital Guardians cannot be Charmed."
+				"description": "{Greater Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points (can resurrect, permanent); enemy troops in the area are Charmed and skip their next action, which ends when they are attacked (they retaliate as usual). Mind-immune troops (including Undead, Unliving and Mechanical), Commanders, War Machines and Capital Guardians cannot be Charmed."
 			},
 			"expert": {
 				"cost": 0,
 				"power": 79,
-				"description": "{Greater Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points; enemy troops in the area are Charmed and skip their next action, which ends when they are attacked (they retaliate as usual). Mind-immune troops (including Undead, Unliving and Mechanical), Commanders, War Machines and Capital Guardians cannot be Charmed."
+				"description": "{Greater Sephiel's Voice (H6)}\n\nActive skill of Heartrending Song, once per battle, needs no Spell Book and costs no Spell Points.\nFriendly troops in the target area (the center and one ring around it) recover 79 + 8×Spell Power Hit Points (can resurrect, permanent); enemy troops in the area are Charmed and skip their next action, which ends when they are attacked (they retaliate as usual). Mind-immune troops (including Undead, Unliving and Mechanical), Commanders, War Machines and Capital Guardians cannot be Charmed."
 			}
 		}
 	},

@@ -17,7 +17,7 @@ M.LEVEL = "h7WfLevel" -- On G: level
 M.PREFIX = "h7Warfare" -- Creature id = h7Warfare + the short name in the table below
 
 -- Faction ids (the smithy records them on the hero by hero class: stacking h7WfFaction, value 1-7)
-M.FACTIONS = { "castle", "tower", "necropolis", "stronghold", "rampart", "dungeon", "bastille", "inferno", "sanctuary", "conflux" }
+M.FACTIONS = { "castle", "tower", "necropolis", "stronghold", "rampart", "dungeon", "bastille", "inferno", "sanctuary", "conflux", "cove" }
 
 -- Original machine -> slot
 M.SLOT_OF = { ballista = "ballista", firstAidTent = "tent", catapult = "catapult", ammoCart = "cart" }
@@ -36,6 +36,7 @@ M.UNITS = {
 	inferno = { ballista = "Breeder", tent = "Akuma", catapult = "HellfireBloater" },
 	sanctuary = { ballista = "Anemone", catapult = "SeaSerpent" },
 	conflux = { cart = "Magnifier", catapult = "GreaterEarthElemental" },
+	cove = { cart = "PirateCannon", catapult = "HavenCatapult" },
 }
 -- Those replaced by another creature at level 5 (the Sister resurrects at level 5, siege units get 1 more shot); other level 5 effects are decided by the skill scripts by level
 M.LV5 = { HealingSister = "HealingSister5", HavenCatapult = "HavenCatapult5", GreatPyramid = "GreatPyramid5",
@@ -46,6 +47,7 @@ M.LV5 = { HealingSister = "HealingSister5", HavenCatapult = "HavenCatapult5", Gr
 -- Differences of levels 3-5 from level 2 (creature config): health, Attack, Defense, minimum / maximum damage per creature (section 7 of the data sheet)
 M.DELTA = {
 	HavenBallista = { [3] = { hp = 83, att = 8, def = 15, dmin = 1, dmax = 1 }, [4] = { hp = 166, att = 16, def = 22, dmin = 1, dmax = 1 }, [5] = { hp = 291, att = 25, def = 36, dmin = 2, dmax = 3 } },
+	PirateCannon = { [3] = { hp = 83, att = 8, def = 15, dmin = 1, dmax = 1 }, [4] = { hp = 166, att = 16, def = 22, dmin = 1, dmax = 1 }, [5] = { hp = 291, att = 25, def = 36, dmin = 2, dmax = 3 } },
 	SylvanBallista = { [3] = { hp = 83, att = 8, def = 7, dmin = 0, dmax = 1 }, [4] = { hp = 167, att = 16, def = 15, dmin = 0, dmax = 1 }, [5] = { hp = 250, att = 25, def = 22, dmin = 1, dmax = 2 } },
 	DwarvenBallista = { [3] = { hp = 84, att = 8, def = 15, dmin = 0, dmax = 1 }, [4] = { hp = 167, att = 16, def = 22, dmin = 0, dmax = 1 }, [5] = { hp = 334, att = 25, def = 36, dmin = 1, dmax = 2 } },
 	SmallPyramid = { [3] = { hp = 83, att = 8, def = 7, dmin = 1, dmax = 1 }, [4] = { hp = 167, att = 16, def = 15, dmin = 1, dmax = 1 }, [5] = { hp = 333, att = 25, def = 22, dmin = 2, dmax = 3 } },
@@ -96,7 +98,7 @@ M.SKILL = {
 
 -- Ranged ones: damage as the original Ballista x (hero Attack + K), K see M.ballistaK (5 with the HotA balance in the pack)
 M.RANGED = { HavenBallista = true, SylvanBallista = true, DwarvenBallista = true, SmallPyramid = true, ShadowLurker = true, Breeder = true, Anemone = true,
-	Namtaru = true, Dreamwalker = true, Magnifier = true }
+	Namtaru = true, Dreamwalker = true, Magnifier = true, PirateCannon = true }
 
 function M.bare(key)
 	local i = key:find(":", 1, true)

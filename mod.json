@@ -8,7 +8,7 @@
 		],
 		"description": "把《英雄无敌》**4、5、6、7 代**的兵种、魔法、能力和地图物件搬进 VCMI，尽量贴近原作。每一代是一个子模组，可以单独关闭。\n\n*非商业同人作品，与 Ubisoft 无关，也未获其认可。*"
 	},
-	"version": "0.2.0",
+	"version": "0.3.0",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/heroes-memorial",
 	"changelog": {
@@ -82,6 +82,16 @@
 			"Scripted attacks of Heroes V, VI and VII count an attack and defence difference of up to 100 points, up from 60, like normal attacks",
 			"Heroes VI: creatures that change form in battle no longer jump back to their old position on screen",
 			"Corpses, glows and death animations of more creatures cleaned up"
+		],
+		"0.3.0": [
+			"Heroes VII: the Cove family of Heroes 7.5 joins: 17 creatures from the Buccaneer to the Giant Octopus, with their own abilities, an ultimate skill at the Memorial Sanctum and three new wandering neutrals (Mermaid line, Kraken and Leviathan). With Horn of the Abyss they belong to its Cove, trade with its creatures at the Troop Exchanges, and Captains and Navigators get the Pirate Cannon at the Memorial Blacksmith; without it they roam the map as neutrals",
+			"Heroes VII: Deadly Strike no longer kills commanders or bosses outright; Stone Skin, Weakness, Inner Fire, Tempest Arrows and Implosion have upper limits; Corroding Venom takes less Defense",
+			"Heroes VI: weaker Fire Bolt, Ice Bolt and Heal at low Spell Power, more from Spell Power; more gold in the boss treasuries",
+			"Dynasty Weapons: upgrades come at hero levels 14, 18, 22 and 26, so the last level is reachable in a normal game",
+			"Heroes IV: Raise Vampires raises fewer vampires; shorter spell descriptions that also say where the school level makes no difference",
+			"Heroes V: smoother animations for eleven creatures and cleaner spell effects",
+			"65 Heroes VI skill icons have a proper background, and many Heroes VII ability icons and effects were redrawn",
+			"Creatures that share a name now carry (H6) or (H7); healing texts say when nothing is resurrected"
 		]
 	},
 	"modType": "Creatures",

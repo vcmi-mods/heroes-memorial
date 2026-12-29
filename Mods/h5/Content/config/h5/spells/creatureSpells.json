@@ -1143,22 +1143,22 @@
 			"none": {
 				"cost": 0,
 				"power": 1000,
-				"description": "{Armor Break}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -3 (stacks, cannot be dispelled), lasts Spell Power rounds"
+				"description": "{Armor Break}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -3 (stacks, cannot be dispelled), lasts until the battle ends"
 			},
 			"basic": {
 				"cost": 0,
 				"power": 1000,
-				"description": "{Basic Armor Break}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -4 (stacks, cannot be dispelled), lasts Spell Power rounds"
+				"description": "{Basic Armor Break}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -4 (stacks, cannot be dispelled), lasts until the battle ends"
 			},
 			"advanced": {
 				"cost": 0,
 				"power": 1000,
-				"description": "{Advanced Armor Break}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -5 (stacks, cannot be dispelled), lasts Spell Power rounds"
+				"description": "{Advanced Armor Break}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -5 (stacks, cannot be dispelled), lasts until the battle ends"
 			},
 			"expert": {
 				"cost": 0,
 				"power": 1000,
-				"description": "{Expert Armor Break}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -6 (stacks, cannot be dispelled), lasts Spell Power rounds"
+				"description": "{Expert Armor Break}\n\nDestroys the enemy's armor, lowering the target's Defense. Can be used repeatedly on the same target, but cannot reduce its Defense below 0.\n\nDefense -6 (stacks, cannot be dispelled), lasts until the battle ends"
 			}
 		}
 	},
@@ -3547,7 +3547,7 @@
 		},
 		"levels": {
 			"base": {
-				"description": "{Wound}\n\nTarget Speed -40% for 2 rounds (in H5: Speed -40%, Initiative -20%).",
+				"description": "{Wound}\n\nTarget Speed -40% for 2 rounds.",
 				"cost": 0,
 				"power": 1000,
 				"range": "0",

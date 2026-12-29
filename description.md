@@ -7,7 +7,7 @@ Creatures, spells, abilities and adventure objects from **Heroes of Might and Ma
 - **Heroes IV**: creatures with their original abilities, hero spells and potions, ten creature banks.
 - **Heroes V**: 178 creatures (base, upgrade and alternative upgrade of every faction, plus neutrals), 134 spells, Blood Rage.
 - **Heroes VI**: 100 creatures, bosses with their own treasuries, 204 spells and creature skills, Gating and Bloodrage.
-- **Heroes VII**: 289 creatures, 187 spells, runes and warfare units, with the Inferno, Sanctuary and Conflux rosters and the mercenary neutrals of Heroes 7.5.
+- **Heroes VII**: 309 creatures, 194 spells, runes and warfare units, with the Inferno, Sanctuary, Conflux and Cove rosters and the mercenary neutrals of Heroes 7.5.
 
 New creatures join the matching towns of VCMI.
 
@@ -44,7 +44,7 @@ The Battering Ram script comes from the batteringRam mod by **Karyoplasma**.
 - **英雄无敌4**：带原作能力的兵种、英雄魔法和药水、十座宝屋。
 - **英雄无敌5**：178个兵种（各族的基础、升级和另一升级，加中立兵）、134个魔法、血怒。
 - **英雄无敌6**：100个兵种、带专属宝库的首领、204个魔法和兵种技能、异界门和血怒。
-- **英雄无敌7**：289个兵种、187个魔法、符文和战争器械，含英雄无敌7.5的地狱、瀛洲、元素城兵种和佣兵中立兵。
+- **英雄无敌7**：309个兵种、194个魔法、符文和战争器械，含英雄无敌7.5的地狱、瀛洲、元素城、港湾兵种和佣兵中立兵。
 
 新兵种会加入 VCMI 里对应的城镇。
 
