@@ -31,7 +31,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Backstab",
 				"icon": "h7/abilities/h7Backstab",
-				"description": "{Backstab}\nMelee +50% dmg vs foes hit by allies this turn",
+				"description": "{Backstab}\nDeals 50% extra melee damage to enemies already hit by allies this round.",
 				"val": 50
 			}
 		},
@@ -174,7 +174,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -228,7 +228,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "any",
 				"val": 50,
-				"description": "{Magic Immunity}\nImmune to curses; takes half spell damage."
+				"description": "{Magic Immunity}\nImmune to negative status spells. Reduces damage from spells by half."
 			},
 			"breath": {
 				"type": "TWO_HEX_ATTACK_BREATH",
@@ -256,7 +256,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AcidDot",
 				"icon": "h7/abilities/h7WitheringBreath",
-				"description": "{Withering Breath}\nAttacked foes take 50%, 25% dmg next 2 rounds",
+				"description": "{Withering Breath}\nThe target takes 50% and then 25% of the damage again in the next 2 rounds.",
 				"addInfo": {
 					"kind": "wither",
 					"school": "dark"
@@ -411,7 +411,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -429,7 +429,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -447,7 +447,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -505,7 +505,7 @@
 			},
 			"sixHeaded": {
 				"type": "ATTACKS_ALL_ADJACENT",
-				"description": "{Six-Headed Attack}\nHits target and all adjacent foes in wide arc"
+				"description": "{Six-Headed Attack}\nAttacks the target and all adjacent enemies in a wide arc."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -652,7 +652,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -670,7 +670,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -688,7 +688,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -739,13 +739,13 @@
 			"blindImmunity": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "blind",
-				"description": "{Eyeless}\nBorn blind; unaffected by Blind effects."
+				"description": "{Eyeless}\nImmune to blindness."
 			},
 			"immEarth": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "earth",
 				"val": 50,
-				"description": "{Earth Immunity}\nImmune to Earth curses; half Earth damage."
+				"description": "{Earth Immunity}\nImmune to negative Earth spells. Reduces earth damage by half."
 			},
 			"h7SchoolImmunity_earth": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -895,7 +895,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -946,11 +946,11 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
-				"description": "{Life Drain}\nHalf of damage dealt heals and revives it."
+				"description": "{Life Drain}\nDrains half of the damage dealt as life and raises its dead."
 			},
 			"sixHeaded": {
 				"type": "ATTACKS_ALL_ADJACENT",
-				"description": "{Six-Headed Attack}\nHits target and all adjacent foes in wide arc"
+				"description": "{Six-Headed Attack}\nAttacks the target and all adjacent enemies in a wide arc."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -1104,7 +1104,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1122,7 +1122,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1140,7 +1140,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1192,7 +1192,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Mesmerize",
 				"icon": "h7/abilities/h7Mesmerize",
-				"description": "{Mesmerize}\nLucky hit: target stunned 1 turn; damage frees",
+				"description": "{Mesmerize}\nLucky strikes make the target lose 1 turn unless it is hurt.",
 				"addInfo": {
 					"fragile": true,
 					"mind": true,
@@ -1365,7 +1365,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1383,7 +1383,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1435,7 +1435,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Mesmerize",
 				"icon": "h7/abilities/h7Mesmerize",
-				"description": "{Mesmerize}\nLucky hit: target stunned 1 turn; damage frees",
+				"description": "{Mesmerize}\nLucky strikes make the target lose 1 turn unless it is hurt.",
 				"addInfo": {
 					"fragile": true,
 					"mind": true,
@@ -1446,7 +1446,7 @@
 			"h7MobileShooter": {
 				"type": "H7_MOBILE_SHOOTER_H7C",
 				"icon": "h7/abilities/h7MobileShooter",
-				"description": "{Mobile Shooter}\nTwo buttons in the action panel:\nShoot then Move, Move then Shoot."
+				"description": "{Mobile Shooter}\nEach round can shoot and then move, or move and then shoot."
 			},
 			"h7MobilePhase": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1615,7 +1615,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1633,7 +1633,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1822,7 +1822,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1840,7 +1840,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1887,7 +1887,7 @@
 		"abilities": {
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nTarget cannot retaliate."
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate."
 			},
 			"firstStrike": {
 				"type": "FIRST_STRIKE",
@@ -2030,7 +2030,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2079,7 +2079,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7PoisonedBlades",
 				"icon": "h7/abilities/h7PoisonedBlades",
-				"description": "{Poisoned Blades}\nRising Dark dmg for 3 rounds, from 2×stack",
+				"description": "{Poisoned Blades}\nPoisons for 3 rounds. Dark damage starts at 2 per creature and grows.",
 				"addInfo": {
 					"kind": "blades",
 					"perCreature": 2,
@@ -2090,7 +2090,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Backstab",
 				"icon": "h7/abilities/h7Backstab",
-				"description": "{Backstab}\nMelee +50% dmg vs foes hit by allies this turn",
+				"description": "{Backstab}\nDeals 50% extra melee damage to enemies already hit by allies this round.",
 				"val": 50
 			}
 		},
@@ -2230,7 +2230,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -2283,7 +2283,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "darkSchool",
 				"val": 50,
-				"description": "{Darkness Immunity}\nImmune to Dark curses; half Dark damage."
+				"description": "{Darkness Immunity}\nImmune to negative Dark spells. Reduces dark damage by half."
 			},
 			"breath": {
 				"type": "TWO_HEX_ATTACK_BREATH",
@@ -2312,7 +2312,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AcidDot",
 				"icon": "h7/abilities/h7WitheringBreath",
-				"description": "{Withering Breath}\nAttacked foes take 50%, 25% dmg next 2 rounds",
+				"description": "{Withering Breath}\nThe target takes 50% and then 25% of the damage again in the next 2 rounds.",
 				"addInfo": {
 					"kind": "wither",
 					"school": "dark"
@@ -2460,7 +2460,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2478,7 +2478,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2496,7 +2496,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2543,7 +2543,7 @@
 		"abilities": {
 			"nonLiving": {
 				"type": "NON_LIVING",
-				"description": "{Construct}\nImmune: poison, blind, Mind, Morale; no heals"
+				"description": "{Construct}\nImmune to poison, blindness, mind spells and morale. Cannot be healed."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY"
@@ -2568,13 +2568,13 @@
 					},
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Heart of Darkness}\nSelf, adjacent allies: -50% Light damage taken\nAdjacent foes: +25% Dark damage taken"
+				"description": "{Heart of Darkness}\nAllies beside it take 50% less light damage, enemies 25% more dark damage."
 			},
 			"immDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "darkSchool",
 				"val": 50,
-				"description": "{Darkness Immunity}\nImmune to Dark curses; half Dark damage."
+				"description": "{Darkness Immunity}\nImmune to negative Dark spells. Reduces dark damage by half."
 			},
 			"h7SchoolImmunity_dark": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2740,7 +2740,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -2953,7 +2953,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3000,7 +3000,7 @@
 		"abilities": {
 			"nonLiving": {
 				"type": "NON_LIVING",
-				"description": "{Construct}\nImmune: poison, blind, Mind, Morale; no heals"
+				"description": "{Construct}\nImmune to poison, blindness, mind spells and morale. Cannot be healed."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY"
@@ -3014,7 +3014,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "darkSchool",
 				"val": 50,
-				"description": "{Darkness Immunity}\nImmune to Dark curses; half Dark damage."
+				"description": "{Darkness Immunity}\nImmune to negative Dark spells. Reduces dark damage by half."
 			},
 			"h7SchoolImmunity_dark": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3167,7 +3167,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -3382,7 +3382,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3433,13 +3433,13 @@
 			"blindImmunity": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "blind",
-				"description": "{Eyeless}\nBorn blind; unaffected by Blind effects."
+				"description": "{Eyeless}\nImmune to blindness."
 			},
 			"immEarth": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "earth",
 				"val": 50,
-				"description": "{Earth Immunity}\nImmune to Earth curses; half Earth damage."
+				"description": "{Earth Immunity}\nImmune to negative Earth spells. Reduces earth damage by half."
 			},
 			"h7SchoolImmunity_earth": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3592,7 +3592,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3644,7 +3644,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7CorrodingVenom",
 				"icon": "h7/abilities/h7CorrodingVenom",
-				"description": "{Corroding Venom}\nTarget of its attack -6 Defense for 1 turn, cannot be dispelled.",
+				"description": "{Corroding Venom}\nReduces the target's Defense by 6 for 1 turn. Cannot be dispelled.",
 				"val": 6
 			},
 			"cast_h7AbCripplingSting": {
@@ -3652,7 +3652,7 @@
 				"subtype": "h7AbCripplingSting",
 				"val": 0,
 				"icon": "h7/abilities/h7CripplingSting",
-				"description": "{Maiming Sting}\nOnce: half dmg; no moving or retaliating for foe"
+				"description": "{Maiming Sting}\nOnce per battle, deals half damage. The target cannot move or retaliate."
 			},
 			"casts_h7AbCripplingSting": {
 				"type": "CASTS",
@@ -3720,7 +3720,7 @@
 				},
 				"stacking": "h7N75_vigor",
 				"icon": "h7/abilities/h7N75Tail",
-				"description": "{Manticore Reflexes}\nHero 10+ Attack: +20% HP"
+				"description": "{Manticore Reflexes}\nWith hero Attack 10 or more, gains +20% health."
 			}
 		},
 		"graphics": {
@@ -3861,7 +3861,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3879,7 +3879,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nIts targets cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -3932,7 +3932,7 @@
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
 				"subtype": "any",
 				"icon": "h7/abilities/h7N75Steel",
-				"description": "{Steel Shell}\nImmune to harmful spells; -15% attack damage"
+				"description": "{Steel Shell}\nImmune to negative spells. Reduces damage from attacks by 15%."
 			},
 			"steelShellArmor": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
@@ -3945,7 +3945,7 @@
 				"subtype": "h7AbN75Siphon",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Siphon",
-				"description": "{Void Siphon}\nOnce: Dark hits all; allies drain 30%, 3 rounds"
+				"description": "{Void Siphon}\nOnce per battle, deals dark damage to all enemies. Allies drain 30% for 3 rounds."
 			},
 			"casts_h7AbN75Siphon": {
 				"type": "CASTS",
@@ -3964,7 +3964,7 @@
 				},
 				"stacking": "h7N75_void",
 				"icon": "h7/abilities/h7N75Void",
-				"description": "{Void Cleansing}\nAdjacent foes: 15 Prime per unit, -1 Morale"
+				"description": "{Void Cleansing}\nAdjacent enemies take 15 prime damage per creature and lose 1 morale."
 			}
 		},
 		"graphics": {
@@ -4103,7 +4103,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4121,7 +4121,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nIts targets cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -4176,7 +4176,7 @@
 				"subtype": "h7AbN75Venom",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Venom",
-				"description": "{Devouring Venom}\nOnce: 5 Dark per unit each round, all battle"
+				"description": "{Devouring Venom}\nOnce per battle, poisons an enemy for 5 dark damage per creature every round."
 			},
 			"casts_h7AbN75Venom": {
 				"type": "CASTS",
@@ -4323,7 +4323,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4341,7 +4341,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nIts targets cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,

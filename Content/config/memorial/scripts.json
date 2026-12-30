@@ -291,7 +291,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Vitality Regeneration}\nRestores ${val} Hit Points at the start of each round."
+		"description": "{Vitality Regeneration}\nHeals ${val} hit points every round."
 	},
 	"h5Heal": {
 		"implements": "spellEffect",

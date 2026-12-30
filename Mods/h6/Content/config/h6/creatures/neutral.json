@@ -34,7 +34,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"affinity": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -42,7 +42,7 @@
 				"val": 50,
 				"stacking": "h6NeutralWaterElementalExpSchool",
 				"icon": "h6/abilities/ab_Elemental_Affinity",
-				"description": "{Elemental Affinity}\nWater: -50% dmg, debuff-immune; +50% vs Fire"
+				"description": "{Elemental Affinity}\n-50% water damage. Immune to Water curses. +50% damage to Fire Elementals."
 			},
 			"affinityImmune": {
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
@@ -72,7 +72,7 @@
 				"subtype": "damageTypeAll",
 				"val": 15,
 				"icon": "h6/abilities/ab_Lifeguard_Membrane",
-				"description": "{Water Membrane}\nTakes 15% less attack and spell damage"
+				"description": "{Water Membrane}\nTakes 15% less attack and spell damage."
 			},
 			"membraneSpell": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -89,13 +89,13 @@
 					0
 				],
 				"icon": "h6/abilities/ab_Water_Strike",
-				"description": "{Surging Strike}\nSoaks target: +20% Air spell damage, 2 rounds"
+				"description": "{Surging Strike}\nAttacks soak the target. Air Magic deals 20% extra damage to it for 2 rounds."
 			},
 			"cast_h6AbIceBolt": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbIceBolt",
 				"val": 3,
-				"description": "{Frost Bolt}\nCooldown 2: 10 Water dmg/unit, Frozen 1 round",
+				"description": "{Frost Bolt}\nDeals 10 water damage per creature and freezes for 1 round. Recharges for 2 rounds.",
 				"icon": "h6/abilities/ab_Ice_Bolt",
 				"limiters": [
 					[
@@ -339,7 +339,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"affinity": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -347,7 +347,7 @@
 				"val": 50,
 				"stacking": "h6NeutralFireElementalExpSchool",
 				"icon": "h6/abilities/ab_Elemental_Affinity",
-				"description": "{Elemental Affinity}\nFire: half dmg, no curses. +50% vs Water Elem."
+				"description": "{Elemental Affinity}\nHalves fire damage. Immune to Fire curses. +50% damage to Water Elementals."
 			},
 			"affinityImmune": {
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
@@ -378,7 +378,7 @@
 				"val": 20,
 				"stacking": "fireShield",
 				"icon": "h6/abilities/ab_Fire_Ball",
-				"description": "{Fireball}\nMelee attackers take back 20% as Fire"
+				"description": "{Fireball}\nMelee attackers take 20% of the damage they deal as fire damage."
 			},
 			"cremation": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -391,7 +391,7 @@
 					"animation": "h6/neutral/fx/cremation",
 					"sound": "h6/neutral/FireElementalCremation_Source.wav"
 				},
-				"description": "{Cremation}\nOn death: adjacent stacks 5 Fire x start count"
+				"description": "{Cremation}\nWhen destroyed, deals 5 fire damage per starting creature to adjacent units."
 			}
 		},
 		"graphics": {
@@ -640,7 +640,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"affinity": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -648,7 +648,7 @@
 				"val": 50,
 				"stacking": "h6NeutralEarthElementalExpSchool",
 				"icon": "h6/abilities/ab_Elemental_Affinity",
-				"description": "{Elemental Affinity}\nEarth: half dmg, no curses. +50% vs Air Elem."
+				"description": "{Elemental Affinity}\nHalves earth damage. Immune to Earth curses. +50% damage to Air Elementals."
 			},
 			"affinityImmune": {
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
@@ -678,13 +678,13 @@
 				"val": 15,
 				"stacking": "h6NeutralEarthElementalExpRegen",
 				"icon": "h6/abilities/ab_Regeneration",
-				"description": "{Regeneration}\nTop unit heals 15 HP at each round start"
+				"description": "{Regeneration}\nThe first creature heals 15 hit points every round."
 			},
 			"cast_h6AbPetrification": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbPetrification",
 				"val": 3,
-				"description": "{Petrifying Touch}\n1/battle: foe petrified 1 round, untouchable",
+				"description": "{Petrifying Touch}\nTurns an enemy to stone for 1 round, once per battle. It cannot be attacked.",
 				"icon": "h6/abilities/ab_Petrification",
 				"limiters": [
 					[
@@ -920,7 +920,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"affinity": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -928,7 +928,7 @@
 				"val": 50,
 				"stacking": "h6NeutralAirElementalExpSchool",
 				"icon": "h6/abilities/ab_Elemental_Affinity",
-				"description": "{Elemental Affinity}\nAir: half dmg, no curses. +50% vs Earth Elem."
+				"description": "{Elemental Affinity}\nHalves air damage. Immune to Air curses. +50% damage to Earth Elementals."
 			},
 			"affinityImmune": {
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
@@ -956,7 +956,7 @@
 			"windShield": {
 				"type": "BLOCKS_RETALIATION",
 				"icon": "h6/abilities/ab_Wind_Shield",
-				"description": "{Wind Shield}\nAttacks cannot be retaliated against"
+				"description": "{Wind Shield}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"chainShot": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -968,14 +968,14 @@
 					"jumps": 3,
 					"animation": "h6/neutral/fx/chain"
 				},
-				"description": "{Shock}\nShot arcs to 3 more foes, halving (Air)"
+				"description": "{Shock}\nShots leap to 3 more enemies as lightning, halving the damage each time."
 			},
 			"cyclone": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"subtype": "damageTypeRanged",
 				"val": 20,
 				"icon": "h6/abilities/ab_Cyclone",
-				"description": "{Cyclone}\nRanged damage taken -20%"
+				"description": "{Cyclone}\nReduces ranged damage taken by 20%."
 			}
 		},
 		"graphics": {
@@ -1295,7 +1295,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"affinity": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1303,7 +1303,7 @@
 				"val": 50,
 				"stacking": "h6NeutralLightElementalExpSchool",
 				"icon": "h6/abilities/ab_Elemental_Affinity",
-				"description": "{Elemental Affinity}\nLight: half dmg, no curses. +50% vs Dark Elem."
+				"description": "{Elemental Affinity}\nHalves light damage. Immune to Light curses. +50% damage to Dark Elementals."
 			},
 			"affinityImmune": {
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
@@ -1323,7 +1323,7 @@
 			"speedOfLight": {
 				"type": "RETURN_AFTER_STRIKE",
 				"icon": "h6/abilities/ab_Speed_of_Light",
-				"description": "{Speed of Light}\nReturns after attacking, no retaliation"
+				"description": "{Speed of Light}\nStrikes and returns. No enemy retaliation."
 			},
 			"speedOfLightNoRet": {
 				"type": "BLOCKS_RETALIATION",
@@ -1334,7 +1334,7 @@
 				"subtype": "h6Cleanse",
 				"val": 0,
 				"icon": "h6/abilities/ab_Cleansing_Light",
-				"description": "{Cleansing Light}\nAfter moving: dispels 1 foe buff, 1 ally curse"
+				"description": "{Cleansing Light}\nAfter moving, dispels 1 good spell from adjacent enemies and 1 bad spell from allies."
 			},
 			"painMirrorCut": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
@@ -1348,7 +1348,7 @@
 				"val": 10,
 				"icon": "h6/abilities/ab_Pain_Mirror",
 				"stacking": "h6Reflect10",
-				"description": "{Pain Mirror}\nMelee damage taken -10%, blocked part reflects",
+				"description": "{Pain Mirror}\nReduces melee damage taken by 10% and reflects it to the attacker.",
 				"addInfo": {
 					"pct": 10,
 					"animation": "h6/neutral/fx/mirror"
@@ -1365,7 +1365,7 @@
 					"animation": "h6/neutral/fx/epiphany",
 					"sound": "h6/neutral/LightElementalEpiphany_Start.wav"
 				},
-				"description": "{Epiphany}\nRetaliation: 4 Light/unit to foes, heal allies"
+				"description": "{Epiphany}\nAfter retaliating, deals 4 light damage per creature nearby and heals allies as much."
 			},
 			"searingPower": {
 				"type": "SPECIFIC_SPELL_POWER",
@@ -1377,7 +1377,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbSearingLightN",
 				"val": 3,
-				"description": "{Searing Light}\nCooldown 3: 12 Light per unit, Blind 2 rounds",
+				"description": "{Searing Light}\nDeals 12 damage per creature and blinds for 2 rounds. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Searing_Light",
 				"limiters": [
 					[
@@ -1618,7 +1618,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"affinity": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1626,7 +1626,7 @@
 				"val": 50,
 				"stacking": "h6NeutralDarknessElementalExpSchool",
 				"icon": "h6/abilities/ab_Elemental_Affinity",
-				"description": "{Elemental Affinity}\nDark: half dmg, no curses. +50% vs Light Elem."
+				"description": "{Elemental Affinity}\nHalves dark damage. Immune to Dark curses. +50% damage to Light Elementals."
 			},
 			"affinityImmune": {
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
@@ -1642,7 +1642,7 @@
 			"shadowStrike": {
 				"type": "RETURN_AFTER_STRIKE",
 				"icon": "h6/abilities/ab_Shadow_Strike",
-				"description": "{Shadow Strike}\nReturns after attacking, no retaliation"
+				"description": "{Shadow Strike}\nStrikes and returns. No enemy retaliation."
 			},
 			"shadowStrikeNoRet": {
 				"type": "BLOCKS_RETALIATION",
@@ -1651,7 +1651,7 @@
 			"teleport": {
 				"type": "FLYING",
 				"subtype": "movementTeleporting",
-				"description": "{Shadow Step}\nTeleports straight to its destination"
+				"description": "{Shadow Step}\nTeleports straight to its destination."
 			},
 			"shadowForm": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1662,7 +1662,7 @@
 				"addInfo": {
 					"animation": "h6/neutral/fx/shadowForm"
 				},
-				"description": "{Shadow Form}\nAttack dispels 1 random buff from the target"
+				"description": "{Shadow Form}\nAttacks dispel 1 random good spell from the target."
 			},
 			"weakeningGrasp": {
 				"type": "SPELL_AFTER_ATTACK",
@@ -1673,7 +1673,7 @@
 					0
 				],
 				"icon": "h6/abilities/ab_Weakening_Grasp",
-				"description": "{Weakening Grasp}\nAttack: target deals -10% damage for 3 rounds"
+				"description": "{Weakening Grasp}\nAttacks reduce the damage dealt by the target by 10% for 3 rounds."
 			}
 		},
 		"graphics": {
@@ -1885,7 +1885,7 @@
 				"addInfo": {
 					"speed": 2
 				},
-				"description": "{Hunger Instinct}\n+2 Speed in the first round of battle"
+				"description": "{Hunger Instinct}\nIncreases Speed by 2 in the first round."
 			}
 		},
 		"graphics": {
@@ -2077,13 +2077,13 @@
 				"addInfo": {
 					"speed": 2
 				},
-				"description": "{Hunger Instinct}\n+2 Speed in the first round of battle"
+				"description": "{Hunger Instinct}\nIncreases Speed by 2 in the first round."
 			},
 			"ferocity": {
 				"type": "FEROCITY",
 				"val": 1,
 				"icon": "h6/abilities/ab_Ferocity",
-				"description": "{Ferocity}\nKills at least 1 foe:\nattacks again at once"
+				"description": "{Ferocity}\nAttacks again after killing at least 1 creature."
 			}
 		},
 		"graphics": {
@@ -2274,7 +2274,7 @@
 				"type": "H6_SIREN_H6C",
 				"val": 1,
 				"icon": "h6/abilities/ab_Siren_Song",
-				"description": "{Siren Song}\nFoes stopping next to it: charmed, no damage"
+				"description": "{Siren Song}\nEnemies that stop beside it are charmed and deal no damage this round."
 			},
 			"sirenZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2294,7 +2294,7 @@
 				"subtype": "damageTypeAll",
 				"val": 20,
 				"icon": "h6/abilities/ab_Daughters_of_the_Sea",
-				"description": "{Daughter of the Sea}\nAttack damage taken -20%"
+				"description": "{Daughter of the Sea}\nReduces attack damage taken by 20%."
 			},
 			"waterResist": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2302,20 +2302,20 @@
 				"val": 50,
 				"stacking": "h6NeutralMermaidExpWater",
 				"icon": "h6/abilities/ab_Resistance_to_Water",
-				"description": "{Waterproof Body}\nWater spell damage taken -50%"
+				"description": "{Waterproof Body}\nReduces Water spell damage taken by 50%."
 			},
 			"airWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.air",
 				"val": -25,
 				"icon": "h6/abilities/ab_Vulnerability_to_Air",
-				"description": "{Air Weakness}\nAir spell damage taken +25%"
+				"description": "{Air Weakness}\nIncreases Air spell damage taken by 25%."
 			},
 			"cast_h6AbTidalWave": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbTidalWave",
 				"val": 3,
-				"description": "{Tidal Wave}\n1/battle: all foes Soaked 2 rounds and pushed",
+				"description": "{Tidal Wave}\nSoaks all enemies for 2 rounds and pushes them, once per battle.",
 				"icon": "h6/abilities/ab_Tidal_Wave",
 				"limiters": [
 					[
@@ -2572,13 +2572,13 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"deathWard": {
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
 				"subtype": "spellSchool.darkSchool",
 				"icon": "h6/abilities/ab_Death_Ward",
-				"description": "{Death Ward}\nImmune to Dark curses,\n-10% spell damage taken"
+				"description": "{Death Ward}\nImmune to negative Dark spells. Reduces damage from spells by 10%."
 			},
 			"deathWardSpell": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2597,7 +2597,7 @@
 					"per": 10,
 					"animation": "h6/neutral/fx/moonfire"
 				},
-				"description": "{Moonfire Aura}\nFoes it fights take 10 Prime damage per unit"
+				"description": "{Moonfire Aura}\nUnits it meets in melee take 10 prime damage per creature."
 			},
 			"rebirth": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2607,7 +2607,7 @@
 					"guaranteed": true
 				},
 				"icon": "h6/abilities/ab_Rebirth",
-				"description": "{Rebirth}\n1/battle: revives half count, burns neighbors"
+				"description": "{Rebirth}\nRises with half its number and burns adjacent units, once per battle."
 			},
 			"rebirthBurst": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2824,13 +2824,13 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"terror": {
 				"type": "H6_TERROR_H6C",
 				"val": 20,
 				"icon": "h6/abilities/ab_Terrifying_Presence",
-				"description": "{Terrifying Presence}\nAdjacent foes: 20% Defend-only, else -2 Morale"
+				"description": "{Terrifying Presence}\nAdjacent enemies have a 20% chance to only defend. Others lose 2 morale."
 			},
 			"terrorZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2850,20 +2850,20 @@
 			"emotionless": {
 				"type": "MIND_IMMUNITY",
 				"icon": "h6/abilities/ab_Emotionless",
-				"description": "{Emotionless}\nUnaffected by Morale; immune to Mind spells"
+				"description": "{Emotionless}\nNot affected by morale. Immune to mind spells."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -25,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nTakes 25% more damage from Light spells"
+				"description": "{Light Weakness}\nTakes 25% more damage from Light spells."
 			},
 			"cast_h6AbSpectralCurse": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbSpectralCurse",
 				"val": 3,
-				"description": "{Spectral Curse}\nCooldown 1: Dark hit; leeches its dmg 4 rounds",
+				"description": "{Spectral Curse}\nDeals dark damage. For 4 rounds the target's damage heals it. Recharges for 1 round.",
 				"icon": "h6/abilities/ab_Curse_of_the_Spectral_Dragon",
 				"limiters": [
 					[
@@ -3099,7 +3099,7 @@
 					"spell": "heroes-memorial:h47Stealth",
 					"mark": "H47_STEALTH_ASYLUM"
 				},
-				"description": "{Shadow Cloak}\nInvisible at start; again after 2 idle rounds"
+				"description": "{Shadow Cloak}\nInvisible when battle starts, and again after 2 rounds without attacking."
 			},
 			"recloak": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3158,7 +3158,7 @@
 					"once": true,
 					"animation": "h6/dungeon/fx/hit"
 				},
-				"description": "{Crippling Wound}\n1st hit per foe: 30% bleed, -3 Speed, 2 rounds"
+				"description": "{Crippling Wound}\nThe 1st attack on each enemy bleeds it for 30% damage and -3 Speed for 2 rounds."
 			},
 			"dotZone": {
 				"type": "BATTLE_EVENT_TRIGGER",

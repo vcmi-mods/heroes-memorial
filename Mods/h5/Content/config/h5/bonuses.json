@@ -99,7 +99,7 @@
 			"icon": "h5/abilities/elemental"
 		},
 		"creatureNature": false,
-		"description": "{Elemental}\nNon-living: immune to poison, blindness and Mind spells; cannot be healed or resurrected."
+		"description": "{Elemental}\nImmune to poison, blindness and mind spells. Cannot be healed or resurrected."
 	},
 	"H5_DEMON_RAGED_H5C": {
 		"creatureNature": false,
@@ -113,42 +113,42 @@
 			"icon": "h5/abilities/enraged"
 		},
 		"creatureNature": false,
-		"description": "{Enrage}\nAttack +${val}."
+		"description": "{Enrage}\nIncreases Attack by ${val}."
 	},
 	"H5_BATTLE_RAGE_SHOW_H5C": {
 		"graphics": {
 			"icon": "h5/abilities/battleRage"
 		},
 		"creatureNature": false,
-		"description": "{Battle Rage}\nAttack +${val}, Speed raised."
+		"description": "{Battle Rage}\nIncreases Attack by ${val} and raises Speed."
 	},
 	"H5_WEAKENED_SHOW_H5C": {
 		"graphics": {
 			"icon": "h5/abilities/weakened"
 		},
 		"creatureNature": false,
-		"description": "{Weakening Strike}\nAttack and Defense lowered (Attack -${val} in total)."
+		"description": "{Weakening Strike}\nReduces Attack and Defense by ${val} in total."
 	},
 	"H5_PREPARED_SHOW_H5C": {
 		"graphics": {
 			"icon": "h5/abilities/preparedPosition"
 		},
 		"creatureNature": false,
-		"description": "{Guard Stance}\nDefense +${val}."
+		"description": "{Guard Stance}\nIncreases Defense by ${val}."
 	},
 	"H5_AGILITY_SHOW_H5C": {
 		"graphics": {
 			"icon": "h5/abilities/agility"
 		},
 		"creatureNature": false,
-		"description": "{Agility}\nDefense +${val} until the end of its next action."
+		"description": "{Agility}\nIncreases Defense by ${val} until the end of its next action."
 	},
 	"H5_ROOTS_SHOW_H5C": {
 		"graphics": {
 			"icon": "h5/abilities/takeRoots"
 		},
 		"creatureNature": false,
-		"description": "{Take Root}\nDefense +${val}%, unlimited retaliations."
+		"description": "{Take Root}\nIncreases Defense by ${val}% and grants unlimited retaliations."
 	},
 	"H5_SOURCE_H5C": {
 		"hidden": true,
@@ -163,7 +163,7 @@
 		"graphics": {
 			"icon": "h5/abilities/h5Frightened"
 		},
-		"description": "{Fear}\nAn enemy with Aura of Fear is near: Morale -${val}."
+		"description": "{Fear}\nNear an Aura of Fear. Reduces morale by ${val}."
 	},
 	"H5_RAGE_POINTS_H5C": {
 		"creatureNature": false,
@@ -251,78 +251,78 @@
 			}
 		},
 		"valueDescriptions": {
-			"10": "{Blood Fury}\nGoblin: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"11": "{Blood Fury}\nGoblin: Blood Rage level 1.\nLevel 1: Hit Points +1",
-			"12": "{Blood Fury}\nGoblin: Blood Rage level 2.\nLevel 1: Hit Points +1\nLevel 2: loses Treachery, Defense +4",
-			"13": "{Blood Fury}\nGoblin: Blood Rage level 3.\nLevel 1: Hit Points +1\nLevel 2: loses Treachery, Defense +4\nLevel 3: gains No Retaliation",
-			"20": "{Blood Fury}\nGoblin Trapper: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"21": "{Blood Fury}\nGoblin Trapper: Blood Rage level 1.\nLevel 1: Hit Points +2",
-			"22": "{Blood Fury}\nGoblin Trapper: Blood Rage level 2.\nLevel 1: Hit Points +2\nLevel 2: gains Wound, Attack +6",
-			"23": "{Blood Fury}\nGoblin Trapper: Blood Rage level 3.\nLevel 1: Hit Points +2\nLevel 2: gains Wound, Attack +6\nLevel 3: gains No Retaliation",
-			"30": "{Blood Fury}\nGoblin Witch-Doctor: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"31": "{Blood Fury}\nGoblin Witch-Doctor: Blood Rage level 1.\nLevel 1: Hit Points +2",
-			"32": "{Blood Fury}\nGoblin Witch-Doctor: Blood Rage level 2.\nLevel 1: Hit Points +2\nLevel 2: gains Purge and Curse Attack",
-			"33": "{Blood Fury}\nGoblin Witch-Doctor: Blood Rage level 3.\nLevel 1: Hit Points +2\nLevel 2: gains Purge and Curse Attack\nLevel 3: gains Hex Attack and No Retaliation",
-			"40": "{Blood Fury}\nCentaur: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"41": "{Blood Fury}\nCentaur: Blood Rage level 1.\nLevel 1: Attack +11",
-			"42": "{Blood Fury}\nCentaur: Blood Rage level 2.\nLevel 1: Attack +11\nLevel 2: Speed +20%",
-			"43": "{Blood Fury}\nCentaur: Blood Rage level 3.\nLevel 1: Attack +11\nLevel 2: Speed +20%\nLevel 3: Accurate Shot (no range or wall penalty)",
-			"50": "{Blood Fury}\nCentaur Nomad: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"51": "{Blood Fury}\nCentaur Nomad: Blood Rage level 1.\nLevel 1: Attack +11",
-			"52": "{Blood Fury}\nCentaur Nomad: Blood Rage level 2.\nLevel 1: Attack +11\nLevel 2: Speed +20%",
-			"53": "{Blood Fury}\nCentaur Nomad: Blood Rage level 3.\nLevel 1: Attack +11\nLevel 2: Speed +20%\nLevel 3: Accurate Shot (no range or wall penalty)",
-			"60": "{Blood Fury}\nCentaur Marauder: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"61": "{Blood Fury}\nCentaur Marauder: Blood Rage level 1.\nLevel 1: Attack +11",
-			"62": "{Blood Fury}\nCentaur Marauder: Blood Rage level 2.\nLevel 1: Attack +11\nLevel 2: Speed +20%",
-			"63": "{Blood Fury}\nCentaur Marauder: Blood Rage level 3.\nLevel 1: Attack +11\nLevel 2: Speed +20%\nLevel 3: Accurate Shot (no range or wall penalty)",
-			"70": "{Blood Fury}\nOrc Warrior: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"71": "{Blood Fury}\nOrc Warrior: Blood Rage level 1.\nLevel 1: Speed +1, Hit Points +5",
-			"72": "{Blood Fury}\nOrc Warrior: Blood Rage level 2.\nLevel 1: Speed +1, Hit Points +5\nLevel 2: Damage +3",
-			"73": "{Blood Fury}\nOrc Warrior: Blood Rage level 3.\nLevel 1: Speed +1, Hit Points +5\nLevel 2: Damage +3\nLevel 3: gains Shield Bash",
-			"80": "{Blood Fury}\nBrute: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"81": "{Blood Fury}\nBrute: Blood Rage level 1.\nLevel 1: Speed +2, Hit Points +5",
-			"82": "{Blood Fury}\nBrute: Blood Rage level 2.\nLevel 1: Speed +2, Hit Points +5\nLevel 2: Damage +3",
-			"83": "{Blood Fury}\nBrute: Blood Rage level 3.\nLevel 1: Speed +2, Hit Points +5\nLevel 2: Damage +3\nLevel 3: gains Shield Bash",
-			"90": "{Blood Fury}\nWarmonger: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"91": "{Blood Fury}\nWarmonger: Blood Rage level 1.\nLevel 1: Hit Points +9",
-			"92": "{Blood Fury}\nWarmonger: Blood Rage level 2.\nLevel 1: Hit Points +9\nLevel 2: gains Unlimited Retaliation",
-			"93": "{Blood Fury}\nWarmonger: Blood Rage level 3.\nLevel 1: Hit Points +9\nLevel 2: gains Unlimited Retaliation\nLevel 3: Defense +17",
-			"100": "{Blood Fury}\nShaman Witch: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"101": "{Blood Fury}\nShaman Witch: Blood Rage level 1.\nLevel 1: Speed +20%",
-			"102": "{Blood Fury}\nShaman Witch: Blood Rage level 2.\nLevel 1: Speed +20%\nLevel 2: Hit Points +7",
-			"103": "{Blood Fury}\nShaman Witch: Blood Rage level 3.\nLevel 1: Speed +20%\nLevel 2: Hit Points +7\nLevel 3: Defense +18",
-			"110": "{Blood Fury}\nSky Daughter: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"111": "{Blood Fury}\nSky Daughter: Blood Rage level 1.\nLevel 1: Speed +20%",
-			"112": "{Blood Fury}\nSky Daughter: Blood Rage level 2.\nLevel 1: Speed +20%\nLevel 2: Spell Power x2, Hit Points +8",
-			"113": "{Blood Fury}\nSky Daughter: Blood Rage level 3.\nLevel 1: Speed +20%\nLevel 2: Spell Power x2, Hit Points +8\nLevel 3: Spell Power x4",
-			"120": "{Blood Fury}\nEarth Daughter: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"121": "{Blood Fury}\nEarth Daughter: Blood Rage level 1.\nLevel 1: Speed +30%",
-			"122": "{Blood Fury}\nEarth Daughter: Blood Rage level 2.\nLevel 1: Speed +30%\nLevel 2: Hit Points +8",
-			"123": "{Blood Fury}\nEarth Daughter: Blood Rage level 3.\nLevel 1: Speed +30%\nLevel 2: Hit Points +8\nLevel 3: Defense +18",
-			"130": "{Blood Fury}\nSlayer: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"131": "{Blood Fury}\nSlayer: Blood Rage level 1.\nLevel 1: Speed +1, Attack +2",
-			"132": "{Blood Fury}\nSlayer: Blood Rage level 2.\nLevel 1: Speed +1, Attack +2\nLevel 2: Hit Points +7",
-			"133": "{Blood Fury}\nSlayer: Blood Rage level 3.\nLevel 1: Speed +1, Attack +2\nLevel 2: Hit Points +7\nLevel 3: gains Double Attack",
-			"140": "{Blood Fury}\nExecutioner: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"141": "{Blood Fury}\nExecutioner: Blood Rage level 1.\nLevel 1: Speed +1, Attack +2",
-			"142": "{Blood Fury}\nExecutioner: Blood Rage level 2.\nLevel 1: Speed +1, Attack +2\nLevel 2: Hit Points +7",
-			"143": "{Blood Fury}\nExecutioner: Blood Rage level 3.\nLevel 1: Speed +1, Attack +2\nLevel 2: Hit Points +7\nLevel 3: gains Double Attack",
-			"150": "{Blood Fury}\nChieftain: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"151": "{Blood Fury}\nChieftain: Blood Rage level 1.\nLevel 1: Speed +1 and +20%",
-			"152": "{Blood Fury}\nChieftain: Blood Rage level 2.\nLevel 1: Speed +1 and +20%\nLevel 2: Hit Points +9",
-			"153": "{Blood Fury}\nChieftain: Blood Rage level 3.\nLevel 1: Speed +1 and +20%\nLevel 2: Hit Points +9\nLevel 3: gains Double Attack",
-			"160": "{Blood Fury}\nCyclops: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"161": "{Blood Fury}\nCyclops: Blood Rage level 1.\nLevel 1: Damage +4",
-			"162": "{Blood Fury}\nCyclops: Blood Rage level 2.\nLevel 1: Damage +4\nLevel 2: gains Aura of Fear",
-			"163": "{Blood Fury}\nCyclops: Blood Rage level 3.\nLevel 1: Damage +4\nLevel 2: gains Aura of Fear\nLevel 3: gains Intimidating Attack",
-			"170": "{Blood Fury}\nUntamed Cyclops: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"171": "{Blood Fury}\nUntamed Cyclops: Blood Rage level 1.\nLevel 1: Damage +4",
-			"172": "{Blood Fury}\nUntamed Cyclops: Blood Rage level 2.\nLevel 1: Damage +4\nLevel 2: gains Aura of Fear",
-			"173": "{Blood Fury}\nUntamed Cyclops: Blood Rage level 3.\nLevel 1: Damage +4\nLevel 2: gains Aura of Fear\nLevel 3: gains Intimidating Attack",
-			"180": "{Blood Fury}\nBloodeye Cyclops: no Blood Rage level yet (200/500/1000 points for levels 1/2/3).",
-			"181": "{Blood Fury}\nBloodeye Cyclops: Blood Rage level 1.\nLevel 1: Damage +4",
-			"182": "{Blood Fury}\nBloodeye Cyclops: Blood Rage level 2.\nLevel 1: Damage +4\nLevel 2: gains Aura of Fear",
-			"183": "{Blood Fury}\nBloodeye Cyclops: Blood Rage level 3.\nLevel 1: Damage +4\nLevel 2: gains Aura of Fear\nLevel 3: gains Intimidating Attack"
+			"10": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"11": "{Blood Fury}\nRage level 1. Increases health by 1.",
+			"12": "{Blood Fury}\nRage level 2. Increases health by 1 and Defense by 4. Loses Treachery.",
+			"13": "{Blood Fury}\nRage level 3. +1 health and +4 Defense. No Treachery. No enemy retaliation.",
+			"20": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"21": "{Blood Fury}\nRage level 1. Increases health by 2.",
+			"22": "{Blood Fury}\nRage level 2. Increases health by 2 and Attack by 6. Gains Wound.",
+			"23": "{Blood Fury}\nRage level 3. +2 health and +6 Attack. Gains Wound. No enemy retaliation.",
+			"30": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"31": "{Blood Fury}\nRage level 1. Increases health by 2.",
+			"32": "{Blood Fury}\nRage level 2. Increases health by 2. Gains Purge and Curse Attack.",
+			"33": "{Blood Fury}\nRage level 3. +2 health. Gains Purge, Curse and Hex Attack. No enemy retaliation.",
+			"40": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"41": "{Blood Fury}\nRage level 1. Increases Attack by 11.",
+			"42": "{Blood Fury}\nRage level 2. Increases Attack by 11 and Speed by 20%.",
+			"43": "{Blood Fury}\nRage level 3. +11 Attack and +20% Speed. No range or wall penalty.",
+			"50": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"51": "{Blood Fury}\nRage level 1. Increases Attack by 11.",
+			"52": "{Blood Fury}\nRage level 2. Increases Attack by 11 and Speed by 20%.",
+			"53": "{Blood Fury}\nRage level 3. +11 Attack and +20% Speed. No range or wall penalty.",
+			"60": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"61": "{Blood Fury}\nRage level 1. +11 Attack.",
+			"62": "{Blood Fury}\nRage level 2. +11 Attack and +20% Speed.",
+			"63": "{Blood Fury}\nRage level 3. +11 Attack, +20% Speed and penalty) Accurate Shot (no range or wall.",
+			"70": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"71": "{Blood Fury}\nRage level 1. +1 Speed and +5 health.",
+			"72": "{Blood Fury}\nRage level 2. +1 Speed, +5 health and +3 damage.",
+			"73": "{Blood Fury}\nRage level 3. +1 Speed, +5 health and +3 damage. Gains Shield Bash.",
+			"80": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"81": "{Blood Fury}\nRage level 1. +2 Speed and +5 health.",
+			"82": "{Blood Fury}\nRage level 2. +2 Speed, +5 health and +3 damage.",
+			"83": "{Blood Fury}\nRage level 3. +2 Speed, +5 health and +3 damage. Gains Shield Bash.",
+			"90": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"91": "{Blood Fury}\nRage level 1. +9 health.",
+			"92": "{Blood Fury}\nRage level 2. +9 health. Unlimited retaliations.",
+			"93": "{Blood Fury}\nRage level 3. +9 health and +17 Defense. Unlimited retaliations.",
+			"100": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"101": "{Blood Fury}\nRage level 1. +20% Speed.",
+			"102": "{Blood Fury}\nRage level 2. +20% Speed and +7 health.",
+			"103": "{Blood Fury}\nRage level 3. +20% Speed, +7 health and +18 Defense.",
+			"110": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"111": "{Blood Fury}\nRage level 1. +20% Speed.",
+			"112": "{Blood Fury}\nRage level 2. +20% Speed and +8 health. Spell power is doubled.",
+			"113": "{Blood Fury}\nRage level 3. +20% Speed and +8 health. Spell power is 4 times higher.",
+			"120": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"121": "{Blood Fury}\nRage level 1. +30% Speed.",
+			"122": "{Blood Fury}\nRage level 2. +30% Speed and +8 health.",
+			"123": "{Blood Fury}\nRage level 3. +30% Speed, +8 health and +18 Defense.",
+			"130": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"131": "{Blood Fury}\nRage level 1. +1 Speed and +2 Attack.",
+			"132": "{Blood Fury}\nRage level 2. +1 Speed, +2 Attack and +7 health.",
+			"133": "{Blood Fury}\nRage level 3. +1 Speed, +2 Attack and +7 health. Attacks twice.",
+			"140": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"141": "{Blood Fury}\nRage level 1. +1 Speed and +2 Attack.",
+			"142": "{Blood Fury}\nRage level 2. +1 Speed, +2 Attack and +7 health.",
+			"143": "{Blood Fury}\nRage level 3. +1 Speed, +2 Attack and +7 health. Attacks twice.",
+			"150": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"151": "{Blood Fury}\nRage level 1. +1 Speed and +20% more Speed.",
+			"152": "{Blood Fury}\nRage level 2. +1 Speed, +20% more Speed and +9 health.",
+			"153": "{Blood Fury}\nRage level 3. +1 Speed, +20% more Speed and +9 health. Attacks twice.",
+			"160": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"161": "{Blood Fury}\nRage level 1. +4 damage.",
+			"162": "{Blood Fury}\nRage level 2. +4 damage. Gains Aura of Fear.",
+			"163": "{Blood Fury}\nRage level 3. +4 damage. Gains Aura of Fear. Gains Intimidating Attack.",
+			"170": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"171": "{Blood Fury}\nRage level 1. +4 damage.",
+			"172": "{Blood Fury}\nRage level 2. +4 damage. Gains Aura of Fear.",
+			"173": "{Blood Fury}\nRage level 3. +4 damage. Gains Aura of Fear. Gains Intimidating Attack.",
+			"180": "{Blood Fury}\nHas no rage level yet. Levels come at 200, 500 and 1000 rage.",
+			"181": "{Blood Fury}\nRage level 1. +4 damage.",
+			"182": "{Blood Fury}\nRage level 2. +4 damage. Gains Aura of Fear.",
+			"183": "{Blood Fury}\nRage level 3. +4 damage. Gains Aura of Fear. Gains Intimidating Attack."
 		}
 	},
 	"H5_RAGE_SKILL_H5C": {
@@ -360,7 +360,7 @@
 		"graphics": {
 			"icon": "h5/abilities/taunt.png"
 		},
-		"description": "{Taunt}\nWhen an adjacent ally is attacked, it may draw the attack onto itself (taking about 95% of the damage).",
+		"description": "{Taunt}\nMay take an attack aimed at an adjacent ally, with about 95% of the damage.",
 		"valueDescriptions": {
 			"900001": "%s taunt the enemy, shielding %s from %d damage."
 		}
@@ -374,7 +374,7 @@
 		"graphics": {
 			"icon": "h5/abilities/bondOfLight.png"
 		},
-		"description": "{Follower of Light}\nWhen your hero or units cast Light Magic on an ally (except damage spells and Transposition), it gains the same effect at Expert level.",
+		"description": "{Follower of Light}\nGains the Light Magic cast on allies at Expert level, except damage and Transposition.",
 		"valueDescriptions": {
 			"900001": "Follower of Light: %s also affected by %s."
 		}
@@ -536,7 +536,7 @@
 		"graphics": {
 			"icon": "h5/abilities/dash"
 		},
-		"description": "{Dash}\nSpeed +100%, ${val} rounds left."
+		"description": "{Dash}\nIncreases Speed by 100% for ${val} rounds."
 	},
 	"H5_AB_DASH_H5C": {
 		"hidden": true,
@@ -564,7 +564,7 @@
 		"graphics": {
 			"icon": "h5/abilities/flamestrike"
 		},
-		"description": "{Flamestrike}\nNext attack deals +${val}% damage and leaves a Mark of Fire."
+		"description": "{Flamestrike}\nThe next attack deals ${val}% extra damage and leaves a Mark of Fire."
 	},
 	"H5_AB_FLAMESTRIKE_H5C": {
 		"hidden": true,
@@ -578,7 +578,7 @@
 		"graphics": {
 			"icon": "h5/abilities/powerFeed"
 		},
-		"description": "{Power Feed}\nYour hero's Spell Power +${val}."
+		"description": "{Power Feed}\nIncreases your hero's Power by ${val}."
 	},
 	"H5_AB_POWERFEED_H5C": {
 		"hidden": true,
@@ -599,7 +599,7 @@
 		"graphics": {
 			"icon": "h5/abilities/invisibility"
 		},
-		"description": "{Invisibility}\nCannot be targeted by attacks or spells; its attacks draw no retaliation. Revealed after attacking or when enemies are adjacent."
+		"description": "{Invisibility}\nCannot be targeted. No enemy retaliation. Appears after attacking or beside enemies."
 	},
 	"H5_AB_INVISIBLE_H5C": {
 		"hidden": true,
@@ -613,7 +613,7 @@
 		"graphics": {
 			"icon": "h5/abilities/berserkerRage"
 		},
-		"description": "{Berserker Rage}\n${val} Defense turned to Attack; attacks the nearest unit, which cannot retaliate."
+		"description": "{Berserker Rage}\nTurns ${val} Defense into Attack. Attacks the nearest unit without retaliation."
 	},
 	"H5_AB_BERSERK_H5C": {
 		"hidden": true,
@@ -649,7 +649,7 @@
 		"graphics": {
 			"icon": "h5/abilities/sacrificeGoblin"
 		},
-		"description": "{Sacrifice Goblin}\nAttack, Defense and Morale +${val} each."
+		"description": "{Sacrifice Goblin}\nIncreases Attack, Defense and morale by ${val}."
 	},
 	"H5_AB_HOWL_H5C": {
 		"hidden": true,
@@ -708,7 +708,7 @@
 		"graphics": {
 			"icon": "h5/abilities/defiledMagic"
 		},
-		"description": "{Defile Magic}\nIts spells have only ${val}% power."
+		"description": "{Defile Magic}\nIts spells have ${val}% of normal power."
 	},
 	"H5_GATING_H5C": {
 		"creatureNature": false,
@@ -743,35 +743,35 @@
 		"graphics": {
 			"icon": "h5/abilities/auraMagicRes"
 		},
-		"description": "{Magic Resistance Aura}\nAn adjacent Unicorn gives Magic Resistance +${val}%"
+		"description": "{Magic Resistance Aura}\nBeside a Unicorn. Increases magic resistance by ${val}%."
 	},
 	"H5_AURA_BRAVERY_H5C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h5/abilities/auraBravery"
 		},
-		"description": "{Aura of Bravery}\nAn adjacent Minotaur Taskmaster keeps Morale at least +${val}"
+		"description": "{Aura of Bravery}\nBeside a Minotaur Taskmaster. Morale never drops below +${val}."
 	},
 	"H5_AURA_COMMANDER_H5C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h5/abilities/auraCommander"
 		},
-		"description": "{Leading the Charge}\nAn adjacent Chieftain gives Speed +${val}%"
+		"description": "{Leading the Charge}\nBeside a Chieftain. Increases Speed by ${val}%."
 	},
 	"H5_AURA_SHIELD_H5C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h5/abilities/auraShield"
 		},
-		"description": "{Shield Allies}\nAdjacent allies cut ranged damage taken by ${val}%"
+		"description": "{Shield Allies}\nAdjacent allies cut ranged damage taken by ${val}%."
 	},
 	"H5_MANA_H5C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h5/abilities/mana"
 		},
-		"description": "{Mana}\n${val} in total, refilled at the start of each battle\nCasting costs the spell's price"
+		"description": "{Mana}\nHas ${val} spell points, refilled every battle. Casting costs the spell's price."
 	},
 	"H5_MANA_MIN_H5C": {
 		"hidden": true,

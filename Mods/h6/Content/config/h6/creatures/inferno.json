@@ -67,7 +67,7 @@
 			"twistedMind": {
 				"type": "MIND_IMMUNITY",
 				"icon": "h6/abilities/ab_Twisted_Mind",
-				"description": "{Twisted Mind}\nImmune to mind spells"
+				"description": "{Twisted Mind}\nThis unit cannot be targeted by spells that affect its mind."
 			},
 			"fireproof": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -75,14 +75,14 @@
 				"val": 20,
 				"stacking": "h6InfernoManiacExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			}
 		},
 		"graphics": {
@@ -318,7 +318,7 @@
 			"twistedMind": {
 				"type": "MIND_IMMUNITY",
 				"icon": "h6/abilities/ab_Twisted_Mind",
-				"description": "{Twisted Mind}\nImmune to mind spells"
+				"description": "{Twisted Mind}\nThis unit cannot be targeted by spells that affect its mind."
 			},
 			"fireproof": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -326,14 +326,14 @@
 				"val": 20,
 				"stacking": "h6InfernoDementedExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"laughter": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -341,7 +341,7 @@
 				"val": 1,
 				"icon": "h6/abilities/ab_Manic_Laughter",
 				"stacking": "h6Laughter",
-				"description": "{Mockery}\nHit: foe -1 dmg/unit, self +1, till next round",
+				"description": "{Mockery}\nAttacks move 1 damage per creature from the target to itself for a round.",
 				"addInfo": {
 					"val": 1,
 					"turns": 2,
@@ -585,7 +585,7 @@
 			"unlimitedRetaliations": {
 				"type": "UNLIMITED_RETALIATIONS",
 				"icon": "h6/abilities/ab_Unlimited_Retaliation_Cerberus",
-				"description": "{Unlimited Retaliation}\nRetaliates against every attack"
+				"description": "{Unlimited Retaliation}\nRetaliates against every attack."
 			},
 			"eyeOfGluttony": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -593,7 +593,7 @@
 				"val": 20,
 				"icon": "h6/abilities/ab_Eye_of_Gluttony",
 				"stacking": "h6Gluttony",
-				"description": "{Eye of Gluttony}\nMarks foes that hit it; +20% dmg vs marked",
+				"description": "{Eye of Gluttony}\nMarks enemies that attack it. Deals 20% extra damage to them.",
 				"addInfo": {
 					"val": 20
 				}
@@ -604,14 +604,14 @@
 				"val": 20,
 				"stacking": "h6InfernoHellhoundExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			}
 		},
 		"graphics": {
@@ -849,7 +849,7 @@
 			"unlimitedRetaliations": {
 				"type": "UNLIMITED_RETALIATIONS",
 				"icon": "h6/abilities/ab_Unlimited_Retaliation_Cerberus",
-				"description": "{Unlimited Retaliation}\nRetaliates against every attack"
+				"description": "{Unlimited Retaliation}\nRetaliates against every attack."
 			},
 			"eyeOfGluttony": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -857,7 +857,7 @@
 				"val": 20,
 				"icon": "h6/abilities/ab_Eye_of_Gluttony",
 				"stacking": "h6Gluttony",
-				"description": "{Eye of Gluttony}\nMarks foes that hit it; +20% dmg vs marked",
+				"description": "{Eye of Gluttony}\nMarks enemies that attack it. Deals 20% extra damage to them.",
 				"addInfo": {
 					"val": 20
 				}
@@ -868,19 +868,19 @@
 				"val": 20,
 				"stacking": "h6InfernoCerberusExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"voracious": {
 				"type": "THREE_HEADED_ATTACK",
 				"icon": "h6/abilities/ab_Voracious",
-				"description": "{Voracious}\nMelee also hits the row of foes in front"
+				"description": "{Voracious}\nMelee attacks hit all enemies in front of it."
 			}
 		},
 		"graphics": {
@@ -1137,7 +1137,7 @@
 				"val": 10,
 				"icon": "h6/abilities/ab_Pleasure_in_Pain",
 				"stacking": "h6Reflect10",
-				"description": "{Pleasure in Pain}\nMelee damage taken -10%, blocked part reflects",
+				"description": "{Pleasure in Pain}\nReduces melee damage taken by 10% and reflects it to the attacker.",
 				"addInfo": {
 					"pct": 10,
 					"animation": "h6/inferno/fx/reflect"
@@ -1149,14 +1149,14 @@
 				"val": 20,
 				"stacking": "h6InfernoSuccubusExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			}
 		},
 		"graphics": {
@@ -1434,7 +1434,7 @@
 				"val": 20,
 				"icon": "h6/abilities/ab_Rapture_in_Agony",
 				"stacking": "h6Reflect20",
-				"description": "{Ecstasy of Pain}\nMelee damage taken -20%, blocked part reflects",
+				"description": "{Ecstasy of Pain}\nReduces melee damage taken by 20% and reflects it to the attacker.",
 				"addInfo": {
 					"pct": 20,
 					"animation": "h6/inferno/fx/reflect"
@@ -1446,20 +1446,20 @@
 				"val": 20,
 				"stacking": "h6InfernoLilimExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"cast_h6AbEnthrall": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbEnthrall",
 				"val": 3,
-				"description": "{Enthrall}\nCooldown 3: foe disabled 2 rounds, hit breaks",
+				"description": "{Enthrall}\nAn enemy cannot act for 2 rounds unless hurt. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Enthrall",
 				"limiters": [
 					[
@@ -1762,7 +1762,7 @@
 				"val": 3,
 				"stacking": "h6InfernoBreederExpMana",
 				"icon": "h6/abilities/ab_Mana_Leech",
-				"description": "{Mana Leech}\nDrains 3 Spell Points/round from enemy hero"
+				"description": "{Mana Leech}\nDrains 3 spell points from the enemy hero every round."
 			},
 			"fireproof": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1770,14 +1770,14 @@
 				"val": 20,
 				"stacking": "h6InfernoBreederExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			}
 		},
 		"graphics": {
@@ -2044,7 +2044,7 @@
 				"val": 4,
 				"stacking": "h6InfernoMotherBreederExpMana",
 				"icon": "h6/abilities/ab_Mana_Leech",
-				"description": "{Mana Leech}\nDrains 4 Spell Points/round from enemy hero"
+				"description": "{Mana Leech}\nDrains 4 spell points from the enemy hero every round."
 			},
 			"fireproof": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2052,19 +2052,19 @@
 				"val": 20,
 				"stacking": "h6InfernoMotherBreederExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"mobileShooter": {
 				"type": "H7_MOBILE_SHOOTER_H7C",
 				"icon": "h6/abilities/ab_Mobile_Shooter",
-				"description": "{Mobile Shooter}\nTwo buttons in the action panel:\nShoot then Move, Move then Shoot."
+				"description": "{Mobile Shooter}\nEach round can shoot and then move, or move and then shoot."
 			},
 			"h7MobilePhase": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2077,7 +2077,7 @@
 				"val": 20,
 				"icon": "h6/abilities/ab_Proliferation",
 				"stacking": "h6Proliferate",
-				"description": "{Proliferation}\n+20% count at battle start, extras lost after",
+				"description": "{Proliferation}\nGrows by 20% when battle starts. The extra creatures leave after battle.",
 				"addInfo": {
 					"pct": 20,
 					"animation": "h6/inferno/fx/imps",
@@ -2349,7 +2349,7 @@
 				"val": 20,
 				"stacking": "h6InfernoTormentorExpFlesh",
 				"icon": "h6/abilities/ab_Dead_Flesh",
-				"description": "{Dead Flesh}\nAttack damage taken -20%"
+				"description": "{Dead Flesh}\nReduces attack damage taken by 20%."
 			},
 			"tasteOfPain": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2357,7 +2357,7 @@
 				"val": 15,
 				"icon": "h6/abilities/ab_Taste_of_Pain",
 				"stacking": "h6Taste",
-				"description": "{Taste of Pain}\nAfter attacking or hit: next attack +15%, x4",
+				"description": "{Taste of Pain}\nEach attack made or taken grants the next attack +15% damage, up to 4 times.",
 				"addInfo": {
 					"pct": 15,
 					"max": 4
@@ -2369,20 +2369,20 @@
 				"val": 20,
 				"stacking": "h6InfernoTormentorExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"cast_h6AbRetractableSpikes": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbRetractableSpikes",
 				"val": 3,
-				"description": "{Retractable Spikes}\nCooldown 2: hits all adjacent, unretaliated",
+				"description": "{Retractable Spikes}\nAttacks all adjacent enemies without retaliation. Recharges for 2 rounds.",
 				"icon": "h6/abilities/ab_Retractable_Spikes",
 				"limiters": [
 					[
@@ -2655,7 +2655,7 @@
 				"val": 20,
 				"stacking": "h6InfernoLaceratorExpFlesh",
 				"icon": "h6/abilities/ab_Dead_Flesh",
-				"description": "{Dead Flesh}\nAttack damage taken -20%"
+				"description": "{Dead Flesh}\nReduces attack damage taken by 20%."
 			},
 			"tasteOfPain": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2663,7 +2663,7 @@
 				"val": 15,
 				"icon": "h6/abilities/ab_Taste_of_Pain",
 				"stacking": "h6Taste",
-				"description": "{Taste of Pain}\nAfter attacking or hit: next attack +15%, x4",
+				"description": "{Taste of Pain}\nEach attack made or taken grants the next attack +15% damage, up to 4 times.",
 				"addInfo": {
 					"pct": 15,
 					"max": 4
@@ -2675,20 +2675,20 @@
 				"val": 20,
 				"stacking": "h6InfernoLaceratorExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"cast_h6AbExplodingSpikes": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbExplodingSpikes",
 				"val": 3,
-				"description": "{Exploding Spikes}\nCooldown 2: 125% to all adjacent, unretaliated",
+				"description": "{Exploding Spikes}\nAttacks all adjacent enemies for 125% damage. Recharges for 2 rounds.",
 				"icon": "h6/abilities/ab_Exploding_Spikes",
 				"limiters": [
 					[
@@ -2963,7 +2963,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Organic_Armor",
 				"stacking": "h6OrganicArmor",
-				"description": "{Organic Armor}\nImmune to Defense reduction"
+				"description": "{Organic Armor}\nImmune to Defense reduction."
 			},
 			"immune_disruptingRay": {
 				"type": "SPELL_IMMUNITY",
@@ -2986,20 +2986,20 @@
 				"val": 20,
 				"stacking": "h6InfernoJuggernautExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"cast_h6AbUnstoppableCharge": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbUnstoppableCharge",
 				"val": 3,
-				"description": "{Unstoppable Charge}\nCooldown 3: line charge, hits each foe passed",
+				"description": "{Unstoppable Charge}\nCharges in a line, attacking each enemy on its path. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Unstoppable_Charge",
 				"limiters": [
 					[
@@ -3269,7 +3269,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Organic_Armor",
 				"stacking": "h6OrganicArmor",
-				"description": "{Organic Armor}\nImmune to Defense reduction"
+				"description": "{Organic Armor}\nImmune to Defense reduction."
 			},
 			"immune_disruptingRay": {
 				"type": "SPELL_IMMUNITY",
@@ -3292,21 +3292,21 @@
 				"val": 20,
 				"stacking": "h6InfernoRavagerExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"taunt": {
 				"type": "H6_TAUNT_H6C",
 				"val": 50,
 				"icon": "h6/abilities/ab_Taunting_Presence",
 				"stacking": "h6Taunt",
-				"description": "{Taunt}\nFoes within 2 hexes: -50% dmg vs other targets"
+				"description": "{Taunt}\nEnemies within 2 hexes deal 50% less damage to other targets."
 			},
 			"tauntZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3324,7 +3324,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbUnstoppableCharge",
 				"val": 3,
-				"description": "{Unstoppable Charge}\nCooldown 3: line charge, hits each foe passed",
+				"description": "{Unstoppable Charge}\nCharges in a line, attacking each enemy on its path. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Unstoppable_Charge",
 				"limiters": [
 					[
@@ -3603,7 +3603,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Hateful_Retaliation",
 				"stacking": "h6HatefulRetaliation",
-				"description": "{Hateful Retaliation}\nRetaliation also burns other foes that hit it",
+				"description": "{Hateful Retaliation}\nIts retaliation also burns other enemies that have attacked it.",
 				"addInfo": {
 					"animation": "h6/inferno/fx/fire"
 				}
@@ -3614,7 +3614,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Blade_of_Hatred",
 				"stacking": "h6BladeOfHatred",
-				"description": "{Blade of Hatred}\nHit: target frenzies on neighbors till it acts",
+				"description": "{Blade of Hatred}\nThe target attacks its neighbors until it attacks or is attacked.",
 				"addInfo": {
 					"spell": "heroes-memorial.h6:h6Hatred",
 					"turns": 2,
@@ -3626,7 +3626,7 @@
 			"blindedByRage": {
 				"type": "MIND_IMMUNITY",
 				"icon": "h6/abilities/ab_Blinded_by_Rage",
-				"description": "{Blinded by Rage}\nImmune to mind spells and slowing effects"
+				"description": "{Blinded by Rage}\nImmune to mind spells and slowing effects."
 			},
 			"immune_slow": {
 				"type": "SPELL_IMMUNITY",
@@ -3644,14 +3644,14 @@
 				"val": 20,
 				"stacking": "h6InfernoPitFiendExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			}
 		},
 		"graphics": {
@@ -3898,7 +3898,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Hateful_Retaliation",
 				"stacking": "h6HatefulRetaliation",
-				"description": "{Hateful Retaliation}\nRetaliation also burns other foes that hit it",
+				"description": "{Hateful Retaliation}\nIts retaliation also burns other enemies that have attacked it.",
 				"addInfo": {
 					"animation": "h6/inferno/fx/fire"
 				}
@@ -3909,7 +3909,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Blade_of_Hatred",
 				"stacking": "h6BladeOfHatred",
-				"description": "{Blade of Hatred}\nHit: target frenzies on neighbors till it acts",
+				"description": "{Blade of Hatred}\nThe target attacks its neighbors until it attacks or is attacked.",
 				"addInfo": {
 					"spell": "heroes-memorial.h6:h6Hatred",
 					"turns": 2,
@@ -3921,7 +3921,7 @@
 			"blindedByRage": {
 				"type": "MIND_IMMUNITY",
 				"icon": "h6/abilities/ab_Blinded_by_Rage",
-				"description": "{Blinded by Rage}\nImmune to mind spells and slowing effects"
+				"description": "{Blinded by Rage}\nImmune to mind spells and slowing effects."
 			},
 			"immune_slow": {
 				"type": "SPELL_IMMUNITY",
@@ -3939,20 +3939,20 @@
 				"val": 20,
 				"stacking": "h6InfernoPitLordExpFire",
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Fireproof Skin}\nFire Magic damage taken -20%"
+				"description": "{Fireproof Skin}\nReduces Fire Magic damage taken by 20%."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"cast_h6AbBoundlessHate": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbBoundlessHate",
 				"val": 3,
-				"description": "{Boundless Hate}\nActive, Cooldown 3: all foes 40 Fire per unit",
+				"description": "{Boundless Hate}\nDeals 40 fire damage per creature to all enemies. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Boundless_Hate",
 				"limiters": [
 					[

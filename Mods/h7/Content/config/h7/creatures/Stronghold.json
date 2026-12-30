@@ -37,7 +37,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -61,7 +61,7 @@
 				"subtype": "h7AbMightyPounce",
 				"val": 0,
 				"icon": "h7/abilities/h7MightyPounce",
-				"description": "{Mighty Pounce}\n1/battle: leap 2× Speed, hit all adjacent foes"
+				"description": "{Mighty Pounce}\nLeaps up to 2 times its Speed and attacks all adjacent enemies, once per battle."
 			},
 			"casts_h7AbMightyPounce": {
 				"type": "CASTS",
@@ -218,7 +218,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -236,7 +236,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -254,7 +254,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -308,7 +308,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Petrification",
 				"icon": "h7/abilities/h7Petrification",
-				"description": "{Petrification}\nLucky hit: foe loses next turn; damage frees",
+				"description": "{Petrification}\nLucky strikes turn the target to stone for a turn unless it is hurt.",
 				"addInfo": {
 					"fragile": true,
 					"school": "earth",
@@ -318,7 +318,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -341,7 +341,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7LongRange",
 				"icon": "h7/abilities/h7LongRange",
-				"description": "{Long Reach}\nSingle-hex targets cannot retaliate."
+				"description": "{Long Reach}\nOne-hex targets cannot retaliate."
 			}
 		},
 		"graphics": {
@@ -480,7 +480,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -498,7 +498,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -552,7 +552,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Petrification",
 				"icon": "h7/abilities/h7Petrification",
-				"description": "{Petrification}\nLucky hit: foe loses next turn; damage frees",
+				"description": "{Petrification}\nLucky strikes turn the target to stone for a turn unless it is hurt.",
 				"addInfo": {
 					"fragile": true,
 					"school": "earth",
@@ -562,7 +562,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -721,7 +721,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -739,7 +739,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -803,7 +803,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -962,7 +962,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -980,7 +980,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -998,7 +998,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1045,7 +1045,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\n-25% Fire damage, +25% Light damage."
+				"description": "{Demonic Blood}\nReduces fire damage taken by 25%. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1061,7 +1061,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -1220,7 +1220,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1271,7 +1271,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -1295,7 +1295,7 @@
 				"subtype": "h7Maneuver",
 				"val": 100,
 				"icon": "h7/abilities/h7Maneuver",
-				"description": "{Evasive Maneuver}\nMelee: steps back, then shoots back. 1/round"
+				"description": "{Evasive Maneuver}\nWhen attacked in melee, steps back and shoots the attacker, 1 time per round."
 			}
 		},
 		"graphics": {
@@ -1462,7 +1462,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1480,7 +1480,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1531,7 +1531,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -1555,12 +1555,12 @@
 				"subtype": "h7Maneuver",
 				"val": 100,
 				"icon": "h7/abilities/h7Maneuver",
-				"description": "{Evasive Maneuver}\nMelee: steps back, then shoots back. 1/round"
+				"description": "{Evasive Maneuver}\nWhen attacked in melee, steps back and shoots the attacker, 1 time per round."
 			},
 			"h7MobileShooter": {
 				"type": "H7_MOBILE_SHOOTER_H7C",
 				"icon": "h7/abilities/h7MobileShooter",
-				"description": "{Mobile Shooter}\nTwo buttons in the action panel:\nShoot then Move, Move then Shoot."
+				"description": "{Mobile Shooter}\nEach round can shoot and then move, or move and then shoot."
 			},
 			"h7MobilePhase": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1729,7 +1729,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1747,7 +1747,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1794,7 +1794,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\n-25% Fire damage, +25% Light damage."
+				"description": "{Demonic Blood}\nReduces fire damage taken by 25%. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1822,7 +1822,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -1978,7 +1978,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2026,7 +2026,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\n-25% Fire damage, +25% Light damage."
+				"description": "{Demonic Blood}\nReduces fire damage taken by 25%. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2043,7 +2043,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SweepingBash",
 				"icon": "h7/abilities/h7SweepingBash",
-				"description": "{Sweeping Bash}\nAlso hits foes beside target; lucky hit stuns",
+				"description": "{Sweeping Bash}\nAlso hits enemies beside the target. Lucky strikes stun them.",
 				"addInfo": {
 					"all": true
 				}
@@ -2059,7 +2059,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -2218,7 +2218,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2236,7 +2236,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2254,7 +2254,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -2306,7 +2306,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\n-25% Fire damage, +25% Light damage."
+				"description": "{Demonic Blood}\nReduces fire damage taken by 25%. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2323,7 +2323,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SweepingBash",
 				"icon": "h7/abilities/h7SweepingBash",
-				"description": "{Sweeping Bash}\nAlso hits foes beside target; lucky hit stuns",
+				"description": "{Sweeping Bash}\nAlso hits enemies beside the target. Lucky strikes stun them.",
 				"addInfo": {
 					"all": true
 				}
@@ -2339,7 +2339,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -2361,7 +2361,7 @@
 			"fieryEye": {
 				"type": "NO_DISTANCE_PENALTY",
 				"icon": "h7/abilities/h7FieryEye",
-				"description": "{Fiery Eye}\nNo range penalty, 20-24 damage, full melee."
+				"description": "{Fiery Eye}\nShots deal 20-24 damage. No range or melee penalty."
 			},
 			"fieryEyeDamage": {
 				"type": "PERCENTAGE_DAMAGE_BOOST",
@@ -2615,7 +2615,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2633,7 +2633,7 @@
 			{
 				"bonus": {
 					"type": "SHOTS",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -2651,7 +2651,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2701,7 +2701,7 @@
 			},
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nTarget cannot retaliate."
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate."
 			},
 			"returnAfterStrike": {
 				"type": "RETURN_AFTER_STRIKE",
@@ -2710,7 +2710,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -2867,7 +2867,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2918,7 +2918,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -3102,7 +3102,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3153,7 +3153,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -3177,7 +3177,7 @@
 				"subtype": "h7OpportunityAttack",
 				"val": 50,
 				"icon": "h7/abilities/h7OpportunityAttack",
-				"description": "{Opportunity Attack}\nShoots a foe hit in melee: 50% dmg, 1/round"
+				"description": "{Opportunity Attack}\nShoots an enemy attacked in melee by an ally for 50% damage, 1 time per round."
 			},
 			"h7OpportunityAttackZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3354,7 +3354,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3409,7 +3409,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -3569,7 +3569,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3620,7 +3620,7 @@
 			"regeneration": {
 				"type": "HP_REGENERATION",
 				"val": 19,
-				"description": "{Regeneration}\nTop unit heals ${val} HP each round start."
+				"description": "{Regeneration}\nThe first creature heals ${val} hit points every round."
 			},
 			"resEarth": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3631,7 +3631,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -3790,7 +3790,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3808,7 +3808,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3859,7 +3859,7 @@
 			"regeneration": {
 				"type": "HP_REGENERATION",
 				"val": 19,
-				"description": "{Regeneration}\nTop unit heals ${val} HP each round start."
+				"description": "{Regeneration}\nThe first creature heals ${val} hit points every round."
 			},
 			"resEarth": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3871,7 +3871,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AcidSpit",
 				"icon": "h7/abilities/h7AcidSpit",
-				"description": "{Acid Breath}\nActive hit: 50%, then 25% dmg over 2 rounds.",
+				"description": "{Acid Breath}\nThe target takes 50% and then 25% of the damage again in the next 2 rounds.",
 				"addInfo": {
 					"kind": "acid",
 					"school": "earth"
@@ -3880,7 +3880,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -4036,7 +4036,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4054,7 +4054,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4109,7 +4109,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -4132,7 +4132,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "air",
 				"val": 50,
-				"description": "{Air Immunity}\nImmune to Air curses; half Air damage."
+				"description": "{Air Immunity}\nImmune to negative Air spells. Reduces air damage by half."
 			},
 			"h7SchoolImmunity_air": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4156,7 +4156,7 @@
 				},
 				"stacking": "h7N75_ward",
 				"icon": "h7/abilities/h7N75Ward",
-				"description": "{Storm Eagle Immunity}\nAll allies take 10% less spell damage"
+				"description": "{Storm Eagle Immunity}\nAll allies take 10% less spell damage."
 			},
 			"h7N75WardMark": {
 				"type": "H7_N75_WARDER_H7C",
@@ -4174,14 +4174,14 @@
 				},
 				"stacking": "h7N75_vigor",
 				"icon": "h7/abilities/h7N75Roc",
-				"description": "{Roc Aura}\nHero 10+ Knowledge: +20% HP, 10% more warding"
+				"description": "{Roc Aura}\nWith hero Knowledge 10 or more, gains +20% health and its warding grows by 10%."
 			},
 			"cast_h7AbN75Flash": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbN75Flash",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Flash",
-				"description": "{Lightning Flash}\nOnce: 4 Air per unit to a foe and those beside"
+				"description": "{Lightning Flash}\nOnce per battle, deals 4 air damage per creature to an enemy and all around it."
 			},
 			"casts_h7AbN75Flash": {
 				"type": "CASTS",
@@ -4358,7 +4358,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4376,7 +4376,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -4431,7 +4431,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -4454,7 +4454,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "air",
 				"val": 50,
-				"description": "{Air Immunity}\nImmune to Air curses; half Air damage."
+				"description": "{Air Immunity}\nImmune to negative Air spells. Reduces air damage by half."
 			},
 			"h7SchoolImmunity_air": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4478,7 +4478,7 @@
 				},
 				"stacking": "h7N75_ward",
 				"icon": "h7/abilities/h7N75Ward",
-				"description": "{Storm Eagle Immunity}\nAll allies take 10% less spell damage"
+				"description": "{Storm Eagle Immunity}\nAll allies take 10% less spell damage."
 			},
 			"h7N75WardMark": {
 				"type": "H7_N75_WARDER_H7C",
@@ -4496,14 +4496,14 @@
 				},
 				"stacking": "h7N75_vigor",
 				"icon": "h7/abilities/h7N75Roc",
-				"description": "{Roc Aura}\nHero 10+ Knowledge: +20% HP, 10% more warding"
+				"description": "{Roc Aura}\nWith hero Knowledge 10 or more, gains +20% health and its warding grows by 10%."
 			},
 			"cast_h7AbN75Flash": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbN75Flash",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Flash",
-				"description": "{Lightning Flash}\nOnce: 4 Air per unit to a foe and those beside"
+				"description": "{Lightning Flash}\nOnce per battle, deals 4 air damage per creature to an enemy and all around it."
 			},
 			"casts_h7AbN75Flash": {
 				"type": "CASTS",
@@ -4523,7 +4523,7 @@
 				},
 				"stacking": "h7N75_static",
 				"icon": "h7/abilities/h7N75Static",
-				"description": "{Lightning Aura}\nAdjacent foes: -2 Speed, Air damage next round"
+				"description": "{Lightning Aura}\nAdjacent enemies lose 2 Speed and take air damage in the next round."
 			}
 		},
 		"graphics": {
@@ -4689,7 +4689,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4707,7 +4707,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -4756,7 +4756,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -4785,7 +4785,7 @@
 				},
 				"stacking": "h7N75_fury",
 				"icon": "h7/abilities/h7N75Fury",
-				"description": "{Battle Fury}\nEach round +1 Attack and damage, up to 5"
+				"description": "{Battle Fury}\nGains +1 Attack and damage every round, up to 5 times."
 			},
 			"h7N75Frenzy": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4797,7 +4797,7 @@
 				},
 				"stacking": "h7N75_frenzy",
 				"icon": "h7/abilities/h7N75Frenzy",
-				"description": "{Frenzy}\nEach loss: +1 Speed and Luck, up to 3"
+				"description": "{Frenzy}\nEach loss grants +1 Speed and luck, up to 3 times."
 			}
 		},
 		"graphics": {
@@ -4936,7 +4936,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4954,7 +4954,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,
@@ -5003,7 +5003,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -5036,14 +5036,14 @@
 				},
 				"stacking": "h7N75_soulward",
 				"icon": "h7/abilities/h7N75Soul",
-				"description": "{Soul Ward}\nLoss: 30% to halve damage until next turn ends"
+				"description": "{Soul Ward}\nEach loss has a 30% chance to halve damage taken until its next turn ends."
 			},
 			"cast_h7AbN75Bond": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbN75Bond",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Bond",
-				"description": "{Shaman Bond}\nOnce: heals an ally and grants it Soul Ward"
+				"description": "{Shaman Bond}\nOnce per battle, heals an ally and grants it Soul Ward."
 			},
 			"casts_h7AbN75Bond": {
 				"type": "CASTS",
@@ -5063,7 +5063,7 @@
 				},
 				"stacking": "h7N75_grudge",
 				"icon": "h7/abilities/h7N75Grudge",
-				"description": "{Barbarian Wrath}\nLucky strikes on foes that hit it, 3 rounds"
+				"description": "{Barbarian Wrath}\nAlways lucky for 3 rounds against enemies that have attacked it."
 			}
 		},
 		"graphics": {
@@ -5202,7 +5202,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -5220,7 +5220,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,

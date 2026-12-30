@@ -30,7 +30,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -54,7 +54,7 @@
 				"subtype": "heroes-memorial.h7:h7wfDarkTouchC",
 				"val": 0,
 				"icon": "h7/abilities/h7wfDarkTouch",
-				"description": "{Dark Touch}\nAllies add Dark dmg 3 rounds; can still shoot."
+				"description": "{Dark Touch}\nAn ally's attacks deal extra dark damage for 3 rounds. Can still shoot afterwards."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -258,7 +258,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -276,7 +276,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -294,7 +294,7 @@
 			{
 				"bonus": {
 					"type": "SHOTS",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -343,7 +343,7 @@
 			"h7BloodRaged": {
 				"type": "H7_BLOODRAGE_H7C",
 				"val": 1,
-				"description": "{Blood Rage}\nHero: +6 Attack; -2 per round, wait, defend"
+				"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 			},
 			"h7BloodRageLv": {
 				"type": "H7_RAGE_LV_H7C",
@@ -370,7 +370,7 @@
 				"subtype": "heroes-memorial.h7:h7wfShamanHealC",
 				"val": 0,
 				"icon": "h7/abilities/h7wfShamanHeal",
-				"description": "{Shaman Healing}\nHeals an ally 8×count HP; may shoot after."
+				"description": "{Shaman Healing}\nHeals an ally by 8 hit points per creature. Can still shoot afterwards."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -557,7 +557,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -575,7 +575,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -593,7 +593,7 @@
 			{
 				"bonus": {
 					"type": "SHOTS",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -645,7 +645,7 @@
 				"subtype": "heroes-memorial.h7:h7wfRenewalC",
 				"val": 0,
 				"icon": "h7/abilities/h7wfRenewal",
-				"description": "{Renewal}\nAlly heals 30×count HP per round, 3 rounds."
+				"description": "{Renewal}\nHeals an ally by 30 hit points per creature every round for 3 rounds."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -823,7 +823,7 @@
 				"subtype": "heroes-memorial.h7:h7wfCloakC",
 				"val": 0,
 				"icon": "h7/abilities/h7wfDeathCloak",
-				"description": "{Cloak of Death}\nMelee attackers take 15×stack size Dark dmg."
+				"description": "{Cloak of Death}\nMelee attackers take 15 dark damage per creature."
 			},
 			"casts": {
 				"type": "CASTS",

@@ -37,13 +37,13 @@
 				"val": 25,
 				"stacking": "h6HavenSentinelExpShielded",
 				"icon": "h6/abilities/ab_Shielded",
-				"description": "{Shield Keeper}\nRanged damage taken -25%"
+				"description": "{Shield Keeper}\nReduces ranged damage taken by 25%."
 			},
 			"shieldguard": {
 				"type": "H6_SHIELDGUARD_H6C",
 				"val": 35,
 				"icon": "h6/abilities/ab_Shieldguard",
-				"description": "{Shieldguard}\nTakes 35% of adjacent allies' dmg, -25% itself"
+				"description": "{Shieldguard}\nTakes 35% of the damage dealt to adjacent allies, reduced by 25%."
 			},
 			"shieldguardZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -265,13 +265,13 @@
 				"val": 25,
 				"stacking": "h6HavenPraetorianExpShielded",
 				"icon": "h6/abilities/ab_Shielded",
-				"description": "{Shield Keeper}\nRanged damage taken -25%"
+				"description": "{Shield Keeper}\nReduces ranged damage taken by 25%."
 			},
 			"shieldguard": {
 				"type": "H6_SHIELDGUARD_H6C",
 				"val": 35,
 				"icon": "h6/abilities/ab_Shieldguard",
-				"description": "{Shieldguard}\nTakes 35% of adjacent allies' dmg, -25% itself"
+				"description": "{Shieldguard}\nTakes 35% of the damage dealt to adjacent allies, reduced by 25%."
 			},
 			"shieldguardZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -296,7 +296,7 @@
 					"role": "carrier"
 				},
 				"icon": "h6/abilities/ab_Shield_Bash",
-				"description": "{Shield Bash}\nHits adjacent foes that leave: 50%, 1/round"
+				"description": "{Shield Bash}\nAdjacent enemies that move away are struck for 50% damage, 1 time per round."
 			},
 			"shieldBashZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -522,7 +522,7 @@
 				"val": 35,
 				"stacking": "h6HavenCrossbowmanExpArmorPiercing",
 				"icon": "h6/abilities/ab_Armor_Piercing",
-				"description": "{Armor-Piercing Bolts}\nIgnores 35% of the target's Defense"
+				"description": "{Armor-Piercing Bolts}\nWhen attacking, ignores 35% of the defender's Defense skill."
 			}
 		},
 		"graphics": {
@@ -756,13 +756,13 @@
 				"val": 35,
 				"stacking": "h6HavenMarksmanExpArmorPiercing",
 				"icon": "h6/abilities/ab_Armor_Piercing",
-				"description": "{Armor-Piercing Bolts}\nIgnores 35% of the target's Defense"
+				"description": "{Armor-Piercing Bolts}\nWhen attacking, ignores 35% of the defender's Defense skill."
 			},
 			"cast_h6AbPiercingBolt": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbPiercingBolt",
 				"val": 3,
-				"description": "{Piercing Bolt}\nCooldown 1: pierces a line, allies too",
+				"description": "{Piercing Bolt}\nPierces all units in a line, even allies. Recharges for 1 round.",
 				"icon": "h6/abilities/ab_Piercing_Bolt",
 				"limiters": [
 					[
@@ -992,7 +992,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Accuracy}\nNo range penalty"
+					"description": "{Accuracy}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1048,7 +1048,7 @@
 				"addInfo": {
 					"spell": "heroes-memorial.h6:h6Pacified"
 				},
-				"description": "{Pacified}\nFoes hit can't act or retaliate; hit to break"
+				"description": "{Pacified}\nEnemies it hits cannot act or retaliate this round. Attacking them ends this."
 			}
 		},
 		"graphics": {
@@ -1204,7 +1204,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1257,13 +1257,13 @@
 				"addInfo": {
 					"spell": "heroes-memorial.h6:h6Pacified"
 				},
-				"description": "{Pacified}\nFoes hit can't act or retaliate; hit to break"
+				"description": "{Pacified}\nEnemies it hits cannot act or retaliate this round. Attacking them ends this."
 			},
 			"cast_h6AbHeal": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbHeal",
 				"val": 3,
-				"description": "{Heal}\n2/battle: heals ally (can revive), hurts evil",
+				"description": "{Heal}\nHeals and raises an ally or hurts an evil unit, twice per battle.",
 				"icon": "h6/abilities/ab_Heal"
 			},
 			"casts": {
@@ -1429,7 +1429,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1500,13 +1500,13 @@
 			"unlimitedRetaliations": {
 				"type": "UNLIMITED_RETALIATIONS",
 				"icon": "h6/abilities/ab_Unlimited_Retaliation",
-				"description": "{Unlimited Retaliation}\nRetaliates against every attack"
+				"description": "{Unlimited Retaliation}\nRetaliates against every attack."
 			},
 			"cast_h6AbDivingAttack": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbDivingAttack",
 				"val": 3,
-				"description": "{Diving Attack}\nCooldown 3: flies off, dives next round for 2x",
+				"description": "{Diving Attack}\nFlies off, then dives next round for 2 times damage. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Diving_Attack",
 				"limiters": [
 					[
@@ -1747,13 +1747,13 @@
 			"unlimitedRetaliations": {
 				"type": "UNLIMITED_RETALIATIONS",
 				"icon": "h6/abilities/ab_Unlimited_Retaliation",
-				"description": "{Unlimited Retaliation}\nRetaliates against every attack"
+				"description": "{Unlimited Retaliation}\nRetaliates against every attack."
 			},
 			"cast_h6AbDivingAssault": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbDivingAssault",
 				"val": 3,
-				"description": "{Diving Assault}\nCooldown 3: flies, dives next turn, 2x on path",
+				"description": "{Diving Assault}\nFlies off, then dives next round. Deals 2 times damage on its path. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Diving_Assault",
 				"limiters": [
 					[
@@ -1996,14 +1996,14 @@
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"shadowWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.darkSchool",
 				"val": -25,
 				"icon": "h6/abilities/ab_Vulnerable_to_Shadow_Magic",
-				"description": "{Dark Weakness}\nDark Magic damage taken +25%"
+				"description": "{Dark Weakness}\nIncreases Dark Magic damage taken by 25%."
 			},
 			"teleport": {
 				"type": "FLYING",
@@ -2012,7 +2012,7 @@
 			"speedOfLight": {
 				"type": "RETURN_AFTER_STRIKE",
 				"icon": "h6/abilities/ab_Speed_of_Light",
-				"description": "{Speed of Light}\nReturns after attacking, no retaliation"
+				"description": "{Speed of Light}\nStrikes and returns. No enemy retaliation."
 			},
 			"speedOfLightNoRet": {
 				"type": "BLOCKS_RETALIATION",
@@ -2173,7 +2173,7 @@
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
 					"subtype": "spellSchool.lightSchool",
-					"description": "{Body of Light}\nReduced Light Magic damage taken"
+					"description": "{Body of Light}\nReduces Light Magic damage."
 				},
 				"values": [
 					0,
@@ -2223,14 +2223,14 @@
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"shadowWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.darkSchool",
 				"val": -25,
 				"icon": "h6/abilities/ab_Vulnerable_to_Shadow_Magic",
-				"description": "{Dark Weakness}\nDark Magic damage taken +25%"
+				"description": "{Dark Weakness}\nIncreases Dark Magic damage taken by 25%."
 			},
 			"teleport": {
 				"type": "FLYING",
@@ -2239,7 +2239,7 @@
 			"speedOfLight": {
 				"type": "RETURN_AFTER_STRIKE",
 				"icon": "h6/abilities/ab_Speed_of_Light",
-				"description": "{Speed of Light}\nReturns after attacking, no retaliation"
+				"description": "{Speed of Light}\nStrikes and returns. No enemy retaliation."
 			},
 			"speedOfLightNoRet": {
 				"type": "BLOCKS_RETALIATION",
@@ -2250,7 +2250,7 @@
 				"subtype": "h6Cleanse",
 				"val": 0,
 				"icon": "h6/abilities/ab_Cleansing_Light",
-				"description": "{Cleansing Light}\nAfter moving: dispels 1 foe buff, 1 ally curse"
+				"description": "{Cleansing Light}\nAfter moving, dispels 1 good spell from adjacent enemies and 1 bad spell from allies."
 			},
 			"searingPower": {
 				"type": "SPECIFIC_SPELL_POWER",
@@ -2262,7 +2262,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbSearingLight",
 				"val": 3,
-				"description": "{Searing Light}\nCooldown 3: 12 Light per unit, Blind 2 rounds",
+				"description": "{Searing Light}\nDeals 12 damage per creature and blinds for 2 rounds. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Searing_Light",
 				"limiters": [
 					[
@@ -2451,7 +2451,7 @@
 				"bonus": {
 					"type": "SPELL_DAMAGE_REDUCTION",
 					"subtype": "spellSchool.lightSchool",
-					"description": "{Body of Light}\nReduced Light Magic damage taken"
+					"description": "{Body of Light}\nReduces Light Magic damage."
 				},
 				"values": [
 					0,
@@ -2509,7 +2509,7 @@
 				"val": 10,
 				"stacking": "h6HavenSunRiderExpJousting",
 				"icon": "h6/abilities/ab_Charge",
-				"description": "{Sun Charge}\n+10% damage per hex charged"
+				"description": "{Sun Charge}\nEach hex moved before attacking grants +10% damage."
 			}
 		},
 		"graphics": {
@@ -2720,7 +2720,7 @@
 				"val": 10,
 				"stacking": "h6HavenSunCrusaderExpJousting",
 				"icon": "h6/abilities/ab_Blinding_Charge",
-				"description": "{Dazzling Charge}\n+10% dmg per hex moved\nNo retaliation"
+				"description": "{Dazzling Charge}\nEach hex moved before attacking grants +10% damage. No enemy retaliation."
 			},
 			"blindingCharge": {
 				"type": "BLOCKS_RETALIATION",
@@ -2730,7 +2730,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbSunSteed",
 				"val": 3,
-				"description": "{Sun Steed}\nCooldown 3, free: light form, passes obstacles",
+				"description": "{Sun Steed}\nTurns to light. Passes obstacles and cannot be slowed. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Sun_Steed",
 				"limiters": [
 					[
@@ -2964,7 +2964,7 @@
 				"val": 10,
 				"stacking": "h6HavenSunCrusaderExpJousting",
 				"icon": "h6/abilities/ab_Blinding_Charge",
-				"description": "{Dazzling Charge}\n+10% dmg per hex moved\nNo retaliation"
+				"description": "{Dazzling Charge}\nEach hex moved before attacking grants +10% damage. No enemy retaliation."
 			},
 			"blindingCharge": {
 				"type": "BLOCKS_RETALIATION",
@@ -3066,7 +3066,7 @@
 					"role": "carrier"
 				},
 				"icon": "h6/abilities/ab_Blade_of_Judgment",
-				"description": "{Blade of Judgment}\n+20% dmg vs foes that killed our creatures"
+				"description": "{Blade of Judgment}\nDeals 20% extra damage to enemies that have killed your creatures."
 			},
 			"judgmentZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3084,7 +3084,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbBladeOfMercy",
 				"val": 3,
-				"description": "{Blade of Mercy}\n1/battle: heals ally (can revive), hurts evil",
+				"description": "{Blade of Mercy}\nHeals and raises an ally or hurts an evil unit, once per battle.",
 				"icon": "h6/abilities/ab_Blade_of_Mercy"
 			},
 			"casts": {
@@ -3252,7 +3252,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3327,7 +3327,7 @@
 					"role": "carrier"
 				},
 				"icon": "h6/abilities/ab_Blade_of_Judgment",
-				"description": "{Blade of Judgment}\n+20% dmg vs foes that killed our creatures"
+				"description": "{Blade of Judgment}\nDeals 20% extra damage to enemies that have killed your creatures."
 			},
 			"judgmentZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3345,13 +3345,13 @@
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
 				"subtype": "spellSchool.any",
 				"icon": "h6/abilities/ab_Absolute_Purity",
-				"description": "{Absolute Purity}\nImmune to all negative spells"
+				"description": "{Absolute Purity}\nImmune to all negative spells."
 			},
 			"cast_h6AbBladeOfEpiphany": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbBladeOfEpiphany",
 				"val": 3,
-				"description": "{Blade of Epiphany}\n2/battle: heals, +Morale, +Speed; hurts evil",
+				"description": "{Blade of Epiphany}\nHeals an ally, raising morale and Speed, or hurts an evil unit, twice per battle.",
 				"icon": "h6/abilities/ab_Blade_of_Epiphany"
 			},
 			"casts": {
@@ -3519,7 +3519,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,

@@ -27,7 +27,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
+				"description": "{Demonic Blood}\nReduces fire damage taken. Light damage deals 25% extra damage."
 			},
 			"demonFireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -46,7 +46,7 @@
 			},
 			"manaDrain": {
 				"type": "MANA_DRAIN",
-				"description": "{Mana Drain}\nDrains 2 spell points from the enemy\nhero every turn",
+				"description": "{Mana Drain}\nDrains 2 spell points from the enemy hero every turn.",
 				"val": 2
 			}
 		},
@@ -187,7 +187,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -252,7 +252,7 @@
 			},
 			"bones": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
-				"description": "{Bones}\nHalf damage from ranged attacks",
+				"description": "{Bones}\nReduces physical damage from ranged attacks by half.",
 				"subtype": "damageTypeRanged",
 				"val": 50
 			},
@@ -403,7 +403,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -465,7 +465,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
+				"description": "{Demonic Blood}\nReduces fire damage taken. Light damage deals 25% extra damage."
 			},
 			"demonFireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -481,11 +481,11 @@
 			},
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Retaliation}\nEnemies cannot retaliate"
+				"description": "{No Retaliation}\nEnemies cannot retaliate."
 			},
 			"allAround": {
 				"type": "ATTACKS_ALL_ADJACENT",
-				"description": "{Multiple Attack}\nAttacks all adjacent enemies"
+				"description": "{Multiple Attack}\nAttacks all adjacent enemies."
 			}
 		},
 		"graphics": {
@@ -625,7 +625,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -693,13 +693,13 @@
 			},
 			"incorporeal": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
-				"description": "{Incorporeal}\nHalf damage from melee and ranged attacks",
+				"description": "{Incorporeal}\nReduces physical damage from both melee and ranged attacks by half.",
 				"subtype": "damageTypeAll",
 				"val": 50
 			},
 			"age": {
 				"type": "SPELL_AFTER_ATTACK",
-				"description": "{Aging}\n25% after attack: target -25% damage, -20% defense, half speed",
+				"description": "{Aging}\nHas a 25% chance to age the target. -25% damage, -20% Defense and half Speed.",
 				"subtype": "spell.h4Aging",
 				"val": 25
 			},
@@ -850,7 +850,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -918,11 +918,11 @@
 			},
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Retaliation}\nEnemies cannot retaliate"
+				"description": "{No Retaliation}\nEnemies cannot retaliate."
 			},
 			"lifeDrain": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Life Drain}\nHeals 50% of damage dealt,\ncan revive fallen members",
+				"description": "{Life Drain}\nDrains 50% of the damage dealt as life and raises its dead.",
 				"subtype": "h4LifeDrain",
 				"val": 50,
 				"icon": "h4/abilities/lifeDrain"
@@ -1075,7 +1075,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4VampireExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1137,7 +1137,7 @@
 		"abilities": {
 			"poison": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Poison}\nPoisons the target for 15 turns: 1/4 of the first damage each turn",
+				"description": "{Poison}\nPoisons the target for 15 rounds. Each round it takes 1/4 of the first damage.",
 				"subtype": "h4Proc",
 				"val": 100,
 				"addInfo": {
@@ -1312,7 +1312,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1330,7 +1330,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1348,7 +1348,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1394,7 +1394,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
+				"description": "{Demonic Blood}\nReduces fire damage taken. Light damage deals 25% extra damage."
 			},
 			"demonFireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1410,7 +1410,7 @@
 			},
 			"teleport": {
 				"type": "FLYING",
-				"description": "{Teleport}\nCan teleport to any reachable hex",
+				"description": "{Teleport}\nCan teleport to any reachable hex.",
 				"subtype": "movementTeleporting"
 			},
 			"lifeWard": {
@@ -1421,12 +1421,12 @@
 					"mode": "schoolWard",
 					"school": "lightSchool"
 				},
-				"description": "{Life Protection}\nHalf damage from Light magic in total\n(Demonic Blood included)",
+				"description": "{Life Protection}\nReduces Light Magic damage by half.",
 				"icon": "h4/abilities/lifeWard"
 			},
 			"summonIceDemons": {
 				"type": "SPELLCASTER",
-				"description": "{Summon Ice Demons}\nOnce per battle, summons as many\nice demons as there are devils",
+				"description": "{Summon Ice Demons}\nOnce per battle, summons as many ice demons as there are devils.",
 				"subtype": "spell.h4AbSummonIceDemons",
 				"val": 3
 			},
@@ -1580,7 +1580,7 @@
 				"bonus": {
 					"type": "CASTS",
 					"stacking": "h4ArchdevilExpCasts",
-					"description": "{Practiced Caster}\nCasts per battle grow with rank",
+					"description": "{Practiced Caster}\nCasts per battle grow with rank.",
 					"icon": "h4/abilities/caster"
 				},
 				"values": [
@@ -1600,7 +1600,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4ArchdevilExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1618,7 +1618,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1670,13 +1670,13 @@
 			},
 			"bones": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
-				"description": "{Bones}\nHalf damage from ranged attacks",
+				"description": "{Bones}\nReduces physical damage from ranged attacks by half.",
 				"subtype": "damageTypeRanged",
 				"val": 50
 			},
 			"terror": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Terror}\nMelee targets cannot retaliate\nand are driven back 2 hexes",
+				"description": "{Terror}\nThe target of its melee attacks cannot retaliate and is driven back 2 hexes.",
 				"subtype": "h4Proc",
 				"addInfo": {
 					"mode": "noRetal"
@@ -1850,7 +1850,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4BoneDragonExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,

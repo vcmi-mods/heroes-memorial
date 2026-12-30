@@ -31,7 +31,7 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5EntanglingRoots": {
 				"type": "SPELL_AFTER_ATTACK",
@@ -41,12 +41,12 @@
 					0,
 					2
 				],
-				"description": "{Entangling Roots}\nAttacks root the target\nin place"
+				"description": "{Entangling Roots}\nAttacks root the target in place."
 			},
 			"immune_slow": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "slow",
-				"description": "{Immune to Slow}\nImmune to Slow"
+				"description": "{Immune to Slow}\nImmune to Slow."
 			},
 			"immune_h5Slow": {
 				"type": "SPELL_IMMUNITY",
@@ -62,7 +62,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbRageOfTheForest",
 				"val": 2,
-				"description": "{Rage of the Forest}\nHalf Defense to Attack,\nmore Speed, no entangling"
+				"description": "{Rage of the Forest}\nTurns half of its Defense into Attack and gains Speed. No longer entangles."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -228,7 +228,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -295,7 +295,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Agility",
 				"val": 2,
-				"description": "{Agility}\n+2 Defense per hex moved\nuntil end of next action"
+				"description": "{Agility}\nEach hex moved grants +2 Defense until the end of its next action."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -506,17 +506,17 @@
 			},
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"threeHeadedAttack": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Sweeping Attack}\nHits enemies in the 3\nhexes in front at once"
+				"description": "{Sweeping Attack}\nHits enemies in the 3 hexes in front at once."
 			},
 			"cast_h5AbTreeantUnion": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbTreeantUnion",
 				"val": 2,
-				"description": "{Symbiosis}\nTreant heals 17 x Dryads,\nself 3x, 1/battle"
+				"description": "{Symbiosis}\nOnce per battle, heals an ally Treant by 17 per Dryad and itself by 3 times as much."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -682,7 +682,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -756,7 +756,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbPowerFeed",
 				"val": 2,
-				"description": "{Power Feed}\nHero Spell Power + this\nstack's Spell Power"
+				"description": "{Power Feed}\nAdds this stack's spell power to your hero's Power."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1044,7 +1044,7 @@
 					"maxRadius": 5
 				},
 				"icon": "h5/abilities/h5RainbowBreath",
-				"description": "{Rainbow Breath}\nAlso hits foes 1-5 hexes\nbehind the target"
+				"description": "{Rainbow Breath}\nAttacks also hit enemies 1-5 hexes behind the target."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -1214,7 +1214,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -1233,7 +1233,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "water",
-					"description": "{Water Ward}\nImmune to harmful Water spells"
+					"description": "{Water Ward}\nImmune to harmful Water spells."
 				},
 				"values": [
 					false,
@@ -1252,7 +1252,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "air",
-					"description": "{Air Ward}\nImmune to harmful Air spells"
+					"description": "{Air Ward}\nImmune to harmful Air spells."
 				},
 				"values": [
 					false,
@@ -1288,7 +1288,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -1344,11 +1344,11 @@
 					"ignore": 50,
 					"pf": 2.0
 				},
-				"description": "{Piercing Arrow}\nIgnores 50% Defense; about\n40%: knock back 1 hex\n(likelier with more total health)"
+				"description": "{Piercing Arrow}\nIgnores 50% of Defense. Has about a 40% chance to push the target 1 hex."
 			},
 			"noDistancePenalty": {
 				"type": "NO_DISTANCE_PENALTY",
-				"description": "{No Range Penalty}\nNo ranged damage penalty"
+				"description": "{No Range Penalty}\nRanged attacks always deal full damage, regardless of distance."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1516,7 +1516,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1534,7 +1534,7 @@
 			{
 				"bonus": {
 					"type": "FREE_SHOOTING",
-					"description": "{Point-Blank Shot}\nCan shoot even when enemies are adjacent"
+					"description": "{Point-Blank Shot}\nCan shoot even when enemies are adjacent."
 				},
 				"values": [
 					false,
@@ -1609,12 +1609,12 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Blinding Attack}\nMelee, about 20%:\nBlinds the target\n(likelier with more total health)"
+				"description": "{Blinding Attack}\nHas about a 20% chance to blind the target in melee. Grows with total health."
 			},
 			"h5BondOfLight": {
 				"type": "H5_BOND_OF_LIGHT_H5C",
 				"val": 3,
-				"description": "{Bond of Light}\nCopies Light spells cast\non allies at Expert"
+				"description": "{Bond of Light}\nCopies the Light Magic cast on allies at Expert level."
 			},
 			"h5BondOfLightWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1770,7 +1770,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -1788,7 +1788,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2366,7 +2366,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbManaFeed",
 				"val": 2,
-				"description": "{Mana Feed}\nGives up remaining casts;\nhero spells cost less"
+				"description": "{Mana Feed}\nGives up its remaining casts to reduce the cost of your hero's spells."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2650,7 +2650,7 @@
 			"immuneToearth": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "earth",
-				"description": "{Immune to Earth}\nImmune to Earth spells"
+				"description": "{Immune to Earth}\nImmune to Earth spells."
 			},
 			"h5AcidBreath": {
 				"type": "MULTIHEX_UNIT_ATTACK",
@@ -2658,7 +2658,7 @@
 				"addInfo": [
 					"FF"
 				],
-				"description": "{Acid Breath}\nAlso hits the stack\nbehind the target"
+				"description": "{Acid Breath}\nAlso hits the stack behind the target."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -2861,7 +2861,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -2880,7 +2880,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "poison",
-					"description": "{Immune to Poison}\nUnaffected by Poison"
+					"description": "{Immune to Poison}\nUnaffected by Poison."
 				},
 				"values": [
 					false,
@@ -2899,7 +2899,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -2951,7 +2951,7 @@
 				"type": "ADDITIONAL_ATTACK",
 				"val": 1,
 				"effectRange": "ONLY_DISTANCE_FIGHT",
-				"description": "{Elven Double Shot}\nShoots twice"
+				"description": "{Elven Double Shot}\nThis unit can shoot twice."
 			},
 			"h5WardingArrows": {
 				"icon": "h5/abilities/wardingArrows",
@@ -2964,7 +2964,7 @@
 					"melee": false,
 					"ranged": true
 				},
-				"description": "{Warding Arrows}\nShots, about 20%: target\nSpeed -20% for a round\n(likelier with more total health)"
+				"description": "{Warding Arrows}\nShots have about a 20% chance to cut Speed by 20% for 1 round. Grows with total health."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3132,7 +3132,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -3150,7 +3150,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3240,7 +3240,7 @@
 				"addInfo": [
 					"FF"
 				],
-				"description": "{Acid Breath}\nAlso hits the stack\nbehind the target"
+				"description": "{Acid Breath}\nAlso hits the stack behind the target."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -3427,7 +3427,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -3463,7 +3463,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "poison",
-					"description": "{Immune to Poison}\nUnaffected by Poison"
+					"description": "{Immune to Poison}\nUnaffected by Poison."
 				},
 				"values": [
 					false,
@@ -3482,7 +3482,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -3536,11 +3536,11 @@
 			},
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"threeHeadedAttack": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Sweeping Attack}\nHits enemies in the 3\nhexes in front at once"
+				"description": "{Sweeping Attack}\nHits enemies in the 3 hexes in front at once."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3724,7 +3724,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "air",
-					"description": "{Air Ward}\nImmune to harmful Air spells"
+					"description": "{Air Ward}\nImmune to harmful Air spells."
 				},
 				"values": [
 					false,
@@ -3778,11 +3778,11 @@
 			},
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"threeHeadedAttack": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Sweeping Attack}\nHits enemies in the 3\nhexes in front at once"
+				"description": "{Sweeping Attack}\nHits enemies in the 3 hexes in front at once."
 			},
 			"cast_h5AbWaspSwarm": {
 				"type": "SPELLCASTER",
@@ -4044,7 +4044,7 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5EntanglingRoots": {
 				"type": "SPELL_AFTER_ATTACK",
@@ -4054,7 +4054,7 @@
 					0,
 					2
 				],
-				"description": "{Entangling Roots}\nAttacks root the target\nin place"
+				"description": "{Entangling Roots}\nAttacks root the target in place."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4216,7 +4216,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -4286,14 +4286,14 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5TakeRoots": {
 				"icon": "h5/abilities/takeRoots",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5TakeRoots",
 				"val": 50,
-				"description": "{Take Roots}\nWait/Defend: +50% Defense,\nunlimited retaliation"
+				"description": "{Take Roots}\nAfter waiting or defending, gains +50% Defense and unlimited retaliations."
 			},
 			"h5EntanglingRoots": {
 				"type": "SPELL_AFTER_ATTACK",
@@ -4303,7 +4303,7 @@
 					0,
 					2
 				],
-				"description": "{Entangling Roots}\nAttacks root the target\nin place"
+				"description": "{Entangling Roots}\nAttacks root the target in place."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4465,7 +4465,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -4542,7 +4542,7 @@
 				"subtype": "h5AllyAura",
 				"val": 1,
 				"icon": "h5/abilities/auraMagicRes",
-				"description": "{Anti-Magic Aura}\nAdjacent allies +30%\nMagic Resistance"
+				"description": "{Anti-Magic Aura}\nAdjacent allies gain 30% magic resistance."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4709,7 +4709,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -4777,7 +4777,7 @@
 		"abilities": {
 			"attackAllAdjacent": {
 				"type": "ATTACKS_ALL_ADJACENT",
-				"description": "{War Dance Combo}\nHits all adjacent foes\nhalf dmg to non-targets"
+				"description": "{War Dance Combo}\nAttacks all adjacent enemies. All but the target take half damage."
 			},
 			"h5WarDance": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -5000,7 +5000,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Blinding Attack}\nMelee, about 20%:\nBlinds the target\n(likelier with more total health)"
+				"description": "{Blinding Attack}\nHas about a 20% chance to blind the target in melee. Grows with total health."
 			},
 			"h5AreaZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -5016,7 +5016,7 @@
 				"subtype": "h5AllyAura",
 				"val": 1,
 				"icon": "h5/abilities/auraMagicRes",
-				"description": "{Anti-Magic Aura}\nAdjacent allies +30%\nMagic Resistance"
+				"description": "{Anti-Magic Aura}\nAdjacent allies gain 30% magic resistance."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5161,7 +5161,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -5179,7 +5179,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -5248,7 +5248,7 @@
 				"type": "ADDITIONAL_ATTACK",
 				"val": 1,
 				"effectRange": "ONLY_DISTANCE_FIGHT",
-				"description": "{Elven Double Shot}\nShoots twice"
+				"description": "{Elven Double Shot}\nThis unit can shoot twice."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5416,7 +5416,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -5451,7 +5451,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,

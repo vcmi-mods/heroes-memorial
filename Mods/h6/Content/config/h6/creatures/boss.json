@@ -46,7 +46,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
 				"stacking": "h6BossWard",
-				"description": "{Boss}\nSpeed can't drop; immune to Blind, mind, stun"
+				"description": "{Boss}\nImmune to blindness, mind spells and stunning. Speed cannot be reduced."
 			},
 			"mind": {
 				"type": "MIND_IMMUNITY",
@@ -56,7 +56,7 @@
 				"type": "FEARFUL",
 				"valueType": "AT_MOST",
 				"val": 0,
-				"description": "{Fearless}\nCannot be afraid"
+				"description": "{Fearless}\nCannot be afraid."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
@@ -103,7 +103,7 @@
 				"subtype": "spellSchool.fire",
 				"val": 20,
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Demonic}\nFire spell damage -20%\nLight spell damage +20%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 20%. Light Magic deals 20% extra damage."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -125,7 +125,7 @@
 					"dmg": 30,
 					"animation": "h6/boss/fx/enrage"
 				},
-				"description": "{Furious Outburst}\nBelow 35% HP: +1 attack, +5 Speed, +30% dmg"
+				"description": "{Furious Outburst}\nBelow 35% health, gains 1 more attack, +5 Speed and +30% damage."
 			},
 			"dotZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -146,13 +146,13 @@
 			"freeShooting": {
 				"type": "FREE_SHOOTING",
 				"icon": "h6/abilities/ab_Lava_Blood",
-				"description": "{Lava Spit}\nRanged; shoots even when blocked"
+				"description": "{Lava Spit}\nRanged attacker. Can shoot when enemies are adjacent."
 			},
 			"burrow": {
 				"type": "FLYING",
 				"subtype": "movementTeleporting",
 				"icon": "h6/abilities/ab_Nimble",
-				"description": "{Burrow}\nMoves underground straight to its destination"
+				"description": "{Burrow}\nMoves underground straight to its destination."
 			},
 			"worm": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -165,7 +165,7 @@
 					"digest": 600,
 					"animation": "h6/boss/fx/digest"
 				},
-				"description": "{Evade, Lava Blood}\nMoves off after melee; attackers burn 3 rounds"
+				"description": "{Evade, Lava Blood}\nSteps away after melee. Its attackers burn for 3 rounds."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -181,7 +181,7 @@
 				"subtype": "spell.h6AbDevour",
 				"val": 3,
 				"icon": "h6/abilities/ab_Devour",
-				"description": "{Devour}\nActive: swallows adjacent 1-hex foe, 600/round"
+				"description": "{Devour}\nSwallows an adjacent one-hex enemy, dealing 600 damage every round."
 			}
 		},
 		"graphics": {
@@ -281,7 +281,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
 				"stacking": "h6BossWard",
-				"description": "{Boss}\nSpeed can't drop; immune to Blind, mind, stun"
+				"description": "{Boss}\nImmune to blindness, mind spells and stunning. Speed cannot be reduced."
 			},
 			"mind": {
 				"type": "MIND_IMMUNITY",
@@ -291,7 +291,7 @@
 				"type": "FEARFUL",
 				"valueType": "AT_MOST",
 				"val": 0,
-				"description": "{Fearless}\nCannot be afraid"
+				"description": "{Fearless}\nCannot be afraid."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
@@ -338,7 +338,7 @@
 				"subtype": "spellSchool.fire",
 				"val": 20,
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Demonic}\nFire spell damage -20%\nLight spell damage +20%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 20%. Light Magic deals 20% extra damage."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -356,7 +356,7 @@
 					"luck": 1,
 					"animation": "h6/boss/fx/hate"
 				},
-				"description": "{Steal Luck, Vengeflame}\nAttack: -1 Luck; retaliation burns past foes"
+				"description": "{Steal Luck, Vengeflame}\nAttacks steal 1 luck. Its retaliation burns all enemies that have hurt it."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -372,21 +372,21 @@
 				"subtype": "spell.h6AbIllBlood",
 				"val": 3,
 				"icon": "h6/abilities/ab_Ill_Blood",
-				"description": "{Ill Blood}\nCooldown 2: foe hits its neighbors, loses turn"
+				"description": "{Ill Blood}\nAn enemy strikes its neighbors and loses its turn. Recharges for 2 rounds."
 			},
 			"cast_h6AbMarkOfConsumption": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbMarkOfConsumption",
 				"val": 3,
 				"icon": "h6/abilities/ab_Mark_of_Consumption",
-				"description": "{Mark of Consumption}\nCooldown 2: foe takes 2x Fire spells, battle"
+				"description": "{Mark of Consumption}\nAn enemy takes 2 times Fire Magic damage until the battle ends. Recharges for 2 rounds."
 			},
 			"cast_h6AbBossBoundlessHate": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbBossBoundlessHate",
 				"val": 3,
 				"icon": "h6/abilities/ab_Boundless_Hate",
-				"description": "{Endless Hatred}\nActive, Cooldown 3: all foes take 150 Fire dmg"
+				"description": "{Endless Hatred}\nDeals 150 fire damage to all enemies. Recharges for 3 rounds."
 			}
 		},
 		"graphics": {
@@ -463,7 +463,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
 				"stacking": "h6BossWard",
-				"description": "{Boss}\nSpeed can't drop; immune to Blind, mind, stun"
+				"description": "{Boss}\nImmune to blindness, mind spells and stunning. Speed cannot be reduced."
 			},
 			"mind": {
 				"type": "MIND_IMMUNITY",
@@ -473,7 +473,7 @@
 				"type": "FEARFUL",
 				"valueType": "AT_MOST",
 				"val": 0,
-				"description": "{Fearless}\nCannot be afraid"
+				"description": "{Fearless}\nCannot be afraid."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
@@ -520,7 +520,7 @@
 				"subtype": "spellSchool.fire",
 				"val": 20,
 				"icon": "h6/abilities/ab_Fireproof_Skin",
-				"description": "{Demonic}\nFire spell damage -20%\nLight spell damage +20%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 20%. Light Magic deals 20% extra damage."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -534,17 +534,17 @@
 			"impShot": {
 				"type": "NO_DISTANCE_PENALTY",
 				"icon": "h6/abilities/ab_Imp_attack",
-				"description": "{Spawn Spray}\nRanged, no range penalty"
+				"description": "{Spawn Spray}\nRanged attacker. No range penalty."
 			},
 			"immobile": {
 				"type": "NONE",
 				"icon": "h6/abilities/ab_Boss",
-				"description": "{Entrenched}\nCannot move"
+				"description": "{Entrenched}\nThis unit cannot move."
 			},
 			"mowing": {
 				"type": "ATTACKS_ALL_ADJACENT",
 				"icon": "h6/abilities/ab_Mowing_Attack",
-				"description": "{Mowing Sweep}\nHits all adjacent foes,\n-5 Defense for 2 rounds"
+				"description": "{Mowing Sweep}\nAttacks all adjacent enemies and reduces their Defense by 5 for 2 rounds."
 			},
 			"armorCrush": {
 				"type": "SPELL_AFTER_ATTACK",
@@ -570,7 +570,7 @@
 				"subtype": "spell.h6AbStabbingAttack",
 				"val": 3,
 				"icon": "h6/abilities/ab_Stabbing_Attack",
-				"description": "{Stabbing Attack}\nActive, Cooldown 1: pierces line, Dazes foes"
+				"description": "{Stabbing Attack}\nPierces all units in a line and dazes enemies. Recharges for 1 round."
 			}
 		},
 		"graphics": {
@@ -664,7 +664,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
 				"stacking": "h6BossWard",
-				"description": "{Boss}\nSpeed can't drop; immune to Blind, mind, stun"
+				"description": "{Boss}\nImmune to blindness, mind spells and stunning. Speed cannot be reduced."
 			},
 			"mind": {
 				"type": "MIND_IMMUNITY",
@@ -674,7 +674,7 @@
 				"type": "FEARFUL",
 				"valueType": "AT_MOST",
 				"val": 0,
-				"description": "{Fearless}\nCannot be afraid"
+				"description": "{Fearless}\nCannot be afraid."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
@@ -720,7 +720,7 @@
 			"breath": {
 				"type": "TWO_HEX_ATTACK_BREATH",
 				"icon": "h6/abilities/ab_Ominous_Presence",
-				"description": "{Dragon Breath}\nAttack also hits the hex behind the target"
+				"description": "{Dragon Breath}\nAttacks also hit the unit immediately behind the target."
 			},
 			"malassa": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -732,7 +732,7 @@
 					"role": "carrier",
 					"pct": 40
 				},
-				"description": "{Exhaustion}\nMelee foes -40% dmg 2 rounds, max 2, no dispel"
+				"description": "{Exhaustion}\nMelee attackers deal 40% less damage for 2 rounds, up to 2 times. Cannot be dispelled."
 			},
 			"doomZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -760,14 +760,14 @@
 				"subtype": "spell.h6AbDragonFlight",
 				"val": 3,
 				"icon": "h6/abilities/ab_Dragon_Flight",
-				"description": "{Dragon Flight}\nCooldown 5: flies; Dark Elemental by each foe"
+				"description": "{Dragon Flight}\nFlies off and calls a Dark Elemental beside each enemy. Recharges for 5 rounds."
 			},
 			"cast_h6AbMarkOfDoom": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbMarkOfDoom",
 				"val": 3,
 				"icon": "h6/abilities/ab_Mark_of_Doom",
-				"description": "{Mark of Doom}\nCooldown 2, free: dispels, no buffs 2 rounds"
+				"description": "{Mark of Doom}\nDispels an enemy and blocks good spells for 2 rounds. Recharges for 2 rounds."
 			}
 		},
 		"graphics": {
@@ -862,7 +862,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
 				"stacking": "h6BossWard",
-				"description": "{Boss}\nSpeed can't drop; immune to Blind, mind, stun"
+				"description": "{Boss}\nImmune to blindness, mind spells and stunning. Speed cannot be reduced."
 			},
 			"mind": {
 				"type": "MIND_IMMUNITY",
@@ -872,7 +872,7 @@
 				"type": "FEARFUL",
 				"valueType": "AT_MOST",
 				"val": 0,
-				"description": "{Fearless}\nCannot be afraid"
+				"description": "{Fearless}\nCannot be afraid."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
@@ -915,7 +915,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"undead": {
 				"type": "UNDEAD"
@@ -931,7 +931,7 @@
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nWater spell damage -20%\nLight spell damage +20%"
+				"description": "{Undead}\nReduces Water Magic damage by 20%. Light Magic deals 20% extra damage."
 			},
 			"dotZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -959,7 +959,7 @@
 					"per": 14,
 					"turns": 3
 				},
-				"description": "{Venomous Touch}\nMelee targets take 14 Earth/round for 3 rounds"
+				"description": "{Venomous Touch}\nUnits it meets in melee take 14 earth damage every round for 3 rounds."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -975,28 +975,28 @@
 				"subtype": "spell.h6AbNightmareWeb",
 				"val": 3,
 				"icon": "h6/abilities/ab_Nightmare_Web",
-				"description": "{Nightmare Web}\nCooldown 1: target and neighbors lose a turn"
+				"description": "{Nightmare Web}\nAn enemy and its neighbors lose a turn. Recharges for 1 round."
 			},
 			"cast_h6AbDreamShield": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbDreamShield",
 				"val": 3,
 				"icon": "h6/abilities/ab_Dream_Shield",
-				"description": "{Dream Shield}\nCooldown 2: -90% damage taken (dispellable)"
+				"description": "{Dream Shield}\nReduces damage taken by 90%. Can be dispelled. Recharges for 2 rounds."
 			},
 			"cast_h6AbSpiderLeap": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbSpiderLeap",
 				"val": 3,
 				"icon": "h6/abilities/ab_Spider_Leap",
-				"description": "{Spider Leap}\nCooldown 3: leaps 3 hexes, hits all adjacent"
+				"description": "{Spider Leap}\nLeaps 3 hexes away and attacks all adjacent enemies. Recharges for 3 rounds."
 			},
 			"cast_h6AbSpiritDevour": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbSpiritDevour",
 				"val": 3,
 				"icon": "h6/abilities/ab_Spirit_Devourer",
-				"description": "{Spirit Devour}\nActive: drains adjacent ghosts, heals 300%"
+				"description": "{Spirit Devour}\nDrains an adjacent stack of ghosts and heals for 300% of their health."
 			}
 		},
 		"graphics": {
@@ -1090,7 +1090,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
 				"stacking": "h6BossWard",
-				"description": "{Boss}\nSpeed can't drop; immune to Blind, mind, stun"
+				"description": "{Boss}\nImmune to blindness, mind spells and stunning. Speed cannot be reduced."
 			},
 			"mind": {
 				"type": "MIND_IMMUNITY",
@@ -1100,7 +1100,7 @@
 				"type": "FEARFUL",
 				"valueType": "AT_MOST",
 				"val": 0,
-				"description": "{Fearless}\nCannot be afraid"
+				"description": "{Fearless}\nCannot be afraid."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
@@ -1141,7 +1141,7 @@
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
 				"subtype": "spellSchool.any",
 				"icon": "h6/abilities/ab_Absolute_Purity",
-				"description": "{Absolute Purity}\nImmune to all negative spells"
+				"description": "{Absolute Purity}\nImmune to all negative spells."
 			},
 			"enrage": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1160,7 +1160,7 @@
 						"heroes-memorial.h6:h6BossMichaelGuard"
 					]
 				},
-				"description": "{Vengeful Wrath}\nEscorts dead: +1 attack, +5 Speed, +30% damage"
+				"description": "{Vengeful Wrath}\nWhen its escorts are dead, gains 1 more attack, +5 Speed and +30% damage."
 			},
 			"flying": {
 				"type": "FLYING"
@@ -1177,7 +1177,7 @@
 						"heroes-memorial.h6:h6BossMichaelGuard"
 					]
 				},
-				"description": "{Devotion}\nGuards take 10% of the damage it receives"
+				"description": "{Devotion}\nGuards take 10% of the damage it receives."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -1193,21 +1193,21 @@
 				"subtype": "spell.h6AbWordOfLight",
 				"val": 3,
 				"icon": "h6/abilities/ab_Improved_Word_of_Light",
-				"description": "{Empowered Word}\nCooldown 3: revives guards, Light dmg to foes"
+				"description": "{Empowered Word}\nRevives the guards and hurts all enemies. Recharges for 3 rounds."
 			},
 			"cast_h6AbHolyBlades": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbHolyBlades",
 				"val": 3,
 				"icon": "h6/abilities/ab_Zone_of_Holy_Blades",
-				"description": "{Holy Blades}\nCooldown 2: allies in 3x3 +50% dmg, 2 rounds"
+				"description": "{Holy Blades}\nAllies in a 3x3 area deal 50% extra damage for 2 rounds. Recharges for 2 rounds."
 			},
 			"cast_h6AbLastWish": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbLastWish",
 				"val": 3,
 				"icon": "h6/abilities/ab_Last_Wish",
-				"description": "{Last Wish}\nCooldown 2: guard corpses deal 1250 Light dmg"
+				"description": "{Last Wish}\nDead guards shoot rays that deal 1250 light damage. Recharges for 2 rounds."
 			}
 		},
 		"graphics": {
@@ -1278,7 +1278,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
 				"stacking": "h6BossWard",
-				"description": "{Boss}\nSpeed can't drop; immune to Blind, mind, stun"
+				"description": "{Boss}\nImmune to blindness, mind spells and stunning. Speed cannot be reduced."
 			},
 			"mind": {
 				"type": "MIND_IMMUNITY",
@@ -1288,7 +1288,7 @@
 				"type": "FEARFUL",
 				"valueType": "AT_MOST",
 				"val": 0,
-				"description": "{Fearless}\nCannot be afraid"
+				"description": "{Fearless}\nCannot be afraid."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
@@ -1331,7 +1331,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"flying": {
 				"type": "FLYING"
@@ -1341,7 +1341,7 @@
 				"subtype": "spellSchool.air",
 				"val": 50,
 				"icon": "h6/abilities/ab_Elemental_Affinity",
-				"description": "{Elemental Affinity}\nAir: half dmg, no curses. +50% vs Earth Elem."
+				"description": "{Elemental Affinity}\nHalves air damage. Immune to Air curses. +50% damage to Earth Elementals."
 			},
 			"affinityImmune": {
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
@@ -1393,35 +1393,35 @@
 				"subtype": "spell.h6AbDazingWinds",
 				"val": 3,
 				"icon": "h6/abilities/ab_Dazing_Winds",
-				"description": "{Dazing Winds}\nActive, Cooldown 2: target can't act 2 rounds"
+				"description": "{Dazing Winds}\nThe target cannot act for 2 rounds. Recharges for 2 rounds."
 			},
 			"cast_h6AbStaticDischarge": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbStaticDischarge",
 				"val": 3,
 				"icon": "h6/abilities/ab_Static_Discharge",
-				"description": "{Static Discharge}\nCooldown 2: 100 Air to foes, +100 per neighbor"
+				"description": "{Static Discharge}\nDeals 100 air damage to each enemy, plus 100 per unit beside it. Recharges for 2 rounds."
 			},
 			"cast_h6AbBossChainLightning": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbBossChainLightning",
 				"val": 3,
 				"icon": "h6/abilities/ab_Chain_Lightning",
-				"description": "{Thunder Chain}\nActive, Cooldown 2: 150 Air, 3 halving jumps"
+				"description": "{Thunder Chain}\nDeals 150 air damage and leaps 3 times, halved each time. Recharges for 2 rounds."
 			},
 			"cast_h6AbLightningStrikes": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbLightningStrikes",
 				"val": 3,
 				"icon": "h6/abilities/ab_Lightning_Strikes_Thunderbird",
-				"description": "{Lightning Strikes}\nActive, Cooldown 2: 300 Air/round for 4 rounds"
+				"description": "{Lightning Strikes}\nThe target takes 300 air damage a round for 4 rounds. Recharges for 2 rounds."
 			},
 			"cast_h6AbHurricane": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbHurricane",
 				"val": 3,
 				"icon": "h6/abilities/ab_Hurricane",
-				"description": "{Hurricane}\nActive, Cooldown 3: foes in 2 hexes pushed 2"
+				"description": "{Hurricane}\nPushes all enemies within 2 hexes 2 hexes away. Recharges for 3 rounds."
 			}
 		},
 		"graphics": {
@@ -1491,7 +1491,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
 				"stacking": "h6BossWard",
-				"description": "{Boss}\nSpeed can't drop; immune to Blind, mind, stun"
+				"description": "{Boss}\nImmune to blindness, mind spells and stunning. Speed cannot be reduced."
 			},
 			"mind": {
 				"type": "MIND_IMMUNITY",
@@ -1501,7 +1501,7 @@
 				"type": "FEARFUL",
 				"valueType": "AT_MOST",
 				"val": 0,
-				"description": "{Fearless}\nCannot be afraid"
+				"description": "{Fearless}\nCannot be afraid."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
@@ -1544,7 +1544,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"undead": {
 				"type": "UNDEAD"
@@ -1560,7 +1560,7 @@
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nWater spell damage -20%\nLight spell damage +20%"
+				"description": "{Undead}\nReduces Water Magic damage by 20%. Light Magic deals 20% extra damage."
 			},
 			"flying": {
 				"type": "FLYING"
@@ -1585,7 +1585,7 @@
 					"max": 100,
 					"animation": "h6/boss/fx/wave"
 				},
-				"description": "{Wither Wave, Void Power}\nWith Channelers: foes take 80 Dark/round;\n+10% dmg per 600 HP healed, max +100%"
+				"description": "{Wither Wave, Void Power}\nChannelers deal 80 dark damage a round. Each 600 healed adds 10%, up to 100%."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -1601,14 +1601,14 @@
 				"subtype": "spell.h6AbShrivellingBreath",
 				"val": 3,
 				"icon": "h6/abilities/ab_Shrivelling_Breath",
-				"description": "{Shrivelling Breath}\nCooldown 1: 100 Dark dmg to foe and neighbors"
+				"description": "{Shrivelling Breath}\nDeals 100 dark damage to an enemy and its neighbors. Recharges for 1 round."
 			},
 			"cast_h6AbDragonwraithCurse": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbDragonwraithCurse",
 				"val": 3,
 				"icon": "h6/abilities/ab_Curse_of_the_Dragonwraith",
-				"description": "{Wraith Curse}\nCooldown 1: Dark dmg; its dmg heals the wraith"
+				"description": "{Wraith Curse}\nDeals dark damage. The target's damage heals it. Recharges for 1 round."
 			},
 			"curseZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1692,7 +1692,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
 				"stacking": "h6BossWard",
-				"description": "{Boss}\nSpeed can't drop; immune to Blind, mind, stun"
+				"description": "{Boss}\nImmune to blindness, mind spells and stunning. Speed cannot be reduced."
 			},
 			"mind": {
 				"type": "MIND_IMMUNITY",
@@ -1702,7 +1702,7 @@
 				"type": "FEARFUL",
 				"valueType": "AT_MOST",
 				"val": 0,
-				"description": "{Fearless}\nCannot be afraid"
+				"description": "{Fearless}\nCannot be afraid."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
@@ -1742,7 +1742,7 @@
 			"immobile": {
 				"type": "NONE",
 				"icon": "h6/abilities/ab_Boss",
-				"description": "{Void Body}\nCannot move"
+				"description": "{Void Body}\nThis unit cannot move."
 			},
 			"avatar": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1759,7 +1759,7 @@
 					"circle": 100,
 					"animation": "h6/boss/fx/eradication"
 				},
-				"description": "{Oblivion, Dread, Erase}\nIgnores 1st hit; Daze -60% aura; push; reflect"
+				"description": "{Oblivion, Dread, Erase}\nIgnores the first hit. Nearby enemies are dazed and deal 60% less damage."
 			},
 			"dotZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1788,28 +1788,28 @@
 				"subtype": "spell.h6AbVoidGate",
 				"val": 3,
 				"icon": "h6/abilities/ab_Void_Gate",
-				"description": "{Void Gate}\nCooldown 1: 2-round gate, foe loses 3%/round"
+				"description": "{Void Gate}\nOpens a gate under an enemy for 2 rounds. It loses 3% every round. Recharges for 1 round."
 			},
 			"cast_h6AbVoidRift": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbVoidRift",
 				"val": 3,
 				"icon": "h6/abilities/ab_Void_Rift",
-				"description": "{Void Rift}\nCooldown 4: pulls foes in, 4 rounds of 200 dmg"
+				"description": "{Void Rift}\nPulls enemies in and deals 200 damage a round for 4 rounds. Recharges for 4 rounds."
 			},
 			"cast_h6AbVoidCircle": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbVoidCircle",
 				"val": 3,
 				"icon": "h6/abilities/ab_Circle_of_the_Void",
-				"description": "{Void Circle}\nCooldown 5: outer foes -90% dmg, 4 rounds"
+				"description": "{Void Circle}\nDistant enemies deal 90% less damage for 4 rounds. Recharges for 5 rounds."
 			},
 			"cast_h6AbVoidQuake": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbVoidQuake",
 				"val": 3,
 				"icon": "h6/abilities/ab_Void_Quake",
-				"description": "{Void Quake}\nActive, Cooldown 4: hits all nearby, pushes 2"
+				"description": "{Void Quake}\nAttacks all nearby enemies and pushes them 2 hexes. Recharges for 4 rounds."
 			}
 		},
 		"graphics": {
@@ -1877,7 +1877,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
 				"stacking": "h6BossWard",
-				"description": "{Boss}\nSpeed can't drop; immune to Blind, mind, stun"
+				"description": "{Boss}\nImmune to blindness, mind spells and stunning. Speed cannot be reduced."
 			},
 			"mind": {
 				"type": "MIND_IMMUNITY",
@@ -1887,7 +1887,7 @@
 				"type": "FEARFUL",
 				"valueType": "AT_MOST",
 				"val": 0,
-				"description": "{Fearless}\nCannot be afraid"
+				"description": "{Fearless}\nCannot be afraid."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
@@ -1930,7 +1930,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"enrage": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1946,7 +1946,7 @@
 					"dmg": 30,
 					"animation": "h6/boss/fx/enrage"
 				},
-				"description": "{Furious Outburst}\nBelow 35% HP: +1 attack, +5 Speed, +30% dmg"
+				"description": "{Furious Outburst}\nBelow 35% health, gains 1 more attack, +5 Speed and +30% damage."
 			},
 			"kirin": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1970,7 +1970,7 @@
 					0
 				],
 				"icon": "h6/abilities/ab_Frenzy_Hailstorm_Aura",
-				"description": "{Raging Hail}\nAttack Freezes target and hits its neighbors"
+				"description": "{Raging Hail}\nAttacks freeze the target and hit its neighbors."
 			},
 			"hailSplash": {
 				"type": "WIDE_BREATH",
@@ -1981,7 +1981,7 @@
 				"subtype": "spellSchool.water",
 				"val": 50,
 				"icon": "h6/abilities/ab_Resistance_to_Water",
-				"description": "{Water Resistance}\nWater spell damage -50%\nAir spell damage +25%"
+				"description": "{Water Resistance}\nReduces Water Magic damage by 50%. Air Magic deals 25% extra damage."
 			},
 			"airWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2003,21 +2003,21 @@
 				"subtype": "spell.h6AbMonsoon",
 				"val": 3,
 				"icon": "h6/abilities/ab_Monsoon_Lighting",
-				"description": "{Monsoon}\nActive, Cooldown 4: 200 Air in 2 hexes, Soaked"
+				"description": "{Monsoon}\nDeals 200 air damage and soaks enemies within 2 hexes. Recharges for 4 rounds."
 			},
 			"cast_h6AbRiptide": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbRiptide",
 				"val": 3,
 				"icon": "h6/abilities/ab_Riptide",
-				"description": "{Riptide}\nCooldown 3: marks hex, next round 350 Water"
+				"description": "{Riptide}\nMarks a hex that takes 350 water damage next round. Recharges for 3 rounds."
 			},
 			"cast_h6AbGreatTsunami": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbGreatTsunami",
 				"val": 3,
 				"icon": "h6/abilities/ab_Great_Tsunami",
-				"description": "{Great Tsunami}\nCooldown 5: all foes 250 Water, Dazed, pushed"
+				"description": "{Great Tsunami}\nDeals 250 water damage to all enemies, dazes and pushes them. Recharges for 5 rounds."
 			}
 		},
 		"graphics": {
@@ -2086,7 +2086,7 @@
 			"guard": {
 				"type": "NONE",
 				"icon": "h6/abilities/ab_Spirit_Form",
-				"description": "{Michael's Guard}\nShares his damage; corpse fuels Last Wish"
+				"description": "{Michael's Guard}\nShares the damage dealt to Michael. When dead, he can use it for Last Wish."
 			},
 			"lightImmune": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
@@ -2165,7 +2165,7 @@
 					],
 					"animation": "h6/boss/fx/channel"
 				},
-				"description": "{Channel}\nHeals Dragonwraith 11 HP x count/round (x10)"
+				"description": "{Channel}\nEach round heals the Dragonwraith by 11 hit points per creature, up to 10 times."
 			}
 		},
 		"graphics": {
@@ -2242,7 +2242,7 @@
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nWater spell damage -20%\nLight spell damage +20%"
+				"description": "{Undead}\nReduces Water Magic damage by 20%. Light Magic deals 20% extra damage."
 			},
 			"spiritForm": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2250,12 +2250,12 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"ghost": {
 				"type": "NONE",
 				"icon": "h6/abilities/ab_Spirit_Form",
-				"description": "{Namtaru's Ghost}\nMother Namtaru can drain them to heal"
+				"description": "{Namtaru's Ghost}\nMother Namtaru can drain them to heal."
 			}
 		},
 		"graphics": {

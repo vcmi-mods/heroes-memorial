@@ -36,14 +36,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7EntanglingRoots",
 				"icon": "h7/abilities/h7EntanglingRoots",
-				"description": "{Entangling Roots}\nHit foes can't move until Treant moves or dies"
+				"description": "{Entangling Roots}\nThe target cannot move until the Treant moves or dies."
 			},
 			"h7LivingShelter": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7LivingShelter",
 				"val": 7,
 				"icon": "h7/abilities/h7LivingShelter",
-				"description": "{Living Shelter}\nDefend: +7 Defense, adjacent hexes block foes",
+				"description": "{Living Shelter}\nAfter defending, gains +7 Defense and blocks adjacent hexes until it moves.",
 				"addInfo": {
 					"def": 7
 				}
@@ -220,7 +220,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -238,7 +238,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -256,7 +256,7 @@
 			{
 				"bonus": {
 					"type": "SHOTS",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -304,7 +304,7 @@
 			"h7Vigilance": {
 				"type": "H7_NO_FLANK_H7C",
 				"val": 1,
-				"description": "{Vigilance}\nCan't be flanked or backstabbed by any effect"
+				"description": "{Vigilance}\nCan't be flanked or backstabbed by any effect."
 			},
 			"h7VigilanceMark": {
 				"type": "H7_VIGILANCE_H7C",
@@ -451,7 +451,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -469,7 +469,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -521,7 +521,7 @@
 			"h7Vigilance": {
 				"type": "H7_NO_FLANK_H7C",
 				"val": 1,
-				"description": "{Vigilance}\nCan't be flanked or backstabbed by any effect"
+				"description": "{Vigilance}\nCan't be flanked or backstabbed by any effect."
 			},
 			"h7VigilanceMark": {
 				"type": "H7_VIGILANCE_H7C",
@@ -665,7 +665,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -683,7 +683,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -736,7 +736,7 @@
 				"subtype": "h7AbLeafDaggers",
 				"val": 0,
 				"icon": "h7/abilities/h7LeafDaggers",
-				"description": "{Leaf Daggers}\n1/battle: shot pierces line, ignores Defense"
+				"description": "{Leaf Daggers}\nA shot pierces all enemies in a line and ignores Defense, once per battle."
 			},
 			"casts_h7AbLeafDaggers": {
 				"type": "CASTS",
@@ -954,7 +954,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -972,7 +972,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1025,7 +1025,7 @@
 				"subtype": "h7AbThorns",
 				"val": 0,
 				"icon": "h7/abilities/h7Thorns",
-				"description": "{Thorns}\n1/battle: 2×2 thorns, 3 rounds, foes -3 Speed"
+				"description": "{Thorns}\nPlaces 2x2 thorns for 3 rounds that hurt enemies and take 3 Speed, once per battle."
 			},
 			"casts_h7AbThorns": {
 				"type": "CASTS",
@@ -1040,7 +1040,7 @@
 				"subtype": "h7AbLeafDaggers",
 				"val": 0,
 				"icon": "h7/abilities/h7LeafDaggers",
-				"description": "{Leaf Daggers}\n1/battle: shot pierces line, ignores Defense"
+				"description": "{Leaf Daggers}\nA shot pierces all enemies in a line and ignores Defense, once per battle."
 			},
 			"casts_h7AbLeafDaggers": {
 				"type": "CASTS",
@@ -1255,7 +1255,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1273,7 +1273,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1329,7 +1329,7 @@
 					"heal": 1
 				},
 				"icon": "h7/abilities/h7TreantSynergy",
-				"description": "{Treant Symbiosis}\nIt & adjacent allies +9 Defense; heals Treants"
+				"description": "{Treant Symbiosis}\nIt and adjacent allies gain +9 Defense. Heals adjacent Treants after acting."
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1480,7 +1480,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1535,12 +1535,12 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "earth",
 				"val": 50,
-				"description": "{Earth Immunity}\nImmune to Earth curses; half Earth damage."
+				"description": "{Earth Immunity}\nImmune to negative Earth spells. Reduces earth damage by half."
 			},
 			"regeneration": {
 				"type": "HP_REGENERATION",
 				"val": 136,
-				"description": "{Regeneration}\nTop unit heals ${val} HP each round start."
+				"description": "{Regeneration}\nThe first creature heals ${val} hit points every round."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -1565,7 +1565,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AcidDot",
 				"icon": "h7/abilities/h7AcidDot",
-				"description": "{Acid Breath}\nActive hit: 50%, then 25% dmg over 2 rounds.",
+				"description": "{Acid Breath}\nThe target takes 50% and then 25% of the damage again in the next 2 rounds.",
 				"addInfo": {
 					"kind": "acid",
 					"school": "earth"
@@ -1718,7 +1718,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1736,7 +1736,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1754,7 +1754,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1814,12 +1814,12 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "earth",
 				"val": 50,
-				"description": "{Earth Immunity}\nImmune to Earth curses; half Earth damage."
+				"description": "{Earth Immunity}\nImmune to negative Earth spells. Reduces earth damage by half."
 			},
 			"regeneration": {
 				"type": "HP_REGENERATION",
 				"val": 136,
-				"description": "{Regeneration}\nTop unit heals ${val} HP each round start."
+				"description": "{Regeneration}\nThe first creature heals ${val} hit points every round."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -1980,7 +1980,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1998,7 +1998,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2016,7 +2016,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -2229,7 +2229,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2281,7 +2281,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7DoubleShot",
 				"icon": "h7/abilities/h7DoubleShot",
-				"description": "{Double Shot}\nKills 1+: shoots again; target may retaliate"
+				"description": "{Double Shot}\nShoots again after killing at least 1 creature. The target may retaliate between shots."
 			}
 		},
 		"graphics": {
@@ -2445,7 +2445,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2642,7 +2642,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2660,7 +2660,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -2716,7 +2716,7 @@
 					"heal": 1
 				},
 				"icon": "h7/abilities/h7TreantSynergy",
-				"description": "{Treant Symbiosis}\nIt & adjacent allies +9 Defense; heals Treants"
+				"description": "{Treant Symbiosis}\nIt and adjacent allies gain +9 Defense. Heals adjacent Treants after acting."
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2732,7 +2732,7 @@
 				"subtype": "h7GiftOfLife",
 				"val": 1,
 				"icon": "h7/abilities/h7GiftOfLife",
-				"description": "{Gift of Life}\nAfter acting, Dryad heals also reach adj. Tent"
+				"description": "{Gift of Life}\nAfter acting, the Dryads also heal an adjacent First Aid Tent."
 			}
 		},
 		"graphics": {
@@ -2871,7 +2871,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3059,7 +3059,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3109,7 +3109,7 @@
 			},
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nTarget cannot retaliate."
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate."
 			}
 		},
 		"graphics": {
@@ -3248,7 +3248,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3310,7 +3310,7 @@
 				"subtype": "h7InspiringPresence",
 				"val": 1,
 				"icon": "h7/abilities/h7InspiringPresence",
-				"description": "{Inspiring Presence}\nSelf and adjacent allies +1 Morale, +1 Luck."
+				"description": "{Inspiring Presence}\nIt and adjacent allies gain +1 morale and +1 luck."
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3458,7 +3458,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3476,7 +3476,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -3530,7 +3530,7 @@
 				"subtype": "h7LivingShelter",
 				"val": 7,
 				"icon": "h7/abilities/h7LivingShelter",
-				"description": "{Living Shelter}\nDefend: +7 Defense, adjacent hexes block foes",
+				"description": "{Living Shelter}\nAfter defending, gains +7 Defense and blocks adjacent hexes until it moves.",
 				"addInfo": {
 					"def": 7
 				}
@@ -3700,7 +3700,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3718,7 +3718,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -3736,7 +3736,7 @@
 			{
 				"bonus": {
 					"type": "SHOTS",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -3794,7 +3794,7 @@
 				},
 				"stacking": "h7N75_perfect",
 				"icon": "h7/abilities/h7N75Perfect",
-				"description": "{Perfect Shot}\nA lucky strike gives +25% damage for 2 rounds"
+				"description": "{Perfect Shot}\nAfter a lucky strike, deals 25% extra damage for 2 rounds."
 			},
 			"h7InfSupport": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3822,7 +3822,7 @@
 				},
 				"stacking": "h7N75_instinct",
 				"icon": "h7/abilities/h7N75Instinct",
-				"description": "{Instinctive Shot}\nHero 10+ Attack: may shoot after moving (15%)"
+				"description": "{Instinctive Shot}\nWith hero Attack 10 or more, has a 15% chance to shoot after moving."
 			}
 		},
 		"graphics": {
@@ -3989,7 +3989,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4007,7 +4007,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -4065,7 +4065,7 @@
 				},
 				"stacking": "h7N75_perfect",
 				"icon": "h7/abilities/h7N75Perfect",
-				"description": "{Perfect Shot}\nA lucky strike gives +25% damage for 2 rounds"
+				"description": "{Perfect Shot}\nAfter a lucky strike, deals 25% extra damage for 2 rounds."
 			},
 			"h7InfSupport": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4093,14 +4093,14 @@
 				},
 				"stacking": "h7N75_instinct",
 				"icon": "h7/abilities/h7N75Instinct",
-				"description": "{Instinctive Shot}\nHero 10+ Attack: may shoot after moving (15%)"
+				"description": "{Instinctive Shot}\nWith hero Attack 10 or more, has a 15% chance to shoot after moving."
 			},
 			"cast_h7AbN75Bramble": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbN75Bramble",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Bramble",
-				"description": "{Bramble Armor}\nOnce: melee allies +25% Def and HP, +1 Morale"
+				"description": "{Bramble Armor}\nOnce per battle, melee allies gain +25% Defense and health and +1 morale."
 			},
 			"casts_h7AbN75Bramble": {
 				"type": "CASTS",
@@ -4272,7 +4272,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4290,7 +4290,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -4344,7 +4344,7 @@
 			},
 			"fullRange": {
 				"type": "NO_DISTANCE_PENALTY",
-				"description": "{Full Range}\nNo ranged distance penalty."
+				"description": "{Full Range}\nRanged attacks always deal full damage, regardless of distance."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -4359,14 +4359,14 @@
 				"subtype": "damageTypeAll",
 				"val": 25,
 				"icon": "h7/abilities/h7N75Rock",
-				"description": "{Ancient Rock}\nTakes 25% less attack damage"
+				"description": "{Ancient Rock}\nTakes 25% less attack damage."
 			},
 			"cast_h7AbN75Storm": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbN75Storm",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Storm",
-				"description": "{Forest Storm}\nOnce: Air blast; shooters may miss for 3 rounds"
+				"description": "{Forest Storm}\nOnce per battle, deals air damage. Shooters may miss for 3 rounds."
 			},
 			"casts_h7AbN75Storm": {
 				"type": "CASTS",
@@ -4381,7 +4381,7 @@
 				"subtype": "h7AbN75Strafe",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Strafe",
-				"description": "{Aerial Assault}\nOnce: 5-hex Earth line, then 3 rounds of damage"
+				"description": "{Aerial Assault}\nOnce per battle, deals earth damage in a 5 hex line, and again for 3 rounds."
 			},
 			"casts_h7AbN75Strafe": {
 				"type": "CASTS",
@@ -4553,7 +4553,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4571,7 +4571,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4622,7 +4622,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "earth",
 				"val": 50,
-				"description": "{Earth Immunity}\nImmune to Earth curses; half Earth damage."
+				"description": "{Earth Immunity}\nImmune to negative Earth spells. Reduces earth damage by half."
 			},
 			"h7SchoolImmunity_earth": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4640,7 +4640,7 @@
 				"subtype": "h7AbN75Eternal",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Eternal",
-				"description": "{Eternal Life}\nOnce: heals itself; earth allies regenerate"
+				"description": "{Eternal Life}\nOnce per battle, heals itself and lets earth allies regenerate."
 			},
 			"casts_h7AbN75Eternal": {
 				"type": "CASTS",
@@ -4660,7 +4660,7 @@
 				},
 				"stacking": "h7N75_pureblood",
 				"icon": "h7/abilities/h7N75Pure",
-				"description": "{Pure Blood}\nOn death: allies ignore hostile magic, 2 rounds"
+				"description": "{Pure Blood}\nWhen destroyed, allies are immune to enemy magic for 2 rounds."
 			}
 		},
 		"graphics": {
@@ -4799,7 +4799,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4817,7 +4817,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,

@@ -8,7 +8,7 @@
 		],
 		"description": "把《英雄无敌》**4、5、6、7 代**的兵种、魔法、能力和地图物件搬进 VCMI，尽量贴近原作。每一代是一个子模组，可以单独关闭。\n\n*非商业同人作品，与 Ubisoft 无关，也未获其认可。*"
 	},
-	"version": "0.3.0",
+	"version": "0.3.1",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/heroes-memorial",
 	"changelog": {
@@ -92,6 +92,9 @@
 			"Heroes V: smoother animations for eleven creatures and cleaner spell effects",
 			"65 Heroes VI skill icons have a proper background, and many Heroes VII ability icons and effects were redrawn",
 			"Creatures that share a name now carry (H6) or (H7); healing texts say when nothing is resurrected"
+		],
+		"0.3.1": [
+			"Creature abilities, hero specialties and skills are described in the style of the original game: short full sentences instead of notes and symbols. No rules or numbers changed"
 		]
 	},
 	"modType": "Creatures",

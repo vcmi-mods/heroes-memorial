@@ -25,7 +25,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Celestial Shield}\nAttack damage taken is reduced by ${reduce}%, absorbing up to ${val} damage in total."
+		"description": "{Celestial Shield}\nReduces damage from attacks by ${reduce}%, absorbing up to ${val} damage in total."
 	},
 	"h5Frags": {
 		"implements": "battleEvent",
@@ -154,7 +154,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Poisonous Attack}\nAttacks poison the enemy: for the next ${turns} rounds it takes “${perCreature} x this stack's count” damage each round."
+		"description": "{Poisonous Attack}\nPoisons the target for ${turns} rounds, ${perCreature} damage per creature each round."
 	},
 	"h5PoisonTick": {
 		"implements": "battleEvent",
@@ -185,7 +185,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Vitality Regeneration}\nRestores ${min}-${max} Hit Points at the start of each round."
+		"description": "{Vitality Regeneration}\nHeals ${min}-${max} hit points every round."
 	},
 	"h5Enraged": {
 		"implements": "battleEvent",
@@ -197,7 +197,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Enrage}\nEach time a friendly stack is wiped out, Attack rises by “the fallen creature's Attack x that stack's share of army strength” (rounded, at least +1), cumulative per stack."
+		"description": "{Enrage}\nEach allied stack destroyed increases Attack by its share of the army's strength."
 	},
 	"h5BattleRage": {
 		"implements": "battleEvent",
@@ -219,7 +219,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Battle Rage}\nAfter taking damage: +${attack} Attack and +${initiative}0% Speed for ${turns} rounds."
+		"description": "{Battle Rage}\nWhen hurt, gains +${attack} Attack and +${initiative}0% Speed for ${turns} rounds."
 	},
 	"h5BattleFrenzy": {
 		"implements": "battleEvent",
@@ -255,7 +255,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Swift Attack}\nWhen attacking a slowed target, the target cannot retaliate."
+		"description": "{Swift Attack}\nSlowed enemies cannot retaliate."
 	},
 	"h5AntiGiant": {
 		"implements": "battleEvent",
@@ -274,7 +274,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Giant Slayer}\n+${attack} Attack and +${defence} Defense when fighting large creatures."
+		"description": "{Giant Slayer}\nAgainst large creatures, gains +${attack} Attack and +${defence} Defense."
 	},
 	"h5AxeOfSlaughter": {
 		"implements": "battleEvent",
@@ -286,7 +286,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Blade of Slaughter}\nAttacks and retaliations deal an extra “target count x ${val}” damage to the target."
+		"description": "{Blade of Slaughter}\nAttacks and retaliations deal ${val} extra damage per creature in the target."
 	},
 	"h5VorpalSword": {
 		"implements": "battleEvent",
@@ -298,7 +298,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Soul Stealer}\nEach attack or retaliation kills at least ${val} enemy units, except commanders."
+		"description": "{Soul Stealer}\nEach attack or retaliation kills at least ${val} creatures, except commanders."
 	},
 	"h5DeadlyStrike": {
 		"implements": "battleEvent",
@@ -314,7 +314,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Deadly Strike}\nAttacks and retaliations have a ${val}% chance to strike off ${share}% of the enemy stack's total Hit Points."
+		"description": "{Deadly Strike}\nHas a ${val}% chance to destroy ${share}% of the target's total health."
 	},
 	"h5WeakeningStrike": {
 		"implements": "battleEvent",
@@ -326,7 +326,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Weakening Strike}\nEach hit lowers the enemy's Attack and Defense by ${val} each (cumulative for the battle, not below 0)."
+		"description": "{Weakening Strike}\nEach hit reduces the target's Attack and Defense by ${val} until the battle ends."
 	},
 	"h5TakeRoots": {
 		"implements": "battleEvent",
@@ -338,7 +338,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Take Roots}\n+${val}% Defense when waiting or defending, and unlimited retaliations until the end of its next action."
+		"description": "{Take Roots}\nAfter waiting or defending, gains +${val}% Defense and unlimited retaliations."
 	},
 	"h5PreparedPosition": {
 		"implements": "battleEvent",
@@ -350,7 +350,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Prepared Position}\n+${val} Defense while standing on its deployment position; lost permanently once it moves away."
+		"description": "{Prepared Position}\nGains +${val} Defense while on its starting hex. Lost for good once it moves."
 	},
 	"h5Agility": {
 		"implements": "battleEvent",
@@ -362,7 +362,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Agility}\n+${val} Defense per hex moved, until the end of its next action."
+		"description": "{Agility}\nEach hex moved grants +${val} Defense until its next action."
 	},
 	"h47Incorporeal": {
 		"implements": "battleEvent",
@@ -407,7 +407,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Acid Blood}\nWhen attacked in melee, sprays acid toward the attacker's side; enemies within 4 hexes in a line take ${val}% of this stack's normal damage"
+		"description": "{Acid Blood}\nWhen attacked in melee, acid hits enemies in a 4 hex line for ${val}% of its damage."
 	},
 	"h5ChainShot": {
 		"implements": "battleEvent",
@@ -426,7 +426,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Chain Shot}\nAfter a shot, the arrow jumps in turn to the ${targets} nearest enemy stacks, halving damage with each jump; Demons are unaffected"
+		"description": "{Chain Shot}\nThe shot leaps to the ${targets} nearest enemies, halving its damage each time."
 	},
 	"h5ChampionCharge": {
 		"implements": "battleEvent",
@@ -442,7 +442,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Champion Charge}\nAfter charging at least ${minDistance} hexes, a melee attack deals ${val}% damage to the enemy behind the target"
+		"description": "{Champion Charge}\nAfter moving ${minDistance} hexes, deals ${val}% damage to the enemy behind the target."
 	},
 	"h5Cowardice": {
 		"implements": "battleEvent",
@@ -454,7 +454,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Cowardice}\nDoes not retaliate after being attacked in melee and flees to a random empty hex within movement range"
+		"description": "{Cowardice}\nDoes not retaliate in melee, but flees to a random hex within its reach."
 	},
 	"h5DeathCloud": {
 		"implements": "battleEvent",
@@ -466,7 +466,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Death Cloud}\nWhen shooting, non-undead stacks around the target (friend or foe) take ${val}% damage"
+		"description": "{Death Cloud}\nShots deal ${val}% damage to all units around the target except undead."
 	},
 	"h5MagicAttack": {
 		"implements": "battleEvent",
@@ -478,7 +478,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Magic Strike}\nEvery stack along the line of fire (including friendly ones) takes the same damage"
+		"description": "{Magic Strike}\nEvery stack along the line of fire (including friendly ones) takes the same damage."
 	},
 	"h5LightningBreath": {
 		"implements": "battleEvent",
@@ -490,7 +490,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Lightning Breath}\nWhen attacking, the target and enemies adjacent to it share the damage; no effect on retaliation"
+		"description": "{Lightning Breath}\nSplits its damage between the target and adjacent enemies."
 	},
 	"h5LiquidFlame": {
 		"implements": "battleEvent",
@@ -506,7 +506,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Liquid Flame}\nAfter attacking, leaves fire on the target's hex for ${turns} rounds; stacks entering the fire take ${val} Fire damage per Lava Dragon"
+		"description": "{Liquid Flame}\nLeaves fire under the target for ${turns} rounds, dealing ${val} damage per dragon."
 	},
 	"h5LizardBite": {
 		"implements": "battleEvent",
@@ -518,7 +518,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Lizard Bite}\nWhen an ally attacks an enemy adjacent to this stack, this stack bites too, dealing ${val}% of normal damage"
+		"description": "{Lizard Bite}\nWhen an ally attacks an adjacent enemy, it also bites for ${val}% damage."
 	},
 	"h5PackHunter": {
 		"implements": "battleEvent",
@@ -530,7 +530,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Pack Hunter}\nWhen attacking, other Wolf packs adjacent to the target strike it too; it retaliates as usual"
+		"description": "{Pack Hunter}\nOther wolves beside the target attack it too. The target still retaliates."
 	},
 	"h5RainbowBreath": {
 		"implements": "battleEvent",
@@ -546,7 +546,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Rainbow Breath}\nEnemies in random hexes 1-${maxRadius} behind the target in the attack direction each take normal damage once"
+		"description": "{Rainbow Breath}\nAlso strikes an enemy on each of ${maxRadius} random hexes 1 or more behind the target."
 	},
 	"h5RideByAttack": {
 		"implements": "battleEvent",
@@ -558,7 +558,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Ride-By Attack}\nWhen charging, enemies adjacent to both sides of the path take ${val}% damage"
+		"description": "{Ride-By Attack}\nWhen charging, enemies adjacent to both sides of the path take ${val}% damage."
 	},
 	"h5RiderCharge": {
 		"implements": "battleEvent",
@@ -570,7 +570,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Rider Charge}\nFor each hex charged, ${val}% of the target's Defense is ignored (max 100%)"
+		"description": "{Rider Charge}\nEach hex moved before attacking ignores ${val}% of the target's Defense, up to 100%."
 	},
 	"h5ShieldWall": {
 		"implements": "battleEvent",
@@ -586,7 +586,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Shield Wall}\nFor each hex an enemy moves before a melee attack, damage to this stack is reduced by ${val}% (max ${max}%); no effect against flyers"
+		"description": "{Shield Wall}\nEach hex the attacker moved reduces its melee damage by ${val}%, up to ${max}%."
 	},
 	"h5Stormstrike": {
 		"implements": "battleEvent",
@@ -598,7 +598,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Stormstrike}\nAfter a melee hit, lightning chains between adjacent enemies, each taking the same damage as the hit"
+		"description": "{Stormstrike}\nAfter a melee hit, lightning deals the same damage to a chain of adjacent enemies."
 	},
 	"h5Flamewave": {
 		"implements": "battleEvent",
@@ -617,7 +617,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Flamewave}\nAttacks may unleash a fan-shaped wave of fire; within ${length} rows behind the target, row N takes 1/N of base damage"
+		"description": "{Flamewave}\nAttacks may send fire ${length} rows behind the target. Row N takes 1/N of the damage."
 	},
 	"h5FrightAura": {
 		"implements": "battleEvent",
@@ -636,7 +636,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Aura of Fear}\nEnemies within ${range} hexes have -${morale} Morale"
+		"description": "{Aura of Fear}\nLowers the morale of enemies within ${range} hexes by ${morale}."
 	},
 	"h5SearingAura": {
 		"implements": "battleEvent",
@@ -648,7 +648,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Searing Aura}\nAdjacent enemies take ${val} Fire damage per creature in this stack before each of their actions"
+		"description": "{Searing Aura}\nAdjacent enemies take ${val} fire damage per creature before they act."
 	},
 	"h5WarDance": {
 		"implements": "battleEvent",
@@ -660,7 +660,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{War Dance Combo}\nAttacks all surrounding enemies; the main target takes normal damage, others take ${val}% damage"
+		"description": "{War Dance Combo}\nAttacks all adjacent enemies. All but the target take ${val}% damage."
 	},
 	"h5AreaZone": {
 		"implements": "battleEvent",
@@ -712,7 +712,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Bear Roar}\nAttacks may scare the target and enemies around it (delaying their action), with double chance against small creatures; also gives itself +${morale} Morale and +${health}% Hit Points for ${turns} rounds."
+		"description": "{Bear Roar}\nMay scare nearby enemies. +${morale} morale and +${health}% health for ${turns} rounds."
 	},
 	"h5MagicMagnetism": {
 		"implements": "battleEvent",
@@ -724,7 +724,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Magic Magnetism}\nWhen caught in an area damage spell, allies in the same area take less damage (5% less per week's growth of Magnetic Golems, between 50% and 100%); half of the prevented damage heals this stack. No effect against Armageddon."
+		"description": "{Magic Magnetism}\nAllies hit by the same area spell take less damage, and half of that heals this unit."
 	},
 	"h5EnchantedObsidian": {
 		"implements": "battleEvent",
@@ -736,7 +736,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Enchanted Obsidian}\nUnaffected by all spells except damage spells; damage spells deal no damage and instead restore ${val}% of the damage as Hit Points, and can revive. Fist of Wrath and Call Lightning deal damage as normal."
+		"description": "{Enchanted Obsidian}\nImmune to all but damage spells, which heal it for ${val}% of their damage instead."
 	},
 	"h5BondOfLight": {
 		"implements": "battleEvent",
@@ -780,7 +780,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Maneuver}\nAfter being attacked in melee, retreats to an empty hex within movement range and retaliates with a shot for ${val}% of normal damage; if it cannot retreat, it retaliates in melee as usual."
+		"description": "{Maneuver}\nWhen attacked in melee, steps away and retaliates with a shot for ${val}% damage."
 	},
 	"h5Treachery": {
 		"implements": "battleEvent",
@@ -792,7 +792,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Treachery}\nDefects to the enemy when its count falls below ${val}% of the starting count (once per battle, until the battle ends)."
+		"description": "{Treachery}\nOnce per battle, joins the enemy when less than ${val}% of the stack remains."
 	},
 	"h5ManaBurn": {
 		"implements": "battleEvent",
@@ -827,7 +827,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Mana Drain}\nWhen attacking an enemy spellcaster, drains one of its casts and uses the mana to heal itself (${val}% of attack damage); can revive."
+		"description": "{Mana Drain}\nAttacks drain a cast from spellcasters and heal it for ${val}% of the damage dealt."
 	},
 	"h5AbStrike": {
 		"implements": "spellEffect",
@@ -1471,7 +1471,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Urgash's Call}\nAt battle start, summons reinforcements of the same creature equal to ${val}% of this stack."
+		"description": "{Urgash's Call}\nSummons ${val}% of its number as reinforcements when battle starts."
 	},
 	"h5AllyAura": {
 		"implements": "battleEvent",
@@ -1483,7 +1483,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Adjacent Ally Aura}\nFriendly stacks adjacent to this stack gain a bonus"
+		"description": "{Adjacent Ally Aura}\nFriendly stacks adjacent to this stack gain a bonus."
 	},
 	"h5ManaGate": {
 		"implements": "spellEffect",

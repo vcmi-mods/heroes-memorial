@@ -44,7 +44,7 @@
 				"range": "0",
 				"cost": 0,
 				"power": 0,
-				"description": "{Chilled}\nSpeed -1, damage taken from attacks +20%, for 1 round.",
+				"description": "{Chilled}\nReduces Speed by 1. Attacks deal 20% extra damage. Lasts 1 round.",
 				"targetModifier": {
 					"smart": true
 				},
@@ -122,7 +122,7 @@
 				"range": "0",
 				"cost": 0,
 				"power": 0,
-				"description": "{Frozen}\nCannot move (can still attack and shoot in place),\ndamage taken from attacks +20%, for 1 round.",
+				"description": "{Frozen}\nThis unit cannot move. Attacks deal 20% extra damage. Lasts 1 round.",
 				"targetModifier": {
 					"smart": true
 				},
@@ -198,7 +198,7 @@
 				"range": "0",
 				"cost": 0,
 				"power": 0,
-				"description": "{Soaked}\nDamage taken from Air spells +20%, for 2 rounds.",
+				"description": "{Soaked}\nAir Magic deals 20% extra damage for 2 rounds.",
 				"targetModifier": {
 					"smart": true
 				},
@@ -267,7 +267,7 @@
 				"range": "0",
 				"cost": 0,
 				"power": 0,
-				"description": "{Dazed}\nSpeed -2 (Initiative -10 in the H6 original), for 2 rounds.",
+				"description": "{Dazed}\nReduces Speed by 2 for 2 rounds.",
 				"targetModifier": {
 					"smart": true
 				},

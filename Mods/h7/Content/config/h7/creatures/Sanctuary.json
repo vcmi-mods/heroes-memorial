@@ -41,7 +41,7 @@
 				},
 				"stacking": "h7San_bleed",
 				"icon": "h7/abilities/h7SanBleed",
-				"description": "{Bleeding}\nWounds bleed 1 per unit, 3 rounds, max ×3"
+				"description": "{Bleeding}\nWounds bleed for 1 damage per creature for 3 rounds, up to 3 times."
 			}
 		},
 		"graphics": {
@@ -183,7 +183,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -201,7 +201,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,
@@ -260,14 +260,14 @@
 				},
 				"stacking": "h7San_bleed",
 				"icon": "h7/abilities/h7SanBleed",
-				"description": "{Bleeding}\nWounds bleed 1 per unit, 3 rounds, max ×3"
+				"description": "{Bleeding}\nWounds bleed for 1 damage per creature for 3 rounds, up to 3 times."
 			},
 			"cast_h7AbSanFeast": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbSanFeast",
 				"val": 0,
 				"icon": "h7/abilities/h7SanFeast",
-				"description": "{Feast}\nOnce: heals 10% total HP per bleeding foe"
+				"description": "{Feast}\nOnce per battle, heals 10% of its total health for each bleeding enemy."
 			},
 			"casts_h7AbSanFeast": {
 				"type": "CASTS",
@@ -414,7 +414,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -432,7 +432,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,
@@ -481,7 +481,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "water",
 				"val": 50,
-				"description": "{Water Resistance}\nTakes half damage from Water."
+				"description": "{Water Resistance}\nReduces water damage by half."
 			},
 			"vulnEarth": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -494,7 +494,7 @@
 				"subtype": "h7AbMightyPounce",
 				"val": 0,
 				"icon": "h7/abilities/h7MightyPounce",
-				"description": "{Mighty Pounce}\nOnce: leaps at a foe, hits all adjacent foes"
+				"description": "{Mighty Pounce}\nOnce per battle, leaps at an enemy and attacks all adjacent enemies."
 			},
 			"casts_h7AbMightyPounce": {
 				"type": "CASTS",
@@ -641,7 +641,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -659,7 +659,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -716,7 +716,7 @@
 				},
 				"stacking": "h7San_petrify",
 				"icon": "h7/abilities/h7SanPetrify",
-				"description": "{Petrifying Aura}\n30% to petrify adjacent foes each round."
+				"description": "{Petrifying Aura}\nEach round has a 30% chance to turn adjacent enemies to stone."
 			}
 		},
 		"graphics": {
@@ -883,7 +883,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -901,7 +901,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -958,14 +958,14 @@
 				},
 				"stacking": "h7San_petrify",
 				"icon": "h7/abilities/h7SanPetrify",
-				"description": "{Petrifying Aura}\n30% to petrify adjacent foes each round."
+				"description": "{Petrifying Aura}\nEach round has a 30% chance to turn adjacent enemies to stone."
 			},
 			"cast_h7AbSanPetrify": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbSanPetrify",
 				"val": 0,
 				"icon": "h7/abilities/h7SanStatic",
-				"description": "{Static Petrification}\nOnce: Air damage and petrifies the target"
+				"description": "{Static Petrification}\nOnce per battle, deals air damage and turns the target to stone."
 			},
 			"casts_h7AbSanPetrify": {
 				"type": "CASTS",
@@ -1137,7 +1137,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1155,7 +1155,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1205,7 +1205,7 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nDeals full damage in melee."
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"h7InfSupport": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1233,7 +1233,7 @@
 				},
 				"stacking": "h7San_unluck",
 				"icon": "h7/abilities/h7SanUnluck",
-				"description": "{Misfortune}\nWounded foes get -2 Luck for 2 rounds."
+				"description": "{Misfortune}\nEnemies it wounds lose 2 luck for 2 rounds."
 			}
 		},
 		"graphics": {
@@ -1400,7 +1400,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1418,7 +1418,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1468,11 +1468,11 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nDeals full damage in melee."
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"fullRange": {
 				"type": "NO_DISTANCE_PENALTY",
-				"description": "{Full Range}\nNo ranged distance penalty."
+				"description": "{Full Range}\nRanged attacks always deal full damage, regardless of distance."
 			},
 			"h7InfSupport": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1500,7 +1500,7 @@
 				},
 				"stacking": "h7San_unluck",
 				"icon": "h7/abilities/h7SanUnluck",
-				"description": "{Misfortune}\nWounded foes get -2 Luck for 2 rounds."
+				"description": "{Misfortune}\nEnemies it wounds lose 2 luck for 2 rounds."
 			},
 			"h7SanSea": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1511,7 +1511,7 @@
 				},
 				"stacking": "h7San_sea",
 				"icon": "h7/abilities/h7SanSea",
-				"description": "{Restless Sea}\nAfter acting, adjacent allies deal +15% damage."
+				"description": "{Restless Sea}\nAfter it acts, adjacent allies deal 15% extra damage."
 			}
 		},
 		"graphics": {
@@ -1675,7 +1675,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1693,7 +1693,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1743,7 +1743,7 @@
 				"subtype": "h7AbSanGuard",
 				"val": 0,
 				"icon": "h7/abilities/h7SanGuard",
-				"description": "{Guardian}\nTakes attack damage for allies; 3-round cooldown"
+				"description": "{Guardian}\nTakes the attack damage dealt to an adjacent ally. Recharges for 3 rounds."
 			},
 			"casts_h7AbSanGuard": {
 				"type": "CASTS",
@@ -1766,7 +1766,7 @@
 			"h7SanManeuver": {
 				"type": "H7_SAN_MANEUVER_H7C",
 				"icon": "h7/abilities/h7SanManeuver",
-				"description": "{Tactical Maneuver}\nCan move after a skill or Strike then Move."
+				"description": "{Tactical Maneuver}\nCan move again after using a skill or attacking."
 			},
 			"h7MobilePhase": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1784,7 +1784,7 @@
 				},
 				"stacking": "h7San_seamless",
 				"icon": "h7/abilities/h7SanSeamless",
-				"description": "{Seamless Support}\nHero Defense 10+: +20% HP, guard also buffs"
+				"description": "{Seamless Support}\nWith hero Defense 10 or more, gains +20% health and its guard is stronger."
 			}
 		},
 		"graphics": {
@@ -1926,7 +1926,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1944,7 +1944,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1994,7 +1994,7 @@
 				"subtype": "h7AbSanGuard",
 				"val": 0,
 				"icon": "h7/abilities/h7SanGuard",
-				"description": "{Guardian}\nTakes attack damage for allies; 3-round cooldown"
+				"description": "{Guardian}\nTakes the attack damage dealt to an adjacent ally. Recharges for 3 rounds."
 			},
 			"casts_h7AbSanGuard": {
 				"type": "CASTS",
@@ -2017,7 +2017,7 @@
 			"h7SanManeuver": {
 				"type": "H7_SAN_MANEUVER_H7C",
 				"icon": "h7/abilities/h7SanManeuver",
-				"description": "{Tactical Maneuver}\nCan move after a skill or Strike then Move."
+				"description": "{Tactical Maneuver}\nCan move again after using a skill or attacking."
 			},
 			"h7MobilePhase": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2035,7 +2035,7 @@
 				},
 				"stacking": "h7San_seamless",
 				"icon": "h7/abilities/h7SanSeamless",
-				"description": "{Seamless Support}\nHero Defense 10+: +20% HP, guard also buffs"
+				"description": "{Seamless Support}\nWith hero Defense 10 or more, gains +20% health and its guard is stronger."
 			},
 			"h7SanProbubble": {
 				"type": "H7_SAN_PROBUBBLE_H7C",
@@ -2190,7 +2190,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2208,7 +2208,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2255,7 +2255,7 @@
 		"abilities": {
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Retaliation}\nIts targets cannot retaliate."
+				"description": "{No Retaliation}\nEnemies cannot retaliate."
 			},
 			"h7SanMaster": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2267,7 +2267,7 @@
 				},
 				"stacking": "h7San_comboMaster",
 				"icon": "h7/abilities/h7SanMaster",
-				"description": "{Master of Combos}\nHero Knowledge 10+: +20% HP."
+				"description": "{Master of Combos}\nWith hero Knowledge 10 or more, gains +20% health."
 			}
 		},
 		"graphics": {
@@ -2409,7 +2409,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,
@@ -2427,7 +2427,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2474,7 +2474,7 @@
 		"abilities": {
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Retaliation}\nIts targets cannot retaliate."
+				"description": "{No Retaliation}\nEnemies cannot retaliate."
 			},
 			"h7SanCombo": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2490,7 +2490,7 @@
 				},
 				"stacking": "h7San_combo",
 				"icon": "h7/abilities/h7SanCombo",
-				"description": "{Combo Strike}\n2nd hit on a foe +7-8 per unit, 3rd +5-6."
+				"description": "{Combo Strike}\nThe 2nd hit on a target deals 7-8 extra damage per creature, the 3rd 5-6 more."
 			},
 			"h7SanMaster": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2502,7 +2502,7 @@
 				},
 				"stacking": "h7San_comboMaster",
 				"icon": "h7/abilities/h7SanMaster",
-				"description": "{Master of Combos}\nHero Knowledge 10+: +20% HP, better combo"
+				"description": "{Master of Combos}\nWith hero Knowledge 10 or more, gains +20% health and stronger combos."
 			}
 		},
 		"graphics": {
@@ -2641,7 +2641,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,
@@ -2659,7 +2659,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2715,7 +2715,7 @@
 				},
 				"stacking": "h7San_blades",
 				"icon": "h7/abilities/h7SanBlades",
-				"description": "{Thousand Blades}\nLucky hits mark prey: 3× 20% for 6-8 Air per unit"
+				"description": "{Thousand Blades}\nLucky strikes mark the target. 3 times, a 20% chance of 6-8 air damage per creature."
 			},
 			"h7SanSamurai": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2727,7 +2727,7 @@
 				},
 				"stacking": "h7San_samurai",
 				"icon": "h7/abilities/h7SanSamurai",
-				"description": "{Warrior's Resolve}\n+10% damage per loss (max 50%), more Luck."
+				"description": "{Warrior's Resolve}\nEach creature lost grants +10% damage, up to 50%, and more luck."
 			}
 		},
 		"graphics": {
@@ -2869,7 +2869,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2887,7 +2887,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2905,7 +2905,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,
@@ -2961,7 +2961,7 @@
 				},
 				"stacking": "h7San_blades",
 				"icon": "h7/abilities/h7SanBlades",
-				"description": "{Thousand Blades}\nLucky hits mark prey: 3× 20% for 6-8 Air per unit"
+				"description": "{Thousand Blades}\nLucky strikes mark the target. 3 times, a 20% chance of 6-8 air damage per creature."
 			},
 			"h7SanSamurai": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2973,11 +2973,11 @@
 				},
 				"stacking": "h7San_samurai",
 				"icon": "h7/abilities/h7SanSamurai",
-				"description": "{Warrior's Resolve}\n+10% damage per loss (max 50%), more Luck."
+				"description": "{Warrior's Resolve}\nEach creature lost grants +10% damage, up to 50%, and more luck."
 			},
 			"sweep": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Whirling Death}\nAlso hits adjacent foes beside the target."
+				"description": "{Whirling Death}\nAttacks also hit adjacent enemies on both sides of the target."
 			},
 			"h7SanMeditate": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2989,7 +2989,7 @@
 				},
 				"stacking": "h7San_meditate",
 				"icon": "h7/abilities/h7SanMeditate",
-				"description": "{Meditation}\nWaiting: next attack +10% damage, +3 Luck."
+				"description": "{Meditation}\nAfter waiting, the next attack gains +10% damage and +3 luck."
 			}
 		},
 		"graphics": {
@@ -3128,7 +3128,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3146,7 +3146,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3164,7 +3164,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,
@@ -3219,7 +3219,7 @@
 				"subtype": "h7AbSanRavage",
 				"val": 0,
 				"icon": "h7/abilities/h7SanRavage",
-				"description": "{Ravage}\nTwice: Water damage to a foe and 2 rows behind"
+				"description": "{Ravage}\nTwice per battle, deals water damage to an enemy and 2 rows behind it."
 			},
 			"casts_h7AbSanRavage": {
 				"type": "CASTS",
@@ -3233,7 +3233,7 @@
 				"type": "H7_SAN_RESOLVE_H7C",
 				"val": 30,
 				"icon": "h7/abilities/h7SanResolve",
-				"description": "{Determination}\n+30% damage when any ally's morale fails."
+				"description": "{Determination}\nDeals 30% extra damage in a round when an ally suffers bad morale."
 			},
 			"h7SanResolveT": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3397,7 +3397,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3415,7 +3415,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3433,7 +3433,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -3452,7 +3452,7 @@
 				"bonus": {
 					"type": "GENERAL_DAMAGE_PREMY",
 					"icon": "h7/abilities/h7InfDestruction",
-					"description": "{Power of Ruin}\nDeals more damage"
+					"description": "{Power of Ruin}\nDeals more damage."
 				},
 				"values": [
 					0,
@@ -3508,7 +3508,7 @@
 				"subtype": "h7AbSanRavage",
 				"val": 0,
 				"icon": "h7/abilities/h7SanRavage",
-				"description": "{Ravage}\nTwice: Water damage to a foe and 2 rows behind"
+				"description": "{Ravage}\nTwice per battle, deals water damage to an enemy and 2 rows behind it."
 			},
 			"casts_h7AbSanRavage": {
 				"type": "CASTS",
@@ -3522,7 +3522,7 @@
 				"type": "H7_SAN_RESOLVE_H7C",
 				"val": 30,
 				"icon": "h7/abilities/h7SanResolve",
-				"description": "{Determination}\n+30% damage when any ally's morale fails."
+				"description": "{Determination}\nDeals 30% extra damage in a round when an ally suffers bad morale."
 			},
 			"h7SanResolveT": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3543,7 +3543,7 @@
 				},
 				"stacking": "h7San_grudge",
 				"icon": "h7/abilities/h7SanGrudge",
-				"description": "{Grudge}\nAfter a loss, hits cause 15 Air per unit around."
+				"description": "{Grudge}\nAfter a loss, attacks deal 15 air damage per creature around the target."
 			}
 		},
 		"graphics": {
@@ -3684,7 +3684,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3702,7 +3702,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3720,7 +3720,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -3739,7 +3739,7 @@
 				"bonus": {
 					"type": "GENERAL_DAMAGE_PREMY",
 					"icon": "h7/abilities/h7InfDestruction",
-					"description": "{Power of Ruin}\nDeals more damage"
+					"description": "{Power of Ruin}\nDeals more damage."
 				},
 				"values": [
 					0,
@@ -3790,7 +3790,7 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nDeals full damage in melee."
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"h7SanWave": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3803,7 +3803,7 @@
 				},
 				"stacking": "h7San_wave",
 				"icon": "h7/abilities/h7SanWave",
-				"description": "{Blade Wave}\nShots deal 6-8 Air per unit to others in line."
+				"description": "{Blade Wave}\nShots deal 6-8 air damage per creature to other enemies in the line."
 			},
 			"h7SanArt": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3814,7 +3814,7 @@
 				},
 				"stacking": "h7San_art",
 				"icon": "h7/abilities/h7SanArt",
-				"description": "{Art of War}\n+20% to all stats per adjacent foe each round."
+				"description": "{Art of War}\nEach round, each adjacent enemy increases all its abilities by 20%."
 			}
 		},
 		"graphics": {
@@ -3978,7 +3978,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3996,7 +3996,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4014,7 +4014,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4076,7 +4076,7 @@
 				"subtype": "h7AbSanTorrent",
 				"val": 0,
 				"icon": "h7/abilities/h7SanTorrent",
-				"description": "{Cleansing Torrent}\nOnce: cleanses allies, hits adjacent foes"
+				"description": "{Cleansing Torrent}\nOnce per battle, cures all allies and hurts adjacent enemies."
 			},
 			"casts_h7AbSanTorrent": {
 				"type": "CASTS",
@@ -4095,7 +4095,7 @@
 				},
 				"stacking": "h7San_matchless",
 				"icon": "h7/abilities/h7SanMatchless",
-				"description": "{Matchless}\nTop creature below 10% HP: +20% to all stats."
+				"description": "{Matchless}\nWhen its first creature is below 10% health, all its abilities grow by 20%."
 			}
 		},
 		"graphics": {
@@ -4234,7 +4234,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4252,7 +4252,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4270,7 +4270,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4288,7 +4288,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,

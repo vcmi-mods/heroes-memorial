@@ -27,7 +27,7 @@
 		"abilities": {
 			"seaAttack": {
 				"type": "PRIMARY_SKILL",
-				"description": "{Sea Combat Bonus}\n+50% Attack and Defense, +2 Speed\nwhen fighting on water",
+				"description": "{Sea Combat Bonus}\nOn water, increases Attack and Defense by 50% and Speed by 2.",
 				"subtype": "primarySkill.attack",
 				"val": 50,
 				"valueType": "PERCENT_TO_BASE",
@@ -207,7 +207,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -269,7 +269,7 @@
 		"abilities": {
 			"sightImmunity": {
 				"type": "SPELL_IMMUNITY",
-				"description": "{Sight Immunity}\nImmune to blindness and petrification",
+				"description": "{Sight Immunity}\nImmune to blindness and petrification.",
 				"subtype": "spell.blind"
 			},
 			"sightImmunity2": {
@@ -415,7 +415,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -480,7 +480,7 @@
 			},
 			"randomCurse": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Random Curse}\nCasts a random harmful spell\non the target after a hit",
+				"description": "{Random Curse}\nCasts a random harmful spell on the target after a hit.",
 				"subtype": "h4Proc",
 				"addInfo": {
 					"mode": "randomCurse"
@@ -653,7 +653,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -671,7 +671,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -733,7 +733,7 @@
 		"abilities": {
 			"regeneration": {
 				"type": "HP_REGENERATION",
-				"description": "{Regeneration}\nThe first creature heals ${val} HP\nat the start of each turn",
+				"description": "{Regeneration}\nThe first creature heals ${val} hit points every round.",
 				"val": 50
 			}
 		},
@@ -874,7 +874,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1084,7 +1084,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1149,7 +1149,7 @@
 			},
 			"elemental": {
 				"type": "NON_LIVING",
-				"description": "{Elemental}\nNot alive, immune to mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
@@ -1157,7 +1157,7 @@
 			},
 			"stoneSkin": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
-				"description": "{Stone Skin}\n-20% melee and ranged damage taken",
+				"description": "{Stone Skin}\nReduces physical damage from melee and ranged attacks by 20%.",
 				"subtype": "damageTypeAll",
 				"val": 20
 			}
@@ -1299,7 +1299,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1364,7 +1364,7 @@
 			},
 			"curse": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Curse}\nCasts Curse on the target when attacking",
+				"description": "{Curse}\nCasts Curse on the target when attacking.",
 				"subtype": "h4Proc",
 				"val": 100,
 				"addInfo": {
@@ -1523,7 +1523,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1585,7 +1585,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nTakes less Fire damage, +25% Light damage."
+				"description": "{Demonic Blood}\nReduces fire damage taken. Light damage deals 25% extra damage."
 			},
 			"demonFireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1601,12 +1601,12 @@
 			},
 			"iceResistance": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
-				"description": "{Cold Resistance}\nImmune to Water magic; H4 Ice Demons,\nWater Elementals deal it half damage",
+				"description": "{Cold Resistance}\nImmune to Water Magic. Ice Demons and Water Elementals deal half damage to it.",
 				"subtype": "spellSchool.water"
 			},
 			"freeze": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Freezing Attack}\n30% chance on hit to freeze the target for 2 turns (not Water-immune)",
+				"description": "{Freezing Attack}\nHas a 30% chance to freeze the target for 2 turns. Water immunity protects from it.",
 				"subtype": "h4Proc",
 				"val": 30,
 				"addInfo": {
@@ -1771,7 +1771,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1833,7 +1833,7 @@
 		"abilities": {
 			"tax": {
 				"type": "GENERATE_RESOURCE",
-				"description": "{Taxpayer}\nEach peasant pays 2 gold per day",
+				"description": "{Taxpayer}\nEach peasant pays 2 gold per day.",
 				"subtype": "gold",
 				"val": 2,
 				"propagator": "PLAYER",
@@ -1983,7 +1983,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2045,7 +2045,7 @@
 		"abilities": {
 			"hypnotize": {
 				"type": "SPELLCASTER",
-				"description": "{Hypnotize}\nCasts expert Hypnotize once per battle, no hit point limit",
+				"description": "{Hypnotize}\nCasts Expert Hypnotize once per battle, regardless of the target's health.",
 				"subtype": "spell.h4AbHypnotize",
 				"val": 3
 			},
@@ -2198,7 +2198,7 @@
 				"bonus": {
 					"type": "CASTS",
 					"stacking": "h4MermaidExpCasts",
-					"description": "{Practiced Caster}\nCasts per battle grow with rank",
+					"description": "{Practiced Caster}\nCasts per battle grow with rank.",
 					"icon": "h4/abilities/caster"
 				},
 				"values": [
@@ -2217,7 +2217,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2279,7 +2279,7 @@
 		"abilities": {
 			"swallow": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Swallow}\n20% chance on a hit to swallow 20%\nof the target (min 1), except commanders",
+				"description": "{Swallow}\nHas a 20% chance to swallow 20% of the target, at least 1. Commanders are immune.",
 				"subtype": "h4Proc",
 				"val": 20,
 				"addInfo": {
@@ -2427,7 +2427,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4SeaMonsterExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2445,7 +2445,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2507,7 +2507,7 @@
 		"abilities": {
 			"fortune": {
 				"type": "SPELLCASTER",
-				"description": "{Fortune}\nCasts expert Fortune on allies\n3 times per battle",
+				"description": "{Fortune}\nCasts expert Fortune on allies 3 times per battle.",
 				"subtype": "spell.h4Fortune",
 				"val": 3
 			},
@@ -2659,7 +2659,7 @@
 				"bonus": {
 					"type": "CASTS",
 					"stacking": "h4LeprechaunExpCasts",
-					"description": "{Practiced Caster}\nCasts per battle grow with rank",
+					"description": "{Practiced Caster}\nCasts per battle grow with rank.",
 					"icon": "h4/abilities/caster"
 				},
 				"values": [
@@ -2678,7 +2678,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2740,7 +2740,7 @@
 		"abilities": {
 			"mirth": {
 				"type": "SPELLCASTER",
-				"description": "{Spiritual Fervor}\nCasts expert Spiritual Fervor on allies\n3 times per battle",
+				"description": "{Spiritual Fervor}\nCasts expert Spiritual Fervor on allies 3 times per battle.",
 				"subtype": "spell.h4SpiritualFervor",
 				"val": 3
 			},
@@ -2892,7 +2892,7 @@
 				"bonus": {
 					"type": "CASTS",
 					"stacking": "h4SatyrExpCasts",
-					"description": "{Practiced Caster}\nCasts per battle grow with rank",
+					"description": "{Practiced Caster}\nCasts per battle grow with rank.",
 					"icon": "h4/abilities/caster"
 				},
 				"values": [
@@ -2911,7 +2911,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2976,7 +2976,7 @@
 			},
 			"elemental": {
 				"type": "NON_LIVING",
-				"description": "{Elemental}\nNot alive, immune to mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
@@ -2984,7 +2984,7 @@
 			},
 			"incorporeal": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
-				"description": "{Incorporeal}\nHalf damage from melee and ranged attacks",
+				"description": "{Incorporeal}\nReduces physical damage from both melee and ranged attacks by half.",
 				"subtype": "damageTypeAll",
 				"val": 50
 			},
@@ -2994,7 +2994,7 @@
 				"addInfo": {
 					"mode": "negateFirstStrike"
 				},
-				"description": "{Negate First Strike}\nEnemy first strikes fail; they\nretaliate after it attacks instead",
+				"description": "{Negate First Strike}\nEnemies cannot strike first. They retaliate after its attack instead.",
 				"icon": "h4/abilities/negateFirstStrike"
 			}
 		},
@@ -3179,12 +3179,12 @@
 		"abilities": {
 			"teleport": {
 				"type": "FLYING",
-				"description": "{Teleport}\nCan teleport to any reachable hex",
+				"description": "{Teleport}\nCan teleport to any reachable hex.",
 				"subtype": "movementTeleporting"
 			},
 			"elemental": {
 				"type": "NON_LIVING",
-				"description": "{Elemental}\nNot alive, immune to mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
@@ -3192,7 +3192,7 @@
 			},
 			"magicResistance": {
 				"type": "MAGIC_RESISTANCE",
-				"description": "{50% Magic Resistance}\n50% to resist hostile spells; else half spell damage",
+				"description": "{50% Magic Resistance}\nHas a 50% chance to resist a hostile spell. Others deal half damage.",
 				"val": 50,
 				"stacking": "h4EarthElementalExpMagicResistance"
 			},
@@ -3341,7 +3341,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4EarthElementalExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					50,
@@ -3403,7 +3403,7 @@
 		"abilities": {
 			"elemental": {
 				"type": "NON_LIVING",
-				"description": "{Elemental}\nNot alive, immune to mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
@@ -3411,7 +3411,7 @@
 			},
 			"fireResistance": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
-				"description": "{Fire Resistance}\nImmune to Fire magic; H4 Efreet, Fire\nElementals, Phoenixes deal it half damage",
+				"description": "{Fire Resistance}\nImmune to Fire Magic. Efreet, Fire Elementals and Phoenixes deal half damage to it.",
 				"subtype": "spellSchool.fire"
 			},
 			"shooter": {
@@ -3598,7 +3598,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3616,7 +3616,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -3678,7 +3678,7 @@
 		"abilities": {
 			"elemental": {
 				"type": "NON_LIVING",
-				"description": "{Elemental}\nNot alive, immune to mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
@@ -3686,12 +3686,12 @@
 			},
 			"iceResistance": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
-				"description": "{Cold Resistance}\nImmune to Water magic; H4 Ice Demons,\nWater Elementals deal it half damage",
+				"description": "{Cold Resistance}\nImmune to Water Magic. Ice Demons and Water Elementals deal half damage to it.",
 				"subtype": "spellSchool.water"
 			},
 			"casterInfo": {
 				"type": "NONE",
-				"description": "{Spellcaster}\n4 casts per battle (power scales with count); spells: see wiki",
+				"description": "{Spellcaster}\nCasts spells 4 times per battle. Spell power grows with its number.",
 				"icon": "h4/abilities/caster"
 			},
 			"cast_h4IceBolt": {
@@ -3895,7 +3895,7 @@
 				"bonus": {
 					"type": "CASTS",
 					"stacking": "h4WaterElementalExpCasts",
-					"description": "{Practiced Caster}\nCasts per battle grow with rank",
+					"description": "{Practiced Caster}\nCasts per battle grow with rank.",
 					"icon": "h4/abilities/caster"
 				},
 				"values": [
@@ -3958,7 +3958,7 @@
 		"abilities": {
 			"weakness": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Weakness}\nCasts Weakness on the target when attacking",
+				"description": "{Weakness}\nCasts Weakness on the target when attacking.",
 				"subtype": "h4Proc",
 				"val": 100,
 				"addInfo": {
@@ -4136,7 +4136,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4154,7 +4154,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -4172,7 +4172,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4221,11 +4221,11 @@
 			},
 			"firstStrike": {
 				"type": "FIRST_STRIKE",
-				"description": "{First Strike}\nRetaliates before the attacker strikes"
+				"description": "{First Strike}\nRetaliates before the attacker strikes."
 			},
 			"bind": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Bind}\nBinds the target so it cannot move",
+				"description": "{Bind}\nBinds the target so it cannot move.",
 				"subtype": "h4Proc",
 				"val": 100,
 				"addInfo": {
@@ -4376,7 +4376,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4MantisExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4394,7 +4394,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4456,7 +4456,7 @@
 		"abilities": {
 			"magicResistance": {
 				"type": "MAGIC_RESISTANCE",
-				"description": "{50% Magic Resistance}\n50% to resist hostile spells; else half spell damage",
+				"description": "{50% Magic Resistance}\nHas a 50% chance to resist a hostile spell. Others deal half damage.",
 				"val": 50,
 				"stacking": "h4GoblinKnightExpMagicResistance"
 			},
@@ -4468,7 +4468,7 @@
 			},
 			"stoneSkin": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
-				"description": "{Stone Skin}\n-20% melee and ranged damage taken",
+				"description": "{Stone Skin}\nReduces physical damage from melee and ranged attacks by 20%.",
 				"subtype": "damageTypeAll",
 				"val": 20
 			},
@@ -4483,7 +4483,7 @@
 				"addInfo": {
 					"mode": "negateFirstStrike"
 				},
-				"description": "{Negate First Strike}\nEnemy first strikes fail; they\nretaliate after it attacks instead",
+				"description": "{Negate First Strike}\nEnemies cannot strike first. They retaliate after its attack instead.",
 				"icon": "h4/abilities/negateFirstStrike"
 			}
 		},
@@ -4625,7 +4625,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4GoblinKnightExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					50,
@@ -4643,7 +4643,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4706,17 +4706,17 @@
 		"abilities": {
 			"teleport": {
 				"type": "FLYING",
-				"description": "{Teleport}\nCan teleport to any reachable hex",
+				"description": "{Teleport}\nCan teleport to any reachable hex.",
 				"subtype": "movementTeleporting"
 			},
 			"magicMirror": {
 				"type": "MAGIC_MIRROR",
-				"description": "{Magic Mirror}\n20% chance to reflect hostile spells",
+				"description": "{Magic Mirror}\nHas a 20% chance to reflect hostile spells.",
 				"val": 20
 			},
 			"casterInfo": {
 				"type": "NONE",
-				"description": "{Spellcaster}\n5 casts per battle (power scales with count); spells: see wiki",
+				"description": "{Spellcaster}\nCasts spells 5 times per battle. Spell power grows with its number.",
 				"icon": "h4/abilities/caster"
 			},
 			"cast_h4MassCancellation": {
@@ -4897,7 +4897,7 @@
 				"bonus": {
 					"type": "CASTS",
 					"stacking": "h4EvilSorceressExpCasts",
-					"description": "{Practiced Caster}\nCasts per battle grow with rank",
+					"description": "{Practiced Caster}\nCasts per battle grow with rank.",
 					"icon": "h4/abilities/caster"
 				},
 				"values": [
@@ -4917,7 +4917,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4EvilSorceressExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4935,7 +4935,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4981,16 +4981,16 @@
 		"abilities": {
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nFull damage in melee"
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"boulder": {
 				"type": "SPELL_LIKE_ATTACK",
-				"description": "{Area Attack}\nBoulders shatter and hit every unit\naround the target",
+				"description": "{Area Attack}\nShots hit all units around the target.",
 				"subtype": "spell.fireballAbility"
 			},
 			"doubleShot": {
 				"type": "ADDITIONAL_ATTACK",
-				"description": "{Double Shot}\nAttacks twice",
+				"description": "{Double Shot}\nThis unit attacks twice.",
 				"val": 1
 			},
 			"shooter": {
@@ -5159,7 +5159,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -5177,7 +5177,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -5196,7 +5196,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4GargantuanExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -5245,18 +5245,18 @@
 			},
 			"regeneration": {
 				"type": "HP_REGENERATION",
-				"description": "{Regeneration}\nThe first creature heals ${val} HP\nat the start of each turn",
+				"description": "{Regeneration}\nThe first creature heals ${val} hit points every round.",
 				"val": 50
 			},
 			"charge": {
 				"type": "JOUSTING",
-				"description": "{Charge}\n+5% damage per hex moved",
+				"description": "{Charge}\nEach hex moved before attacking grants +5% damage.",
 				"val": 5,
 				"stacking": "h4DarkChampionExpJousting"
 			},
 			"terror": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Fear}\n20% chance on hit to frighten the target for 1 turn (not mind-immune)",
+				"description": "{Fear}\nHas a 20% chance to frighten the target for 1 turn. Mind immunity protects from it.",
 				"subtype": "h4Proc",
 				"val": 20,
 				"addInfo": {
@@ -5435,7 +5435,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4DarkChampionExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -5499,7 +5499,7 @@
 		"abilities": {
 			"mechanical": {
 				"type": "MECHANICAL",
-				"description": "{Mechanical}\nNot alive, unaffected by morale,\nimmune to mind spells"
+				"description": "{Mechanical}\nNot alive. Immune to mind spells and morale effects."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
@@ -5511,12 +5511,12 @@
 			},
 			"siege": {
 				"type": "CATAPULT",
-				"description": "{Siege}\nCan attack castle walls",
+				"description": "{Siege}\nCan attack castle walls.",
 				"subtype": "spell.catapultShot"
 			},
 			"greekFire": {
 				"type": "SPELL_LIKE_ATTACK",
-				"description": "{Greek Fire}\nFire pots burst and burn every unit\naround the target",
+				"description": "{Greek Fire}\nShots burn all units around the target.",
 				"subtype": "spell.fireballAbility"
 			},
 			"shooter": {
@@ -5682,7 +5682,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4CatapultExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -5745,12 +5745,12 @@
 		"abilities": {
 			"magicImmunity": {
 				"type": "LEVEL_SPELL_IMMUNITY",
-				"description": "{Magic Immunity}\nImmune to all spells",
+				"description": "{Magic Immunity}\nImmune to all spells.",
 				"val": 5
 			},
 			"berserk": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Berserk}\nUncontrollable: attacks the nearest enemy; never waits or hits allies",
+				"description": "{Berserk}\nCannot be controlled. Attacks the nearest enemy, but never allies.",
 				"subtype": "h4Proc",
 				"addInfo": {
 					"mode": "berserk"
@@ -5763,7 +5763,7 @@
 			},
 			"fearImmune": {
 				"type": "H4_FEAR_IMMUNE_H4C",
-				"description": "{Fear Immunity}\nImmune to Fear, Terror and fear attacks",
+				"description": "{Fear Immunity}\nImmune to Fear, Terror and fear attacks.",
 				"icon": "h4/abilities/fearImmune"
 			},
 			"kadFearProof": {
@@ -5779,7 +5779,7 @@
 			},
 			"charge": {
 				"type": "JOUSTING",
-				"description": "{Long Charge}\n+5% damage per hex moved",
+				"description": "{Long Charge}\nEach hex moved before attacking grants +5% damage.",
 				"val": 5,
 				"stacking": "h4FrenziedGnasherExpJousting"
 			}
@@ -5941,7 +5941,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4FrenziedGnasherExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -5959,7 +5959,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -6010,7 +6010,7 @@
 			},
 			"magicResistance": {
 				"type": "MAGIC_RESISTANCE",
-				"description": "{50% Magic Resistance}\n50% to resist hostile spells; else half spell damage",
+				"description": "{50% Magic Resistance}\nHas a 50% chance to resist a hostile spell. Others deal half damage.",
 				"val": 50,
 				"stacking": "h4MegaDragonExpMagicResistance"
 			},
@@ -6022,7 +6022,7 @@
 			},
 			"arcBreath": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Arc Breath}\nBreath sweeps the target and both front sides"
+				"description": "{Arc Breath}\nBreath sweeps the target and both front sides."
 			},
 			"dragon": {
 				"type": "DRAGON_NATURE"
@@ -6167,7 +6167,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4MegaDragonExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					50,
@@ -6185,7 +6185,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,

@@ -190,7 +190,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -209,7 +209,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "armageddon",
-					"description": "{Immune to Armageddon}\nUnaffected by Armageddon"
+					"description": "{Immune to Armageddon}\nUnaffected by Armageddon."
 				},
 				"values": [
 					false,
@@ -228,7 +228,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "water",
-					"description": "{Water Ward}\nImmune to harmful Water spells"
+					"description": "{Water Ward}\nImmune to harmful Water spells."
 				},
 				"values": [
 					false,
@@ -319,7 +319,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbResurrectAllies",
 				"val": 2,
-				"description": "{Resurrect Allies}\nRestores 101 HP x Angels\n1/battle, 2 from Rank 7"
+				"description": "{Resurrect Allies}\nResurrects allies, 101 hit points per Angel. Once per battle, 2 times from rank 7."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -485,7 +485,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -522,7 +522,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "water",
-					"description": "{Water Ward}\nImmune to harmful Water spells"
+					"description": "{Water Ward}\nImmune to harmful Water spells."
 				},
 				"values": [
 					false,
@@ -608,7 +608,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbScatterShot",
 				"val": 2,
-				"description": "{Scatter Shot}\nShoots an area; friend and\nfoe take half shot damage"
+				"description": "{Scatter Shot}\nShoots an area. All units there, friend or foe, take half damage."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -801,7 +801,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -854,7 +854,7 @@
 			"jousting": {
 				"type": "JOUSTING",
 				"val": 5,
-				"description": "{Jousting}\nDamage +5% per\nhex charged",
+				"description": "{Jousting}\nEach hex moved before attacking grants +5% damage.",
 				"stacking": "h5HavenCavalierExpJousting"
 			},
 			"skeletonTarget": {
@@ -1022,7 +1022,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -1057,7 +1057,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1111,7 +1111,7 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nNo melee penalty"
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"cast_h5AbHaste": {
 				"type": "SPELLCASTER",
@@ -1389,7 +1389,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1475,14 +1475,14 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5LargeShield": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"subtype": "damageTypeRanged",
 				"val": 50,
 				"stacking": "h5LargeShield",
-				"description": "{Large Shield}\nRanged damage taken\nis halved"
+				"description": "{Large Shield}\nReduces physical damage from ranged attacks by half."
 			},
 			"h5Bash": {
 				"icon": "h5/abilities/bash",
@@ -1494,7 +1494,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Shield Bash}\nMelee, about 30%: no retaliation,\nloses its turn if still due\n(likelier with more total health)"
+				"description": "{Shield Bash}\nMelee attacks have about a 30% chance to stun the target. Grows with total health."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1727,12 +1727,12 @@
 			},
 			"unlimitedRetaliations": {
 				"type": "UNLIMITED_RETALIATIONS",
-				"description": "{Unlimited Retaliations}\nUnlimited retaliations"
+				"description": "{Unlimited Retaliations}\nThis unit can retaliate against an unlimited number of attacks."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "blind",
-				"description": "{Immune to Blind}\nImmune to Blind"
+				"description": "{Immune to Blind}\nImmune to Blind."
 			},
 			"immune_h5Blind": {
 				"type": "SPELL_IMMUNITY",
@@ -1887,7 +1887,7 @@
 				"bonus": {
 					"type": "FIRST_STRIKE",
 					"subtype": "damageTypeMelee",
-					"description": "{Preemptive Strike}\nRetaliates before the melee attacker strikes"
+					"description": "{Preemptive Strike}\nRetaliates before the melee attacker strikes."
 				},
 				"values": [
 					false,
@@ -1923,7 +1923,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "air",
-					"description": "{Air Ward}\nImmune to harmful Air spells"
+					"description": "{Air Ward}\nImmune to harmful Air spells."
 				},
 				"values": [
 					false,
@@ -1978,7 +1978,7 @@
 			"h5PreciseShot": {
 				"type": "H5_PRECISE_SHOT_H5C",
 				"val": 3,
-				"description": "{Precise Shot}\nIgnores target Defense\nwithin 3 hexes"
+				"description": "{Precise Shot}\nIgnores target Defense within 3 hexes."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2163,7 +2163,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2181,7 +2181,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -2237,7 +2237,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Shield Bash}\nMelee, about 30%: no retaliation,\nloses its turn if still due\n(likelier with more total health)"
+				"description": "{Shield Bash}\nMelee attacks have about a 30% chance to stun the target. Grows with total health."
 			},
 			"h5Taxpayer": {
 				"type": "GENERATE_RESOURCE",
@@ -2250,7 +2250,7 @@
 					"filteredCreature": "h5HavenMilitiaman"
 				},
 				"stacking": "h5Taxpayer_h5HavenMilitiaman",
-				"description": "{Taxpayer}\nEach one brings the\nhero 1 gold per day"
+				"description": "{Taxpayer}\nEach one brings the hero 1 gold per day."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2476,13 +2476,13 @@
 			"jousting": {
 				"type": "JOUSTING",
 				"val": 5,
-				"description": "{Jousting}\nDamage +5% per\nhex charged",
+				"description": "{Jousting}\nEach hex moved before attacking grants +5% damage.",
 				"stacking": "h5HavenPaladinExpJousting"
 			},
 			"immune_berserk": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "berserk",
-				"description": "{Immune to Berserk}\nImmune to Berserk"
+				"description": "{Immune to Berserk}\nImmune to Berserk."
 			},
 			"immune_h5Berserk": {
 				"type": "SPELL_IMMUNITY",
@@ -2498,7 +2498,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbLayHands",
 				"val": 2,
-				"description": "{Lay Hands}\nFully heals 1 ally unit,\ndispels negative spells"
+				"description": "{Lay Hands}\nFully heals 1 allied creature and dispels all bad spells."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -2669,7 +2669,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2687,7 +2687,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -2761,7 +2761,7 @@
 					"filteredCreature": "h5HavenPeasant"
 				},
 				"stacking": "h5Taxpayer_h5HavenPeasant",
-				"description": "{Taxpayer}\nEach one brings the\nhero 1 gold per day"
+				"description": "{Taxpayer}\nEach one brings the hero 1 gold per day."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2998,7 +2998,7 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nNo melee penalty"
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3237,7 +3237,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3310,12 +3310,12 @@
 			},
 			"unlimitedRetaliations": {
 				"type": "UNLIMITED_RETALIATIONS",
-				"description": "{Unlimited Retaliations}\nUnlimited retaliations"
+				"description": "{Unlimited Retaliations}\nThis unit can retaliate against an unlimited number of attacks."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "blind",
-				"description": "{Immune to Blind}\nImmune to Blind"
+				"description": "{Immune to Blind}\nImmune to Blind."
 			},
 			"immune_h5Blind": {
 				"type": "SPELL_IMMUNITY",
@@ -3332,13 +3332,13 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5BattleFrenzy",
 				"val": 150,
-				"description": "{Battle Frenzy}\nEach retaliation deals\n1.5x the previous one"
+				"description": "{Battle Frenzy}\nEach retaliation deals 1.5 times the damage of the previous one."
 			},
 			"cast_h5AbPackDive": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbPackDive",
 				"val": 2,
-				"description": "{Pack Dive}\nDive sweeps 2 enemy rows\n75% damage, 1/battle"
+				"description": "{Pack Dive}\nOnce per battle, dives across 2 rows of enemies for 75% damage."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3487,7 +3487,7 @@
 				"bonus": {
 					"type": "FIRST_STRIKE",
 					"subtype": "damageTypeMelee",
-					"description": "{Preemptive Strike}\nRetaliates before the melee attacker strikes"
+					"description": "{Preemptive Strike}\nRetaliates before the melee attacker strikes."
 				},
 				"values": [
 					false,
@@ -3523,7 +3523,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "air",
-					"description": "{Air Ward}\nImmune to harmful Air spells"
+					"description": "{Air Ward}\nImmune to harmful Air spells."
 				},
 				"values": [
 					false,
@@ -3571,7 +3571,7 @@
 			"jousting": {
 				"type": "JOUSTING",
 				"val": 5,
-				"description": "{Jousting}\nDamage +5% per\nhex charged",
+				"description": "{Jousting}\nEach hex moved before attacking grants +5% damage.",
 				"stacking": "h5HavenRenegatesChampionExpJousting"
 			},
 			"h5ChampionCharge": {
@@ -3582,7 +3582,7 @@
 					"minDistance": 2
 				},
 				"icon": "h5/abilities/h5ChampionCharge",
-				"description": "{Champion Charge}\nAfter 2+ hex charge, stack\nbehind target takes 50%"
+				"description": "{Champion Charge}\nAfter moving 2 or more hexes, deals 50% damage to the unit behind the target."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -3749,7 +3749,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -3767,7 +3767,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -3840,7 +3840,7 @@
 					"filteredCreature": "h5HavenRenegatesLandlord"
 				},
 				"stacking": "h5Taxpayer_h5HavenRenegatesLandlord",
-				"description": "{Taxpayer}\nEach one brings the\nhero 1 gold per day"
+				"description": "{Taxpayer}\nEach one brings the hero 1 gold per day."
 			},
 			"h5Brutality": {
 				"icon": "h5/abilities/brutality",
@@ -3852,7 +3852,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Brutality}\nMelee, about 20%: strike twice\n(likelier with more total health)"
+				"description": "{Brutality}\nHas about a 20% chance to strike twice in melee. Grows with total health."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4079,7 +4079,7 @@
 			},
 			"noDistancePenalty": {
 				"type": "NO_DISTANCE_PENALTY",
-				"description": "{No Range Penalty}\nNo ranged damage penalty"
+				"description": "{No Range Penalty}\nRanged attacks always deal full damage, regardless of distance."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4264,7 +4264,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4527,7 +4527,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4550,7 +4550,7 @@
 						"spell": "bless",
 						"level": 3
 					},
-					"description": "{Eternal Bless}\nStarts each battle with Bless on itself"
+					"description": "{Eternal Bless}\nStarts each battle with Bless on itself."
 				},
 				"values": [
 					false,
@@ -4569,7 +4569,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "water",
-					"description": "{Water Ward}\nImmune to harmful Water spells"
+					"description": "{Water Ward}\nImmune to harmful Water spells."
 				},
 				"values": [
 					false,
@@ -4605,7 +4605,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "armageddon",
-					"description": "{Immune to Armageddon}\nUnaffected by Armageddon"
+					"description": "{Immune to Armageddon}\nUnaffected by Armageddon."
 				},
 				"values": [
 					false,
@@ -4655,18 +4655,18 @@
 				"subtype": "damageTypeRanged",
 				"val": 50,
 				"stacking": "h5LargeShield",
-				"description": "{Large Shield}\nRanged damage taken\nis halved"
+				"description": "{Large Shield}\nReduces physical damage from ranged attacks by half."
 			},
 			"h5Cleave": {
 				"type": "FEROCITY",
 				"val": 1,
-				"description": "{Cleave}\nAttacks again after\nkilling 1+ creatures"
+				"description": "{Cleave}\nAttacks again after killing at least 1 creature."
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4894,7 +4894,7 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nNo melee penalty"
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"h5Purger": {
 				"icon": "h5/abilities/purger",
@@ -4907,7 +4907,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Purge}\nAttacks, about 40%: dispel\nthe target's good spells\n(likelier with more total health)"
+				"description": "{Purge}\nAttacks have about a 40% chance to dispel good spells. Grows with total health."
 			},
 			"cast_h5AbDispel": {
 				"type": "SPELLCASTER",
@@ -5179,7 +5179,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -5265,12 +5265,12 @@
 			},
 			"unlimitedRetaliations": {
 				"type": "UNLIMITED_RETALIATIONS",
-				"description": "{Unlimited Retaliations}\nUnlimited retaliations"
+				"description": "{Unlimited Retaliations}\nThis unit can retaliate against an unlimited number of attacks."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "blind",
-				"description": "{Immune to Blind}\nImmune to Blind"
+				"description": "{Immune to Blind}\nImmune to Blind."
 			},
 			"immune_h5Blind": {
 				"type": "SPELL_IMMUNITY",
@@ -5286,7 +5286,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbBattleDive",
 				"val": 2,
-				"description": "{Battle Dive}\nAirborne 1 round, then\ndives for 2x, hits all"
+				"description": "{Battle Dive}\nFlies up for 1 round, then dives on all in an area for 2x damage."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5435,7 +5435,7 @@
 				"bonus": {
 					"type": "FIRST_STRIKE",
 					"subtype": "damageTypeMelee",
-					"description": "{Preemptive Strike}\nRetaliates before the melee attacker strikes"
+					"description": "{Preemptive Strike}\nRetaliates before the melee attacker strikes."
 				},
 				"values": [
 					false,
@@ -5471,7 +5471,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "air",
-					"description": "{Air Ward}\nImmune to harmful Air spells"
+					"description": "{Air Ward}\nImmune to harmful Air spells."
 				},
 				"values": [
 					false,
@@ -5520,14 +5520,14 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5LargeShield": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"subtype": "damageTypeRanged",
 				"val": 50,
 				"stacking": "h5LargeShield",
-				"description": "{Large Shield}\nRanged damage taken\nis halved"
+				"description": "{Large Shield}\nReduces physical damage from ranged attacks by half."
 			},
 			"h5AreaZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -5543,7 +5543,7 @@
 				"subtype": "h5AllyAura",
 				"val": 4,
 				"icon": "h5/abilities/auraShield",
-				"description": "{Shield Allies}\nAdjacent allies take\nhalf ranged damage"
+				"description": "{Shield Allies}\nAdjacent allies take half ranged damage."
 			},
 			"h5Bash": {
 				"icon": "h5/abilities/bash",
@@ -5555,7 +5555,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Shield Bash}\nMelee, about 30%: no retaliation,\nloses its turn if still due\n(likelier with more total health)"
+				"description": "{Shield Bash}\nMelee attacks have about a 30% chance to stun the target. Grows with total health."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",

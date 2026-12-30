@@ -300,7 +300,7 @@
 								"val": 3000,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_life_0",
-								"description": "{Avatar of Life}\n+3000 gold per day; +50% damage from Light spells cast by the hero."
+								"description": "{Avatar of Life}\nAdds 3000 gold each day. Increases the damage of the hero's Light spells by 50%."
 							},
 							{
 								"type": "SPELL_DAMAGE",
@@ -308,7 +308,7 @@
 								"val": 50,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_life_1",
-								"description": "{Avatar of Life}\n+3000 gold per day; +50% damage from Light spells cast by the hero."
+								"description": "{Avatar of Life}\nAdds 3000 gold each day. Increases the damage of the hero's Light spells by 50%."
 							}
 						],
 						"artifacts": [
@@ -584,7 +584,7 @@
 								"val": 3000,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_order_0",
-								"description": "{Great Library}\n+3000 gold per day; +50% damage from Water and Air spells cast by the hero; the hero regains an extra 25% of maximum spell points each day."
+								"description": "{Great Library}\nAdds 3000 gold each day. Increases the damage of the hero's Water and Air spells by 50%. The hero regains an extra 25% of maximum spell points each day."
 							},
 							{
 								"type": "SPELL_DAMAGE",
@@ -592,7 +592,7 @@
 								"val": 50,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_order_1",
-								"description": "{Great Library}\n+3000 gold per day; +50% damage from Water and Air spells cast by the hero; the hero regains an extra 25% of maximum spell points each day."
+								"description": "{Great Library}\nAdds 3000 gold each day. Increases the damage of the hero's Water and Air spells by 50%. The hero regains an extra 25% of maximum spell points each day."
 							},
 							{
 								"type": "SPELL_DAMAGE",
@@ -600,14 +600,14 @@
 								"val": 50,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_order_2",
-								"description": "{Great Library}\n+3000 gold per day; +50% damage from Water and Air spells cast by the hero; the hero regains an extra 25% of maximum spell points each day."
+								"description": "{Great Library}\nAdds 3000 gold each day. Increases the damage of the hero's Water and Air spells by 50%. The hero regains an extra 25% of maximum spell points each day."
 							},
 							{
 								"type": "MANA_PERCENTAGE_REGENERATION",
 								"val": 25,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_order_3",
-								"description": "{Great Library}\n+3000 gold per day; +50% damage from Water and Air spells cast by the hero; the hero regains an extra 25% of maximum spell points each day."
+								"description": "{Great Library}\nAdds 3000 gold each day. Increases the damage of the hero's Water and Air spells by 50%. The hero regains an extra 25% of maximum spell points each day."
 							}
 						],
 						"artifacts": [
@@ -883,7 +883,7 @@
 								"val": 3000,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_death_0",
-								"description": "{Statue of Death}\n+3000 gold per day; +50% damage from Dark spells cast by the hero; +10% undead raised after battle."
+								"description": "{Statue of Death}\nAdds 3000 gold each day. Increases the damage of the hero's Dark spells by 50% and the undead raised after battle by 10%."
 							},
 							{
 								"type": "SPELL_DAMAGE",
@@ -891,14 +891,14 @@
 								"val": 50,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_death_1",
-								"description": "{Statue of Death}\n+3000 gold per day; +50% damage from Dark spells cast by the hero; +10% undead raised after battle."
+								"description": "{Statue of Death}\nAdds 3000 gold each day. Increases the damage of the hero's Dark spells by 50% and the undead raised after battle by 10%."
 							},
 							{
 								"type": "UNDEAD_RAISE_PERCENTAGE",
 								"val": 10,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_death_2",
-								"description": "{Statue of Death}\n+3000 gold per day; +50% damage from Dark spells cast by the hero; +10% undead raised after battle."
+								"description": "{Statue of Death}\nAdds 3000 gold each day. Increases the damage of the hero's Dark spells by 50% and the undead raised after battle by 10%."
 							}
 						],
 						"artifacts": [
@@ -1174,7 +1174,7 @@
 								"val": 3000,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_chaos_0",
-								"description": "{Eye of Chaos}\n+3000 gold per day; +50% damage from Fire spells cast by the hero."
+								"description": "{Eye of Chaos}\nAdds 3000 gold each day. Increases the damage of the hero's Fire spells by 50%."
 							},
 							{
 								"type": "SPELL_DAMAGE",
@@ -1182,7 +1182,7 @@
 								"val": 50,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_chaos_1",
-								"description": "{Eye of Chaos}\n+3000 gold per day; +50% damage from Fire spells cast by the hero."
+								"description": "{Eye of Chaos}\nAdds 3000 gold each day. Increases the damage of the hero's Fire spells by 50%."
 							}
 						],
 						"artifacts": [
@@ -1458,7 +1458,7 @@
 								"val": 3000,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_nature_0",
-								"description": "{Summoning Stone}\n+3000 gold per day; +25% damage from Earth spells cast by the hero."
+								"description": "{Summoning Stone}\nAdds 3000 gold each day. Increases the damage of the hero's Earth spells by 25%."
 							},
 							{
 								"type": "SPELL_DAMAGE",
@@ -1466,7 +1466,7 @@
 								"val": 25,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_nature_1",
-								"description": "{Summoning Stone}\n+3000 gold per day; +25% damage from Earth spells cast by the hero."
+								"description": "{Summoning Stone}\nAdds 3000 gold each day. Increases the damage of the hero's Earth spells by 25%."
 							}
 						],
 						"artifacts": [
@@ -1742,7 +1742,7 @@
 								"val": 3000,
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_might_0",
-								"description": "{Sacrifice of Life}\n+3000 gold per day; +25% creature growth in all towns."
+								"description": "{Sacrifice of Life}\nAdds 3000 gold each day. Increases creature growth in all towns by 25%."
 							},
 							{
 								"type": "CREATURE_GROWTH_PERCENT",
@@ -1750,7 +1750,7 @@
 								"propagator": "PLAYER",
 								"duration": "PERMANENT",
 								"stacking": "h4MemorialSanctum_might_1",
-								"description": "{Sacrifice of Life}\n+3000 gold per day; +25% creature growth in all towns."
+								"description": "{Sacrifice of Life}\nAdds 3000 gold each day. Increases creature growth in all towns by 25%."
 							}
 						],
 						"artifacts": [

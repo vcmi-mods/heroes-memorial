@@ -46,7 +46,7 @@
 				"val": 25,
 				"stacking": "h6StrongholdMaulerExpShielded",
 				"icon": "h6/abilities/ab_Shielded_Orc",
-				"description": "{Orc Shield}\nTakes 25% less ranged damage"
+				"description": "{Orc Shield}\nReduces physical damage from ranged attacks by 25%."
 			},
 			"tasteOfBlood": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -54,7 +54,7 @@
 				"val": 10,
 				"icon": "h6/abilities/ab_Taste_of_Blood",
 				"stacking": "h6Blood",
-				"description": "{Taste of Blood}\n+10% dmg per hit taken (max 4), this battle",
+				"description": "{Taste of Blood}\nEach attack taken grants +10% damage until the battle ends, up to 4 times.",
 				"addInfo": {
 					"pct": 10,
 					"max": 4
@@ -66,7 +66,7 @@
 				"val": 10,
 				"stacking": "h6StrongholdMaulerExpFire",
 				"icon": "h6/abilities/ab_Demonic_Lineage",
-				"description": "{Demonic Lineage}\nTakes 10% less damage from Fire magic,\nbut 10% more from Light magic"
+				"description": "{Demonic Lineage}\nReduces Fire Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -289,7 +289,7 @@
 				"val": 25,
 				"stacking": "h6StrongholdCrusherExpShielded",
 				"icon": "h6/abilities/ab_Shielded_Orc",
-				"description": "{Orc Shield}\nTakes 25% less ranged damage"
+				"description": "{Orc Shield}\nReduces physical damage from ranged attacks by 25%."
 			},
 			"tasteOfBlood": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -297,7 +297,7 @@
 				"val": 10,
 				"icon": "h6/abilities/ab_Taste_of_Blood",
 				"stacking": "h6Blood",
-				"description": "{Taste of Blood}\n+10% dmg per hit taken (max 4), this battle",
+				"description": "{Taste of Blood}\nEach attack taken grants +10% damage until the battle ends, up to 4 times.",
 				"addInfo": {
 					"pct": 10,
 					"max": 4
@@ -309,7 +309,7 @@
 				"val": 10,
 				"stacking": "h6StrongholdCrusherExpFire",
 				"icon": "h6/abilities/ab_Demonic_Lineage",
-				"description": "{Demonic Lineage}\nTakes 10% less damage from Fire magic,\nbut 10% more from Light magic"
+				"description": "{Demonic Lineage}\nReduces Fire Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -323,7 +323,7 @@
 				"val": 25,
 				"icon": "h6/abilities/ab_Assault",
 				"stacking": "h6Assault",
-				"description": "{Assault}\n25% chance: unretaliated 2nd hit after melee",
+				"description": "{Assault}\nMelee attacks have a 25% chance to strike again without retaliation.",
 				"addInfo": {
 					"chance": 25,
 					"animation": "h6/stronghold/fx/hit"
@@ -549,7 +549,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbCripplingTraps",
 				"val": 3,
-				"description": "{Crippling Traps}\nCooldown 2: hidden trap, 3 dmg/unit, Speed -3",
+				"description": "{Crippling Traps}\nHidden trap deals 3 damage per creature and -3 Speed. Recharges for 2 rounds.",
 				"icon": "h6/abilities/ab_Crippling_Traps",
 				"limiters": [
 					[
@@ -589,7 +589,7 @@
 				"val": 10,
 				"stacking": "h6StrongholdGoblinExpFire",
 				"icon": "h6/abilities/ab_Demonic_Lineage",
-				"description": "{Demonic Lineage}\nTakes 10% less damage from Fire magic,\nbut 10% more from Light magic"
+				"description": "{Demonic Lineage}\nReduces Fire Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -836,7 +836,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbCripplingTraps",
 				"val": 3,
-				"description": "{Crippling Traps}\nCooldown 2: hidden trap, 3 dmg/unit, Speed -3",
+				"description": "{Crippling Traps}\nHidden trap deals 3 damage per creature and -3 Speed. Recharges for 2 rounds.",
 				"icon": "h6/abilities/ab_Crippling_Traps",
 				"limiters": [
 					[
@@ -876,7 +876,7 @@
 				"val": 10,
 				"stacking": "h6StrongholdGoblinHunterExpFire",
 				"icon": "h6/abilities/ab_Demonic_Lineage",
-				"description": "{Demonic Lineage}\nTakes 10% less damage from Fire magic,\nbut 10% more from Light magic"
+				"description": "{Demonic Lineage}\nReduces Fire Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -890,7 +890,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Vicious_Strike",
 				"stacking": "h6Vicious",
-				"description": "{Ambush}\n+50% dmg vs foes yet to act this round",
+				"description": "{Ambush}\nDeals 50% extra damage to enemies that have not acted this round.",
 				"addInfo": {
 					"role": "carrier",
 					"val": 50
@@ -1143,7 +1143,7 @@
 			"return": {
 				"type": "RETURN_AFTER_STRIKE",
 				"icon": "h6/abilities/ab_Strike_and_Return",
-				"description": "{Strike and Return}\nReturns to its start hex after attacking"
+				"description": "{Strike and Return}\nReturns to its initial position after a melee attack."
 			}
 		},
 		"graphics": {
@@ -1355,12 +1355,12 @@
 			"return": {
 				"type": "RETURN_AFTER_STRIKE",
 				"icon": "h6/abilities/ab_Strike_and_Return",
-				"description": "{Strike and Return}\nReturns to its start hex after attacking"
+				"description": "{Strike and Return}\nReturns to its initial position after a melee attack."
 			},
 			"noRet": {
 				"type": "BLOCKS_RETALIATION",
 				"icon": "h6/abilities/ab_No_Retaliation",
-				"description": "{Unanswered Fury}\nAttacks cannot be retaliated against"
+				"description": "{Unanswered Fury}\nEnemies cannot retaliate against this unit's melee attacks."
 			}
 		},
 		"graphics": {
@@ -1580,7 +1580,7 @@
 				"val": 10,
 				"stacking": "h6StrongholdDreamwalkerExpFire",
 				"icon": "h6/abilities/ab_Demonic_Lineage",
-				"description": "{Demonic Lineage}\nTakes 10% less damage from Fire magic,\nbut 10% more from Light magic"
+				"description": "{Demonic Lineage}\nReduces Fire Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1592,7 +1592,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbSkyEarth",
 				"val": 3,
-				"description": "{Sky and Earth}\nCooldown 3: ally Speed +2, or ground foe -2",
+				"description": "{Sky and Earth}\nAlly gains 2 Speed, or a ground enemy loses 2 and is hurt. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Sky_and_Earth",
 				"limiters": [
 					[
@@ -1841,7 +1841,7 @@
 				"val": 10,
 				"stacking": "h6StrongholdDreamreaverExpFire",
 				"icon": "h6/abilities/ab_Demonic_Lineage",
-				"description": "{Demonic Lineage}\nTakes 10% less damage from Fire magic,\nbut 10% more from Light magic"
+				"description": "{Demonic Lineage}\nReduces Fire Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1853,7 +1853,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbSkyEarth",
 				"val": 3,
-				"description": "{Sky and Earth}\nCooldown 3: ally Speed +2, or ground foe -2",
+				"description": "{Sky and Earth}\nAlly gains 2 Speed, or a ground enemy loses 2 and is hurt. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Sky_and_Earth",
 				"limiters": [
 					[
@@ -1891,7 +1891,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbSkyEarthMass",
 				"val": 3,
-				"description": "{Mass Sky and Earth}\nCooldown 3: allies Speed +1, ground foes -1",
+				"description": "{Mass Sky and Earth}\nAllies gain 1 Speed. Ground enemies lose 1 and are hurt. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Sky_and_Earth_Mass",
 				"limiters": [
 					[
@@ -2136,7 +2136,7 @@
 				"val": 10,
 				"icon": "h6/abilities/ab_Vigilant_Scout",
 				"stacking": "h6Vigilant",
-				"description": "{Vigilant Scout}\nAuto-shoots a foe first moving within 10 hexes"
+				"description": "{Vigilant Scout}\nShoots each enemy that first moves within 10 hexes."
 			},
 			"vigilantZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2157,7 +2157,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Manoeuvre",
 				"stacking": "h6Manoeuvre",
-				"description": "{Evasive Maneuver}\nNo melee retaliation. When meleed, falls back\n3+ hexes from all foes and shoots the attacker",
+				"description": "{Evasive Maneuver}\nWhen attacked in melee, moves 3 or more hexes away and shoots the attacker instead.",
 				"addInfo": {
 					"animation": "h6/stronghold/fx/hit"
 				}
@@ -2401,7 +2401,7 @@
 				"val": 10,
 				"icon": "h6/abilities/ab_Vigilant_Scout",
 				"stacking": "h6Vigilant",
-				"description": "{Vigilant Scout}\nAuto-shoots a foe first moving within 10 hexes"
+				"description": "{Vigilant Scout}\nShoots each enemy that first moves within 10 hexes."
 			},
 			"vigilantZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2422,7 +2422,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Manoeuvre",
 				"stacking": "h6Manoeuvre",
-				"description": "{Evasive Maneuver}\nNo melee retaliation. When meleed, falls back\n3+ hexes from all foes and shoots the attacker",
+				"description": "{Evasive Maneuver}\nWhen attacked in melee, moves 3 or more hexes away and shoots the attacker instead.",
 				"addInfo": {
 					"animation": "h6/stronghold/fx/hit"
 				}
@@ -2430,7 +2430,7 @@
 			"mobileShooter": {
 				"type": "H7_MOBILE_SHOOTER_H7C",
 				"icon": "h6/abilities/ab_Mobile_Shooter",
-				"description": "{Mobile Shooter}\nTwo buttons in the action panel:\nShoot then Move, Move then Shoot."
+				"description": "{Mobile Shooter}\nEach round can shoot and then move, or move and then shoot."
 			},
 			"h7MobilePhase": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2677,7 +2677,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_War_Fury",
 				"stacking": "h6WarFury",
-				"description": "{War Fury}\nAfter first damaging a foe, immune to\nMind spells for the rest of the battle"
+				"description": "{War Fury}\nAfter first damaging an enemy, immune to mind spells until the battle ends."
 			},
 			"demonicLineage": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2685,7 +2685,7 @@
 				"val": 10,
 				"stacking": "h6StrongholdJaguarWarriorExpFire",
 				"icon": "h6/abilities/ab_Demonic_Lineage",
-				"description": "{Demonic Lineage}\nTakes 10% less damage from Fire magic,\nbut 10% more from Light magic"
+				"description": "{Demonic Lineage}\nReduces Fire Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2697,7 +2697,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbFeralCharge",
 				"val": 3,
-				"description": "{Feral Charge}\nFree, cooldown 2: next attack is unretaliated",
+				"description": "{Feral Charge}\nThe next attack this turn is not retaliated. Recharges for 2 rounds.",
 				"icon": "h6/abilities/ab_Feral_Charge",
 				"limiters": [
 					[
@@ -2946,7 +2946,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_War_Fury",
 				"stacking": "h6WarFury",
-				"description": "{War Fury}\nAfter first damaging a foe, immune to\nMind spells for the rest of the battle"
+				"description": "{War Fury}\nAfter first damaging an enemy, immune to mind spells until the battle ends."
 			},
 			"demonicLineage": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2954,7 +2954,7 @@
 				"val": 10,
 				"stacking": "h6StrongholdPantherWarriorExpFire",
 				"icon": "h6/abilities/ab_Demonic_Lineage",
-				"description": "{Demonic Lineage}\nTakes 10% less damage from Fire magic,\nbut 10% more from Light magic"
+				"description": "{Demonic Lineage}\nReduces Fire Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2966,7 +2966,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbAllAroundSlash",
 				"val": 3,
-				"description": "{All-Around Slash}\nCooldown 2: hits foe & neighbors, unretaliated",
+				"description": "{All-Around Slash}\nStrikes an enemy and its neighbors without retaliation. Recharges for 2 rounds.",
 				"icon": "h6/abilities/ab_All-around_Slash",
 				"limiters": [
 					[
@@ -3219,7 +3219,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Impervious_to_Pain",
 				"stacking": "h6Impervious",
-				"description": "{Impervious}\nAttack damage taken is delayed to next turn",
+				"description": "{Impervious}\nDamage taken from attacks is delayed until its next turn.",
 				"addInfo": {
 					"animation": "h6/stronghold/fx/debt"
 				}
@@ -3230,7 +3230,7 @@
 				"val": 10,
 				"stacking": "h6StrongholdCyclopsExpFire",
 				"icon": "h6/abilities/ab_Demonic_Lineage",
-				"description": "{Demonic Lineage}\nTakes 10% less damage from Fire magic,\nbut 10% more from Light magic"
+				"description": "{Demonic Lineage}\nReduces Fire Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3242,7 +3242,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbSlam",
 				"val": 3,
-				"description": "{Cyclops Slam}\nCooldown 2: unretaliated slam, knockback 1",
+				"description": "{Cyclops Slam}\nStrikes and pushes an enemy 1 hex without retaliation. Recharges for 2 rounds.",
 				"icon": "h6/abilities/ab_Slam",
 				"limiters": [
 					[
@@ -3280,7 +3280,7 @@
 				"type": "H6_BATTERING_RAM",
 				"val": 150,
 				"icon": "h6/abilities/ab_Sunder",
-				"description": "{Battering Ram}\nSiege: hits adjacent walls, gate, towers (1-2)"
+				"description": "{Battering Ram}\nRams adjacent walls, gates and towers during sieges for 1-2 damage."
 			},
 			"cast_batteringRam": {
 				"type": "SPELLCASTER",
@@ -3505,7 +3505,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Impervious_to_Pain",
 				"stacking": "h6Impervious",
-				"description": "{Impervious}\nAttack damage taken is delayed to next turn",
+				"description": "{Impervious}\nDamage taken from attacks is delayed until its next turn.",
 				"addInfo": {
 					"animation": "h6/stronghold/fx/debt"
 				}
@@ -3516,7 +3516,7 @@
 				"val": 10,
 				"stacking": "h6StrongholdEnragedCyclopsExpFire",
 				"icon": "h6/abilities/ab_Demonic_Lineage",
-				"description": "{Demonic Lineage}\nTakes 10% less damage from Fire magic,\nbut 10% more from Light magic"
+				"description": "{Demonic Lineage}\nReduces Fire Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"lineageLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3533,7 +3533,7 @@
 				"val": 20,
 				"icon": "h6/abilities/ab_Burning_Rage",
 				"stacking": "h6BurningRage",
-				"description": "{Burning Rage}\nFire shots: target burns 20% of the hit, 2 rds",
+				"description": "{Burning Rage}\nShots burn the target for 20% of the damage for 2 rounds.",
 				"addInfo": {
 					"pct": 20,
 					"turns": 2
@@ -3556,7 +3556,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbMightySlam",
 				"val": 3,
-				"description": "{Mighty Slam}\nCooldown 2: hits foe & neighbors, unretaliated",
+				"description": "{Mighty Slam}\nStrikes an enemy and its neighbors without retaliation. Recharges for 2 rounds.",
 				"icon": "h6/abilities/ab_Mighty_Slam",
 				"limiters": [
 					[
@@ -3594,7 +3594,7 @@
 				"type": "H6_BATTERING_RAM",
 				"val": 200,
 				"icon": "h6/abilities/ab_Sunder",
-				"description": "{Battering Ram}\nSiege: hits adjacent walls, gate, towers (2)"
+				"description": "{Battering Ram}\nRams adjacent walls, gates and towers during sieges for 2 damage."
 			},
 			"cast_batteringRam": {
 				"type": "SPELLCASTER",
