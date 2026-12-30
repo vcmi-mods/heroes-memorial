@@ -8,7 +8,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7wfLevel"
 		},
-		"description": "{Warfare Level}\nLevel ${val} (Artillery/Engineering/First Aid)"
+		"description": "{Warfare Level}\nWorks at level ${val}, set by the hero's Artillery, Engineering or First Aid."
 	},
 	"H7_LOG_W_H7C": {
 		"hidden": true,

@@ -29,13 +29,13 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"cast_h5AbDeathWail": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbDeathWail",
 				"val": 2,
-				"description": "{Death Wail}\nHurts living foes in 3\nhexes; low Morale, near: more"
+				"description": "{Death Wail}\nHurts living enemies within 3 hexes, more if they are near or low on morale."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -277,7 +277,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5WeakAuraAtt": {
 				"type": "PRIMARY_SKILL",
@@ -297,7 +297,7 @@
 				],
 				"stacking": "h5WeakeningAuraPRIMARY_SKILLprimarySkill.attack",
 				"subtype": "attack",
-				"description": "{Festering Aura}\nAdjacent living: -3 Attack\n-2 Defense, -1 Morale"
+				"description": "{Festering Aura}\nAdjacent living units lose 3 Attack, 2 Defense and 1 morale."
 			},
 			"h5WeakAuraDef": {
 				"type": "PRIMARY_SKILL",
@@ -340,7 +340,7 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -564,7 +564,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5SorrowStrike": {
 				"type": "SPELL_AFTER_ATTACK",
@@ -574,7 +574,7 @@
 					3,
 					0
 				],
-				"description": "{Sorrow Strike}\nCasts Sorrow on the\ntarget when attacking"
+				"description": "{Sorrow Strike}\nCasts Sorrow on the target when attacking."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -735,7 +735,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -754,7 +754,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "water",
-					"description": "{Water Ward}\nImmune to harmful Water spells"
+					"description": "{Water Ward}\nImmune to harmful Water spells."
 				},
 				"values": [
 					false,
@@ -773,7 +773,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "air",
-					"description": "{Air Ward}\nImmune to harmful Air spells"
+					"description": "{Air Ward}\nImmune to harmful Air spells."
 				},
 				"values": [
 					false,
@@ -792,7 +792,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -810,7 +810,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -877,7 +877,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"cast_h5AbWeakness": {
 				"type": "SPELLCASTER",
@@ -1193,7 +1193,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1245,13 +1245,13 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"drainsLife": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
-				"description": "{Life Drain}\nDrains 50% of damage as\nHP, can revive own stack"
+				"description": "{Life Drain}\nHeals itself for 50% of the damage dealt and raises its dead."
 			},
 			"h5SleepingStrike": {
 				"icon": "h5/abilities/sleepingStrike",
@@ -1264,7 +1264,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Sleeping Strike}\nMelee, about 55%: Sleep 2\nrounds; sleepers take max\n(likelier with more total health)"
+				"description": "{Sleeping Strike}\nHas about a 55% chance to put the target to sleep for 2 rounds."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1451,7 +1451,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1501,7 +1501,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h47Incorporeal": {
 				"icon": "h5/abilities/incorporeal",
@@ -1511,13 +1511,13 @@
 				"addInfo": {
 					"mark": "H47_GHOST_H5C"
 				},
-				"description": "{Incorporeal}\n50% chance to take\nno damage when attacked"
+				"description": "{Incorporeal}\nHas a 50% chance to take no damage when attacked."
 			},
 			"cast_h5AbAmmoSteal": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbAmmoSteal",
 				"val": 2,
-				"description": "{Ammo Steal}\nSteals enemy shots:\nPoltergeists / 10 + 1"
+				"description": "{Ammo Steal}\nSteals shots from an enemy shooter, 1 plus 1 for every 10 Poltergeists."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1741,20 +1741,20 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5LargeShield": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"subtype": "damageTypeRanged",
 				"val": 50,
 				"stacking": "h5LargeShield",
-				"description": "{Large Shield}\nRanged damage taken\nis halved"
+				"description": "{Large Shield}\nReduces physical damage from ranged attacks by half."
 			},
 			"h5MagicProof": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "any",
 				"val": 25,
-				"description": "{25% Magic Proof}\nSpell damage -25%"
+				"description": "{25% Magic Proof}\nReduces spell damage by 25%."
 			},
 			"h5Bash": {
 				"icon": "h5/abilities/bash",
@@ -1766,7 +1766,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Shield Bash}\nMelee, about 30%: no retaliation,\nloses its turn if still due\n(likelier with more total health)"
+				"description": "{Shield Bash}\nMelee attacks have about a 30% chance to stun the target. Grows with total health."
 			},
 			"h5AreaZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1782,7 +1782,7 @@
 				"subtype": "h5AllyAura",
 				"val": 4,
 				"icon": "h5/abilities/auraShield",
-				"description": "{Shield Allies}\nAdjacent allies take\nhalf ranged damage"
+				"description": "{Shield Allies}\nAdjacent allies take half ranged damage."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1952,7 +1952,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "dispelHelpful",
-					"description": "{Immune to Dispel}\nUnaffected by Dispel"
+					"description": "{Immune to Dispel}\nUnaffected by Dispel."
 				},
 				"values": [
 					false,
@@ -2021,7 +2021,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -2182,7 +2182,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -2201,7 +2201,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "water",
-					"description": "{Water Ward}\nImmune to harmful Water spells"
+					"description": "{Water Ward}\nImmune to harmful Water spells."
 				},
 				"values": [
 					false,
@@ -2220,7 +2220,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "air",
-					"description": "{Air Ward}\nImmune to harmful Air spells"
+					"description": "{Air Ward}\nImmune to harmful Air spells."
 				},
 				"values": [
 					false,
@@ -2239,7 +2239,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -2327,14 +2327,14 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5DeathCloud": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5DeathCloud",
 				"val": 50,
 				"icon": "h5/abilities/h5DeathCloud",
-				"description": "{Death Cloud}\nShots deal 50% to living\nstacks around the target"
+				"description": "{Death Cloud}\nShots deal 50% to living stacks around the target."
 			},
 			"cast_h5AbCurse": {
 				"type": "SPELLCASTER",
@@ -2655,7 +2655,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2706,7 +2706,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h47Incorporeal": {
 				"icon": "h5/abilities/incorporeal",
@@ -2716,14 +2716,14 @@
 				"addInfo": {
 					"mark": "H47_GHOST_H5C"
 				},
-				"description": "{Incorporeal}\n50% chance to take\nno damage when attacked"
+				"description": "{Incorporeal}\nHas a 50% chance to take no damage when attacked."
 			},
 			"h5ManaDrain": {
 				"icon": "h5/abilities/manaDrain",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaDrain",
 				"val": 25,
-				"description": "{Mana Drain}\nHits on casters drain 1\ncast, heal 25% of damage"
+				"description": "{Mana Drain}\nAttacks drain 1 cast from spellcasters and heal it for 25% of the damage."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2940,14 +2940,14 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5DeathCloud": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5DeathCloud",
 				"val": 50,
 				"icon": "h5/abilities/h5DeathCloud",
-				"description": "{Death Cloud}\nShots deal 50% to living\nstacks around the target"
+				"description": "{Death Cloud}\nShots deal 50% to living stacks around the target."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3211,7 +3211,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3266,7 +3266,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h47Incorporeal": {
 				"icon": "h5/abilities/incorporeal",
@@ -3276,7 +3276,7 @@
 				"addInfo": {
 					"mark": "H47_GHOST_H5C"
 				},
-				"description": "{Incorporeal}\n50% chance to take\nno damage when attacked"
+				"description": "{Incorporeal}\nHas a 50% chance to take no damage when attacked."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3498,7 +3498,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5CursingAttack": {
 				"type": "SPELL_AFTER_ATTACK",
@@ -3508,7 +3508,7 @@
 					1,
 					2
 				],
-				"description": "{Cursing Attack}\nCasts Weakness on the\ntarget when attacking"
+				"description": "{Cursing Attack}\nCasts Weakness on the target when attacking."
 			},
 			"h5HorrorOfDeath": {
 				"type": "MORALE",
@@ -3519,7 +3519,7 @@
 					"OPPOSITE_SIDE"
 				],
 				"stacking": "h5HorrorOfDeath",
-				"description": "{Horror of Death}\nAll enemies -1 Morale"
+				"description": "{Horror of Death}\nLowers the morale of enemy units by 1."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -3680,7 +3680,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -3699,7 +3699,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "water",
-					"description": "{Water Ward}\nImmune to harmful Water spells"
+					"description": "{Water Ward}\nImmune to harmful Water spells."
 				},
 				"values": [
 					false,
@@ -3718,7 +3718,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "air",
-					"description": "{Air Ward}\nImmune to harmful Air spells"
+					"description": "{Air Ward}\nImmune to harmful Air spells."
 				},
 				"values": [
 					false,
@@ -3737,7 +3737,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -3777,7 +3777,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -3824,7 +3824,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3994,7 +3994,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "dispelHelpful",
-					"description": "{Immune to Dispel}\nUnaffected by Dispel"
+					"description": "{Immune to Dispel}\nUnaffected by Dispel."
 				},
 				"values": [
 					false,
@@ -4048,7 +4048,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4223,7 +4223,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4276,7 +4276,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "dispelHelpful",
-					"description": "{Immune to Dispel}\nUnaffected by Dispel"
+					"description": "{Immune to Dispel}\nUnaffected by Dispel."
 				},
 				"values": [
 					false,
@@ -4324,17 +4324,17 @@
 		"abilities": {
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"drainsLife": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
-				"description": "{Life Drain}\nDrains 50% of damage as\nHP, can revive own stack"
+				"description": "{Life Drain}\nHeals itself for 50% of the damage dealt and raises its dead."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4557,17 +4557,17 @@
 			},
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"drainsLife": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
-				"description": "{Life Drain}\nDrains 50% of damage as\nHP, can revive own stack"
+				"description": "{Life Drain}\nHeals itself for 50% of the damage dealt and raises its dead."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4805,13 +4805,13 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5035,7 +5035,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5259,13 +5259,13 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"cast_h5AbHarmTouch": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbHarmTouch",
 				"val": 2,
-				"description": "{Harm Touch}\nKills at least 1 (not commanders),\ndispels its buffs"
+				"description": "{Harm Touch}\nKills at least 1 creature, except commanders, and dispels its good spells."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5507,20 +5507,20 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5WeakeningStrike": {
 				"icon": "h5/abilities/weakened",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5WeakeningStrike",
 				"val": 2,
-				"description": "{Weakening Strike}\nTarget -2 Attack and\n-2 Defense, stacks"
+				"description": "{Weakening Strike}\nAttacks reduce the target's Attack and Defense by 2. Stacks."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",

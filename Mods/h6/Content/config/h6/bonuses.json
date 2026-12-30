@@ -13,21 +13,21 @@
 			"icon": "h6/abilities/ab_cooldown"
 		},
 		"creatureNature": false,
-		"description": "{Cooldown}\nActive ability temporarily unavailable"
+		"description": "{Cooldown}\nThe active ability cannot be used now."
 	},
 	"H6_SPIRIT_FORM_H6C": {
 		"graphics": {
 			"icon": "h6/abilities/ab_Spirit_Form"
 		},
 		"creatureNature": false,
-		"description": "{Spirit Form}\nDamage taken -${val}%\nEnds after moving, attacking or casting"
+		"description": "{Spirit Form}\nReduces damage taken by ${val}%. Ends when it moves, attacks or casts."
 	},
 	"H6_SHIELDGUARD_H6C": {
 		"graphics": {
 			"icon": "h6/abilities/ab_Shieldguard"
 		},
 		"creatureNature": false,
-		"description": "{Protective Shield}\nTakes ${val}% of the damage for an attacked adjacent ally, reduced by a further 25%"
+		"description": "{Protective Shield}\nTakes ${val}% of the damage for an attacked adjacent ally, reduced by a further 25%."
 	},
 	"H6_SHIELDGUARD_LINK_H6C": {
 		"hidden": true,
@@ -41,7 +41,7 @@
 			"icon": "h6/abilities/ab_Sun_Steed"
 		},
 		"creatureNature": false,
-		"description": "{Sun Steed: Light Form}\nPasses over obstacles and units, cannot be slowed\nReverts at the start of next round",
+		"description": "{Sun Steed: Light Form}\nPasses over obstacles and units. Cannot be slowed. Lasts until the next round.",
 		"valueDescriptions": {
 			"900001": "%s take on Light Form.",
 			"900002": "%s return to their true form."

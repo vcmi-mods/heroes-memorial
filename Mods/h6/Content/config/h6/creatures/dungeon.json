@@ -40,7 +40,7 @@
 					"spell": "heroes-memorial:h47Stealth",
 					"mark": "H47_STEALTH_ASYLUM"
 				},
-				"description": "{Shadow Cloak}\nInvisible at start; again after 2 idle rounds"
+				"description": "{Shadow Cloak}\nInvisible when battle starts, and again after 2 rounds without attacking."
 			},
 			"recloak": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -90,7 +90,7 @@
 				"val": 20,
 				"stacking": "h47Stealth",
 				"icon": "h6/abilities/ab_Backstab",
-				"description": "{Shadow Backstab}\nInvisible: +20% damage, no retaliation",
+				"description": "{Shadow Backstab}\nWhile invisible, deals 20% extra damage without retaliation.",
 				"limiters": [
 					{
 						"type": "HAS_ANOTHER_BONUS_LIMITER",
@@ -106,7 +106,7 @@
 				"val": 10,
 				"stacking": "h6DungeonAssassinExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -323,7 +323,7 @@
 					"spell": "heroes-memorial:h47Stealth",
 					"mark": "H47_STEALTH_ASYLUM"
 				},
-				"description": "{Shadow Cloak}\nInvisible at start; again after 2 idle rounds"
+				"description": "{Shadow Cloak}\nInvisible when battle starts, and again after 2 rounds without attacking."
 			},
 			"recloak": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -373,7 +373,7 @@
 				"val": 20,
 				"stacking": "h47Stealth",
 				"icon": "h6/abilities/ab_Backstab",
-				"description": "{Shadow Backstab}\nInvisible: +20% damage, no retaliation",
+				"description": "{Shadow Backstab}\nWhile invisible, deals 20% extra damage without retaliation.",
 				"limiters": [
 					{
 						"type": "HAS_ANOTHER_BONUS_LIMITER",
@@ -389,7 +389,7 @@
 				"val": 10,
 				"stacking": "h6DungeonShadeExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -403,7 +403,7 @@
 				"val": 1,
 				"icon": "h6/abilities/ab_Poisoned_Blades",
 				"stacking": "h6PoisonBlade",
-				"description": "{Poison Blade}\n+1 Dark dmg/unit, target -1 Speed for 3 rounds",
+				"description": "{Poison Blade}\nDeals 1 extra dark damage per creature. Reduces Speed by 1 for 3 rounds.",
 				"addInfo": {
 					"per": 1,
 					"school": "darkSchool",
@@ -628,7 +628,7 @@
 					0
 				],
 				"icon": "h6/abilities/ab_Curse_of_Shadow",
-				"description": "{Shadow Curse}\nAttack: target -1 Speed for 3 rounds"
+				"description": "{Shadow Curse}\nAttacks reduce the target's Speed by 1 for 3 rounds."
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -636,7 +636,7 @@
 				"val": 10,
 				"stacking": "h6DungeonStalkerExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -879,7 +879,7 @@
 					0
 				],
 				"icon": "h6/abilities/ab_Curse_of_Shadow",
-				"description": "{Shadow Curse}\nAttack: target -1 Speed for 3 rounds"
+				"description": "{Shadow Curse}\nAttacks reduce the target's Speed by 1 for 3 rounds."
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -887,7 +887,7 @@
 				"val": 10,
 				"stacking": "h6DungeonChakramDancerExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -899,7 +899,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbDeathSpin",
 				"val": 3,
-				"description": "{Death Spin}\nCooldown 1: chakram hits all stacks on path",
+				"description": "{Death Spin}\nThrows a chakram that hits all units on its path. Recharges for 1 round.",
 				"icon": "h6/abilities/ab_Whirling_Death",
 				"limiters": [
 					[
@@ -1171,7 +1171,7 @@
 				"val": 20,
 				"icon": "h6/abilities/ab_Harrowing_Vision",
 				"stacking": "h6Harrowing",
-				"description": "{Harrowing Gaze}\nShot hit: target takes 20% as Dark, 2 rounds",
+				"description": "{Harrowing Gaze}\nShots deal another 20% of the damage as dark damage every round for 2 rounds.",
 				"addInfo": {
 					"dotPct": 20,
 					"dotTurns": 2,
@@ -1198,7 +1198,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1206,7 +1206,7 @@
 				"val": 10,
 				"stacking": "h6DungeonShadowLurkerExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1448,7 +1448,7 @@
 				"val": 20,
 				"icon": "h6/abilities/ab_Harrowing_Vision",
 				"stacking": "h6Harrowing",
-				"description": "{Harrowing Gaze}\nShot hit: target takes 20% as Dark, 2 rounds",
+				"description": "{Harrowing Gaze}\nShots deal another 20% of the damage as dark damage every round for 2 rounds.",
 				"addInfo": {
 					"dotPct": 20,
 					"dotTurns": 2,
@@ -1475,7 +1475,7 @@
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"stacking": "h6SpiritForm",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1483,7 +1483,7 @@
 				"val": 10,
 				"stacking": "h6DungeonShadowWatcherExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1495,7 +1495,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbMindProbe",
 				"val": 3,
-				"description": "{Mind Probe}\nCooldown 2, free: a foe takes +15% damage",
+				"description": "{Mind Probe}\nAn enemy takes 15% extra damage. Does not end the turn. Recharges for 2 rounds.",
 				"icon": "h6/abilities/ab_Mind_Probe",
 				"limiters": [
 					[
@@ -1768,7 +1768,7 @@
 					0
 				],
 				"icon": "h6/abilities/ab_Corroding_Venom",
-				"description": "{Corroding Venom}\nAttack: target -3 Defense for 1 round"
+				"description": "{Corroding Venom}\nAttacks reduce the target's Defense by 3 for 1 round."
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1776,7 +1776,7 @@
 				"val": 10,
 				"stacking": "h6DungeonManticoreExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1788,7 +1788,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbCripplingSting",
 				"val": 3,
-				"description": "{Crippling Sting}\nCooldown 3: 80% dmg, unretaliated, -4 Speed",
+				"description": "{Crippling Sting}\nDeals 80% damage and -4 Speed without retaliation. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Crippling_Sting",
 				"limiters": [
 					[
@@ -2034,7 +2034,7 @@
 					0
 				],
 				"icon": "h6/abilities/ab_Dissolving_Venom",
-				"description": "{Dissolving Venom}\nAttack: target -4 Defense for 1 round"
+				"description": "{Dissolving Venom}\nAttacks reduce the target's Defense by 4 for 1 round."
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2042,7 +2042,7 @@
 				"val": 10,
 				"stacking": "h6DungeonScorpicoreExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2054,7 +2054,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbParalyzingSting",
 				"val": 3,
-				"description": "{Paralyzing Sting}\nCooldown 3: unretaliated, -6 Speed, 2 rounds",
+				"description": "{Paralyzing Sting}\nAttacks without retaliation. -6 Speed for 2 rounds. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Paralyzing_Sting",
 				"limiters": [
 					[
@@ -2294,7 +2294,7 @@
 			"shadowStrike": {
 				"type": "RETURN_AFTER_STRIKE",
 				"icon": "h6/abilities/ab_Shadow_Strike",
-				"description": "{Shadow Strike}\nReturns after attacking, no retaliation"
+				"description": "{Shadow Strike}\nStrikes and returns. No enemy retaliation."
 			},
 			"shadowStrikeNoRet": {
 				"type": "BLOCKS_RETALIATION",
@@ -2303,7 +2303,7 @@
 			"teleport": {
 				"type": "FLYING",
 				"subtype": "movementTeleporting",
-				"description": "{Shadow Step}\nTeleports straight to its destination"
+				"description": "{Shadow Step}\nTeleports straight to its destination."
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2311,7 +2311,7 @@
 				"val": 10,
 				"stacking": "h6DungeonFacelessExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2524,7 +2524,7 @@
 			"shadowStrike": {
 				"type": "RETURN_AFTER_STRIKE",
 				"icon": "h6/abilities/ab_Shadow_Strike",
-				"description": "{Shadow Strike}\nReturns after attacking, no retaliation"
+				"description": "{Shadow Strike}\nStrikes and returns. No enemy retaliation."
 			},
 			"shadowStrikeNoRet": {
 				"type": "BLOCKS_RETALIATION",
@@ -2533,7 +2533,7 @@
 			"teleport": {
 				"type": "FLYING",
 				"subtype": "movementTeleporting",
-				"description": "{Shadow Step}\nTeleports straight to its destination"
+				"description": "{Shadow Step}\nTeleports straight to its destination."
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2541,7 +2541,7 @@
 				"val": 10,
 				"stacking": "h6DungeonFacelessPuppeteerExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2553,7 +2553,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbMindLeash",
 				"val": 3,
-				"description": "{Mind Leash}\n1/battle: controls a foe 1 round; hit to end",
+				"description": "{Mind Leash}\nControls an enemy for 1 round, once per battle. Ends when it is attacked.",
 				"icon": "h6/abilities/ab_Mind_Leash",
 				"limiters": [
 					[
@@ -2580,7 +2580,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbDarkPurge",
 				"val": 3,
-				"description": "{Dark Purge}\nCooldown 3, free: next hit dispels all buffs",
+				"description": "{Dark Purge}\nThe next attack dispels all good spells on the target. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Dark_Purge",
 				"limiters": [
 					[
@@ -2823,7 +2823,7 @@
 			"preemptive": {
 				"type": "FIRST_STRIKE",
 				"icon": "h6/abilities/ab_Preemptive_Strike",
-				"description": "{Preemptive Strike}\nRetaliates before melee attackers strike"
+				"description": "{Preemptive Strike}\nRetaliates before melee attackers strike."
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2831,7 +2831,7 @@
 				"val": 10,
 				"stacking": "h6DungeonMinotaurExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3040,7 +3040,7 @@
 			"preemptive": {
 				"type": "FIRST_STRIKE",
 				"icon": "h6/abilities/ab_Preemptive_Strike",
-				"description": "{Preemptive Strike}\nRetaliates before melee attackers strike"
+				"description": "{Preemptive Strike}\nRetaliates before melee attackers strike."
 			},
 			"malassa": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3048,7 +3048,7 @@
 				"val": 10,
 				"stacking": "h6DungeonMinotaurGuardExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3060,7 +3060,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbMightySlash",
 				"val": 3,
-				"description": "{Mighty Slash}\nCooldown 3: heavy hit, unretaliated, pushes 2",
+				"description": "{Mighty Slash}\nStrikes and pushes an enemy 2 hexes without retaliation. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Mighty_Slash",
 				"limiters": [
 					[
@@ -3100,7 +3100,7 @@
 				"val": 1,
 				"icon": "h6/abilities/ab_Fighting_Spirit",
 				"stacking": "h6FightingSpirit",
-				"description": "{Fighting Spirit}\n+1 Morale per attack it makes, max +3, battle",
+				"description": "{Fighting Spirit}\nEach attack it makes increases morale by 1 until the battle ends, up to 3.",
 				"addInfo": {
 					"max": 3,
 					"animation": "h6/dungeon/fx/spirit"
@@ -3323,7 +3323,7 @@
 				"type": "H6_TERROR_H6C",
 				"val": 20,
 				"icon": "h6/abilities/ab_Terrifying_Presence",
-				"description": "{Terrifying Presence}\nAdjacent foes: 20% Defend-only, else -2 Morale"
+				"description": "{Terrifying Presence}\nAdjacent enemies have a 20% chance to only defend. Others lose 2 morale."
 			},
 			"terrorZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3346,7 +3346,7 @@
 				"val": 10,
 				"stacking": "h6DungeonShadowDragonExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3358,7 +3358,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbWither",
 				"val": 3,
-				"description": "{Withering Breath}\nCooldown 3: Dark dmg, then rising dmg/round",
+				"description": "{Withering Breath}\nDeals dark damage that grows every round. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Withering_Breath",
 				"limiters": [
 					[
@@ -3621,7 +3621,7 @@
 				"type": "H6_TERROR_H6C",
 				"val": 20,
 				"icon": "h6/abilities/ab_Terrifying_Presence",
-				"description": "{Terrifying Presence}\nAdjacent foes: 20% Defend-only, else -2 Morale"
+				"description": "{Terrifying Presence}\nAdjacent enemies have a 20% chance to only defend. Others lose 2 morale."
 			},
 			"terrorZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3644,7 +3644,7 @@
 				"val": 10,
 				"stacking": "h6DungeonBlackDragonExpDark",
 				"icon": "h6/abilities/ab_Disciple_of_Malassa",
-				"description": "{Follower of Malassa}\nDark Magic damage -10%\nLight Magic damage +10%"
+				"description": "{Follower of Malassa}\nReduces Dark Magic damage by 10%. Light Magic deals 10% extra damage."
 			},
 			"malassaLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3656,7 +3656,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbWither",
 				"val": 3,
-				"description": "{Withering Breath}\nCooldown 3: Dark dmg, then rising dmg/round",
+				"description": "{Withering Breath}\nDeals dark damage that grows every round. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Withering_Breath",
 				"limiters": [
 					[
@@ -3707,7 +3707,7 @@
 				"type": "LEVEL_SPELL_IMMUNITY",
 				"val": 5,
 				"icon": "h6/abilities/ab_Immunity_to_Magic",
-				"description": "{Magic Immunity}\nImmune to all spells"
+				"description": "{Magic Immunity}\nImmune to all spells."
 			}
 		},
 		"graphics": {

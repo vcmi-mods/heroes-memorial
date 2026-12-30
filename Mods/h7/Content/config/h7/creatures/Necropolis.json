@@ -32,7 +32,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -44,7 +44,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7HexOfDisruption",
 				"icon": "h7/abilities/h7HexOfDisruption",
-				"description": "{Hex of Disruption}\nShot: target & neighbors -4 Defense, 2 rounds,\ncannot be dispelled",
+				"description": "{Hex of Disruption}\nShots reduce Defense by 4 around the target for 2 rounds. Cannot be dispelled.",
 				"addInfo": {
 					"turns": 2
 				},
@@ -220,7 +220,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -238,7 +238,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -288,7 +288,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -299,7 +299,7 @@
 			"h7Vigilance": {
 				"type": "H7_NO_FLANK_H7C",
 				"val": 1,
-				"description": "{Vigilance}\nCan't be flanked or backstabbed by any effect"
+				"description": "{Vigilance}\nCan't be flanked or backstabbed by any effect."
 			},
 			"h7VigilanceMark": {
 				"type": "H7_VIGILANCE_H7C",
@@ -450,7 +450,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -511,7 +511,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -527,7 +527,7 @@
 				"subtype": "h7SoulReaver",
 				"val": 1,
 				"icon": "h7/abilities/h7SoulReaver",
-				"description": "{Soul Reaver}\nPer kill: enemy hero -1 SP; own spells -1 cost"
+				"description": "{Soul Reaver}\nEach creature it kills takes 1 spell point and makes your spells cost 1 less."
 			},
 			"h7NecroRaise": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -678,7 +678,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -696,7 +696,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -714,7 +714,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -761,7 +761,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -773,7 +773,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WitheringVenom",
 				"icon": "h7/abilities/h7WitheringVenom",
-				"description": "{Withering Venom}\nRising Dark dmg for 3 rounds, from 4×stack",
+				"description": "{Withering Venom}\nPoisons for 3 rounds. Dark damage starts at 4 per creature and grows.",
 				"addInfo": {
 					"kind": "venom",
 					"perCreature": 4,
@@ -925,7 +925,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -972,7 +972,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1128,7 +1128,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -1178,7 +1178,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1333,7 +1333,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1382,7 +1382,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1404,13 +1404,13 @@
 					},
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Nightmare}\nAdjacent enemy stacks get -2 Morale."
+				"description": "{Nightmare}\nLowers the morale of adjacent enemies by 2."
 			},
 			"h7FatalStrike": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7FatalStrike",
 				"icon": "h7/abilities/h7FatalStrike",
-				"description": "{Deadly Strike}\nHits kill at least 1 foe, except commanders and bosses."
+				"description": "{Deadly Strike}\nEach attack kills at least 1 creature, except commanders and bosses."
 			},
 			"h7NecroRaise": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1567,7 +1567,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1585,7 +1585,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1633,7 +1633,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1655,7 +1655,7 @@
 					},
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Nightmare}\nAdjacent enemy stacks get -2 Morale."
+				"description": "{Nightmare}\nLowers the morale of adjacent enemies by 2."
 			},
 			"h7NecroRaise": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1805,7 +1805,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1823,7 +1823,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1873,7 +1873,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2031,7 +2031,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2049,7 +2049,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -2099,7 +2099,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2280,7 +2280,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2298,7 +2298,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -2348,7 +2348,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2360,7 +2360,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraOfPestilence",
 				"icon": "h7/abilities/h7AuraOfPestilence",
-				"description": "{Aura of Pestilence}\nNear foes: 9×stack Earth, -7 Attack, -1 Speed",
+				"description": "{Aura of Pestilence}\nAdjacent enemies take 9 earth damage per creature and lose 7 Attack and 1 Speed.",
 				"addInfo": {
 					"perCreature": 9,
 					"attack": 7,
@@ -2514,7 +2514,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2532,7 +2532,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -2579,7 +2579,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2735,7 +2735,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -2782,7 +2782,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2935,7 +2935,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -2987,11 +2987,11 @@
 			},
 			"breath": {
 				"type": "TWO_HEX_ATTACK_BREATH",
-				"description": "{Soul Flaying Breath}\nBreath also hits 3rd-5th hex: 60%/40%/20% dmg"
+				"description": "{Soul Flaying Breath}\nIts breath also hits the 3rd to 5th hexes for 60%, 40% and 20% damage."
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3017,7 +3017,7 @@
 				"subtype": "h7SoulReaver",
 				"val": 1,
 				"icon": "h7/abilities/h7SoulReaver",
-				"description": "{Soul Reaver}\nPer kill: enemy hero -1 SP; own spells -1 cost"
+				"description": "{Soul Reaver}\nEach creature it kills takes 1 spell point and makes your spells cost 1 less."
 			},
 			"h7NecroRaise": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3175,7 +3175,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3193,7 +3193,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -3211,7 +3211,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -3263,11 +3263,11 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
-				"description": "{Life Drain}\nHalf of damage dealt heals and revives it."
+				"description": "{Life Drain}\nDrains half of the damage dealt as life and raises its dead."
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3423,7 +3423,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3441,7 +3441,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -3493,11 +3493,11 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
-				"description": "{Life Drain}\nHalf of damage dealt heals and revives it."
+				"description": "{Life Drain}\nDrains half of the damage dealt as life and raises its dead."
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3508,7 +3508,7 @@
 			"h7Vigilance": {
 				"type": "H7_NO_FLANK_H7C",
 				"val": 1,
-				"description": "{Vigilance}\nCan't be flanked or backstabbed by any effect"
+				"description": "{Vigilance}\nCan't be flanked or backstabbed by any effect."
 			},
 			"h7VigilanceMark": {
 				"type": "H7_VIGILANCE_H7C",
@@ -3660,7 +3660,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3678,7 +3678,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -3728,7 +3728,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"h7NecroRaise": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3759,7 +3759,7 @@
 				},
 				"stacking": "h7N75_devour",
 				"icon": "h7/abilities/h7N75Devour",
-				"description": "{Corpse Eater}\nKill by shot: +15 Skeletons (30 if Power 10+)"
+				"description": "{Corpse Eater}\nShots that destroy a stack raise 15 Skeletons, or 30 with hero Power 10 or more."
 			},
 			"h7N75Volley": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3937,7 +3937,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3955,7 +3955,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -4005,7 +4005,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"h7NecroRaise": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4036,7 +4036,7 @@
 				},
 				"stacking": "h7N75_devour",
 				"icon": "h7/abilities/h7N75Devour",
-				"description": "{Corpse Eater}\nKill by shot: +15 Skeletons (30 if Power 10+)"
+				"description": "{Corpse Eater}\nShots that destroy a stack raise 15 Skeletons, or 30 with hero Power 10 or more."
 			},
 			"h7N75Volley": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4054,7 +4054,7 @@
 				"subtype": "h7AbN75BoneCare",
 				"val": 0,
 				"icon": "h7/abilities/h7N75BoneCare",
-				"description": "{Care of Bones}\nOnce: undead allies heal 1 HP per Skeleton"
+				"description": "{Care of Bones}\nOnce per battle, heals undead allies by 1 hit point per Skeleton you have."
 			},
 			"casts_h7AbN75BoneCare": {
 				"type": "CASTS",
@@ -4226,7 +4226,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4244,7 +4244,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -4296,7 +4296,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"h7NecroRaise": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4317,7 +4317,7 @@
 				"subtype": "h7AbN75Rot",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Rot",
-				"description": "{Rotting Strike}\nOnce: 35 Dark per unit to a foe and neighbors"
+				"description": "{Rotting Strike}\nOnce per battle, deals 35 dark damage per creature to an enemy and all around it."
 			},
 			"casts_h7AbN75Rot": {
 				"type": "CASTS",
@@ -4336,7 +4336,7 @@
 				},
 				"stacking": "h7N75_afterlife",
 				"icon": "h7/abilities/h7N75Afterlife",
-				"description": "{Friend of Death}\nOnce: 20% chance to rise again at full strength"
+				"description": "{Friend of Death}\nOnce per battle, has a 20% chance to rise at full strength when destroyed."
 			},
 			"h7N75Zombify": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4348,7 +4348,7 @@
 				},
 				"stacking": "h7N75_zombify",
 				"icon": "h7/abilities/h7N75Zombify",
-				"description": "{Zombification}\nLiving foes it hits turn undead for 2 rounds"
+				"description": "{Zombification}\nLiving creatures it hits become undead for 2 rounds."
 			}
 		},
 		"graphics": {
@@ -4487,7 +4487,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4505,7 +4505,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4557,7 +4557,7 @@
 			},
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nNo Morale; poison/Mind/fear immune; +25% Light"
+				"description": "{Undead}\nImmune to morale, poison, mind and fear. Light deals 25% extra damage."
 			},
 			"h7NecroRaise": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4578,7 +4578,7 @@
 				"subtype": "h7AbN75Stab",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Stab",
-				"description": "{Assassination}\nOnce: 14 Dark per unit anywhere, then returns"
+				"description": "{Assassination}\nOnce per battle, deals 14 dark damage per creature at any distance and returns."
 			},
 			"casts_h7AbN75Stab": {
 				"type": "CASTS",
@@ -4599,7 +4599,7 @@
 				},
 				"stacking": "h7N75_blood",
 				"icon": "h7/abilities/h7N75Blood",
-				"description": "{Fresh Blood}\nMarks adjacent foes: they bleed and feed it"
+				"description": "{Fresh Blood}\nEach round marks adjacent enemies. They bleed, and attacks on them drain life."
 			}
 		},
 		"graphics": {
@@ -4740,7 +4740,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4758,7 +4758,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,

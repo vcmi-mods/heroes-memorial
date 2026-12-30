@@ -9,13 +9,13 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
 				"stacking": "h6BossWard",
-				"description": "{Boss}\nSpeed can't drop; immune to Blind, mind, stun"
+				"description": "{Boss}\nImmune to blindness, mind spells and stunning. Speed cannot be reduced."
 			},
 			"h6Purity": {
 				"type": "NEGATIVE_EFFECTS_IMMUNITY",
 				"subtype": "spellSchool.any",
 				"icon": "h6/abilities/ab_Absolute_Purity",
-				"description": "{Absolute Purity}\nImmune to all negative spells"
+				"description": "{Absolute Purity}\nImmune to all negative spells."
 			},
 			"h6HolyRage": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -30,28 +30,28 @@
 					"dmg": 30,
 					"animation": "h6/boss/fx/holyRage"
 				},
-				"description": "{Holy Rage}\nEscorts dead: extra attack, +5 Speed, +30% dmg"
+				"description": "{Holy Rage}\nWhen its escorts are dead, gains 1 more attack, +5 Speed and +30% damage."
 			},
 			"castsMassResurrection": {
 				"type": "SPELLCASTER",
 				"subtype": "heroes-memorial.h6:spell.h6AbMassResurrection",
 				"val": 3,
 				"icon": "h6/abilities/ab_Mass_Resurrection",
-				"description": "{Mass Resurrection}\nCooldown 4: fully revives all fallen allies"
+				"description": "{Mass Resurrection}\nFully resurrects all fallen allies. Recharges for 4 rounds."
 			},
 			"castsDivinePresence": {
 				"type": "SPELLCASTER",
 				"subtype": "heroes-memorial.h6:spell.h6AbDivinePresence",
 				"val": 3,
 				"icon": "h6/abilities/ab_Divine_Presence",
-				"description": "{Divine Presence}\nCooldown 2: full heal + cleanse, debuff-immune"
+				"description": "{Divine Presence}\nFully heals and dispels an ally, immune to negative spells. Recharges for 2 rounds."
 			},
 			"castsFanaticism": {
 				"type": "SPELLCASTER",
 				"subtype": "heroes-memorial.h6:spell.h6AbFanaticism",
 				"val": 3,
 				"icon": "h6/abilities/ab_Fanaticism",
-				"description": "{Fanaticism}\nCooldown 2: one ally +3 Morale for 2 rounds"
+				"description": "{Fanaticism}\nIncreases an ally's morale by 3 for 2 rounds. Recharges for 2 rounds."
 			}
 		},
 		"graphics": {

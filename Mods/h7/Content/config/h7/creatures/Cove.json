@@ -32,12 +32,12 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nDeals full damage in melee."
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +2 Speed, +1 HP, +4 Atk/Def, +1 dmg"
+				"description": "{Sea Warfare}\nOn water, gains +2 Speed, +1 health, +4 Attack and Defense, and +1 damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -267,7 +267,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -317,18 +317,18 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nDeals full damage in melee."
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"h7DoubleShot": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7DoubleShot",
 				"icon": "h7/abilities/h7DoubleShot",
-				"description": "{Double Shot}\nKills 1+: shoots again; target may retaliate"
+				"description": "{Double Shot}\nShoots again after killing at least 1 creature. The target may retaliate between shots."
 			},
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +2 Speed, +1 HP, +4 Atk/Def, +1 dmg"
+				"description": "{Sea Warfare}\nOn water, gains +2 Speed, +1 health, +4 Attack and Defense, and +1 damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -555,7 +555,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -573,7 +573,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -631,7 +631,7 @@
 				},
 				"stacking": "h7Cov_cross",
 				"icon": "h7/abilities/h7CovCross",
-				"description": "{Ravenous Passage}\nFoes it swims through take 1 Water per unit"
+				"description": "{Ravenous Passage}\nEnemies it passes take 1 water damage per creature."
 			},
 			"h7CovDeep": {
 				"type": "H7_COV_DEEP_H7C",
@@ -779,7 +779,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nIts targets cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -837,7 +837,7 @@
 				},
 				"stacking": "h7Cov_cross",
 				"icon": "h7/abilities/h7CovCross",
-				"description": "{Ravenous Passage}\nFoes it swims through take 1 Water per unit"
+				"description": "{Ravenous Passage}\nEnemies it passes take 1 water damage per creature."
 			},
 			"h7CovDeep": {
 				"type": "H7_COV_DEEP_H7C",
@@ -854,7 +854,7 @@
 				},
 				"stacking": "h7Cov_scavenge",
 				"icon": "h7/abilities/h7CovScavenge",
-				"description": "{Scavenger}\nAdjacent stack dies: +2 Piranhas, up to 6"
+				"description": "{Scavenger}\nWhen an adjacent stack dies, 2 Piranhas join it for good, up to 6."
 			}
 		},
 		"graphics": {
@@ -994,7 +994,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nIts targets cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1048,19 +1048,19 @@
 				},
 				"stacking": "h7Cov_command",
 				"icon": "h7/abilities/h7CovCommand",
-				"description": "{Orders at Sea}\nAllies with Sea Warfare gain +1 Morale"
+				"description": "{Orders at Sea}\nAllies with Sea Warfare gain +1 morale."
 			},
 			"h7VictoriousStreak": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7VictoriousStreak",
 				"val": 50,
 				"icon": "h7/abilities/h7CovLeader",
-				"description": "{Spirit of Leadership}\n+50% damage on turns granted by Morale"
+				"description": "{Spirit of Leadership}\nDeals 50% extra damage on turns granted by good morale."
 			},
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +2 Speed, +3 HP, +6 Atk/Def, +3 dmg"
+				"description": "{Sea Warfare}\nOn water, gains +2 Speed, +3 health, +6 Attack and Defense, and +3 damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -1265,7 +1265,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1285,7 +1285,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -1339,21 +1339,21 @@
 				},
 				"stacking": "h7Cov_command",
 				"icon": "h7/abilities/h7CovCommand",
-				"description": "{Orders at Sea}\nAllies with Sea Warfare gain +1 Morale"
+				"description": "{Orders at Sea}\nAllies with Sea Warfare gain +1 morale."
 			},
 			"h7VictoriousStreak": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7VictoriousStreak",
 				"val": 50,
 				"icon": "h7/abilities/h7CovLeader",
-				"description": "{Spirit of Leadership}\n+50% damage on turns granted by Morale"
+				"description": "{Spirit of Leadership}\nDeals 50% extra damage on turns granted by good morale."
 			},
 			"cast_h7AbCovNoble": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbCovNoble",
 				"val": 0,
 				"icon": "h7/abilities/h7CovNoble",
-				"description": "{Noble Strike}\nOnce: 5 per unit to 1-hex foes; Morale boosts it"
+				"description": "{Noble Strike}\nOnce per battle, deals 5 damage per creature to 1-hex enemies."
 			},
 			"casts_h7AbCovNoble": {
 				"type": "CASTS",
@@ -1377,7 +1377,7 @@
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +2 Speed, +3 HP, +6 Atk/Def, +3 dmg"
+				"description": "{Sea Warfare}\nOn water, gains +2 Speed, +3 health, +6 Attack and Defense, and +3 damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -1579,7 +1579,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1599,7 +1599,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -1653,7 +1653,7 @@
 				},
 				"stacking": "h7Cov_blast",
 				"icon": "h7/abilities/h7CovBlast",
-				"description": "{Blasting Shot}\nMelee also hits foes in a cone (Fire)"
+				"description": "{Blasting Shot}\nMelee attacks also hit other enemies in a cone with fire damage."
 			},
 			"h7InfSupport": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1674,7 +1674,7 @@
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +2 Speed, +5 HP, +5 Atk/Def, +3 dmg"
+				"description": "{Sea Warfare}\nOn water, gains +2 Speed, +5 health, +5 Attack and Defense, and +3 damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -1879,7 +1879,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1929,14 +1929,14 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nDeals full damage in melee."
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"h7CovBarrage": {
 				"type": "SPELL_LIKE_ATTACK",
 				"subtype": "h7AbCovBarrage",
 				"val": 0,
 				"icon": "h7/abilities/h7CovBarrage",
-				"description": "{Barrage}\nShots hit 3x3, allies too; no wall penalty"
+				"description": "{Barrage}\nShots hit a 3x3 area, even allies. No wall penalty."
 			},
 			"h7CovNoWall": {
 				"type": "NO_WALL_PENALTY",
@@ -1951,7 +1951,7 @@
 				},
 				"stacking": "h7Cov_blast",
 				"icon": "h7/abilities/h7CovBlast",
-				"description": "{Blasting Shot}\nMelee also hits foes in a cone (Fire)"
+				"description": "{Blasting Shot}\nMelee attacks also hit other enemies in a cone with fire damage."
 			},
 			"h7InfSupport": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1972,7 +1972,7 @@
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +2 Speed, +5 HP, +5 Atk/Def, +3 dmg"
+				"description": "{Sea Warfare}\nOn water, gains +2 Speed, +5 health, +5 Attack and Defense, and +3 damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -2199,7 +2199,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2217,7 +2217,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -2265,11 +2265,11 @@
 			"h7CovClaw": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 40,
-				"description": "{Armor-Rending Claws}\nIgnores 40% of the target's Defense"
+				"description": "{Armor-Rending Claws}\nWhen attacking, ignores 40% of the defender's Defense skill."
 			},
 			"sweep": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Sweep}\nAlso hits adjacent foes flanking the target"
+				"description": "{Sweep}\nAttacks also hit adjacent enemies on both sides of the target."
 			},
 			"h7CovDeep": {
 				"type": "H7_COV_DEEP_H7C",
@@ -2416,7 +2416,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2434,7 +2434,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2482,11 +2482,11 @@
 			"h7CovClaw": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 60,
-				"description": "{Armor-Rending Claws}\nIgnores 60% of the target's Defense"
+				"description": "{Armor-Rending Claws}\nWhen attacking, ignores 60% of the defender's Defense skill."
 			},
 			"sweep": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Sweep}\nAlso hits adjacent foes flanking the target"
+				"description": "{Sweep}\nAttacks also hit adjacent enemies on both sides of the target."
 			},
 			"h7CovDeep": {
 				"type": "H7_COV_DEEP_H7C",
@@ -2497,7 +2497,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "any",
 				"val": 50,
-				"description": "{Protective Shell}\nTakes half damage from spells"
+				"description": "{Protective Shell}\nReduces damage from spells by half."
 			}
 		},
 		"graphics": {
@@ -2636,7 +2636,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2654,7 +2654,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2702,12 +2702,12 @@
 			"h7CovBlade": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 50,
-				"description": "{Slayer's Blade}\nIgnores 50% of the target's Defense"
+				"description": "{Slayer's Blade}\nWhen attacking, ignores 50% of the defender's Defense skill."
 			},
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +2 Speed, +12 HP, +4 Atk/Def, +4 dmg"
+				"description": "{Sea Warfare}\nOn water, gains +2 Speed, +12 health, +4 Attack and Defense, and +4 damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -2782,7 +2782,7 @@
 				},
 				"stacking": "h7Cov_hunter",
 				"icon": "h7/abilities/h7CovHunter",
-				"description": "{God of the Hunt}\nHero 10+ Attack: Sea Warfare allies +15% HP"
+				"description": "{God of the Hunt}\nWith hero Attack 10 or more, allies with Sea Warfare gain +15% health."
 			},
 			"h7CovDeep": {
 				"type": "H7_COV_DEEP_H7C",
@@ -2929,7 +2929,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nIts targets cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -2947,7 +2947,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2995,12 +2995,12 @@
 			"h7CovBlade": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 50,
-				"description": "{Slayer's Blade}\nIgnores 50% of the target's Defense"
+				"description": "{Slayer's Blade}\nWhen attacking, ignores 50% of the defender's Defense skill."
 			},
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +2 Speed, +12 HP, +4 Atk/Def, +4 dmg"
+				"description": "{Sea Warfare}\nOn water, gains +2 Speed, +12 health, +4 Attack and Defense, and +4 damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -3075,7 +3075,7 @@
 				},
 				"stacking": "h7Cov_hunter",
 				"icon": "h7/abilities/h7CovHunter",
-				"description": "{God of the Hunt}\nHero 10+ Attack: Sea Warfare allies +15% HP"
+				"description": "{God of the Hunt}\nWith hero Attack 10 or more, allies with Sea Warfare gain +15% health."
 			},
 			"h7CovDeep": {
 				"type": "H7_COV_DEEP_H7C",
@@ -3087,7 +3087,7 @@
 				"subtype": "h7AbCovHunt",
 				"val": 0,
 				"icon": "h7/abilities/h7CovHunt",
-				"description": "{Hunter's Mark}\nOnce: a foe takes +30% damage (+50% if secret)"
+				"description": "{Hunter's Mark}\nOnce per battle, an enemy takes 30% extra damage, or 50% with God of the Hunt."
 			},
 			"casts_h7AbCovHunt": {
 				"type": "CASTS",
@@ -3234,7 +3234,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nIts targets cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -3252,7 +3252,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3301,13 +3301,13 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
-				"description": "{Life Drain}\nHeals 50% of damage dealt; raises the dead"
+				"description": "{Life Drain}\nDrains 50% of the damage dealt as life and raises its dead."
 			},
 			"h7OpportunityRetaliation": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7OpportunityRetaliation",
 				"icon": "h7/abilities/h7OpportunityRetaliation",
-				"description": "{Opportunist}\nAlly meleed: retaliates if attacker adjacent"
+				"description": "{Opportunist}\nRetaliates against adjacent enemies that attack an adjacent ally in melee."
 			},
 			"h7OpportunityRetaliationZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3331,7 +3331,7 @@
 				},
 				"stacking": "h7Cov_abyss",
 				"icon": "h7/abilities/h7CovAbyss",
-				"description": "{Spirit of the Abyss}\nHero 10+ Power: aquatic allies +15% HP"
+				"description": "{Spirit of the Abyss}\nWith hero Power 10 or more, aquatic allies gain +15% health."
 			},
 			"h7CovDeep": {
 				"type": "H7_COV_DEEP_H7C",
@@ -3478,7 +3478,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3496,7 +3496,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -3545,13 +3545,13 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
-				"description": "{Life Drain}\nHeals 50% of damage dealt; raises the dead"
+				"description": "{Life Drain}\nDrains 50% of the damage dealt as life and raises its dead."
 			},
 			"h7OpportunityRetaliation": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7OpportunityRetaliation",
 				"icon": "h7/abilities/h7OpportunityRetaliation",
-				"description": "{Opportunist}\nAlly meleed: retaliates if attacker adjacent"
+				"description": "{Opportunist}\nRetaliates against adjacent enemies that attack an adjacent ally in melee."
 			},
 			"h7OpportunityRetaliationZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3575,7 +3575,7 @@
 				},
 				"stacking": "h7Cov_abyss",
 				"icon": "h7/abilities/h7CovAbyss",
-				"description": "{Spirit of the Abyss}\nHero 10+ Power: aquatic allies +15% HP"
+				"description": "{Spirit of the Abyss}\nWith hero Power 10 or more, aquatic allies gain +15% health."
 			},
 			"h7CovDeep": {
 				"type": "H7_COV_DEEP_H7C",
@@ -3587,7 +3587,7 @@
 				"subtype": "h7AbCovMist",
 				"val": 0,
 				"icon": "h7/abilities/h7CovMist",
-				"description": "{Mist Assassin}\nOnce: untouchable; next turn +100% damage"
+				"description": "{Mist Assassin}\nOnce per battle, cannot be hurt. Deals 100% extra damage on its next turn."
 			},
 			"casts_h7AbCovMist": {
 				"type": "CASTS",
@@ -3734,7 +3734,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3752,7 +3752,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -3800,7 +3800,7 @@
 		"abilities": {
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
+				"description": "{Indomitable}\nImmune to mind spells, fear and sleep. Its morale cannot be reduced."
 			},
 			"kadFearProof": {
 				"type": "FEARFUL",
@@ -3823,7 +3823,7 @@
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +2 Speed, +30 HP, +3 Atk/Def, +8 dmg"
+				"description": "{Sea Warfare}\nOn water, gains +2 Speed, +30 health, +3 Attack and Defense, and +8 damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -3893,7 +3893,7 @@
 				"subtype": "h7AbCovPrison",
 				"val": 0,
 				"icon": "h7/abilities/h7CovPrison",
-				"description": "{Abyssal Prison}\nOnce: rooted, 30 Water per unit for 3 rounds"
+				"description": "{Abyssal Prison}\nOnce per battle, holds an enemy for 3 rounds. It takes 30 water damage per creature."
 			},
 			"casts_h7AbCovPrison": {
 				"type": "CASTS",
@@ -4058,7 +4058,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nIts targets cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -4076,7 +4076,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4094,7 +4094,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4114,7 +4114,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -4166,7 +4166,7 @@
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
+				"description": "{Indomitable}\nImmune to mind spells, fear and sleep. Its morale cannot be reduced."
 			},
 			"kadFearProof": {
 				"type": "FEARFUL",
@@ -4189,7 +4189,7 @@
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +2 Speed, +30 HP, +3 Atk/Def, +8 dmg"
+				"description": "{Sea Warfare}\nOn water, gains +2 Speed, +30 health, +3 Attack and Defense, and +8 damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -4259,7 +4259,7 @@
 				"subtype": "h7AbCovPrison",
 				"val": 0,
 				"icon": "h7/abilities/h7CovPrison",
-				"description": "{Abyssal Prison}\nOnce: rooted, 30 Water per unit for 3 rounds"
+				"description": "{Abyssal Prison}\nOnce per battle, holds an enemy for 3 rounds. It takes 30 water damage per creature."
 			},
 			"casts_h7AbCovPrison": {
 				"type": "CASTS",
@@ -4279,7 +4279,7 @@
 				"subtype": "h7AbCovControl",
 				"val": 0,
 				"icon": "h7/abilities/h7CovControl",
-				"description": "{Mind Control}\n3 times: a foe strikes a random neighbor"
+				"description": "{Mind Control}\nMakes an enemy attack a random unit beside it, 3 times per battle."
 			},
 			"casts_h7AbCovControl": {
 				"type": "CASTS",
@@ -4436,7 +4436,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nIts targets cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -4454,7 +4454,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4472,7 +4472,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4492,7 +4492,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -4542,14 +4542,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Stranglehold",
 				"icon": "h7/abilities/h7Stranglehold",
-				"description": "{Stranglehold}\nGrips a 1-hex foe till it acts, moves or dies"
+				"description": "{Stranglehold}\nHolds a 1-hex target until this unit acts, moves or dies."
 			},
 			"cast_h7AbInkSpray": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbInkSpray",
 				"val": 0,
 				"icon": "h7/abilities/h7InkSpray",
-				"description": "{Ink Spray}\nNext melee hits target+sides; inked -50% melee"
+				"description": "{Ink Spray}\nThe next melee attack hits 3 enemies. They deal 50% less melee damage."
 			},
 			"casts_h7AbInkSpray": {
 				"type": "CASTS",
@@ -4748,7 +4748,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4766,7 +4766,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4784,7 +4784,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4804,7 +4804,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,

@@ -5,14 +5,14 @@
 			"icon": "h6/abilities/ab_Manic_Laughter"
 		},
 		"creatureNature": false,
-		"description": "{Mockery}\nDamage +${val} per creature"
+		"description": "{Mockery}\nEach creature deals ${val} extra damage."
 	},
 	"H6_GLUTTONY_H6C": {
 		"graphics": {
 			"icon": "h6/abilities/ab_Eye_of_Gluttony"
 		},
 		"creatureNature": false,
-		"description": "{Eye of Gluttony}\nMarked by a Hell Hound: damage from Hell Hounds and Demon Hounds +${val}%"
+		"description": "{Eye of Gluttony}\nMarked by a Hell Hound. Hell Hounds and Demon Hounds deal ${val}% extra damage to it."
 	},
 	"H6_REFLECT_H6C": {
 		"hidden": true,
@@ -33,14 +33,14 @@
 			"icon": "h6/abilities/ab_Taste_of_Pain"
 		},
 		"creatureNature": false,
-		"description": "{Taste of Pain}\nNext attack damage +${val}%"
+		"description": "{Taste of Pain}\nIncreases next attack damage by ${val}%."
 	},
 	"H6_TAUNT_H6C": {
 		"graphics": {
 			"icon": "h6/abilities/ab_Taunting_Presence"
 		},
 		"creatureNature": false,
-		"description": "{Taunting Stance}\nEnemies within 2 hexes deal -${val}% damage to targets other than it",
+		"description": "{Taunting Stance}\nEnemies within 2 hexes deal ${val}% less damage to its allies.",
 		"valueDescriptions": {
 			"900001": "The Taunting Stance of %s distracts %s: damage -%d percent."
 		}

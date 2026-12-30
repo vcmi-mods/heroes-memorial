@@ -140,7 +140,7 @@
 									"CREATURES_ONLY"
 								],
 								"hidden": true,
-								"description": "{Victorious Streak}\n+50% damage on extra actions from high Morale.",
+								"description": "{Victorious Streak}\nIncreases damage by 50% on extra actions from good morale.",
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSanctum_castle_0"
 							},
@@ -148,7 +148,7 @@
 								"type": "heroes-memorial.h7:H7_ULTIMATE_H7C",
 								"val": 1,
 								"icon": "h7/abilities/h7VictoriousStreak",
-								"description": "{Victorious Streak}\n+50% damage on extra actions from high Morale.",
+								"description": "{Victorious Streak}\nIncreases damage by 50% on extra actions from good morale.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -271,7 +271,7 @@
 								"val": 1,
 								"updater": "TIMES_HERO_LEVEL",
 								"hidden": true,
-								"description": "{Magic Amplification}\nSpell effects +1% × hero level.",
+								"description": "{Magic Amplification}\nIncreases spell effects by 1% per hero level.",
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSanctum_tower_0"
 							},
@@ -279,7 +279,7 @@
 								"type": "heroes-memorial.h7:H7_ULTIMATE_H7C",
 								"val": 1,
 								"icon": "h7/abilities/h7MagicAmplification",
-								"description": "{Magic Amplification}\nSpell effects +1% × hero level.",
+								"description": "{Magic Amplification}\nIncreases spell effects by 1% per hero level.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -554,7 +554,7 @@
 									"CREATURES_ONLY"
 								],
 								"hidden": true,
-								"description": "{Coordination}\nFirst unretaliated melee each round: attacks the target again at once",
+								"description": "{Coordination}\nThe first melee attack each round without retaliation strikes twice.",
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSanctum_dungeon_0"
 							},
@@ -562,7 +562,7 @@
 								"type": "heroes-memorial.h7:H7_ULTIMATE_H7C",
 								"val": 1,
 								"icon": "h7/abilities/h7Coordination",
-								"description": "{Coordination}\nFirst unretaliated melee each round: attacks the target again at once",
+								"description": "{Coordination}\nThe first melee attack each round without retaliation strikes twice.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -686,7 +686,7 @@
 									"CREATURES_ONLY"
 								],
 								"hidden": true,
-								"description": "{Father Sky's Fury}\n+2 Blood Rage at battle start,\n+2 Blood Rage per stack wiped out.",
+								"description": "{Father Sky's Fury}\nGains 2 Blood Rage at the start of battle and 2 more for each stack wiped out.",
 								"icon": "h7/abilities/h7FatherSkyFury",
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSanctum_stronghold_0"
@@ -704,7 +704,7 @@
 								"type": "heroes-memorial.h7:H7_ULTIMATE_H7C",
 								"val": 1,
 								"icon": "h7/abilities/h7FatherSkyFury",
-								"description": "{Father Sky's Fury}\n+2 Blood Rage at battle start,\n+2 Blood Rage per stack wiped out.",
+								"description": "{Father Sky's Fury}\nGains 2 Blood Rage at the start of battle and 2 more for each stack wiped out.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -829,7 +829,7 @@
 									"CREATURES_ONLY"
 								],
 								"hidden": true,
-								"description": "{Nature's Luck}\nAlways lucky vs foes already hit 2+ times by its side.",
+								"description": "{Nature's Luck}\nAlways lucky against enemies already hit 2 or more times by its allies.",
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSanctum_rampart_0"
 							},
@@ -837,7 +837,7 @@
 								"type": "heroes-memorial.h7:H7_ULTIMATE_H7C",
 								"val": 1,
 								"icon": "h7/abilities/h7NatureLuck",
-								"description": "{Nature's Luck}\nAlways lucky vs foes already hit 2+ times by its side.",
+								"description": "{Nature's Luck}\nAlways lucky against enemies already hit 2 or more times by its allies.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -963,7 +963,7 @@
 									"CREATURES_ONLY"
 								],
 								"hidden": true,
-								"description": "{Rune of Scattering}\nWhen foes in a Rune Aura take melee damage,\n50% is split among other foes in the aura.",
+								"description": "{Rune of Scattering}\nWhen an enemy in a Rune Aura takes melee damage, 50% of it is split among other enemies in the aura.",
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSanctum_bastille_0"
 							},
@@ -971,7 +971,7 @@
 								"type": "heroes-memorial.h7:H7_ULTIMATE_H7C",
 								"val": 1,
 								"icon": "h7/abilities/h7RuneScattering",
-								"description": "{Rune of Scattering}\nWhen foes in a Rune Aura take melee damage,\n50% is split among other foes in the aura.",
+								"description": "{Rune of Scattering}\nWhen an enemy in a Rune Aura takes melee damage, 50% of it is split among other enemies in the aura.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -1535,7 +1535,7 @@
 									"CREATURES_ONLY"
 								],
 								"hidden": true,
-								"description": "{Glory of the Sanctuary}\n75% per round for a Bubble; bonus damage with it.",
+								"description": "{Glory of the Sanctuary}\nHas a 75% chance to gain a Bubble every round, which grants extra damage.",
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSanctum_sanctuary_0"
 							},
@@ -1543,7 +1543,7 @@
 								"type": "heroes-memorial.h7:H7_ULTIMATE_H7C",
 								"val": 1,
 								"icon": "h7/abilities/h7SanGlory",
-								"description": "{Glory of the Sanctuary}\n75% per round for a Bubble; bonus damage with it.",
+								"description": "{Glory of the Sanctuary}\nHas a 75% chance to gain a Bubble every round, which grants extra damage.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -1735,7 +1735,7 @@
 									"CREATURES_ONLY"
 								],
 								"hidden": true,
-								"description": "{Reversal of Elements}\n+25% damage from the opposing school.\n+1 Power per Knowledge, up to +5.",
+								"description": "{Reversal of Elements}\nThe opposing school deals 25% more. Each Knowledge adds 1 Power, up to 5.",
 								"duration": "PERMANENT",
 								"stacking": "h7MemorialSanctum_conflux_0"
 							},
@@ -1743,7 +1743,7 @@
 								"type": "heroes-memorial.h7:H7_ULTIMATE_H7C",
 								"val": 1,
 								"icon": "h7/abilities/h7CfxReversal",
-								"description": "{Reversal of Elements}\n+25% damage from the opposing school.\n+1 Power per Knowledge, up to +5.",
+								"description": "{Reversal of Elements}\nThe opposing school deals 25% more. Each Knowledge adds 1 Power, up to 5.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -1925,7 +1925,7 @@
 								"type": "heroes-memorial.h7:H7_ULTIMATE_H7C",
 								"val": 1,
 								"icon": "h7/abilities/h7CovRecruitment",
-								"description": "{Recruitment}\nOnce per battle: pearls from slain\nenemy stacks add creatures to an ally.",
+								"description": "{Recruitment}\nOnce per battle, pearls from slain enemy stacks add creatures to an allied stack.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],

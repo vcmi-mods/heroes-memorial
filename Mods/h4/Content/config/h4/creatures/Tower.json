@@ -27,7 +27,7 @@
 		"abilities": {
 			"magicResistance": {
 				"type": "MAGIC_RESISTANCE",
-				"description": "{50% Magic Resistance}\n50% to resist hostile spells; else half spell damage",
+				"description": "{50% Magic Resistance}\nHas a 50% chance to resist a hostile spell. Others deal half damage.",
 				"val": 50,
 				"stacking": "h4DwarfExpMagicResistance"
 			},
@@ -176,7 +176,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4DwarfExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					50,
@@ -194,7 +194,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -256,7 +256,7 @@
 		"abilities": {
 			"giantSlayer": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Giant Slayer}\n+20 Attack against level 7+ creatures",
+				"description": "{Giant Slayer}\nIncreases Attack by 20 against creatures of level 7 or higher.",
 				"subtype": "h4Proc",
 				"addInfo": {
 					"mode": "slayer",
@@ -431,7 +431,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -493,7 +493,7 @@
 		"abilities": {
 			"mechanical": {
 				"type": "NON_LIVING",
-				"description": "{Golem}\nNot alive, unaffected by morale,\nimmune to mind spells"
+				"description": "{Golem}\nNot alive. Immune to mind spells and morale effects."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
@@ -505,7 +505,7 @@
 			},
 			"magicResistance": {
 				"type": "MAGIC_RESISTANCE",
-				"description": "{75% Magic Resistance}\n75% to resist hostile spells; else 1/4 spell damage",
+				"description": "{75% Magic Resistance}\nHas a 75% chance to resist a hostile spell. Others deal 1/4 damage.",
 				"val": 75,
 				"stacking": "h4GoldGolemExpMagicResistance"
 			},
@@ -654,7 +654,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4GoldGolemExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					75,
@@ -672,7 +672,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -734,7 +734,7 @@
 		"abilities": {
 			"casterInfo": {
 				"type": "NONE",
-				"description": "{Spellcaster}\n3 casts per battle (power scales with count); spells: see wiki",
+				"description": "{Spellcaster}\nCasts spells 3 times per battle. Spell power grows with its number.",
 				"icon": "h4/abilities/caster"
 			},
 			"cast_h4Blur": {
@@ -934,7 +934,7 @@
 				"bonus": {
 					"type": "CASTS",
 					"stacking": "h4MageExpCasts",
-					"description": "{Practiced Caster}\nCasts per battle grow with rank",
+					"description": "{Practiced Caster}\nCasts per battle grow with rank.",
 					"icon": "h4/abilities/caster"
 				},
 				"values": [
@@ -953,7 +953,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1018,7 +1018,7 @@
 			},
 			"casterInfo": {
 				"type": "NONE",
-				"description": "{Spellcaster}\n4 casts per battle (power scales with count); spells: see wiki",
+				"description": "{Spellcaster}\nCasts spells 4 times per battle. Spell power grows with its number.",
 				"icon": "h4/abilities/caster"
 			},
 			"cast_h4Cowardice": {
@@ -1223,7 +1223,7 @@
 				"bonus": {
 					"type": "CASTS",
 					"stacking": "h4GenieExpCasts",
-					"description": "{Practiced Caster}\nCasts per battle grow with rank",
+					"description": "{Practiced Caster}\nCasts per battle grow with rank.",
 					"icon": "h4/abilities/caster"
 				},
 				"values": [
@@ -1242,7 +1242,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1304,11 +1304,11 @@
 		"abilities": {
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Retaliation}\nEnemies cannot retaliate"
+				"description": "{No Retaliation}\nEnemies cannot retaliate."
 			},
 			"threeHeaded": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Three-Headed Attack}\nHits the target and both front sides"
+				"description": "{Three-Headed Attack}\nHits the target and both front sides."
 			}
 		},
 		"graphics": {
@@ -1449,7 +1449,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4NagaExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1467,7 +1467,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1530,11 +1530,11 @@
 		"abilities": {
 			"firstStrike": {
 				"type": "FIRST_STRIKE",
-				"description": "{First Strike}\nRetaliates before the attacker strikes"
+				"description": "{First Strike}\nRetaliates before the attacker strikes."
 			},
 			"mechanical": {
 				"type": "NON_LIVING",
-				"description": "{Golem}\nNot alive, unaffected by morale,\nimmune to mind spells"
+				"description": "{Golem}\nNot alive. Immune to mind spells and morale effects."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
@@ -1553,7 +1553,7 @@
 				"addInfo": {
 					"mode": "negateFirstStrike"
 				},
-				"description": "{Negate First Strike}\nEnemy first strikes fail; they\nretaliate after it attacks instead",
+				"description": "{Negate First Strike}\nEnemies cannot strike first. They retaliate after its attack instead.",
 				"icon": "h4/abilities/negateFirstStrike"
 			}
 		},
@@ -1695,7 +1695,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4DragonGolemExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1758,11 +1758,11 @@
 		"abilities": {
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nFull damage in melee"
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"chaosWard": {
 				"type": "SPELL_DAMAGE_REDUCTION",
-				"description": "{Chaos Protection}\nHalf damage from Fire magic",
+				"description": "{Chaos Protection}\nReduces Fire Magic damage by half.",
 				"subtype": "spellSchool.fire",
 				"val": 50
 			},
@@ -1932,7 +1932,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1950,7 +1950,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1969,7 +1969,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4TitanExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,

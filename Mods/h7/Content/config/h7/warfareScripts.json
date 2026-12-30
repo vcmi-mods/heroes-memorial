@@ -52,7 +52,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Horrid Visions}\nFoes shot take 40% of the damage as Dark for 2 rounds."
+		"description": "{Horrid Visions}\nShots deal another 40% of the damage as dark damage for 2 rounds."
 	},
 	"h7WarfareHarrow": {
 		"implements": "battleEvent",
@@ -76,7 +76,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Renewal}\nRestores ${val} HP at the start of each round."
+		"description": "{Renewal}\nHeals ${val} hit points every round."
 	},
 	"h7WarfareCloak": {
 		"implements": "battleEvent",
@@ -112,7 +112,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Fast Reload}\nAfter hitting a marked foe, shoots it again at once."
+		"description": "{Fast Reload}\nShoots marked enemies twice."
 	},
 	"h7wfOnce": {
 		"implements": "spellEffect",

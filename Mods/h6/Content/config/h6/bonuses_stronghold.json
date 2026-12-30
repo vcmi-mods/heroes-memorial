@@ -5,7 +5,7 @@
 			"icon": "h6/abilities/ab_Taste_of_Blood"
 		},
 		"creatureNature": false,
-		"description": "{Blood on the Blade}\nDamage +${val}%"
+		"description": "{Blood on the Blade}\nIncreases damage by ${val}%."
 	},
 	"H6_ASSAULT_H6C": {
 		"hidden": true,
@@ -26,7 +26,7 @@
 			"icon": "h6/abilities/ab_Vigilant_Scout"
 		},
 		"creatureNature": false,
-		"description": "{Vigilant Scout}\nShoots an enemy the first time it comes within ${val} hexes",
+		"description": "{Vigilant Scout}\nShoots an enemy the first time it comes within ${val} hexes.",
 		"valueDescriptions": {
 			"900001": "%s fire a sentry shot at %s for %d damage."
 		}
@@ -43,21 +43,21 @@
 			"icon": "h6/abilities/ab_War_Fury"
 		},
 		"creatureNature": false,
-		"description": "{War Fury}\nImmune to Mind spells"
+		"description": "{War Fury}\nThis unit cannot be targeted by spells that affect its mind."
 	},
 	"H6_FERAL_H6C": {
 		"graphics": {
 			"icon": "h6/abilities/ab_Feral_Charge"
 		},
 		"creatureNature": false,
-		"description": "{Feral Charge}\nNext attack draws no retaliation"
+		"description": "{Feral Charge}\nThe next attack is not retaliated."
 	},
 	"H6_IMPERVIOUS_H6C": {
 		"graphics": {
 			"icon": "h6/abilities/ab_Impervious_to_Pain"
 		},
 		"creatureNature": false,
-		"description": "{Impervious to Pain}\n${val} damage comes due at the start of next round",
+		"description": "{Impervious to Pain}\n${val} damage comes due at the start of next round.",
 		"valueDescriptions": {
 			"900001": "%s take the %d damage held back earlier; %d perish."
 		}

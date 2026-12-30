@@ -479,5 +479,5 @@
 	"heroes-memorial.h5.memorial.swapMid.pay.50.8750gold": "{H5 Memorial Intermediate Exchange}\n\nExchange 50 of this troop for the creature shown? The target creature costs more: pay 8750 gold extra.",
 	"heroes-memorial.h5.memorial.swapMid.restore": "{H5 Memorial Intermediate Exchange}\n\nTurn this shrunk or downgraded troop back into its original creature (the one shown)? Free.",
 	"heroes-memorial.h5.memorial.swapMid.swap": "{H5 Memorial Intermediate Exchange}\n\nExchange this whole troop for the creature shown? Free. Only one kind of troop per visit; press Space to visit again for another.",
-	"heroes-memorial.h5.script.h5RegenTick.description": "{Vitality Regeneration}\nRestores ${val} Hit Points at the start of each round."
+	"heroes-memorial.h5.script.h5RegenTick.description": "{Vitality Regeneration}\nHeals ${val} hit points every round."
 }

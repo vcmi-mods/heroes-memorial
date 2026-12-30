@@ -5,7 +5,7 @@
 			"icon": "h6/abilities/ab_Enrage"
 		},
 		"creatureNature": false,
-		"description": "{Fury Unleashed}\n+1 attack, Speed +5, damage +30%",
+		"description": "{Fury Unleashed}\nIncreases Attack by 1, Speed by 5 and damage by 30%.",
 		"valueDescriptions": {
 			"900001": "%s are enraged!"
 		}
@@ -15,7 +15,7 @@
 			"icon": "h6/abilities/ab_Devour"
 		},
 		"creatureNature": false,
-		"description": "{Devoured}\nCannot act; takes damage each round",
+		"description": "{Devoured}\nThis unit cannot act and takes damage every round.",
 		"valueDescriptions": {
 			"900001": "%s swallow %s whole.",
 			"900002": "%s are digested, taking %d damage; %d perish."
@@ -33,21 +33,21 @@
 			"icon": "h6/abilities/ab_Mark_of_Consumption"
 		},
 		"creatureNature": false,
-		"description": "{Mark of Consumption}\nFire spell damage taken +${val}%"
+		"description": "{Mark of Consumption}\nIncreases Fire spell damage taken by ${val}%."
 	},
 	"H6_WEARY_H6C": {
 		"graphics": {
 			"icon": "h6/abilities/ab_Fatigue"
 		},
 		"creatureNature": false,
-		"description": "{Weary}\nDamage dealt -${val}%"
+		"description": "{Weary}\nReduces damage dealt by ${val}%."
 	},
 	"H6_DOOM_H6C": {
 		"graphics": {
 			"icon": "h6/abilities/ab_Mark_of_Doom"
 		},
 		"creatureNature": false,
-		"description": "{Mark of Doom}\nBeneficial spells have no effect",
+		"description": "{Mark of Doom}\nBeneficial spells have no effect.",
 		"valueDescriptions": {
 			"900001": "The Mark of Doom nullifies the beneficial spells on %s."
 		}
@@ -71,7 +71,7 @@
 			"icon": "h6/abilities/ab_Void_Gate"
 		},
 		"creatureNature": false,
-		"description": "{Void Gate}\nLoses 3% of its number each round",
+		"description": "{Void Gate}\nLoses 3% of its number every round.",
 		"valueDescriptions": {
 			"900001": "The Void Gate erases %d %s."
 		}
@@ -81,7 +81,7 @@
 			"icon": "h6/abilities/ab_Circle_of_the_Void"
 		},
 		"creatureNature": false,
-		"description": "{Void Circle}\nEnemies more than 2 hexes away deal -90% damage to it"
+		"description": "{Void Circle}\nEnemies more than 2 hexes away deal 90% less damage to it."
 	},
 	"H6_OBLIVION_H6C": {
 		"hidden": true,
@@ -102,7 +102,7 @@
 			"icon": "h6/abilities/ab_Divine_Presence"
 		},
 		"creatureNature": false,
-		"description": "{Divine Presence}\nImmune to harmful spells"
+		"description": "{Divine Presence}\nImmune to harmful spells."
 	},
 	"H6_RIPTIDE_H6C": {
 		"hidden": true,

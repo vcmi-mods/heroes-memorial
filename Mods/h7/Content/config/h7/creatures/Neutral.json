@@ -35,7 +35,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "air",
 				"val": 50,
-				"description": "{Air Immunity}\nImmune to Air curses; half Air damage."
+				"description": "{Air Immunity}\nImmune to negative Air spells. Reduces air damage by half."
 			},
 			"returnAfterStrike": {
 				"type": "RETURN_AFTER_STRIKE",
@@ -195,7 +195,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -213,7 +213,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -271,7 +271,7 @@
 				"subtype": "h7AbImplodingArrow",
 				"val": 0,
 				"icon": "h7/abilities/h7ImplodingArrow",
-				"description": "{Imploding Arrow}\nOnce: shot drags units in 3 hexes 1 closer"
+				"description": "{Imploding Arrow}\nOnce per battle, a shot pulls units within 3 hexes 1 hex closer to the target."
 			},
 			"casts_h7AbImplodingArrow": {
 				"type": "CASTS",
@@ -459,7 +459,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -477,7 +477,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -530,7 +530,7 @@
 				"subtype": "h7Defensive",
 				"val": 0,
 				"icon": "h7/abilities/h7Defensive",
-				"description": "{Defensive Stance}\nDefend: unlimited retaliation, no flank/rear"
+				"description": "{Defensive Stance}\nAfter defending, gains unlimited retaliations and cannot be flanked."
 			}
 		},
 		"graphics": {
@@ -669,7 +669,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -726,11 +726,11 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "darkSchool",
 				"val": 50,
-				"description": "{Darkness Immunity}\nImmune to Dark curses; half Dark damage."
+				"description": "{Darkness Immunity}\nImmune to negative Dark spells. Reduces dark damage by half."
 			},
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nTarget cannot retaliate."
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate."
 			},
 			"vulnLight": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -886,7 +886,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -904,7 +904,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -954,7 +954,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "earth",
 				"val": 50,
-				"description": "{Earth Immunity}\nImmune to Earth curses; half Earth damage."
+				"description": "{Earth Immunity}\nImmune to negative Earth spells. Reduces earth damage by half."
 			},
 			"vulnFire": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -977,7 +977,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Bash",
 				"icon": "h7/abilities/h7Bash",
-				"description": "{Bash}\nLucky hit: no retaliation; stuns 1 turn"
+				"description": "{Bash}\nLucky strikes stun the target for 1 turn without retaliation."
 			}
 		},
 		"graphics": {
@@ -1116,7 +1116,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1134,7 +1134,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1187,11 +1187,11 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nDeals full damage in melee."
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1203,7 +1203,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "fire",
 				"val": 50,
-				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+				"description": "{Fire Immunity}\nImmune to negative Fire spells. Reduces fire damage by half."
 			},
 			"h7SchoolImmunity_fire": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1220,14 +1220,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7ChaosShield",
 				"icon": "h7/abilities/h7ChaosShield",
-				"description": "{Chaos Shield}\nMelee attackers/retaliators get a random curse"
+				"description": "{Chaos Shield}\nCasts a random negative spell on melee attackers."
 			},
 			"cast_h7AbInfHeal": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbInfHeal",
 				"val": 0,
 				"icon": "h7/abilities/h7InfHeal",
-				"description": "{Infernal Healing}\nOnce: heals all allies 4 HP each; can raise"
+				"description": "{Infernal Healing}\nOnce per battle, heals all allies by 4 hit points per creature and raises their dead."
 			},
 			"casts_h7AbInfHeal": {
 				"type": "CASTS",
@@ -1248,7 +1248,7 @@
 				},
 				"stacking": "h7Inf_pact",
 				"icon": "h7/abilities/h7InfPact",
-				"description": "{Infernal Pact}\nHero Attack 10+: +20% HP, shots heal allies"
+				"description": "{Infernal Pact}\nWith hero Attack 10 or more, gains +20% health and its shots heal nearby allies."
 			}
 		},
 		"graphics": {
@@ -1415,7 +1415,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1433,7 +1433,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1451,7 +1451,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1507,7 +1507,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "fire",
 				"val": 50,
-				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+				"description": "{Fire Immunity}\nImmune to negative Fire spells. Reduces fire damage by half."
 			},
 			"vulnWater": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1531,7 +1531,7 @@
 				"subtype": "h7AbFireNovaArea",
 				"val": 0,
 				"icon": "h7/abilities/h7FireNova",
-				"description": "{Nova}\nShots hit all units in 3×3 area (allies too)."
+				"description": "{Nova}\nShots hit all units in a 3x3 area, even allies."
 			}
 		},
 		"graphics": {
@@ -1696,7 +1696,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1714,7 +1714,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1767,7 +1767,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "fire",
 				"val": 50,
-				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+				"description": "{Fire Immunity}\nImmune to negative Fire spells. Reduces fire damage by half."
 			},
 			"h7SchoolImmunity_fire": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1785,7 +1785,7 @@
 				"subtype": "h7AuraOfFire",
 				"val": 1,
 				"icon": "h7/abilities/h7AuraOfFire",
-				"description": "{Aura of Fire}\nIt, adjacent allies purge, ignore Water curses"
+				"description": "{Aura of Fire}\nIt and adjacent allies lose Water curses and are immune to them."
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1801,7 +1801,7 @@
 				"subtype": "rebirth",
 				"val": 29,
 				"icon": "h7/abilities/h7RebirthFirebird",
-				"description": "{Rebirth}\nOnce: when wiped out, 29% of start revives.",
+				"description": "{Rebirth}\nOnce per battle, rises with 29% of its starting number when destroyed.",
 				"addInfo": {
 					"guaranteed": true
 				}
@@ -1955,7 +1955,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1973,7 +1973,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1991,7 +1991,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2052,7 +2052,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "lightSchool",
 				"val": 50,
-				"description": "{Light Immunity}\nImmune to Light curses; half Light damage."
+				"description": "{Light Immunity}\nImmune to negative Light spells. Reduces light damage by half."
 			},
 			"vulnDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2073,7 +2073,7 @@
 				"subtype": "h7AuraOfPurity",
 				"val": 1,
 				"icon": "h7/abilities/h7AuraOfPurity",
-				"description": "{Aura of Purity}\nIt and adjacent allies can't be cursed."
+				"description": "{Aura of Purity}\nIt and adjacent allies are immune to curses."
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2099,7 +2099,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7CritStun",
 				"icon": "h7/abilities/h7CritStun",
-				"description": "{Breath of Light}\nLucky hit: foes hit by breath stunned 1 turn",
+				"description": "{Breath of Light}\nLucky strikes stun all enemies hit by its breath for 1 turn.",
 				"addInfo": {
 					"all": true,
 					"school": "light"
@@ -2244,7 +2244,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2262,7 +2262,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2280,7 +2280,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2474,7 +2474,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2531,7 +2531,7 @@
 				"subtype": "h7AbDivingAttack",
 				"val": 0,
 				"icon": "h7/abilities/h7DivingAttack",
-				"description": "{Swoop Attack}\nFlies, dives on 2×2: +20 Attack, unanswered"
+				"description": "{Swoop Attack}\nFlies up and dives on a 2x2 area next round. +20 Attack without retaliation."
 			},
 			"casts_h7AbDivingAttack": {
 				"type": "CASTS",
@@ -2680,7 +2680,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2727,7 +2727,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2743,7 +2743,7 @@
 			"charge": {
 				"type": "JOUSTING",
 				"val": 10,
-				"description": "{Charge}\n+10% damage per hex moved (+20% at max rank).",
+				"description": "{Charge}\nEach hex moved before attacking grants +10% damage, or +20% at top rank.",
 				"stacking": "h7NeutralJuggernautExpJousting"
 			},
 			"unfettered": {
@@ -2932,7 +2932,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2981,7 +2981,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "water",
 				"val": 50,
-				"description": "{Water Resistance}\nTakes half damage from Water."
+				"description": "{Water Resistance}\nReduces water damage by half."
 			},
 			"vulnEarth": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3129,7 +3129,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -3147,7 +3147,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3198,14 +3198,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Stranglehold",
 				"icon": "h7/abilities/h7Stranglehold",
-				"description": "{Stranglehold}\nGrips 1-hex foe till Kraken acts, moves, dies"
+				"description": "{Stranglehold}\nHolds a 1-hex target until the Kraken acts, moves or dies."
 			},
 			"cast_h7AbInkSpray": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbInkSpray",
 				"val": 0,
 				"icon": "h7/abilities/h7InkSpray",
-				"description": "{Ink Spray}\nNext melee hits target+sides; inked -50% melee"
+				"description": "{Ink Spray}\nThe next melee attack hits 3 enemies. They deal 50% less melee damage."
 			},
 			"casts_h7AbInkSpray": {
 				"type": "CASTS",
@@ -3251,7 +3251,7 @@
 			},
 			"sixHeaded": {
 				"type": "ATTACKS_ALL_ADJACENT",
-				"description": "{Six-Headed Attack}\nMelee attacks hit every adjacent enemy"
+				"description": "{Six-Headed Attack}\nMelee attacks hit every adjacent enemy."
 			},
 			"h7CovDeep": {
 				"type": "H7_COV_DEEP_H7C",
@@ -3405,7 +3405,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3423,7 +3423,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -3441,7 +3441,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -3459,7 +3459,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3479,7 +3479,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -3533,7 +3533,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "lightSchool",
 				"val": 50,
-				"description": "{Light Immunity}\nImmune to Light curses; half Light damage."
+				"description": "{Light Immunity}\nImmune to negative Light spells. Reduces light damage by half."
 			},
 			"vulnDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3556,7 +3556,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7BlindingLight",
 				"icon": "h7/abilities/h7BlindingLight",
-				"description": "{Blinding Light}\nLucky hit: target stunned 1 turn.",
+				"description": "{Blinding Light}\nLucky strikes stun the target for 1 turn.",
 				"addInfo": {
 					"school": "light",
 					"spell": "blind"
@@ -3699,7 +3699,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3717,7 +3717,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3767,7 +3767,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3962,7 +3962,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3980,7 +3980,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -4033,7 +4033,7 @@
 				"subtype": "h7AbScatterShot",
 				"val": 0,
 				"icon": "h7/abilities/h7ScatterShot",
-				"description": "{Scatter Shot}\nNext shot hits all units in 3×3, half damage."
+				"description": "{Scatter Shot}\nThe next shot hits all units in a 3x3 area for half damage."
 			},
 			"casts_h7AbScatterShot": {
 				"type": "CASTS",
@@ -4071,7 +4071,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7PoisonedBlades",
 				"icon": "h7/abilities/h7PoisonedBlades",
-				"description": "{Poisoned Blades}\nRising Dark dmg for 3 rounds, from 2×stack",
+				"description": "{Poisoned Blades}\nPoisons for 3 rounds. Dark damage starts at 2 per creature and grows.",
 				"addInfo": {
 					"kind": "blades",
 					"perCreature": 2,
@@ -4240,7 +4240,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4289,7 +4289,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7CorrodingVenom",
 				"icon": "h7/abilities/h7CorrodingVenom",
-				"description": "{Corroding Venom}\nTarget of its attack -5 Defense for 1 turn, cannot be dispelled.",
+				"description": "{Corroding Venom}\nReduces the target's Defense by 5 for 1 turn. Cannot be dispelled.",
 				"val": 5
 			},
 			"cast_h7AbCripplingSting": {
@@ -4297,7 +4297,7 @@
 				"subtype": "h7AbCripplingSting",
 				"val": 0,
 				"icon": "h7/abilities/h7CripplingSting",
-				"description": "{Maiming Sting}\nOnce: next melee half dmg, no retaliation"
+				"description": "{Maiming Sting}\nOnce per battle, a melee attack deals half damage and stops all retaliation."
 			},
 			"casts_h7AbCripplingSting": {
 				"type": "CASTS",
@@ -4481,7 +4481,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4499,7 +4499,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -4554,7 +4554,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "water",
 				"val": 50,
-				"description": "{Water Immunity}\nImmune to Water curses; half Water damage."
+				"description": "{Water Immunity}\nImmune to negative Water spells. Reduces water damage by half."
 			},
 			"vulnAir": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -4578,7 +4578,7 @@
 				"subtype": "h7AbSplashArea",
 				"val": 0,
 				"icon": "h7/abilities/h7Splash",
-				"description": "{Splash}\nShots hit all units in 3×3 area (allies too)."
+				"description": "{Splash}\nShots hit all units in a 3x3 area, even allies."
 			}
 		},
 		"graphics": {
@@ -4742,7 +4742,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4760,7 +4760,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -4808,12 +4808,12 @@
 			"cleave": {
 				"type": "ADDITIONAL_ATTACK",
 				"val": 1,
-				"description": "{Cleave}\nStrikes twice; target retaliates after 1st"
+				"description": "{Cleave}\nAttacks twice. The target retaliates after the 1st strike."
 			},
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +6 Attack/Defense, +2 Speed, +3 HP/dmg"
+				"description": "{Sea Warfare}\nOn water, gains +6 Attack and Defense, +2 Speed, and +3 health and damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -5015,7 +5015,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -5065,7 +5065,7 @@
 		"abilities": {
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
+				"description": "{Indomitable}\nImmune to mind spells, fear and sleep. Its morale cannot be reduced."
 			},
 			"kadFearProof": {
 				"type": "FEARFUL",
@@ -5077,7 +5077,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "darkSchool",
 				"val": 50,
-				"description": "{Darkness Resistance}\nTakes half damage from Dark."
+				"description": "{Darkness Resistance}\nReduces dark damage by half."
 			},
 			"h7IndomitableMorale": {
 				"type": "MORALE",
@@ -5228,7 +5228,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -5278,7 +5278,7 @@
 		"abilities": {
 			"nonLiving": {
 				"type": "NON_LIVING",
-				"description": "{Construct}\nImmune: poison, blind, Mind, Morale; no heals"
+				"description": "{Construct}\nImmune to poison, blindness, mind spells and morale. Cannot be healed."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY"
@@ -5304,7 +5304,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Bash",
 				"icon": "h7/abilities/h7Bash",
-				"description": "{Bash}\nLucky hit: no retaliation; stuns 1 turn"
+				"description": "{Bash}\nLucky strikes stun the target for 1 turn without retaliation."
 			}
 		},
 		"graphics": {
@@ -5443,7 +5443,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -5495,7 +5495,7 @@
 			},
 			"nonLiving": {
 				"type": "NON_LIVING",
-				"description": "{Construct}\nImmune: poison, blind, Mind, Morale; no heals"
+				"description": "{Construct}\nImmune to poison, blindness, mind spells and morale. Cannot be healed."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY"
@@ -5508,13 +5508,13 @@
 			"regeneration": {
 				"type": "HP_REGENERATION",
 				"val": 136,
-				"description": "{Regeneration}\nTop unit heals ${val} HP each round start."
+				"description": "{Regeneration}\nThe first creature heals ${val} hit points every round."
 			},
 			"h7Rooting": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Rooting",
 				"icon": "h7/abilities/h7Rooting",
-				"description": "{Rooting}\nHit foes -3 Speed; lucky hit: stunned 1 turn",
+				"description": "{Rooting}\nAttacks reduce the target's Speed by 3. Lucky strikes stun it for 1 turn.",
 				"addInfo": {
 					"speed": 3,
 					"turns": 2
@@ -5524,7 +5524,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagicAbsorption",
 				"icon": "h7/abilities/h7MagicAbsorption",
-				"description": "{Magic Absorption}\nNext attack adds spell damage taken\n(at most count × maximum damage)"
+				"description": "{Magic Absorption}\nThe next attack adds the spell damage it has taken, up to its maximum damage."
 			}
 		},
 		"graphics": {
@@ -5688,7 +5688,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -5706,7 +5706,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -5724,7 +5724,7 @@
 			{
 				"bonus": {
 					"type": "SHOTS",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -5780,7 +5780,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "water",
 				"val": 50,
-				"description": "{Water Immunity}\nImmune to Water curses; half Water damage."
+				"description": "{Water Immunity}\nImmune to negative Water spells. Reduces water damage by half."
 			},
 			"unlimitedRetaliations": {
 				"type": "UNLIMITED_RETALIATIONS",
@@ -5965,7 +5965,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -5983,7 +5983,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -6033,7 +6033,7 @@
 				"type": "H7_RUNE_INFO_H7C",
 				"val": 0,
 				"icon": "h7/abilities/h7RuneStoneFortune",
-				"description": "{Fortune Stone}\nAura: +Luck allies, -Luck foes. Burst: shields"
+				"description": "{Fortune Stone}\nIncreases luck of nearby allies and reduces that of enemies. Bursts to shield allies."
 			},
 			"invincible": {
 				"type": "INVINCIBLE",
@@ -6132,7 +6132,7 @@
 				"type": "H7_RUNE_INFO_H7C",
 				"val": 0,
 				"icon": "h7/abilities/h7RuneStoneDestruction",
-				"description": "{Destruction Stone}\nAura: allies +Attack. Burst: magic dmg to foes"
+				"description": "{Destruction Stone}\nIncreases the Attack of nearby allies. Bursts to damage nearby enemies."
 			},
 			"invincible": {
 				"type": "INVINCIBLE",
@@ -6231,7 +6231,7 @@
 				"type": "H7_RUNE_INFO_H7C",
 				"val": 0,
 				"icon": "h7/abilities/h7RuneStoneResilience",
-				"description": "{Resilience Stone}\nAura: allies +Defense. Burst: push units 1 hex"
+				"description": "{Resilience Stone}\nIncreases the Defense of nearby allies. Bursts to push nearby units 1 hex."
 			},
 			"invincible": {
 				"type": "INVINCIBLE",
@@ -6489,7 +6489,7 @@
 				"subtype": "h7AbScatterShot",
 				"val": 0,
 				"icon": "h7/abilities/h7ScatterShot",
-				"description": "{Scatter Shot}\nNext shot hits all units in 3×3, half damage."
+				"description": "{Scatter Shot}\nThe next shot hits all units in a 3x3 area for half damage."
 			},
 			"casts_h7AbScatterShot": {
 				"type": "CASTS",
@@ -6688,7 +6688,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -6739,7 +6739,7 @@
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
+				"description": "{Indomitable}\nImmune to mind spells, fear and sleep. Its morale cannot be reduced."
 			},
 			"kadFearProof": {
 				"type": "FEARFUL",
@@ -6751,7 +6751,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "darkSchool",
 				"val": 50,
-				"description": "{Darkness Resistance}\nTakes half damage from Dark."
+				"description": "{Darkness Resistance}\nReduces dark damage by half."
 			},
 			"h7IndomitableMorale": {
 				"type": "MORALE",
@@ -6778,7 +6778,7 @@
 				},
 				"stacking": "h7N75_shadowson",
 				"icon": "h7/abilities/h7N75Shadowson",
-				"description": "{Son of Darkness}\nFoes it passes over take 1 Dark per unit"
+				"description": "{Son of Darkness}\nEnemies it passes over take 1 dark damage per creature."
 			}
 		},
 		"graphics": {
@@ -6917,7 +6917,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -6965,12 +6965,12 @@
 			"cleave": {
 				"type": "ADDITIONAL_ATTACK",
 				"val": 1,
-				"description": "{Cleave}\nStrikes twice; target retaliates after 1st"
+				"description": "{Cleave}\nAttacks twice. The target retaliates after the 1st strike."
 			},
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +6 Attack/Defense, +2 Speed, +3 HP/dmg"
+				"description": "{Sea Warfare}\nOn water, gains +6 Attack and Defense, +2 Speed, and +3 health and damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -7045,7 +7045,7 @@
 				},
 				"stacking": "h7N75_lonewolf",
 				"icon": "h7/abilities/h7N75LoneWolf",
-				"description": "{Lone Wolf}\n+15% HP, +1 Speed with no ally beside it"
+				"description": "{Lone Wolf}\nGains +15% health and +1 Speed with no ally beside it."
 			}
 		},
 		"graphics": {
@@ -7184,7 +7184,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -7234,14 +7234,14 @@
 				"subtype": "h7Defensive",
 				"val": 0,
 				"icon": "h7/abilities/h7Defensive",
-				"description": "{Defensive Stance}\nDefend: unlimited retaliation, no flank/rear"
+				"description": "{Defensive Stance}\nAfter defending, gains unlimited retaliations and cannot be flanked."
 			},
 			"cast_h7AbN75Guard": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbN75Guard",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Guard",
-				"description": "{Dark Protection}\nTwice: +50% HP, takes 80% of damage to allies"
+				"description": "{Dark Protection}\nTwice per battle, gains +50% health and takes 80% of the damage dealt to allies."
 			},
 			"casts_h7AbN75Guard": {
 				"type": "CASTS",
@@ -7399,7 +7399,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -7457,7 +7457,7 @@
 				"subtype": "h7AbN75Implode",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Implode",
-				"description": "{Imploding Arrow}\nOnce a round: next shot pulls units 1 hex closer"
+				"description": "{Imploding Arrow}\nOnce per round, a shot pulls units within 3 hexes 1 hex closer to the target."
 			},
 			"casts_h7AbN75Implode": {
 				"type": "CASTS",
@@ -7645,7 +7645,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -7663,7 +7663,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -7714,7 +7714,7 @@
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
+				"description": "{Indomitable}\nImmune to mind spells, fear and sleep. Its morale cannot be reduced."
 			},
 			"kadFearProof": {
 				"type": "FEARFUL",
@@ -7874,7 +7874,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -7925,7 +7925,7 @@
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Indomitable}\nImmune to Mind, fear, sleep; Morale can't drop"
+				"description": "{Indomitable}\nImmune to mind spells, fear and sleep. Its morale cannot be reduced."
 			},
 			"kadFearProof": {
 				"type": "FEARFUL",
@@ -7955,7 +7955,7 @@
 				},
 				"stacking": "h7N75_predator",
 				"icon": "h7/abilities/h7N75Predator",
-				"description": "{Predator}\nMelee kill: 35% to gain a tiger, 3 per combat"
+				"description": "{Predator}\nHas a 35% chance to gain a tiger after a melee kill, up to 3 per battle."
 			}
 		},
 		"graphics": {
@@ -8094,7 +8094,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -8142,7 +8142,7 @@
 		"abilities": {
 			"nonLiving": {
 				"type": "NON_LIVING",
-				"description": "{Construct}\nImmune: poison, blind, Mind, Morale; no heals"
+				"description": "{Construct}\nImmune to poison, blindness, mind spells and morale. Cannot be healed."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY"
@@ -8156,14 +8156,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Bash",
 				"icon": "h7/abilities/h7Bash",
-				"description": "{Bash}\nLucky hit: no retaliation; stuns 1 turn"
+				"description": "{Bash}\nLucky strikes stun the target for 1 turn without retaliation."
 			},
 			"h7ManaDrain": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7ManaDrain",
 				"val": 1,
 				"icon": "h7/abilities/h7ManaDrain",
-				"description": "{Mana Drain}\nPer kill: hero's spells cost 1 less next round"
+				"description": "{Mana Drain}\nEach creature it kills makes your hero's spells cost 1 less next round."
 			},
 			"h7CfxMirror": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -8174,7 +8174,7 @@
 				},
 				"stacking": "h7Cfx_mirror",
 				"icon": "h7/abilities/h7CfxMirror",
-				"description": "{Magic Mirror}\nAlso gains any helpful spell a hero casts."
+				"description": "{Magic Mirror}\nGains every good spell that a hero casts."
 			},
 			"h7CfxMirrorMark": {
 				"type": "H7_CFX_MIRROR_H7C",
@@ -8186,7 +8186,7 @@
 				"subtype": "h7AbN75Rekindle",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Rekindle",
-				"description": "{Fiery Renewal}\nOnce: allies +1 Morale, regain 10 HP per unit"
+				"description": "{Fiery Renewal}\nOnce per battle, allies gain +1 morale and heal 10 per creature every round."
 			},
 			"casts_h7AbN75Rekindle": {
 				"type": "CASTS",
@@ -8333,7 +8333,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -8351,7 +8351,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -8404,7 +8404,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "lightSchool",
 				"val": 50,
-				"description": "{Light Immunity}\nImmune to Light curses; half Light damage."
+				"description": "{Light Immunity}\nImmune to negative Light spells. Reduces light damage by half."
 			},
 			"vulnDarkness": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -8425,7 +8425,7 @@
 				"subtype": "h7AuraOfPurity",
 				"val": 1,
 				"icon": "h7/abilities/h7AuraOfPurity",
-				"description": "{Aura of Purity}\nIt and adjacent allies can't be cursed."
+				"description": "{Aura of Purity}\nIt and adjacent allies are immune to curses."
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -8589,7 +8589,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -8607,7 +8607,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -8625,7 +8625,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -8677,7 +8677,7 @@
 			},
 			"nonLiving": {
 				"type": "NON_LIVING",
-				"description": "{Construct}\nImmune: poison, blind, Mind, Morale; no heals"
+				"description": "{Construct}\nImmune to poison, blindness, mind spells and morale. Cannot be healed."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY"
@@ -8690,13 +8690,13 @@
 			"regeneration": {
 				"type": "HP_REGENERATION",
 				"val": 153,
-				"description": "{Regeneration}\nTop unit heals ${val} HP each round start."
+				"description": "{Regeneration}\nThe first creature heals ${val} hit points every round."
 			},
 			"h7Rooting": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Rooting",
 				"icon": "h7/abilities/h7Rooting",
-				"description": "{Rooting}\nHit foes -3 Speed; lucky hit: stunned 1 turn",
+				"description": "{Rooting}\nAttacks reduce the target's Speed by 3. Lucky strikes stun it for 1 turn.",
 				"addInfo": {
 					"speed": 3,
 					"turns": 2
@@ -8706,14 +8706,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagicAbsorption",
 				"icon": "h7/abilities/h7MagicAbsorption",
-				"description": "{Magic Absorption}\nNext attack adds spell damage taken\n(at most count × maximum damage)"
+				"description": "{Magic Absorption}\nThe next attack adds the spell damage it has taken, up to its maximum damage."
 			},
 			"cast_h7AbN75Rose": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbN75Rose",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Rose",
-				"description": "{Climbing Rose}\nOnce: 5 Earth per unit, -50% Def, -2 Speed"
+				"description": "{Climbing Rose}\nOnce per battle, deals 5 earth damage per creature. -50% Defense and -2 Speed."
 			},
 			"casts_h7AbN75Rose": {
 				"type": "CASTS",
@@ -8728,7 +8728,7 @@
 				"subtype": "h7AbN75Weaken",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Weaken",
-				"description": "{Shantiri Weakening}\nOnce: 10 Prime per unit; foe deals no damage"
+				"description": "{Shantiri Weakening}\nOnce per battle, deals 10 prime damage per creature. The target deals no damage."
 			},
 			"casts_h7AbN75Weaken": {
 				"type": "CASTS",
@@ -8743,7 +8743,7 @@
 				"subtype": "h7AbN75Nova",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Nova",
-				"description": "{Nova}\nOnce: next shot also hits everyone beside target"
+				"description": "{Nova}\nOnce per battle, a shot also hits all units around the target."
 			},
 			"casts_h7AbN75Nova": {
 				"type": "CASTS",
@@ -8927,7 +8927,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -8945,7 +8945,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -8963,7 +8963,7 @@
 			{
 				"bonus": {
 					"type": "SHOTS",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -9017,7 +9017,7 @@
 				},
 				"stacking": "h7N75_contagion",
 				"icon": "h7/abilities/h7N75Contagion",
-				"description": "{Contagion}\nLucky hit: foe hero spells cost +5 for a round"
+				"description": "{Contagion}\nLucky strikes make the enemy hero's spells cost 5 more for a round."
 			},
 			"h7N75VampHate": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -9029,7 +9029,7 @@
 				},
 				"stacking": "h7N75_vamphate",
 				"icon": "h7/abilities/h7N75VampHate",
-				"description": "{Vampire Hatred}\nDouble damage to vampires; they cannot heal"
+				"description": "{Vampire Hatred}\nDeals 100% extra damage to vampires. They cannot be healed."
 			}
 		},
 		"graphics": {
@@ -9168,7 +9168,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -9217,7 +9217,7 @@
 				"type": "LUCK",
 				"val": 1,
 				"icon": "h7/abilities/h7NatureLuck",
-				"description": "{Lucky}\n+1 Luck"
+				"description": "{Lucky}\nIncreases luck by 1."
 			},
 			"h7N75Pot": {
 				"type": "GENERATE_RESOURCE",
@@ -9231,14 +9231,14 @@
 				"stacking": "h7NeutralLeprechaun",
 				"val": 5,
 				"icon": "h7/abilities/h7N75Pot",
-				"description": "{Endless Pot of Gold}\nEach one brings in 5 gold every day"
+				"description": "{Endless Pot of Gold}\nEach one brings in 5 gold every day."
 			},
 			"cast_h7AbN75Fortune": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbN75Fortune",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Fortune",
-				"description": "{Luck of the Leprechaun}\nOnce: all allies +1 Luck for 3 rounds"
+				"description": "{Luck of the Leprechaun}\nOnce per battle, all allies gain +1 luck for 3 rounds."
 			},
 			"casts_h7AbN75Fortune": {
 				"type": "CASTS",
@@ -9386,7 +9386,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -9444,7 +9444,7 @@
 				},
 				"stacking": "h7N75_revive",
 				"icon": "h7/abilities/h7N75Revive",
-				"description": "{Earthen Renewal}\nHurt: 30% chance to recover 95 HP"
+				"description": "{Earthen Renewal}\nWhen hurt, has a 30% chance to heal 95 hit points."
 			}
 		},
 		"graphics": {
@@ -9611,7 +9611,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -9629,7 +9629,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -9687,14 +9687,14 @@
 				},
 				"stacking": "h7N75_revive",
 				"icon": "h7/abilities/h7N75Revive",
-				"description": "{Earthen Renewal}\nHurt: 30% chance to recover 95 HP"
+				"description": "{Earthen Renewal}\nWhen hurt, has a 30% chance to heal 95 hit points."
 			},
 			"cast_h7AbN75Revenge": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbN75Revenge",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Revenge",
-				"description": "{Forest Vengeance}\nOnce: Earth blast; foes lose 8 Atk and Def"
+				"description": "{Forest Vengeance}\nOnce per battle, deals earth damage in an area and reduces Attack and Defense by 8."
 			},
 			"casts_h7AbN75Revenge": {
 				"type": "CASTS",
@@ -9866,7 +9866,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -9884,7 +9884,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -9932,7 +9932,7 @@
 			"cleave": {
 				"type": "ADDITIONAL_ATTACK",
 				"val": 1,
-				"description": "{Cleave}\nStrikes twice; target retaliates after 1st"
+				"description": "{Cleave}\nAttacks twice. The target retaliates after the 1st strike."
 			}
 		},
 		"graphics": {
@@ -10075,7 +10075,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -10093,7 +10093,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -10141,14 +10141,14 @@
 			"cleave": {
 				"type": "ADDITIONAL_ATTACK",
 				"val": 1,
-				"description": "{Cleave}\nStrikes twice; target retaliates after 1st"
+				"description": "{Cleave}\nAttacks twice. The target retaliates after the 1st strike."
 			},
 			"cast_h7AbN75Wither": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbN75Wither",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Wither",
-				"description": "{Forest Weakening}\nOnce: a foe deals 50% less damage, 3 rounds"
+				"description": "{Forest Weakening}\nOnce per battle, reduces the damage dealt by an enemy by 50% for 3 rounds."
 			},
 			"casts_h7AbN75Wither": {
 				"type": "CASTS",
@@ -10296,7 +10296,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -10314,7 +10314,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -10368,7 +10368,7 @@
 				},
 				"stacking": "h7N75_holyheal",
 				"icon": "h7/abilities/h7N75HolyHeal",
-				"description": "{Holy Healing}\nEach round heals adjacent allies 5 HP per unit"
+				"description": "{Holy Healing}\nHeals adjacent allies by 5 hit points per creature every round."
 			}
 		},
 		"graphics": {
@@ -10511,7 +10511,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -10529,7 +10529,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -10583,14 +10583,14 @@
 				},
 				"stacking": "h7N75_holyheal",
 				"icon": "h7/abilities/h7N75HolyHeal",
-				"description": "{Holy Healing}\nEach round heals adjacent allies 5 HP per unit"
+				"description": "{Holy Healing}\nHeals adjacent allies by 5 hit points per creature every round."
 			},
 			"cast_h7AbN75Tsunami": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbN75Tsunami",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Tsunami",
-				"description": "{Tidal Tsunami}\nOnce: Water damage to all foes, pushes them back"
+				"description": "{Tidal Tsunami}\nOnce per battle, deals water damage to all enemies and pushes them back."
 			},
 			"casts_h7AbN75Tsunami": {
 				"type": "CASTS",
@@ -10738,7 +10738,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -10756,7 +10756,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -10806,7 +10806,7 @@
 				"subtype": "h7AuraOfFire",
 				"val": 1,
 				"icon": "h7/abilities/h7AuraOfFire",
-				"description": "{Aura of Fire}\nIt, adjacent allies purge, ignore Water curses"
+				"description": "{Aura of Fire}\nIt and adjacent allies lose Water curses and are immune to them."
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -10822,7 +10822,7 @@
 				"subtype": "h7AbN75Immolate",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Immolate",
-				"description": "{Destructive Sacrifice}\nTwice: 20 Fire per unit to all adjacent foes"
+				"description": "{Destructive Sacrifice}\nTwice per battle, deals 20 fire damage per creature to all adjacent enemies."
 			},
 			"casts_h7AbN75Immolate": {
 				"type": "CASTS",
@@ -10972,7 +10972,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -10990,7 +10990,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -11040,7 +11040,7 @@
 				"subtype": "h7AuraOfFire",
 				"val": 1,
 				"icon": "h7/abilities/h7AuraOfFire",
-				"description": "{Aura of Fire}\nIt, adjacent allies purge, ignore Water curses"
+				"description": "{Aura of Fire}\nIt and adjacent allies lose Water curses and are immune to them."
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -11056,7 +11056,7 @@
 				"subtype": "h7AbN75Immolate",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Immolate",
-				"description": "{Destructive Sacrifice}\nTwice: 20 Fire per unit to all adjacent foes"
+				"description": "{Destructive Sacrifice}\nTwice per battle, deals 20 fire damage per creature to all adjacent enemies."
 			},
 			"casts_h7AbN75Immolate": {
 				"type": "CASTS",
@@ -11071,7 +11071,7 @@
 				"subtype": "h7AbN75Offering",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Offering",
-				"description": "{Healing Sacrifice}\nDies to heal adjacent allies 75 per unit"
+				"description": "{Healing Sacrifice}\nDies to heal adjacent allies by 75 hit points per creature."
 			},
 			"casts_h7AbN75Offering": {
 				"type": "CASTS",
@@ -11218,7 +11218,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -11236,7 +11236,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -11286,7 +11286,7 @@
 				"subtype": "h7N75AntiMagic",
 				"val": 20,
 				"icon": "h7/abilities/h7N75AntiMagic",
-				"description": "{Anti-Magic Shield}\n-20% spell damage for it and adjacent allies"
+				"description": "{Anti-Magic Shield}\nReduces damage from spells to it and adjacent allies by 20%."
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -11437,7 +11437,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -11455,7 +11455,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -11505,7 +11505,7 @@
 				"subtype": "h7N75AntiMagic",
 				"val": 20,
 				"icon": "h7/abilities/h7N75AntiMagic",
-				"description": "{Anti-Magic Shield}\n-20% spell damage for it and adjacent allies"
+				"description": "{Anti-Magic Shield}\nReduces damage from spells to it and adjacent allies by 20%."
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -11521,7 +11521,7 @@
 				"subtype": "h7AbN75Judgment",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Judgment",
-				"description": "{Holy Judgment}\nOnce: heals and raises all allies, acts again"
+				"description": "{Holy Judgment}\nOnce per battle, heals and raises all allies, then acts again."
 			},
 			"casts_h7AbN75Judgment": {
 				"type": "CASTS",
@@ -11668,7 +11668,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -11686,7 +11686,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -11742,14 +11742,14 @@
 				},
 				"stacking": "h7N75_excite",
 				"icon": "h7/abilities/h7N75Excite",
-				"description": "{Excitement}\nOnce hurt: +2 Speed for 2 rounds"
+				"description": "{Excitement}\nWhen hurt, gains +2 Speed for 2 rounds."
 			},
 			"cast_h7AbN75Absorb": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbN75Absorb",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Absorb",
-				"description": "{Absorption}\nOnce: eats 25% of an ally, heals 72 per unit"
+				"description": "{Absorption}\nOnce per battle, eats 25% of an ally's health to heal 72 per creature."
 			},
 			"casts_h7AbN75Absorb": {
 				"type": "CASTS",
@@ -11764,7 +11764,7 @@
 				"subtype": "h7AbN75Fatal",
 				"val": 0,
 				"icon": "h7/abilities/h7N75Fatal",
-				"description": "{Fatal Blow}\nOnce: next melee hit deals 46 Fire per unit"
+				"description": "{Fatal Blow}\nOnce per battle, a melee attack deals 46 fire damage per creature."
 			},
 			"casts_h7AbN75Fatal": {
 				"type": "CASTS",
@@ -11922,7 +11922,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -11940,7 +11940,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -11991,7 +11991,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -12008,14 +12008,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7DoubleShot",
 				"icon": "h7/abilities/h7DoubleShot",
-				"description": "{Double Shot}\nKills 1+: shoots again; target may retaliate"
+				"description": "{Double Shot}\nShoots again after killing at least 1 creature. The target may retaliate between shots."
 			},
 			"h7Maneuver": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Maneuver",
 				"val": 100,
 				"icon": "h7/abilities/h7Maneuver",
-				"description": "{Evasive Maneuver}\nMelee: steps back, then shoots back. 1/round"
+				"description": "{Evasive Maneuver}\nWhen attacked in melee, steps back and shoots the attacker, 1 time per round."
 			},
 			"h7InfSear": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -12027,7 +12027,7 @@
 				},
 				"stacking": "h7Inf_sear",
 				"icon": "h7/abilities/h7InfSear",
-				"description": "{Searing Strike}\nLuck-based chance to burn: 3 rounds, 8 each."
+				"description": "{Searing Strike}\nMay burn the target for 3 rounds, 8 damage per creature. Luck raises the chance."
 			}
 		},
 		"graphics": {
@@ -12191,7 +12191,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -12209,7 +12209,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -12340,13 +12340,13 @@
 				},
 				"stacking": "h7Cov_siren",
 				"icon": "h7/abilities/h7CovSiren",
-				"description": "{Siren Song}\nLiving melee attackers fight for you next turn"
+				"description": "{Siren Song}\nLiving melee attackers fight for you in their next turn."
 			},
 			"immWater": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "water",
 				"val": 50,
-				"description": "{Water Immunity}\nImmune to Water curses; half Water damage."
+				"description": "{Water Immunity}\nImmune to negative Water spells. Reduces water damage by half."
 			},
 			"h7SchoolImmunity_water": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -12368,13 +12368,13 @@
 				},
 				"stacking": "h7Cfx_renew",
 				"icon": "h7/abilities/h7CfxRenew",
-				"description": "{Aura of Renewal}\nEach round heals self and adjacent 3 per unit"
+				"description": "{Aura of Renewal}\nHeals itself and adjacent allies by 3 hit points per creature every round."
 			},
 			"h7FatalStrike": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7FatalStrike",
 				"icon": "h7/abilities/h7FatalStrike",
-				"description": "{Deadly Strike}\nHits kill at least 1 foe, except commanders and bosses."
+				"description": "{Deadly Strike}\nEach attack kills at least 1 creature, except commanders and bosses."
 			},
 			"h7CovDeep": {
 				"type": "H7_COV_DEEP_H7C",
@@ -12543,7 +12543,7 @@
 			{
 				"bonus": {
 					"type": "NO_MELEE_PENALTY",
-					"description": "{No Melee Penalty}\nDeals full damage in melee"
+					"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 				},
 				"values": [
 					false,
@@ -12561,7 +12561,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -12615,7 +12615,7 @@
 				"subtype": "h7AbSplashArea",
 				"val": 0,
 				"icon": "h7/abilities/h7Splash",
-				"description": "{Water Bomb}\nShots hit a 3x3 area, allies too; any distance"
+				"description": "{Water Bomb}\nShots hit a 3x3 area, even allies. No range penalty."
 			},
 			"h7CovFar": {
 				"type": "NO_DISTANCE_PENALTY",
@@ -12636,7 +12636,7 @@
 				},
 				"stacking": "h7Cov_absorb",
 				"icon": "h7/abilities/h7CovAbsorb",
-				"description": "{Damage Absorption}\nEach hit taken: next attack +10%, up to +50%"
+				"description": "{Damage Absorption}\nEach hit taken grants the next attack +10% damage, up to 50%."
 			},
 			"h7CovBulwark": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -12647,12 +12647,12 @@
 				},
 				"stacking": "h7Cov_bulwark",
 				"icon": "h7/abilities/h7CovBulwark",
-				"description": "{Living Bulwark}\nAdjacent allies +14 Defense until it has acted"
+				"description": "{Living Bulwark}\nEach round adjacent allies gain +14 Defense until it has acted."
 			},
 			"h7SeaWarfare": {
 				"type": "H7_SEA_WARFARE_H7C",
 				"val": 0,
-				"description": "{Sea Warfare}\nAt sea: +2 Speed, +30 HP, +3 Atk/Def, +8 dmg"
+				"description": "{Sea Warfare}\nOn water, gains +2 Speed, +30 health, +3 Attack and Defense, and +8 damage."
 			},
 			"h7SeaSpeed": {
 				"type": "STACKS_SPEED",
@@ -12884,7 +12884,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -12902,7 +12902,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -12920,7 +12920,7 @@
 			{
 				"bonus": {
 					"type": "NO_MELEE_PENALTY",
-					"description": "{No Melee Penalty}\nDeals full damage in melee"
+					"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 				},
 				"values": [
 					false,
@@ -12938,7 +12938,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,

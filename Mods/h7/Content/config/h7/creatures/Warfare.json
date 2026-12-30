@@ -138,7 +138,7 @@
 				"subtype": "heroes-memorial.h7:h7wfSisterHeal",
 				"val": 0,
 				"icon": "h7/abilities/h7wfSisterHeal",
-				"description": "{Sister Healing}\nHeals a living ally by level: 38/75/113/188."
+				"description": "{Sister Healing}\nHeals a living ally by 38, 75, 113 or 188 hit points, by level."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -203,7 +203,7 @@
 				"subtype": "heroes-memorial.h7:h7wfSisterRevive",
 				"val": 0,
 				"icon": "h7/abilities/h7wfSisterHeal",
-				"description": "{Reviving Heal}\nHeals and revives a living ally: 188 HP."
+				"description": "{Reviving Heal}\nHeals and raises a living ally by 188 hit points."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -270,7 +270,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "catapultShot",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -355,7 +355,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "heroes-memorial.h7:h7wfCatapultShot5",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -537,7 +537,7 @@
 				"subtype": "heroes-memorial.h7:h7wfTentHeal",
 				"val": 0,
 				"icon": "h7/abilities/h7wfTentHeal",
-				"description": "{Tent Healing}\nHeals an ally by level: 38/75/150/300."
+				"description": "{Tent Healing}\nHeals an ally by 38, 75, 150 or 300 hit points, by level."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -604,7 +604,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "catapultShot",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -689,7 +689,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "heroes-memorial.h7:h7wfCatapultShot5",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -794,7 +794,7 @@
 				"subtype": "heroes-memorial.h7:h7wfDarkTouch",
 				"val": 0,
 				"icon": "h7/abilities/h7wfDarkTouch",
-				"description": "{Dark Touch}\nAllies add Dark dmg 3 rounds; can still shoot."
+				"description": "{Dark Touch}\nAn ally's attacks deal extra dark damage for 3 rounds. Can still shoot afterwards."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -890,7 +890,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "catapultShot",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -975,7 +975,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "heroes-memorial.h7:h7wfCatapultShot5",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -1080,7 +1080,7 @@
 				"subtype": "heroes-memorial.h7:h7wfShamanHeal",
 				"val": 0,
 				"icon": "h7/abilities/h7wfShamanHeal",
-				"description": "{Shaman Healing}\nLiving ally heals 30/45/90/225, then can shoot"
+				"description": "{Shaman Healing}\nHeals a living ally by 30, 45, 90 or 225. Can still shoot afterwards."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -1175,7 +1175,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "catapultShot",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -1260,7 +1260,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "heroes-memorial.h7:h7wfCatapultShot5",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -1447,7 +1447,7 @@
 				"subtype": "heroes-memorial.h7:h7wfRenewal",
 				"val": 0,
 				"icon": "h7/abilities/h7wfRenewal",
-				"description": "{Renewal}\nLiving ally heals 30/45/90/225/round, 3 rounds"
+				"description": "{Renewal}\nHeals a living ally by 30, 45, 90 or 225 every round for 3 rounds."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -1514,7 +1514,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "catapultShot",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -1599,7 +1599,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "heroes-memorial.h7:h7wfCatapultShot5",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -1786,7 +1786,7 @@
 				"subtype": "heroes-memorial.h7:h7wfCloak",
 				"val": 0,
 				"icon": "h7/abilities/h7wfDeathCloak",
-				"description": "{Cloak of Death}\nMelee attackers take 34/45/68/90 Dark damage."
+				"description": "{Cloak of Death}\nMelee attackers take 34, 45, 68 or 90 dark damage, by level."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -1853,7 +1853,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "catapultShot",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -1938,7 +1938,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "heroes-memorial.h7:h7wfCatapultShot5",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -2120,7 +2120,7 @@
 				"subtype": "heroes-memorial.h7:h7wfRuneHeal",
 				"val": 0,
 				"icon": "h7/abilities/h7wfRuneHeal",
-				"description": "{Rune Healing}\nFront 3 columns, living allies: 11/13/15/38"
+				"description": "{Rune Healing}\nHeals living allies in the front 3 columns by 11, 13, 15 or 38 hit points."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -2187,7 +2187,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "catapultShot",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -2272,7 +2272,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "heroes-memorial.h7:h7wfCatapultShot5",
-				"description": "{Siege}\nOnly hits walls; auto-throws when defending."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -2477,7 +2477,7 @@
 				"subtype": "h7wfHellBreath",
 				"val": 0,
 				"icon": "h7/abilities/h7wfHellBreath",
-				"description": "{Hell Breath}\nIts shot hits all foes in a 3×3 area."
+				"description": "{Hell Breath}\nShots hit all enemies in a 3x3 area."
 			}
 		},
 		"graphics": {
@@ -2562,7 +2562,7 @@
 				"subtype": "heroes-memorial.h7:h7wfProfane",
 				"val": 0,
 				"icon": "h7/abilities/h7wfProfane",
-				"description": "{Blasphemy}\n2 rounds: Morale -1/1/2/2, Fire +5/10/10/10%."
+				"description": "{Blasphemy}\n2 rounds of -1/1/2/2 morale and 5/10/10/10% more fire damage."
 			},
 			"casts": {
 				"type": "CASTS",
@@ -2629,7 +2629,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "catapultShot",
-				"description": "{Siege}\nAttacks fortifications only; auto-fires on Defend."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -2714,7 +2714,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "heroes-memorial.h7:h7wfCatapultShot5",
-				"description": "{Siege}\nAttacks fortifications only; auto-fires on Defend."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -2823,7 +2823,7 @@
 				},
 				"stacking": "h7San_anemone",
 				"icon": "h7/abilities/h7SanSong",
-				"description": "{Healing Song}\nAfter acting, heals allies by 15/23/38/38."
+				"description": "{Healing Song}\nAfter it acts, heals all allies by 15, 23, 38 or 38 hit points."
 			}
 		},
 		"graphics": {
@@ -2910,7 +2910,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "catapultShot",
-				"description": "{Siege}\nAttacks fortifications only; auto-fires on Defend."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -2995,7 +2995,7 @@
 			"siegeMachine": {
 				"type": "CATAPULT",
 				"subtype": "heroes-memorial.h7:h7wfCatapultShot5",
-				"description": "{Siege}\nAttacks fortifications only; auto-fires on Defend."
+				"description": "{Siege}\nAttacks only walls. Fires automatically when defending."
 			}
 		},
 		"graphics": {
@@ -3100,7 +3100,7 @@
 				"subtype": "heroes-memorial.h7:h7wfMagicWeaken",
 				"val": 0,
 				"icon": "h7/abilities/h7wfMagicWeaken",
-				"description": "{Magic Weakening}\nFoe takes +20% elemental damage; then shoots"
+				"description": "{Magic Weakening}\nAn enemy takes 20% more elemental damage. Can still shoot afterwards."
 			},
 			"casts": {
 				"type": "CASTS",

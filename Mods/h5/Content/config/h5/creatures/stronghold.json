@@ -33,7 +33,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -45,7 +45,7 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nNo melee penalty"
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -230,7 +230,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -297,7 +297,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -312,7 +312,7 @@
 				"addInfo": [
 					"FF"
 				],
-				"description": "{Evil Eye}\nAttack pierces 2 hexes;\ntarget -3 Luck, 3 rounds"
+				"description": "{Evil Eye}\nAttacks also hit the unit behind the target. They lose 3 luck for 3 rounds."
 			},
 			"h5EvilEye": {
 				"type": "SPELL_AFTER_ATTACK",
@@ -325,7 +325,7 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{Shooting Penalty}\nShooting damage halved\nNo melee penalty"
+				"description": "{Shooting Penalty}\nShots deal half damage. No melee penalty."
 			},
 			"noDistancePenalty": {
 				"type": "NO_DISTANCE_PENALTY",
@@ -340,13 +340,13 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbSwallowGoblin",
 				"val": 2,
-				"description": "{Devour Goblin}\nEats 1 adjacent Goblin,\nfully heals one creature"
+				"description": "{Devour Goblin}\nEats 1 adjacent Goblin to fully heal one creature."
 			},
 			"cast_h5AbGoblinThrow": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbGoblinThrow",
 				"val": 2,
-				"description": "{Goblin Throw}\nHurls adjacent Goblin at\nfoe; half dmg if far"
+				"description": "{Goblin Throw}\nHurls an adjacent Goblin at an enemy. Deals half damage at long range."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -513,7 +513,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -566,7 +566,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -584,7 +584,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -632,7 +632,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -646,7 +646,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Cowardice",
 				"icon": "h5/abilities/h5Cowardice",
-				"description": "{Cowardice}\nNo melee retaliation;\nflees at random after"
+				"description": "{Cowardice}\nDoes not retaliate in melee. Flees at random afterwards."
 			},
 			"h5CowardiceNoRet": {
 				"type": "NO_RETALIATION",
@@ -656,7 +656,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbDefileMagic",
 				"val": 2,
-				"description": "{Defile Magic}\nEnemy caster -1 cast,\nhalf power for 2 rounds"
+				"description": "{Defile Magic}\nEnemy caster loses 1 cast. Its spells have half power for 2 rounds."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -839,7 +839,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "curse",
-					"description": "{Immune to Curse}\nUnaffected by Curse"
+					"description": "{Immune to Curse}\nUnaffected by Curse."
 				},
 				"values": [
 					false,
@@ -887,7 +887,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -902,18 +902,18 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5FierceRetaliation",
 				"val": 200,
-				"description": "{Fierce Retaliation}\nRetaliation damage x2"
+				"description": "{Fierce Retaliation}\nRetaliation deals double damage."
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5Taunt": {
 				"type": "H5_TAUNT_H5C",
 				"val": 1,
-				"description": "{Taunt}\nAbout 25%: takes attacks\naimed at adjacent allies\n(likelier with more total health)"
+				"description": "{Taunt}\nHas about a 25% chance to take attacks aimed at adjacent allies. Grows with total health."
 			},
 			"h5TauntWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1103,7 +1103,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1151,7 +1151,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1175,13 +1175,13 @@
 				"subtype": "h5AllyAura",
 				"val": 3,
 				"icon": "h5/abilities/auraCommander",
-				"description": "{Presence of Commander}\nAdjacent allies +10% Speed"
+				"description": "{Presence of Commander}\nIncreases the Speed of adjacent allies by 10%."
 			},
 			"cast_h5AbOrderOfTheChief": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbOrderOfTheChief",
 				"val": 2,
-				"description": "{Word of the Chief}\nHurts ally by Chieftains;\nSpeed +that %, max 60%"
+				"description": "{Word of the Chief}\nHurts an ally, 1 damage per Chieftain, and grants as much Speed in percent, up to 60%."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1347,7 +1347,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1412,7 +1412,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1438,19 +1438,19 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Hexing Attack}\nAfter attacking, casts a\nrandom Expert curse"
+				"description": "{Hexing Attack}\nAfter attacking, casts a random Expert curse."
 			},
 			"h5FastAttack": {
 				"icon": "h5/abilities/fastAttack",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5FastAttack",
-				"description": "{Swift Attack}\nSlowed targets cannot\nretaliate"
+				"description": "{Swift Attack}\nSlowed enemies cannot retaliate."
 			},
 			"cast_h5AbSacrificeGoblin": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbSacrificeGoblin",
 				"val": 2,
-				"description": "{Sacrifice Goblin}\nSacrifices adjacent Goblin\nAttack/Defense/Morale +1 (max 5)"
+				"description": "{Sacrifice Goblin}\nSacrifices an adjacent Goblin for +1 Attack, Defense and morale, up to 5 times."
 			},
 			"cast_h5AbSlow": {
 				"type": "SPELLCASTER",
@@ -1648,7 +1648,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -1717,12 +1717,12 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5LightningBreath",
 				"icon": "h5/abilities/h5LightningBreath",
-				"description": "{Lightning Breath}\nTarget and adjacent foes\nshare the damage"
+				"description": "{Lightning Breath}\nSplits its damage between the target and adjacent enemies."
 			},
 			"immune_blind": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "blind",
-				"description": "{Immune to Blind}\nImmune to Blind"
+				"description": "{Immune to Blind}\nImmune to Blind."
 			},
 			"immune_h5Blind": {
 				"type": "SPELL_IMMUNITY",
@@ -1738,7 +1738,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbScavenger",
 				"val": 2,
-				"description": "{Scavenger}\nEats a corpse to heal\n20% of its HP"
+				"description": "{Scavenger}\nEats a corpse to heal 20% of its health."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1887,7 +1887,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "lightningBolt",
-					"description": "{Immune to Lightning}\nUnaffected by Lightning Bolt"
+					"description": "{Immune to Lightning}\nUnaffected by Lightning Bolt."
 				},
 				"values": [
 					false,
@@ -1906,7 +1906,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "chainLightning",
-					"description": "{Lightning Immunity}\nUnaffected by Chain Lightning"
+					"description": "{Lightning Immunity}\nUnaffected by Chain Lightning."
 				},
 				"values": [
 					false,
@@ -1991,7 +1991,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2006,7 +2006,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Maneuver",
 				"val": 50,
-				"description": "{Maneuver}\nWhen hit in melee, steps\nback, shoots back at 50%"
+				"description": "{Maneuver}\nWhen attacked in melee, steps back and shoots the attacker for 50% damage."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2191,7 +2191,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -2281,7 +2281,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2296,7 +2296,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Maneuver",
 				"val": 50,
-				"description": "{Maneuver}\nWhen hit in melee, steps\nback, shoots back at 50%"
+				"description": "{Maneuver}\nWhen attacked in melee, steps back and shoots the attacker for 50% damage."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2481,7 +2481,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -2499,7 +2499,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2566,7 +2566,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2580,7 +2580,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbSwallowGoblin",
 				"val": 2,
-				"description": "{Devour Goblin}\nEats 1 adjacent Goblin,\nfully heals one creature"
+				"description": "{Devour Goblin}\nEats 1 adjacent Goblin to fully heal one creature."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2747,7 +2747,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -2816,7 +2816,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2869,7 +2869,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2887,7 +2887,7 @@
 					"FL",
 					"FR"
 				],
-				"description": "{Shattering Strike}\nHits a 2x2 area and walls;\nabout 20%: target loses its\nturn if still due"
+				"description": "{Shattering Strike}\nHits a 2x2 area and walls. Has about a 20% chance to make the target lose its turn."
 			},
 			"h5CrushingBlow": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2905,7 +2905,7 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{Shooting Penalty}\nShooting damage halved\nNo melee penalty"
+				"description": "{Shooting Penalty}\nShots deal half damage. No melee penalty."
 			},
 			"noDistancePenalty": {
 				"type": "NO_DISTANCE_PENALTY",
@@ -2920,13 +2920,13 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbSwallowGoblin",
 				"val": 2,
-				"description": "{Devour Goblin}\nEats 1 adjacent Goblin,\nfully heals one creature"
+				"description": "{Devour Goblin}\nEats 1 adjacent Goblin to fully heal one creature."
 			},
 			"cast_h5AbGoblinThrow": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbGoblinThrow",
 				"val": 2,
-				"description": "{Goblin Throw}\nHurls adjacent Goblin at\nfoe; half dmg if far"
+				"description": "{Goblin Throw}\nHurls an adjacent Goblin at an enemy. Deals half damage at long range."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3093,7 +3093,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -3163,7 +3163,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "berserk",
-					"description": "{Immune to Berserk}\nUnaffected by Berserk"
+					"description": "{Immune to Berserk}\nUnaffected by Berserk."
 				},
 				"values": [
 					false,
@@ -3211,7 +3211,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3225,7 +3225,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Cowardice",
 				"icon": "h5/abilities/h5Cowardice",
-				"description": "{Cowardice}\nNo melee retaliation;\nflees at random after"
+				"description": "{Cowardice}\nDoes not retaliate in melee. Flees at random afterwards."
 			},
 			"h5CowardiceNoRet": {
 				"type": "NO_RETALIATION",
@@ -3236,7 +3236,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Treachery",
 				"val": 30,
-				"description": "{Treachery}\nDefects to the enemy below\n30% of starting count"
+				"description": "{Treachery}\nJoins the enemy when less than 30% of the stack remains."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3466,7 +3466,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3480,7 +3480,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Cowardice",
 				"icon": "h5/abilities/h5Cowardice",
-				"description": "{Cowardice}\nNo melee retaliation;\nflees at random after"
+				"description": "{Cowardice}\nDoes not retaliate in melee. Flees at random afterwards."
 			},
 			"h5CowardiceNoRet": {
 				"type": "NO_RETALIATION",
@@ -3490,7 +3490,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbSetSnares",
 				"val": 2,
-				"description": "{Set Snares}\nPlaces a hidden snare;\nenemies stop on it"
+				"description": "{Set Snares}\nPlaces a hidden snare. Enemies that enter it stop."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3722,12 +3722,12 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3948,12 +3948,12 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3973,7 +3973,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Brutality}\nMelee, about 20%: strike twice\n(likelier with more total health)"
+				"description": "{Brutality}\nHas about a 20% chance to strike twice in melee. Grows with total health."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4198,12 +4198,12 @@
 			"h5Cleave": {
 				"type": "FEROCITY",
 				"val": 1,
-				"description": "{Cleave}\nAttacks again after\nkilling 1+ creatures"
+				"description": "{Cleave}\nAttacks again after killing at least 1 creature."
 			},
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4437,24 +4437,24 @@
 					"morale": 3
 				},
 				"icon": "h5/abilities/h5FrightAura",
-				"description": "{Aura of Fear}\nEnemies within 3 hexes have -3 Morale"
+				"description": "{Aura of Fear}\nLowers the morale of enemies within 3 hexes by 3."
 			},
 			"h5Bravery": {
 				"type": "MORALE",
 				"val": 1,
 				"valueType": "AT_LEAST",
 				"stacking": "h5Bravery",
-				"description": "{Bravery}\nMorale is at least +1"
+				"description": "{Bravery}\nMorale never drops below +1."
 			},
 			"h5Cleave": {
 				"type": "FEROCITY",
 				"val": 1,
-				"description": "{Cleave}\nAttacks again after\nkilling 1+ creatures"
+				"description": "{Cleave}\nAttacks again after killing at least 1 creature."
 			},
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4640,7 +4640,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4688,7 +4688,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4939,7 +4939,7 @@
 			"h5DemonRaged": {
 				"type": "H5_DEMON_RAGED_H5C",
 				"val": 1,
-				"description": "{Blood Rage}\nGains rage in battle;\nlevels grant stat bonuses"
+				"description": "{Blood Rage}\nGains rage in battle. Each rage level makes it stronger."
 			},
 			"h5DemonRageWatch": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4953,7 +4953,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbSacrificeGoblin",
 				"val": 2,
-				"description": "{Sacrifice Goblin}\nSacrifices adjacent Goblin\nAttack/Defense/Morale +1 (max 5)"
+				"description": "{Sacrifice Goblin}\nSacrifices an adjacent Goblin for +1 Attack, Defense and morale, up to 5 times."
 			},
 			"cast_h5AbSlow": {
 				"type": "SPELLCASTER",
@@ -5156,7 +5156,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "air",
-					"description": "{Air Ward}\nImmune to harmful Air spells"
+					"description": "{Air Ward}\nImmune to harmful Air spells."
 				},
 				"values": [
 					false,
@@ -5229,7 +5229,7 @@
 					"min": 23,
 					"max": 38
 				},
-				"description": "{Vitality Regeneration}\nRestores 23-38 HP at\nthe start of each round"
+				"description": "{Vitality Regeneration}\nHeals 23-38 hit points every round."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5454,7 +5454,7 @@
 					"min": 23,
 					"max": 38
 				},
-				"description": "{Vitality Regeneration}\nRestores 23-38 HP at\nthe start of each round"
+				"description": "{Vitality Regeneration}\nHeals 23-38 hit points every round."
 			},
 			"h5Venom": {
 				"icon": "h5/abilities/venom",
@@ -5464,7 +5464,7 @@
 					"perCreature": 5,
 					"turns": 3
 				},
-				"description": "{Venom}\nPoison 3 rounds: 5 dmg\nper attacker each round"
+				"description": "{Venom}\nPoisons the target for 3 rounds, 5 damage per creature each round."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5648,7 +5648,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "poison",
-					"description": "{Immune to Poison}\nUnaffected by Poison"
+					"description": "{Immune to Poison}\nUnaffected by Poison."
 				},
 				"values": [
 					false,

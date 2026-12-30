@@ -5,7 +5,7 @@
 		"graphics": {
 			"icon": "h6/abilities/h6NecroRaise"
 		},
-		"description": "{H6 Necromancy}\nWith 4+ stacks of H6 undead, Necromancy raises their H6 counterparts."
+		"description": "{H6 Necromancy}\nWith 4 or more stacks of H6 undead, Necromancy raises their H6 counterparts."
 	},
 	"H6_SOURCE_H6C": {
 		"hidden": true,

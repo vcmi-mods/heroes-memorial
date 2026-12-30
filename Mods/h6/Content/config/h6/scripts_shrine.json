@@ -372,7 +372,7 @@
 		"script": "combat/h6MmJudgementHit",
 		"patches": [],
 		"priority": 0,
-		"description": "{Hour of Judgement}\n+${val}% damage this turn when attacking enemies with Anathema",
+		"description": "{Hour of Judgement}\nDeals ${val}% extra damage this turn to enemies with Anathema.",
 		"schema": {
 			"type": "object",
 			"properties": {}
@@ -434,7 +434,7 @@
 		"script": "combat/h6MmLure",
 		"patches": [],
 		"priority": 0,
-		"description": "{Shadowsteel Lure}\nDisappears at the start of the next round",
+		"description": "{Shadowsteel Lure}\nDisappears at the start of the next round.",
 		"schema": {
 			"type": "object",
 			"properties": {}
@@ -467,7 +467,7 @@
 		"script": "combat/h6MmJinx",
 		"patches": [],
 		"priority": 0,
-		"description": "{Jinx}\nAt battle start, each enemy stack randomly gets one of Chilled, Frozen, Soaked or Dazed",
+		"description": "{Jinx}\nEach enemy stack is Chilled, Frozen, Soaked or Dazed when battle starts.",
 		"schema": {
 			"type": "object",
 			"properties": {}

@@ -3,42 +3,42 @@
 	"H6_RC_GATE_ON_H6C": {
 		"creatureNature": false,
 		"hidden": true,
-		"description": "{H6 Gating}\nThe hero can use Gating"
+		"description": "{H6 Gating}\nThe hero can use Gating."
 	},
 	"H6_RC_RAGE_ON_H6C": {
 		"creatureNature": false,
 		"hidden": true,
-		"description": "{H6 Blood Rage}\nThe hero can use Blood Rage"
+		"description": "{H6 Blood Rage}\nThe hero can use Blood Rage."
 	},
 	"H6_RC_GATE_GAUGE_H6C": {
 		"creatureNature": false,
-		"description": "{Infernal Gate Charge}\n${val} / 400 (one tier per 100)",
+		"description": "{Infernal Gate Charge}\nHas ${val} of 400 charge. Each 100 grants a tier.",
 		"graphics": {
 			"icon": "h6/abilities/rc_GatingI"
 		}
 	},
 	"H6_RC_RAGE_GAUGE_H6C": {
 		"creatureNature": false,
-		"description": "{Blood Rage Charge}\n${val} / 400 (one tier per 100,\nenters Blood Rage at each round start)",
+		"description": "{Blood Rage Charge}\nHas ${val} of 400 charge. Each 100 grants a tier of Blood Rage at the start of a round.",
 		"graphics": {
 			"icon": "h6/abilities/rc_BloodrageI"
 		}
 	},
 	"H6_RC_GATED_H6C": {
 		"creatureNature": false,
-		"description": "{Gated Demon}\nReturns to the Abyss when its source stack is wiped out",
+		"description": "{Gated Demon}\nReturns to the Abyss when its source stack is wiped out.",
 		"graphics": {
 			"icon": "h6/abilities/rc_GatingI"
 		}
 	},
 	"H6_RAGE_LV_H6C": {
 		"creatureNature": false,
-		"description": "{Blood Rage}\nLevel ${val}",
+		"description": "{Blood Rage}\nAt level ${val}.",
 		"valueDescriptions": {
-			"1": "{Blood Rage I}\nSpeed +1",
-			"2": "{Blood Rage II}\nSpeed +1, Attack +2",
-			"3": "{Blood Rage III}\nSpeed +1, Attack +2, +1 retaliation",
-			"4": "{Blood Rage IV}\nSpeed +2, Attack +3, +1 retaliation, no enemy retaliation"
+			"1": "{Blood Rage I}\nIncreases Speed by 1.",
+			"2": "{Blood Rage II}\nIncreases Speed by 1 and Attack by 2.",
+			"3": "{Blood Rage III}\nIncreases Speed by 1 and Attack by 2. Grants 1 extra retaliation.",
+			"4": "{Blood Rage IV}\n+2 Speed and +3 Attack. Grants 1 extra retaliation. No enemy retaliation."
 		},
 		"graphics": {
 			"icon": "h6/abilities/rc_BloodrageI",

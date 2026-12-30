@@ -34,7 +34,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -52,7 +52,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbSummonOther",
 				"val": 2,
-				"description": "{Teleport}\nTeleports a stack in\nrange next to itself"
+				"description": "{Teleport}\nTeleports a stack in range next to itself."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -223,7 +223,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -242,7 +242,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -278,7 +278,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "armageddon",
-					"description": "{Immune to Armageddon}\nUnaffected by Armageddon"
+					"description": "{Immune to Armageddon}\nUnaffected by Armageddon."
 				},
 				"values": [
 					false,
@@ -342,7 +342,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -358,11 +358,11 @@
 			},
 			"threeHeadedAttack": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Three-Headed Attack}\nHits enemies in the 3\nhexes in front at once"
+				"description": "{Three-Headed Attack}\nHits enemies in the 3 hexes in front at once."
 			},
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"h5FireBreath": {
 				"type": "MULTIHEX_UNIT_ATTACK",
@@ -370,7 +370,7 @@
 				"addInfo": [
 					"FF"
 				],
-				"description": "{Fire Breath}\nAlso hits the stack\nbehind the target"
+				"description": "{Fire Breath}\nAlso hits the stack behind the target."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -518,7 +518,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -599,7 +599,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -627,7 +627,7 @@
 				"subtype": "h5SearingAura",
 				"val": 9,
 				"icon": "h5/abilities/h5SearingAura",
-				"description": "{Searing Aura}\nFoes adjacent: 9 x count\nFire dmg before they act"
+				"description": "{Searing Aura}\nAdjacent enemies take 9 fire damage per creature before they act."
 			},
 			"h5Fear": {
 				"icon": "h5/abilities/fearAttack",
@@ -639,7 +639,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Fear Attack}\nAbout 20%: target flees and\nloses its turn if still due\n(likelier with more total health)"
+				"description": "{Fear Attack}\nHas about a 20% chance to make the target flee and lose its turn."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -826,7 +826,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -873,7 +873,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -891,13 +891,13 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"cast_h5AbLeap": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbLeap",
 				"val": 2,
-				"description": "{Leap}\nLeaps 3-8 hexes to attack\n+10%/hex, 3x retaliation"
+				"description": "{Leap}\nLeaps 3-8 hexes to attack, +10% damage per hex. Retaliation deals 3 times damage."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1113,7 +1113,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1132,13 +1132,13 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AxeOfSlaughter",
 				"val": 2,
-				"description": "{Blade of Slaughter}\nAfter attack or retaliation, deals\n2 x target stack size extra damage"
+				"description": "{Blade of Slaughter}\nAttacks and retaliations deal 2 extra damage per creature in the target."
 			},
 			"h5MagicProof": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "any",
 				"val": 50,
-				"description": "{50% Magic Proof}\nSpell damage -50%"
+				"description": "{50% Magic Proof}\nReduces spell damage by 50%."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1302,7 +1302,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1366,7 +1366,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1384,7 +1384,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbSyphonMana",
 				"val": 2,
-				"description": "{Siphon Mana}\nDrains enemy mana to own\ncasters, 1/battle"
+				"description": "{Siphon Mana}\nOnce per battle, drains enemy spell points for your spellcasters."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1553,7 +1553,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -1620,7 +1620,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1636,12 +1636,12 @@
 			},
 			"rangedRetaliation": {
 				"type": "RANGED_RETALIATION",
-				"description": "{Ranged Retaliation}\nRetaliates with a shot\nwhen shot at"
+				"description": "{Ranged Retaliation}\nRetaliates with a shot when shot at."
 			},
 			"immune_hypnotize": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "hypnotize",
-				"description": "{Immune to Puppet Master}\nImmune to Puppet Master"
+				"description": "{Immune to Puppet Master}\nImmune to Puppet Master."
 			},
 			"immune_h5Hypnotize": {
 				"type": "SPELL_IMMUNITY",
@@ -1652,7 +1652,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbSeduce",
 				"val": 2,
-				"description": "{Seduce}\nControls an enemy stack;\nrounds = HP ratio, 1/battle"
+				"description": "{Seduce}\nOnce per battle, controls an enemy stack. Lasts longer if it has less health."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1902,7 +1902,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1959,7 +1959,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2012,7 +2012,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2030,7 +2030,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbSummonBalor",
 				"val": 2,
-				"description": "{Summon Pit Lord}\nDemon corpse becomes Pit\nLords, 1/battle, 2 from R7"
+				"description": "{Summon Pit Lord}\nTurns a dead demon into Pit Lords, once per battle, 2 times from rank 7."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2201,7 +2201,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2220,7 +2220,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -2279,7 +2279,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -2326,7 +2326,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2345,7 +2345,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5VorpalSword",
 				"val": 1,
-				"description": "{Soul Stealer}\nEach attack or retaliation kills\nat least 1 enemy, except commanders"
+				"description": "{Soul Stealer}\nEach attack or retaliation kills at least 1 creature, except commanders."
 			},
 			"cast_h5AbFireball": {
 				"type": "SPELLCASTER",
@@ -2544,7 +2544,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2609,11 +2609,11 @@
 		"abilities": {
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2629,7 +2629,7 @@
 			},
 			"threeHeadedAttack": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Three-Headed Attack}\nHits enemies in the 3\nhexes in front at once"
+				"description": "{Three-Headed Attack}\nHits enemies in the 3 hexes in front at once."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2816,7 +2816,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -2863,7 +2863,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2881,7 +2881,7 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3100,7 +3100,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3278,7 +3278,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3297,7 +3297,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -3316,7 +3316,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -3357,7 +3357,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "armageddon",
-					"description": "{Immune to Armageddon}\nUnaffected by Armageddon"
+					"description": "{Immune to Armageddon}\nUnaffected by Armageddon."
 				},
 				"values": [
 					false,
@@ -3408,7 +3408,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3430,7 +3430,7 @@
 					"mode": "destroy",
 					"perGrowth": 4
 				},
-				"description": "{Spell Sabotage}\nReduces the enemy hero's\nmana at battle start"
+				"description": "{Spell Sabotage}\nReduces the enemy hero's mana at battle start."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3577,7 +3577,7 @@
 			{
 				"bonus": {
 					"type": "FLYING",
-					"description": "{Wings}\nCan fly"
+					"description": "{Wings}\nCan fly."
 				},
 				"values": [
 					false,
@@ -3613,7 +3613,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -3664,7 +3664,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3688,7 +3688,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Fear Attack}\nAbout 20%: target flees and\nloses its turn if still due\n(likelier with more total health)"
+				"description": "{Fear Attack}\nHas about a 20% chance to make the target flee and lose its turn."
 			},
 			"h5AreaZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3707,7 +3707,7 @@
 					"morale": 3
 				},
 				"icon": "h5/abilities/h5FrightAura",
-				"description": "{Aura of Fear}\nEnemies within 3 hexes have -3 Morale"
+				"description": "{Aura of Fear}\nLowers the morale of enemies within 3 hexes by 3."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3893,7 +3893,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3940,7 +3940,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -4134,7 +4134,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -4185,7 +4185,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -4203,13 +4203,13 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"cast_h5AbExplosion": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbExplosion",
 				"val": 2,
-				"description": "{Explosion}\nAdjacent stacks take Fire\ndmg, self unhurt; 1/battle"
+				"description": "{Explosion}\nOnce per battle, adjacent units take fire damage. This unit is not hurt."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4378,7 +4378,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -4425,7 +4425,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -4447,7 +4447,7 @@
 					"mode": "steal",
 					"perGrowth": 4
 				},
-				"description": "{Mana Stealer}\nAt battle start, steals\nenemy hero mana for yours"
+				"description": "{Mana Stealer}\nSteals spell points from the enemy hero for yours when battle starts."
 			},
 			"h5ManaStealHero": {
 				"type": "COMBAT_MANA_BONUS",
@@ -4623,7 +4623,7 @@
 			{
 				"bonus": {
 					"type": "FLYING",
-					"description": "{Wings}\nCan fly"
+					"description": "{Wings}\nCan fly."
 				},
 				"values": [
 					false,
@@ -4642,7 +4642,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -4692,7 +4692,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -4708,7 +4708,7 @@
 			},
 			"rangedRetaliation": {
 				"type": "RANGED_RETALIATION",
-				"description": "{Ranged Retaliation}\nRetaliates with a shot\nwhen shot at"
+				"description": "{Ranged Retaliation}\nRetaliates with a shot when shot at."
 			},
 			"h5ChainShot": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4718,7 +4718,7 @@
 					"factor": 50
 				},
 				"icon": "h5/abilities/h5ChainShot",
-				"description": "{Chain Shot}\nShot jumps to 3 nearest\nfoes, half dmg each jump"
+				"description": "{Chain Shot}\nThe shot leaps to the 3 nearest enemies, halving its damage each time."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4960,7 +4960,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4978,7 +4978,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -5060,7 +5060,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -5084,7 +5084,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Fear Attack}\nAbout 20%: target flees and\nloses its turn if still due\n(likelier with more total health)"
+				"description": "{Fear Attack}\nHas about a 20% chance to make the target flee and lose its turn."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5270,7 +5270,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -5321,7 +5321,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -5527,7 +5527,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -5599,7 +5599,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic}\nFire spell damage -25%\nLight spell damage +25%"
+				"description": "{Demonic}\nReduces Fire Magic damage by 25%. Light Magic deals 25% extra damage."
 			},
 			"fireReduction": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -5615,7 +5615,7 @@
 			},
 			"rangedRetaliation": {
 				"type": "RANGED_RETALIATION",
-				"description": "{Ranged Retaliation}\nRetaliates with a shot\nwhen shot at"
+				"description": "{Ranged Retaliation}\nRetaliates with a shot when shot at."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5857,7 +5857,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,

@@ -48,7 +48,7 @@
 						"value": 800,
 						"improvedTurns": 2,
 						"onceIndex": 1,
-						"bonusText": "{Greater Resurrection}\nDamage +20% for 2 rounds"
+						"bonusText": "{Greater Resurrection}\nIncreases damage by 20% for 2 rounds."
 					}
 				}
 			},
@@ -125,7 +125,7 @@
 						"type": "h6dynTransferLife",
 						"percent": 50,
 						"onceIndex": 2,
-						"bonusText": "{Transfer Life}\nHealed by 50% of hero spell damage"
+						"bonusText": "{Transfer Life}\nHeals by 50% of the hero's spell damage."
 					}
 				}
 			},

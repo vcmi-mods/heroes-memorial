@@ -5,7 +5,7 @@
 			"icon": "h6/abilities/ab_Death_Seal"
 		},
 		"creatureNature": false,
-		"description": "{Death Seal}\nHealing received -${val}%",
+		"description": "{Death Seal}\nReduces healing received by ${val}%.",
 		"valueDescriptions": {
 			"900001": "The Death Seal costs %s %d HP of healing."
 		}
@@ -15,7 +15,7 @@
 			"icon": "h6/abilities/ab_Aura_of_Putrescence"
 		},
 		"creatureNature": false,
-		"description": "{Putrescence}\nMaximum Hit Points -${val}%",
+		"description": "{Putrescence}\nReduces Maximum Hit Points by ${val}%.",
 		"valueDescriptions": {
 			"900001": "The Putrescence aura of %s eats at %d stacks.",
 			"900002": "%s spread Putrescence to %d stacks."
@@ -26,7 +26,7 @@
 			"icon": "h6/abilities/ab_Venomous_Touch"
 		},
 		"creatureNature": false,
-		"description": "{Poison}\nTakes ${val} Earth damage at the start of each round",
+		"description": "{Poison}\nTakes ${val} Earth damage at the start of each round.",
 		"valueDescriptions": {
 			"900001": "%s take %d damage over time; %d perish."
 		}
@@ -36,7 +36,7 @@
 			"icon": "h6/abilities/ab_Life_Drain"
 		},
 		"creatureNature": false,
-		"description": "{Vital Drain}\nThis round, half its damage to living units heals another undead stack",
+		"description": "{Vital Drain}\nThis round, half its damage to living units heals another undead stack.",
 		"valueDescriptions": {
 			"900001": "%s use Vital Drain: %s recover %d HP, %d revived."
 		}
@@ -46,7 +46,7 @@
 			"icon": "h6/abilities/ab_Out_of_time"
 		},
 		"creatureNature": false,
-		"description": "{Out of Time}\nThe next attack it takes this round has no effect"
+		"description": "{Out of Time}\nThe next attack it takes this round has no effect."
 	},
 	"H6_GAZE_H6C": {
 		"hidden": true,
