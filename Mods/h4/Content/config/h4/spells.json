@@ -266,7 +266,7 @@
 			"water": false
 		},
 		"level": 1,
-		"power": 0,
+		"power": 7,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -301,22 +301,22 @@
 			},
 			"none": {
 				"cost": 5,
-				"power": 1000,
+				"power": 7,
 				"description": "{Magic Fist (H4)}\n\nMagic damage: 7 + 7 × spell power"
 			},
 			"basic": {
 				"cost": 5,
-				"power": 1000,
+				"power": 7,
 				"description": "{Basic Magic Fist (H4)}\n\nMagic damage: 7 + 7 × spell power"
 			},
 			"advanced": {
 				"cost": 5,
-				"power": 1000,
+				"power": 14,
 				"description": "{Advanced Magic Fist (H4)}\n\nMagic damage: 14 + 7 × spell power"
 			},
 			"expert": {
 				"cost": 5,
-				"power": 1000,
+				"power": 21,
 				"description": "{Expert Magic Fist (H4)}\n\nMagic damage: 21 + 7 × spell power"
 			}
 		},
@@ -1853,7 +1853,7 @@
 			"darkSchool": true
 		},
 		"level": 2,
-		"power": 0,
+		"power": 5,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -1894,22 +1894,22 @@
 			},
 			"none": {
 				"cost": 8,
-				"power": 1000,
+				"power": 5,
 				"description": "{Life Drain (H4)}\n\nMagic damage: 5 + 5 × spell power, hitting all living enemies"
 			},
 			"basic": {
 				"cost": 8,
-				"power": 1000,
+				"power": 5,
 				"description": "{Basic Life Drain (H4)}\n\nMagic damage: 5 + 5 × spell power, hitting all living enemies"
 			},
 			"advanced": {
 				"cost": 8,
-				"power": 1000,
+				"power": 10,
 				"description": "{Advanced Life Drain (H4)}\n\nMagic damage: 10 + 5 × spell power, hitting all living enemies"
 			},
 			"expert": {
 				"cost": 8,
-				"power": 1000,
+				"power": 15,
 				"description": "{Expert Life Drain (H4)}\n\nMagic damage: 15 + 5 × spell power, hitting all living enemies"
 			}
 		},
@@ -3521,7 +3521,7 @@
 			"darkSchool": true
 		},
 		"level": 5,
-		"power": 0,
+		"power": 60,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -3562,22 +3562,22 @@
 			},
 			"none": {
 				"cost": 30,
-				"power": 1000,
+				"power": 100,
 				"description": "{Hand of Death (H4)}\n\nMagic damage: 100 + 60 × spell power; no effect on undead, elementals and mechanical units"
 			},
 			"basic": {
 				"cost": 30,
-				"power": 1000,
+				"power": 100,
 				"description": "{Basic Hand of Death (H4)}\n\nMagic damage: 100 + 60 × spell power; no effect on undead, elementals and mechanical units"
 			},
 			"advanced": {
 				"cost": 30,
-				"power": 1000,
+				"power": 200,
 				"description": "{Advanced Hand of Death (H4)}\n\nMagic damage: 200 + 60 × spell power; no effect on undead, elementals and mechanical units"
 			},
 			"expert": {
 				"cost": 30,
-				"power": 1000,
+				"power": 300,
 				"description": "{Expert Hand of Death (H4)}\n\nMagic damage: 300 + 60 × spell power; no effect on undead, elementals and mechanical units"
 			}
 		},
@@ -6407,7 +6407,7 @@
 			"water": false
 		},
 		"level": 1,
-		"power": 0,
+		"power": 7,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -6442,22 +6442,22 @@
 			},
 			"none": {
 				"cost": 5,
-				"power": 1000,
+				"power": 7,
 				"description": "{Burning Hands (H4)}\n\nMagic damage: 7 + 7 × spell power, hitting the target hex and the ring around it"
 			},
 			"basic": {
 				"cost": 5,
-				"power": 1000,
+				"power": 7,
 				"description": "{Basic Burning Hands (H4)}\n\nMagic damage: 7 + 7 × spell power, hitting the target hex and the ring around it"
 			},
 			"advanced": {
 				"cost": 5,
-				"power": 1000,
+				"power": 14,
 				"description": "{Advanced Burning Hands (H4)}\n\nMagic damage: 14 + 7 × spell power, hitting the target hex and the ring around it"
 			},
 			"expert": {
 				"cost": 5,
-				"power": 1000,
+				"power": 21,
 				"description": "{Expert Burning Hands (H4)}\n\nMagic damage: 21 + 7 × spell power, hitting the target hex and the ring around it"
 			}
 		},
@@ -6665,7 +6665,7 @@
 			"water": false
 		},
 		"level": 1,
-		"power": 0,
+		"power": 10,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -6700,22 +6700,22 @@
 			},
 			"none": {
 				"cost": 5,
-				"power": 1000,
+				"power": 10,
 				"description": "{Magic Arrow (H4)}\n\nMagic damage: 10 + 10 × spell power"
 			},
 			"basic": {
 				"cost": 5,
-				"power": 1000,
+				"power": 10,
 				"description": "{Basic Magic Arrow (H4)}\n\nMagic damage: 10 + 10 × spell power"
 			},
 			"advanced": {
 				"cost": 5,
-				"power": 1000,
+				"power": 20,
 				"description": "{Advanced Magic Arrow (H4)}\n\nMagic damage: 20 + 10 × spell power"
 			},
 			"expert": {
 				"cost": 5,
-				"power": 1000,
+				"power": 30,
 				"description": "{Expert Magic Arrow (H4)}\n\nMagic damage: 30 + 10 × spell power"
 			}
 		},
@@ -7031,7 +7031,7 @@
 			"water": false
 		},
 		"level": 2,
-		"power": 0,
+		"power": 25,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -7066,22 +7066,22 @@
 			},
 			"none": {
 				"cost": 8,
-				"power": 1000,
+				"power": 25,
 				"description": "{Fire Bolt (H4)}\n\nMagic damage: 25 + 25 × spell power"
 			},
 			"basic": {
 				"cost": 8,
-				"power": 1000,
+				"power": 25,
 				"description": "{Basic Fire Bolt (H4)}\n\nMagic damage: 25 + 25 × spell power"
 			},
 			"advanced": {
 				"cost": 8,
-				"power": 1000,
+				"power": 50,
 				"description": "{Advanced Fire Bolt (H4)}\n\nMagic damage: 50 + 25 × spell power"
 			},
 			"expert": {
 				"cost": 8,
-				"power": 1000,
+				"power": 75,
 				"description": "{Expert Fire Bolt (H4)}\n\nMagic damage: 75 + 25 × spell power"
 			}
 		},
@@ -7665,7 +7665,7 @@
 			"water": false
 		},
 		"level": 3,
-		"power": 0,
+		"power": 10,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -7700,22 +7700,22 @@
 			},
 			"none": {
 				"cost": 13,
-				"power": 1000,
+				"power": 10,
 				"description": "{Fire Ring (H4)}\n\nMagic damage: 10 + 10 × spell power, hitting the ring around the target (not the center)"
 			},
 			"basic": {
 				"cost": 13,
-				"power": 1000,
+				"power": 10,
 				"description": "{Basic Fire Ring (H4)}\n\nMagic damage: 10 + 10 × spell power, hitting the ring around the target (not the center)"
 			},
 			"advanced": {
 				"cost": 13,
-				"power": 1000,
+				"power": 20,
 				"description": "{Advanced Fire Ring (H4)}\n\nMagic damage: 20 + 10 × spell power, hitting the ring around the target (not the center)"
 			},
 			"expert": {
 				"cost": 13,
-				"power": 1000,
+				"power": 30,
 				"description": "{Expert Fire Ring (H4)}\n\nMagic damage: 30 + 10 × spell power, hitting the ring around the target (not the center)"
 			}
 		},
@@ -7745,7 +7745,7 @@
 			"water": false
 		},
 		"level": 3,
-		"power": 0,
+		"power": 10,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -7780,22 +7780,22 @@
 			},
 			"none": {
 				"cost": 13,
-				"power": 1000,
+				"power": 10,
 				"description": "{Fireball (H4)}\n\nMagic damage: 10 + 10 × spell power, hitting a 3x3 area"
 			},
 			"basic": {
 				"cost": 13,
-				"power": 1000,
+				"power": 10,
 				"description": "{Basic Fireball (H4)}\n\nMagic damage: 10 + 10 × spell power, hitting a 3x3 area"
 			},
 			"advanced": {
 				"cost": 13,
-				"power": 1000,
+				"power": 20,
 				"description": "{Advanced Fireball (H4)}\n\nMagic damage: 20 + 10 × spell power, hitting a 3x3 area"
 			},
 			"expert": {
 				"cost": 13,
-				"power": 1000,
+				"power": 30,
 				"description": "{Expert Fireball (H4)}\n\nMagic damage: 30 + 10 × spell power, hitting a 3x3 area"
 			}
 		},
@@ -7847,7 +7847,7 @@
 			"water": false
 		},
 		"level": 3,
-		"power": 0,
+		"power": 35,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -7882,22 +7882,22 @@
 			},
 			"none": {
 				"cost": 13,
-				"power": 1000,
+				"power": 35,
 				"description": "{Lightning (H4)}\n\nMagic damage: 35 + 35 × spell power"
 			},
 			"basic": {
 				"cost": 13,
-				"power": 1000,
+				"power": 35,
 				"description": "{Basic Lightning (H4)}\n\nMagic damage: 35 + 35 × spell power"
 			},
 			"advanced": {
 				"cost": 13,
-				"power": 1000,
+				"power": 70,
 				"description": "{Advanced Lightning (H4)}\n\nMagic damage: 70 + 35 × spell power"
 			},
 			"expert": {
 				"cost": 13,
-				"power": 1000,
+				"power": 105,
 				"description": "{Expert Lightning (H4)}\n\nMagic damage: 105 + 35 × spell power"
 			}
 		},
@@ -8213,7 +8213,7 @@
 			"water": false
 		},
 		"level": 4,
-		"power": 0,
+		"power": 54,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -8248,22 +8248,22 @@
 			},
 			"none": {
 				"cost": 20,
-				"power": 1000,
+				"power": 54,
 				"description": "{Implosion (H4)}\n\nMagic damage: 54 + 54 × spell power"
 			},
 			"basic": {
 				"cost": 20,
-				"power": 1000,
+				"power": 54,
 				"description": "{Basic Implosion (H4)}\n\nMagic damage: 54 + 54 × spell power"
 			},
 			"advanced": {
 				"cost": 20,
-				"power": 1000,
+				"power": 108,
 				"description": "{Advanced Implosion (H4)}\n\nMagic damage: 108 + 54 × spell power"
 			},
 			"expert": {
 				"cost": 20,
-				"power": 1000,
+				"power": 162,
 				"description": "{Expert Implosion (H4)}\n\nMagic damage: 162 + 54 × spell power"
 			}
 		},
@@ -8293,7 +8293,7 @@
 			"water": false
 		},
 		"level": 4,
-		"power": 0,
+		"power": 12,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -8328,22 +8328,22 @@
 			},
 			"none": {
 				"cost": 20,
-				"power": 1000,
+				"power": 12,
 				"description": "{Inferno (H4)}\n\nMagic damage: 12 + 12 × spell power, hitting a 5x5 area"
 			},
 			"basic": {
 				"cost": 20,
-				"power": 1000,
+				"power": 12,
 				"description": "{Basic Inferno (H4)}\n\nMagic damage: 12 + 12 × spell power, hitting a 5x5 area"
 			},
 			"advanced": {
 				"cost": 20,
-				"power": 1000,
+				"power": 24,
 				"description": "{Advanced Inferno (H4)}\n\nMagic damage: 24 + 12 × spell power, hitting a 5x5 area"
 			},
 			"expert": {
 				"cost": 20,
-				"power": 1000,
+				"power": 36,
 				"description": "{Expert Inferno (H4)}\n\nMagic damage: 36 + 12 × spell power, hitting a 5x5 area"
 			}
 		},
@@ -8631,7 +8631,7 @@
 			"water": false
 		},
 		"level": 5,
-		"power": 0,
+		"power": 28,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -8666,22 +8666,22 @@
 			},
 			"none": {
 				"cost": 30,
-				"power": 1000,
+				"power": 28,
 				"description": "{Armageddon (H4)}\n\nMagic damage: 28 + 28 × spell power, hitting every stack on the battlefield"
 			},
 			"basic": {
 				"cost": 30,
-				"power": 1000,
+				"power": 28,
 				"description": "{Basic Armageddon (H4)}\n\nMagic damage: 28 + 28 × spell power, hitting every stack on the battlefield"
 			},
 			"advanced": {
 				"cost": 30,
-				"power": 1000,
+				"power": 56,
 				"description": "{Advanced Armageddon (H4)}\n\nMagic damage: 56 + 28 × spell power, hitting every stack on the battlefield"
 			},
 			"expert": {
 				"cost": 30,
-				"power": 1000,
+				"power": 84,
 				"description": "{Expert Armageddon (H4)}\n\nMagic damage: 84 + 28 × spell power, hitting every stack on the battlefield"
 			}
 		},
@@ -8711,7 +8711,7 @@
 			"water": false
 		},
 		"level": 5,
-		"power": 0,
+		"power": 42,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -8748,22 +8748,22 @@
 			},
 			"none": {
 				"cost": 30,
-				"power": 1000,
+				"power": 42,
 				"description": "{Chain Lightning (H4)}\n\nMagic damage: 42 + 42 × spell power, jumping to the nearest stack with half damage each hop, 5 targets in all"
 			},
 			"basic": {
 				"cost": 30,
-				"power": 1000,
+				"power": 42,
 				"description": "{Basic Chain Lightning (H4)}\n\nMagic damage: 42 + 42 × spell power, jumping to the nearest stack with half damage each hop, 5 targets in all"
 			},
 			"advanced": {
 				"cost": 30,
-				"power": 1000,
+				"power": 84,
 				"description": "{Advanced Chain Lightning (H4)}\n\nMagic damage: 84 + 42 × spell power, jumping to the nearest stack with half damage each hop, 5 targets in all"
 			},
 			"expert": {
 				"cost": 30,
-				"power": 1000,
+				"power": 126,
 				"description": "{Expert Chain Lightning (H4)}\n\nMagic damage: 126 + 42 × spell power, jumping to the nearest stack with half damage each hop, 5 targets in all"
 			}
 		},
@@ -8825,7 +8825,7 @@
 			"water": false
 		},
 		"level": 5,
-		"power": 0,
+		"power": 77,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -8860,22 +8860,22 @@
 			},
 			"none": {
 				"cost": 30,
-				"power": 1000,
+				"power": 77,
 				"description": "{Disintegrate (H4)}\n\nMagic damage: 77 + 77 × spell power"
 			},
 			"basic": {
 				"cost": 30,
-				"power": 1000,
+				"power": 77,
 				"description": "{Basic Disintegrate (H4)}\n\nMagic damage: 77 + 77 × spell power"
 			},
 			"advanced": {
 				"cost": 30,
-				"power": 1000,
+				"power": 154,
 				"description": "{Advanced Disintegrate (H4)}\n\nMagic damage: 154 + 77 × spell power"
 			},
 			"expert": {
 				"cost": 30,
-				"power": 1000,
+				"power": 231,
 				"description": "{Expert Disintegrate (H4)}\n\nMagic damage: 231 + 77 × spell power"
 			}
 		},
@@ -9316,7 +9316,7 @@
 			"lightSchool": true
 		},
 		"level": 1,
-		"power": 0,
+		"power": 13,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -9354,22 +9354,22 @@
 			},
 			"none": {
 				"cost": 5,
-				"power": 1000,
+				"power": 15,
 				"description": "{Holy Word (H4)}\n\nMagic damage: 15 + 13 × spell power, undead only"
 			},
 			"basic": {
 				"cost": 5,
-				"power": 1000,
+				"power": 15,
 				"description": "{Basic Holy Word (H4)}\n\nMagic damage: 15 + 13 × spell power, undead only"
 			},
 			"advanced": {
 				"cost": 5,
-				"power": 1000,
+				"power": 30,
 				"description": "{Advanced Holy Word (H4)}\n\nMagic damage: 30 + 13 × spell power, undead only"
 			},
 			"expert": {
 				"cost": 5,
-				"power": 1000,
+				"power": 45,
 				"description": "{Expert Holy Word (H4)}\n\nMagic damage: 45 + 13 × spell power, undead only"
 			}
 		},
@@ -10384,7 +10384,7 @@
 			"lightSchool": true
 		},
 		"level": 3,
-		"power": 0,
+		"power": 11,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -10422,22 +10422,22 @@
 			},
 			"none": {
 				"cost": 13,
-				"power": 1000,
+				"power": 11,
 				"description": "{Divine Retribution (H4)}\n\nMagic damage: 11 + 11 × spell power, hitting every enemy undead stack"
 			},
 			"basic": {
 				"cost": 13,
-				"power": 1000,
+				"power": 11,
 				"description": "{Basic Divine Retribution (H4)}\n\nMagic damage: 11 + 11 × spell power, hitting every enemy undead stack"
 			},
 			"advanced": {
 				"cost": 13,
-				"power": 1000,
+				"power": 22,
 				"description": "{Advanced Divine Retribution (H4)}\n\nMagic damage: 22 + 11 × spell power, hitting every enemy undead stack"
 			},
 			"expert": {
 				"cost": 13,
-				"power": 1000,
+				"power": 33,
 				"description": "{Expert Divine Retribution (H4)}\n\nMagic damage: 33 + 11 × spell power, hitting every enemy undead stack"
 			}
 		},
@@ -11801,7 +11801,7 @@
 			"water": true
 		},
 		"level": 2,
-		"power": 0,
+		"power": 20,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -11836,22 +11836,22 @@
 			},
 			"none": {
 				"cost": 8,
-				"power": 1000,
+				"power": 20,
 				"description": "{Ice Bolt (H4)}\n\nMagic damage: 20 + 20 × spell power"
 			},
 			"basic": {
 				"cost": 8,
-				"power": 1000,
+				"power": 20,
 				"description": "{Basic Ice Bolt (H4)}\n\nMagic damage: 20 + 20 × spell power"
 			},
 			"advanced": {
 				"cost": 8,
-				"power": 1000,
+				"power": 40,
 				"description": "{Advanced Ice Bolt (H4)}\n\nMagic damage: 40 + 20 × spell power"
 			},
 			"expert": {
 				"cost": 8,
-				"power": 1000,
+				"power": 60,
 				"description": "{Expert Ice Bolt (H4)}\n\nMagic damage: 60 + 20 × spell power"
 			}
 		},

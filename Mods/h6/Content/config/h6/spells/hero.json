@@ -69,22 +69,22 @@
 			},
 			"none": {
 				"cost": 6,
-				"power": 1000,
+				"power": 0,
 				"description": "{Ice Bolt (H6)}\n\nWater damage: 45 + 16×Spell Power\nThe target is Frozen\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"basic": {
 				"cost": 6,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Ice Bolt (H6)}\n\nWater damage: 45 + 16×Spell Power\nThe target is Frozen\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"advanced": {
 				"cost": 6,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Ice Bolt (H6)}\n\nWater damage: 52 + 18×Spell Power\nThe target is Frozen\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"expert": {
 				"cost": 6,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Ice Bolt (H6)}\n\nWater damage: 60 + 21×Spell Power\nThe target is Frozen\nCooldown: cannot be cast again for 3 rounds after casting."
 			}
 		}
@@ -551,22 +551,22 @@
 			},
 			"none": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Blizzard (H6)}\n\nSummons a blizzard on the target hex and two rings around it for 3 rounds\nAt the start of each round, every enemy stack in the area takes 112 + 11×Spell Power Water damage and is Chilled\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"basic": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Blizzard (H6)}\n\nSummons a blizzard on the target hex and two rings around it for 3 rounds\nAt the start of each round, every enemy stack in the area takes 112 + 11×Spell Power Water damage and is Chilled\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"advanced": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Blizzard (H6)}\n\nSummons a blizzard on the target hex and two rings around it for 3 rounds\nAt the start of each round, every enemy stack in the area takes 137 + 14×Spell Power Water damage and is Chilled\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"expert": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Blizzard (H6)}\n\nSummons a blizzard on the target hex and two rings around it for 3 rounds\nAt the start of each round, every enemy stack in the area takes 158 + 16×Spell Power Water damage and is Chilled\nCooldown: cannot be cast again for 3 rounds after casting."
 			}
 		}
@@ -992,22 +992,22 @@
 			},
 			"none": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Ring of Winter (H6)}\n\nWater damage: 175 + 18×Spell Power\nHits only the ring around the target hex, not the center\nStacks hit are Chilled\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"basic": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Ring of Winter (H6)}\n\nWater damage: 175 + 18×Spell Power\nHits only the ring around the target hex, not the center\nStacks hit are Chilled\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"advanced": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Ring of Winter (H6)}\n\nWater damage: 200 + 20×Spell Power\nHits only the ring around the target hex, not the center\nStacks hit are Chilled\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"expert": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Ring of Winter (H6)}\n\nWater damage: 225 + 23×Spell Power\nHits only the ring around the target hex, not the center\nStacks hit are Chilled\nCooldown: cannot be cast again for 3 rounds after casting."
 			}
 		}
@@ -1343,22 +1343,22 @@
 			},
 			"none": {
 				"cost": 6,
-				"power": 1000,
+				"power": 0,
 				"description": "{Fire Bolt (H6)}\n\nFire damage: 60 + 20×Spell Power\nCooldown: cannot be cast again for 2 rounds after casting."
 			},
 			"basic": {
 				"cost": 6,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Fire Bolt (H6)}\n\nFire damage: 60 + 20×Spell Power\nCooldown: cannot be cast again for 2 rounds after casting."
 			},
 			"advanced": {
 				"cost": 6,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Fire Bolt (H6)}\n\nFire damage: 70 + 24×Spell Power\nCooldown: cannot be cast again for 2 rounds after casting."
 			},
 			"expert": {
 				"cost": 6,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Fire Bolt (H6)}\n\nFire damage: 80 + 28×Spell Power\nCooldown: cannot be cast again for 2 rounds after casting."
 			}
 		}
@@ -1544,22 +1544,22 @@
 			},
 			"none": {
 				"cost": 16,
-				"power": 1000,
+				"power": 0,
 				"description": "{Fireball (H6)}\n\nFire damage: 184 + 18×Spell Power\nArea: target hex and one ring around it\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"basic": {
 				"cost": 16,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Fireball (H6)}\n\nFire damage: 184 + 18×Spell Power\nArea: target hex and one ring around it\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"advanced": {
 				"cost": 16,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Fireball (H6)}\n\nFire damage: 211 + 21×Spell Power\nArea: target hex and one ring around it\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"expert": {
 				"cost": 16,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Fireball (H6)}\n\nFire damage: 243 + 24×Spell Power\nArea: target hex and one ring around it\nCooldown: cannot be cast again for 3 rounds after casting."
 			}
 		}
@@ -1979,22 +1979,22 @@
 			},
 			"none": {
 				"cost": 26,
-				"power": 1000,
+				"power": 0,
 				"description": "{Firestorm (H6)}\n\nFire damage: 155 + 15×Spell Power\nHits friend and foe alike: your own troops in the area are hurt too\nArea: target hex and two rings around it\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"basic": {
 				"cost": 26,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Firestorm (H6)}\n\nFire damage: 155 + 15×Spell Power\nHits friend and foe alike: your own troops in the area are hurt too\nArea: target hex and two rings around it\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"advanced": {
 				"cost": 26,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Firestorm (H6)}\n\nFire damage: 178 + 18×Spell Power\nHits friend and foe alike: your own troops in the area are hurt too\nArea: target hex and two rings around it\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"expert": {
 				"cost": 26,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Firestorm (H6)}\n\nFire damage: 205 + 20×Spell Power\nHits friend and foe alike: your own troops in the area are hurt too\nArea: target hex and two rings around it\nCooldown: cannot be cast again for 3 rounds after casting."
 			}
 		}
@@ -3008,22 +3008,22 @@
 			},
 			"none": {
 				"cost": 22,
-				"power": 1000,
+				"power": 0,
 				"description": "{Implosion (H6)}\n\nEarth damage: 291 + 29×Spell Power\nThis damage cannot be healed, and units it kills cannot be resurrected\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"basic": {
 				"cost": 22,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Implosion (H6)}\n\nEarth damage: 291 + 29×Spell Power\nThis damage cannot be healed, and units it kills cannot be resurrected\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"advanced": {
 				"cost": 22,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Implosion (H6)}\n\nEarth damage: 333 + 33×Spell Power\nThis damage cannot be healed, and units it kills cannot be resurrected\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"expert": {
 				"cost": 22,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Implosion (H6)}\n\nEarth damage: 384 + 38×Spell Power\nThis damage cannot be healed, and units it kills cannot be resurrected\nCooldown: cannot be cast again for 3 rounds."
 			}
 		}
@@ -3113,22 +3113,22 @@
 			},
 			"none": {
 				"cost": 22,
-				"power": 1000,
+				"power": 0,
 				"description": "{Acid Cloud (H6)}\n\nSummons a toxic cloud on the target hex and one ring around it, lasting until the end of battle\nAt the start of each round, every stack in the cloud (friend or foe) takes 110 + 11×Spell Power Earth damage\nCooldown: cannot be cast again for 2 rounds after casting."
 			},
 			"basic": {
 				"cost": 22,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Acid Cloud (H6)}\n\nSummons a toxic cloud on the target hex and one ring around it, lasting until the end of battle\nAt the start of each round, every stack in the cloud (friend or foe) takes 110 + 11×Spell Power Earth damage\nCooldown: cannot be cast again for 2 rounds after casting."
 			},
 			"advanced": {
 				"cost": 22,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Acid Cloud (H6)}\n\nSummons a toxic cloud on the target hex and one ring around it, lasting until the end of battle\nAt the start of each round, every stack in the cloud (friend or foe) takes 125 + 13×Spell Power Earth damage\nCooldown: cannot be cast again for 2 rounds after casting."
 			},
 			"expert": {
 				"cost": 22,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Acid Cloud (H6)}\n\nSummons a toxic cloud on the target hex and one ring around it, lasting until the end of battle\nAt the start of each round, every stack in the cloud (friend or foe) takes 145 + 14×Spell Power Earth damage\nCooldown: cannot be cast again for 2 rounds after casting."
 			}
 		}
@@ -4076,22 +4076,22 @@
 			},
 			"none": {
 				"cost": 12,
-				"power": 1000,
+				"power": 0,
 				"description": "{Lightning Bolt (H6)}\n\nAir damage: 222 + 22×Spell Power\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"basic": {
 				"cost": 12,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Lightning Bolt (H6)}\n\nAir damage: 222 + 22×Spell Power\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"advanced": {
 				"cost": 12,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Lightning Bolt (H6)}\n\nAir damage: 256 + 26×Spell Power\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"expert": {
 				"cost": 12,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Lightning Bolt (H6)}\n\nAir damage: 294 + 29×Spell Power\nCooldown: cannot be cast again for 3 rounds."
 			}
 		}
@@ -4247,22 +4247,22 @@
 			},
 			"none": {
 				"cost": 26,
-				"power": 1000,
+				"power": 0,
 				"description": "{Chain Lightning (H6)}\n\nAir damage: 187 + 19×Spell Power\nThe lightning jumps to the nearest other stack (friend or foe), up to 4 targets, 15% less damage per jump\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"basic": {
 				"cost": 26,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Chain Lightning (H6)}\n\nAir damage: 187 + 19×Spell Power\nThe lightning jumps to the nearest other stack (friend or foe), up to 4 targets, 15% less damage per jump\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"advanced": {
 				"cost": 26,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Chain Lightning (H6)}\n\nAir damage: 215 + 22×Spell Power\nThe lightning jumps to the nearest other stack (friend or foe), up to 4 targets, 15% less damage per jump\nCooldown: cannot be cast again for 3 rounds after casting."
 			},
 			"expert": {
 				"cost": 26,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Chain Lightning (H6)}\n\nAir damage: 247 + 25×Spell Power\nThe lightning jumps to the nearest other stack (friend or foe), up to 4 targets, 15% less damage per jump\nCooldown: cannot be cast again for 3 rounds after casting."
 			}
 		}
@@ -4825,22 +4825,22 @@
 			},
 			"none": {
 				"cost": 12,
-				"power": 1000,
+				"power": 0,
 				"description": "{Sunburst (H6)}\n\nPlaces a star on the target hex that fires beams in 8 directions to the edge of the battlefield\nEvery enemy unit on a beam takes 61 + 6×Spell Power Light damage\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"basic": {
 				"cost": 12,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Sunburst (H6)}\n\nPlaces a star on the target hex that fires beams in 8 directions to the edge of the battlefield\nEvery enemy unit on a beam takes 61 + 6×Spell Power Light damage\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"advanced": {
 				"cost": 12,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Sunburst (H6)}\n\nPlaces a star on the target hex that fires beams in 8 directions to the edge of the battlefield\nEvery enemy unit on a beam takes 70 + 7×Spell Power Light damage\nCooldown: cannot be cast again for 3 rounds."
 			},
 			"expert": {
 				"cost": 12,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Sunburst (H6)}\n\nPlaces a star on the target hex that fires beams in 8 directions to the edge of the battlefield\nEvery enemy unit on a beam takes 80 + 8×Spell Power Light damage\nCooldown: cannot be cast again for 3 rounds."
 			}
 		}
@@ -7101,22 +7101,22 @@
 			},
 			"none": {
 				"cost": 28,
-				"power": 1000,
+				"power": 0,
 				"description": "{Word of Light (H6)}\n\nAll enemy Undead, Demons and Orcs share 250 + 25×Spell Power Light damage\nAll living allied units share 125 + 13×Spell Power healing (no resurrection)\nCan be cast only once per battle."
 			},
 			"basic": {
 				"cost": 28,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Word of Light (H6)}\n\nAll enemy Undead, Demons and Orcs share 250 + 25×Spell Power Light damage\nAll living allied units share 125 + 13×Spell Power healing (no resurrection)\nCan be cast only once per battle."
 			},
 			"advanced": {
 				"cost": 28,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Word of Light (H6)}\n\nAll enemy Undead, Demons and Orcs share 288 + 29×Spell Power Light damage\nAll living allied units share 144 + 14×Spell Power healing (no resurrection)\nCan be cast only once per battle."
 			},
 			"expert": {
 				"cost": 28,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Word of Light (H6)}\n\nAll enemy Undead, Demons and Orcs share 331 + 33×Spell Power Light damage\nAll living allied units share 166 + 17×Spell Power healing (no resurrection)\nCan be cast only once per battle."
 			}
 		}
@@ -7266,22 +7266,22 @@
 			},
 			"none": {
 				"cost": 22,
-				"power": 1000,
+				"power": 0,
 				"description": "{Inferno (H6)}\n\nThe target enemy takes 156 + 16×Spell Power Fire damage, then it jumps to the nearest other enemy within two hexes for the same damage\nCan be cast only once per battle."
 			},
 			"basic": {
 				"cost": 22,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Inferno (H6)}\n\nThe target enemy takes 156 + 16×Spell Power Fire damage, then it jumps to the nearest other enemy within two hexes for the same damage\nCan be cast only once per battle."
 			},
 			"advanced": {
 				"cost": 22,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Inferno (H6)}\n\nThe target enemy takes 179 + 18×Spell Power Fire damage, then it jumps to the nearest other enemy within two hexes for the same damage\nCan be cast only once per battle."
 			},
 			"expert": {
 				"cost": 22,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Inferno (H6)}\n\nThe target enemy takes 206 + 21×Spell Power Fire damage, then it jumps to the nearest other enemy within two hexes for the same damage\nCan be cast only once per battle."
 			}
 		}
@@ -7363,22 +7363,22 @@
 			},
 			"none": {
 				"cost": 32,
-				"power": 1000,
+				"power": 0,
 				"description": "{Armageddon (H6)}\n\nAll non-demon stacks on the battlefield (friend or foe) take 139 + 14×Spell Power Fire damage\nWhen cast by the attacker in a siege, each wall section, the gate and each arrow tower take 2 damage\nCan be cast only once per battle."
 			},
 			"basic": {
 				"cost": 32,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Armageddon (H6)}\n\nAll non-demon stacks on the battlefield (friend or foe) take 139 + 14×Spell Power Fire damage\nWhen cast by the attacker in a siege, each wall section, the gate and each arrow tower take 2 damage\nCan be cast only once per battle."
 			},
 			"advanced": {
 				"cost": 32,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Armageddon (H6)}\n\nAll non-demon stacks on the battlefield (friend or foe) take 160 + 16×Spell Power Fire damage\nWhen cast by the attacker in a siege, each wall section, the gate and each arrow tower take 2 damage\nCan be cast only once per battle."
 			},
 			"expert": {
 				"cost": 32,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Armageddon (H6)}\n\nAll non-demon stacks on the battlefield (friend or foe) take 184 + 18×Spell Power Fire damage\nWhen cast by the attacker in a siege, each wall section, the gate and each arrow tower take 2 damage\nCan be cast only once per battle."
 			}
 		}
@@ -7478,7 +7478,7 @@
 			"darkSchool": true
 		},
 		"level": 5,
-		"power": 0,
+		"power": 33,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -7533,22 +7533,22 @@
 			},
 			"none": {
 				"cost": 28,
-				"power": 1000,
+				"power": 331,
 				"description": "{Nether Curse (H6)}\n\nAll living units on the battlefield (friend and foe) share 331 + 33×Spell Power Dark damage\nHalf of the actual damage is shared among all Undead units on the battlefield as healing (no resurrection)\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			},
 			"basic": {
 				"cost": 28,
-				"power": 1000,
+				"power": 331,
 				"description": "{Basic Nether Curse (H6)}\n\nAll living units on the battlefield (friend and foe) share 331 + 33×Spell Power Dark damage\nHalf of the actual damage is shared among all Undead units on the battlefield as healing (no resurrection)\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			},
 			"advanced": {
 				"cost": 28,
-				"power": 1000,
+				"power": 331,
 				"description": "{Advanced Nether Curse (H6)}\n\nAll living units on the battlefield (friend and foe) share 331 + 33×Spell Power Dark damage\nHalf of the actual damage is shared among all Undead units on the battlefield as healing (no resurrection)\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			},
 			"expert": {
 				"cost": 28,
-				"power": 1000,
+				"power": 331,
 				"description": "{Expert Nether Curse (H6)}\n\nAll living units on the battlefield (friend and foe) share 331 + 33×Spell Power Dark damage\nHalf of the actual damage is shared among all Undead units on the battlefield as healing (no resurrection)\nCan be cast only once per battle.\nMagic school skill does not change this spell."
 			}
 		}
@@ -7984,22 +7984,22 @@
 			},
 			"none": {
 				"cost": 32,
-				"power": 1000,
+				"power": 0,
 				"description": "{Sky Wrath (H6)}\n\nA hurricane sweeps the enemy deployment zone (the two outermost columns on the enemy side): all units there take 80 + 8×Spell Power Air damage and are Dazed for 1 round\nCan be cast only once per battle."
 			},
 			"basic": {
 				"cost": 32,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Sky Wrath (H6)}\n\nA hurricane sweeps the enemy deployment zone (the two outermost columns on the enemy side): all units there take 80 + 8×Spell Power Air damage and are Dazed for 1 round\nCan be cast only once per battle."
 			},
 			"advanced": {
 				"cost": 32,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Sky Wrath (H6)}\n\nA hurricane sweeps the enemy deployment zone (the two outermost columns on the enemy side): all units there take 100 + 10×Spell Power Air damage and are Dazed for 1 round\nCan be cast only once per battle."
 			},
 			"expert": {
 				"cost": 32,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Sky Wrath (H6)}\n\nA hurricane sweeps the enemy deployment zone (the two outermost columns on the enemy side): all units there take 124 + 12×Spell Power Air damage and are Dazed for 1 round\nCan be cast only once per battle."
 			}
 		}
@@ -8270,22 +8270,22 @@
 			},
 			"none": {
 				"cost": 18,
-				"power": 1000,
+				"power": 0,
 				"description": "{Shadow Implosion (H6)}\n\nThe target enemy instantly takes 250% of the total remaining damage-over-time effects on it (Dark), then those effects are removed\nCounted effects: Agony (H6), Mass Agony (H6), and poison and burning from H6 creatures\nCooldown: cannot be cast again for 4 rounds."
 			},
 			"basic": {
 				"cost": 18,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Shadow Implosion (H6)}\n\nThe target enemy instantly takes 250% of the total remaining damage-over-time effects on it (Dark), then those effects are removed\nCounted effects: Agony (H6), Mass Agony (H6), and poison and burning from H6 creatures\nCooldown: cannot be cast again for 4 rounds."
 			},
 			"advanced": {
 				"cost": 18,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Shadow Implosion (H6)}\n\nThe target enemy instantly takes 260% of the total remaining damage-over-time effects on it (Dark), then those effects are removed\nCounted effects: Agony (H6), Mass Agony (H6), and poison and burning from H6 creatures\nCooldown: cannot be cast again for 4 rounds."
 			},
 			"expert": {
 				"cost": 18,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Shadow Implosion (H6)}\n\nThe target enemy instantly takes 270% of the total remaining damage-over-time effects on it (Dark), then those effects are removed\nCounted effects: Agony (H6), Mass Agony (H6), and poison and burning from H6 creatures\nCooldown: cannot be cast again for 4 rounds."
 			}
 		}
