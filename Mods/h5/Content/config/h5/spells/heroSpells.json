@@ -10,7 +10,7 @@
 			"water": false
 		},
 		"level": 1,
-		"power": 0,
+		"power": 8,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -89,22 +89,22 @@
 			},
 			"none": {
 				"cost": 4,
-				"power": 1000,
+				"power": 48,
 				"description": "{Magic Arrow (H5)}\n\nFires several magic missiles, dealing non-physical damage to the selected enemy creature.\n\nSpell damage: 48 + 8 x Spell Power"
 			},
 			"basic": {
 				"cost": 4,
-				"power": 1000,
+				"power": 56,
 				"description": "{Basic Magic Arrow (H5)}\n\nFires several magic missiles, dealing non-physical damage to the selected enemy creature.\n\nSpell damage: 56 + 8 x Spell Power"
 			},
 			"advanced": {
 				"cost": 4,
-				"power": 1000,
+				"power": 64,
 				"description": "{Advanced Magic Arrow (H5)}\n\nFires several magic missiles, dealing non-physical damage to the selected enemy creature.\n\nSpell damage: 64 + 8 x Spell Power"
 			},
 			"expert": {
 				"cost": 4,
-				"power": 1000,
+				"power": 72,
 				"description": "{Expert Magic Arrow (H5)}\n\nFires several magic missiles, dealing non-physical damage to the selected enemy creature.\n\nSpell damage: 72 + 8 x Spell Power"
 			}
 		}
@@ -171,22 +171,22 @@
 			},
 			"none": {
 				"cost": 5,
-				"power": 1000,
+				"power": 0,
 				"description": "{Fist of Wrath (H5)}\n\nSummons a magic fist that deals non-elemental physical damage to the selected enemy creature. This spell breaks through other magic immunities and protections.\n\nSpell damage: 20 + 4 x Spell Power"
 			},
 			"basic": {
 				"cost": 5,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Fist of Wrath (H5)}\n\nSummons a magic fist that deals non-elemental physical damage to the selected enemy creature. This spell breaks through other magic immunities and protections.\n\nSpell damage: 30 + 6 x Spell Power"
 			},
 			"advanced": {
 				"cost": 5,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Fist of Wrath (H5)}\n\nSummons a magic fist that deals non-elemental physical damage to the selected enemy creature. This spell breaks through other magic immunities and protections.\n\nSpell damage: 40 + 8 x Spell Power"
 			},
 			"expert": {
 				"cost": 5,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Fist of Wrath (H5)}\n\nSummons a magic fist that deals non-elemental physical damage to the selected enemy creature. This spell breaks through other magic immunities and protections.\n\nSpell damage: 50 + 10 x Spell Power"
 			}
 		}
@@ -254,22 +254,22 @@
 			},
 			"none": {
 				"cost": 5,
-				"power": 1000,
+				"power": 0,
 				"description": "{Lightning Bolt (H5)}\n\nDeals lightning damage to the selected enemy.\n\nSpell damage: 11 + 11 x Spell Power"
 			},
 			"basic": {
 				"cost": 5,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Lightning Bolt (H5)}\n\nDeals lightning damage to the selected enemy.\n\nSpell damage: 14 + 14 x Spell Power"
 			},
 			"advanced": {
 				"cost": 5,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Lightning Bolt (H5)}\n\nDeals lightning damage to the selected enemy.\n\nSpell damage: 17 + 17 x Spell Power"
 			},
 			"expert": {
 				"cost": 5,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Lightning Bolt (H5)}\n\nDeals lightning damage to the selected enemy.\n\nSpell damage: 20 + 20 x Spell Power"
 			}
 		}
@@ -285,7 +285,7 @@
 			"water": true
 		},
 		"level": 2,
-		"power": 0,
+		"power": 12,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -337,22 +337,22 @@
 			},
 			"none": {
 				"cost": 6,
-				"power": 1000,
+				"power": 60,
 				"description": "{Ice Bolt (H5)}\n\nDeals cold damage to the selected enemy.\n\nSpell damage: 60 + 12 x Spell Power"
 			},
 			"basic": {
 				"cost": 6,
-				"power": 1000,
+				"power": 72,
 				"description": "{Basic Ice Bolt (H5)}\n\nDeals cold damage to the selected enemy.\n\nSpell damage: 72 + 12 x Spell Power"
 			},
 			"advanced": {
 				"cost": 6,
-				"power": 1000,
+				"power": 84,
 				"description": "{Advanced Ice Bolt (H5)}\n\nDeals cold damage to the selected enemy.\n\nSpell damage: 84 + 12 x Spell Power"
 			},
 			"expert": {
 				"cost": 6,
-				"power": 1000,
+				"power": 96,
 				"description": "{Expert Ice Bolt (H5)}\n\nDeals cold damage to the selected enemy.\n\nSpell damage: 96 + 12 x Spell Power"
 			}
 		}
@@ -447,22 +447,22 @@
 			},
 			"none": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Fireball (H5)}\n\nDeals Fire damage to all units in the target area.\n\nSpell damage: 11 + 11 x Spell Power"
 			},
 			"basic": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Fireball (H5)}\n\nDeals Fire damage to all units in the target area.\n\nSpell damage: 14 + 14 x Spell Power"
 			},
 			"advanced": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Fireball (H5)}\n\nDeals Fire damage to all units in the target area.\n\nSpell damage: 17 + 17 x Spell Power"
 			},
 			"expert": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Fireball (H5)}\n\nDeals Fire damage to all units in the target area.\n\nSpell damage: 20 + 20 x Spell Power"
 			}
 		}
@@ -478,7 +478,7 @@
 			"water": true
 		},
 		"level": 3,
-		"power": 0,
+		"power": 12,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -527,22 +527,22 @@
 			},
 			"none": {
 				"cost": 9,
-				"power": 1000,
+				"power": 60,
 				"description": "{Circle of Winter (H5)}\n\nDeals cold damage to all units surrounding the target point.\n\nSpell damage: 60 + 12 x Spell Power"
 			},
 			"basic": {
 				"cost": 9,
-				"power": 1000,
+				"power": 72,
 				"description": "{Basic Circle of Winter (H5)}\n\nDeals cold damage to all units surrounding the target point.\n\nSpell damage: 72 + 12 x Spell Power"
 			},
 			"advanced": {
 				"cost": 9,
-				"power": 1000,
+				"power": 84,
 				"description": "{Advanced Circle of Winter (H5)}\n\nDeals cold damage to all units surrounding the target point.\n\nSpell damage: 84 + 12 x Spell Power"
 			},
 			"expert": {
 				"cost": 9,
-				"power": 1000,
+				"power": 96,
 				"description": "{Expert Circle of Winter (H5)}\n\nDeals cold damage to all units surrounding the target point.\n\nSpell damage: 96 + 12 x Spell Power"
 			}
 		}
@@ -647,22 +647,22 @@
 			},
 			"none": {
 				"cost": 16,
-				"power": 1000,
+				"power": 0,
 				"description": "{Chain Lightning (H5)}\n\nDeals heavy lightning damage to the target creature and several nearby creatures (up to 4 units). Starting from the first creature, each next creature in the chain takes half the damage of the previous one (this spell may harm friendly creatures).\n\nSpell damage: 10 + 10 x Spell Power"
 			},
 			"basic": {
 				"cost": 16,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Chain Lightning (H5)}\n\nDeals heavy lightning damage to the target creature and several nearby creatures (up to 4 units). Starting from the first creature, each next creature in the chain takes half the damage of the previous one (this spell may harm friendly creatures).\n\nSpell damage: 15 + 15 x Spell Power"
 			},
 			"advanced": {
 				"cost": 16,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Chain Lightning (H5)}\n\nDeals heavy lightning damage to the target creature and several nearby creatures (up to 4 units). Starting from the first creature, each next creature in the chain takes half the damage of the previous one (this spell may harm friendly creatures).\n\nSpell damage: 20 + 20 x Spell Power"
 			},
 			"expert": {
 				"cost": 16,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Chain Lightning (H5)}\n\nDeals heavy lightning damage to the target creature and several nearby creatures (up to 4 units). Starting from the first creature, each next creature in the chain takes half the damage of the previous one (this spell may harm friendly creatures).\n\nSpell damage: 25 + 25 x Spell Power"
 			}
 		}
@@ -727,22 +727,22 @@
 			},
 			"none": {
 				"cost": 19,
-				"power": 1000,
+				"power": 0,
 				"description": "{Meteor Shower (H5)}\n\nDeals heavy Earth damage to all creatures in the target area.\n\nSpell damage: 9 + 9 x Spell Power"
 			},
 			"basic": {
 				"cost": 19,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Meteor Shower (H5)}\n\nDeals heavy Earth damage to all creatures in the target area.\n\nSpell damage: 12 + 12 x Spell Power"
 			},
 			"advanced": {
 				"cost": 19,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Meteor Shower (H5)}\n\nDeals heavy Earth damage to all creatures in the target area.\n\nSpell damage: 15 + 15 x Spell Power"
 			},
 			"expert": {
 				"cost": 19,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Meteor Shower (H5)}\n\nDeals heavy Earth damage to all creatures in the target area.\n\nSpell damage: 20 + 20 x Spell Power"
 			}
 		}
@@ -810,22 +810,22 @@
 			},
 			"none": {
 				"cost": 18,
-				"power": 1000,
+				"power": 0,
 				"description": "{Implosion (H5)}\n\nDeals Earth damage to a single enemy target.\n\nSpell damage: 12 + 12 x Spell Power"
 			},
 			"basic": {
 				"cost": 18,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Implosion (H5)}\n\nDeals Earth damage to a single enemy target.\n\nSpell damage: 17 + 17 x Spell Power"
 			},
 			"advanced": {
 				"cost": 18,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Implosion (H5)}\n\nDeals Earth damage to a single enemy target.\n\nSpell damage: 20 + 20 x Spell Power"
 			},
 			"expert": {
 				"cost": 18,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Implosion (H5)}\n\nDeals Earth damage to a single enemy target.\n\nSpell damage: 40 + 40 x Spell Power"
 			}
 		}
@@ -896,22 +896,22 @@
 			},
 			"none": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Armageddon (H5)}\n\nDeals heavy damage to all creatures and war machines on the battlefield.\n\nSpell damage: 9 + 9 x Spell Power"
 			},
 			"basic": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Armageddon (H5)}\n\nDeals heavy damage to all creatures and war machines on the battlefield.\n\nSpell damage: 12 + 12 x Spell Power"
 			},
 			"advanced": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Armageddon (H5)}\n\nDeals heavy damage to all creatures and war machines on the battlefield.\n\nSpell damage: 15 + 15 x Spell Power"
 			},
 			"expert": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Armageddon (H5)}\n\nDeals heavy damage to all creatures and war machines on the battlefield.\n\nSpell damage: 30 + 30 x Spell Power"
 			}
 		}
@@ -2102,22 +2102,22 @@
 			},
 			"none": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Unholy Word (H5)}\n\nDeals unholy damage to all creatures on the battlefield except undead and infernal ones.\n\nSpell damage: 8 + 2 x Spell Power"
 			},
 			"basic": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Unholy Word (H5)}\n\nDeals unholy damage to all creatures on the battlefield except undead and infernal ones.\n\nSpell damage: 12 + 3 x Spell Power"
 			},
 			"advanced": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Unholy Word (H5)}\n\nDeals unholy damage to all creatures on the battlefield except undead and infernal ones.\n\nSpell damage: 30 + 6 x Spell Power"
 			},
 			"expert": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Unholy Word (H5)}\n\nDeals unholy damage to all creatures on the battlefield except undead and infernal ones.\n\nSpell damage: 144 + 12 x Spell Power"
 			}
 		}
@@ -3155,22 +3155,22 @@
 			},
 			"none": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Word of Light (H5)}\n\nDeals holy damage to all undead and infernal creatures on the battlefield. Note: orc units are also affected because of their demon blood.\n\nSpell damage: 8 + 2 x Spell Power"
 			},
 			"basic": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Word of Light (H5)}\n\nDeals holy damage to all undead and infernal creatures on the battlefield. Note: orc units are also affected because of their demon blood.\n\nSpell damage: 12 + 3 x Spell Power"
 			},
 			"advanced": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Word of Light (H5)}\n\nDeals holy damage to all undead and infernal creatures on the battlefield. Note: orc units are also affected because of their demon blood.\n\nSpell damage: 30 + 6 x Spell Power"
 			},
 			"expert": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Word of Light (H5)}\n\nDeals holy damage to all undead and infernal creatures on the battlefield. Note: orc units are also affected because of their demon blood.\n\nSpell damage: 144 + 12 x Spell Power"
 			}
 		}
@@ -3235,7 +3235,7 @@
 			},
 			"none": {
 				"cost": 8,
-				"power": 1000,
+				"power": 0,
 				"battleEffects": {
 					"obstacle": {
 						"patchCount": 2
@@ -3245,7 +3245,7 @@
 			},
 			"basic": {
 				"cost": 8,
-				"power": 1000,
+				"power": 0,
 				"battleEffects": {
 					"obstacle": {
 						"patchCount": 4
@@ -3255,7 +3255,7 @@
 			},
 			"advanced": {
 				"cost": 8,
-				"power": 1000,
+				"power": 0,
 				"battleEffects": {
 					"obstacle": {
 						"patchCount": 6
@@ -3265,7 +3265,7 @@
 			},
 			"expert": {
 				"cost": 8,
-				"power": 1000,
+				"power": 0,
 				"battleEffects": {
 					"obstacle": {
 						"patchCount": 8
@@ -3381,22 +3381,22 @@
 			},
 			"none": {
 				"cost": 5,
-				"power": 1000,
+				"power": 0,
 				"description": "{Wasp Swarm (H5)}\n\nSummons a swarm of insects to damage the selected enemy creature (no effect on undead, elemental and mechanical units).\n\nSpell damage: 10 + 2 x Spell Power; target Speed -0% for 1 round"
 			},
 			"basic": {
 				"cost": 5,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Wasp Swarm (H5)}\n\nSummons a swarm of insects to damage the selected enemy creature (no effect on undead, elemental and mechanical units).\n\nSpell damage: 20 + 4 x Spell Power; target Speed -20% for 1 round"
 			},
 			"advanced": {
 				"cost": 5,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Wasp Swarm (H5)}\n\nSummons a swarm of insects to damage the selected enemy creature (no effect on undead, elemental and mechanical units).\n\nSpell damage: 30 + 6 x Spell Power; target Speed -40% for 1 round"
 			},
 			"expert": {
 				"cost": 5,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Wasp Swarm (H5)}\n\nSummons a swarm of insects to damage the selected enemy creature (no effect on undead, elemental and mechanical units).\n\nSpell damage: 40 + 8 x Spell Power; target Speed -60% for 1 round"
 			}
 		}
@@ -3999,7 +3999,7 @@
 			},
 			"none": {
 				"cost": 16,
-				"power": 1000,
+				"power": 0,
 				"description": "{Fire Wall (H5)}\n\nCreates a wall of fire in the selected area of the battlefield. For the next few rounds it deals Fire damage to creatures entering the area.\n\nThe wall lasts 3 rounds; stacks entering or standing in it take 9 + 9 x Spell Power Fire damage; the wall is 2 hexes long",
 				"battleEffects": {
 					"obstacle0": {
@@ -4082,7 +4082,7 @@
 			},
 			"basic": {
 				"cost": 16,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Fire Wall (H5)}\n\nCreates a wall of fire in the selected area of the battlefield. For the next few rounds it deals Fire damage to creatures entering the area.\n\nThe wall lasts 3 rounds; stacks entering or standing in it take 11 + 11 x Spell Power Fire damage; the wall is 2 hexes long",
 				"battleEffects": {
 					"obstacle0": {
@@ -4165,7 +4165,7 @@
 			},
 			"advanced": {
 				"cost": 16,
-				"power": 1000,
+				"power": 0,
 				"battleEffects": {
 					"obstacle0": {
 						"type": "obstacle",
@@ -4288,7 +4288,7 @@
 			},
 			"expert": {
 				"cost": 16,
-				"power": 1000,
+				"power": 0,
 				"battleEffects": {
 					"obstacle0": {
 						"type": "obstacle",
@@ -4427,7 +4427,7 @@
 			"water": false
 		},
 		"level": 1,
-		"power": 0,
+		"power": 8,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -4476,22 +4476,22 @@
 			},
 			"none": {
 				"cost": 5,
-				"power": 1000,
+				"power": 24,
 				"description": "{Stone Spikes (H5)}\n\nDeals Earth damage to all creatures in the target area (cross-shaped).\n\nSpell damage: 24 + 8 x Spell Power"
 			},
 			"basic": {
 				"cost": 5,
-				"power": 1000,
+				"power": 32,
 				"description": "{Basic Stone Spikes (H5)}\n\nDeals Earth damage to all creatures in the target area (cross-shaped).\n\nSpell damage: 32 + 8 x Spell Power"
 			},
 			"advanced": {
 				"cost": 5,
-				"power": 1000,
+				"power": 40,
 				"description": "{Advanced Stone Spikes (H5)}\n\nDeals Earth damage to all creatures in the target area (cross-shaped).\n\nSpell damage: 40 + 8 x Spell Power"
 			},
 			"expert": {
 				"cost": 5,
-				"power": 1000,
+				"power": 48,
 				"description": "{Expert Stone Spikes (H5)}\n\nDeals Earth damage to all creatures in the target area (cross-shaped).\n\nSpell damage: 48 + 8 x Spell Power"
 			}
 		}
@@ -4696,22 +4696,22 @@
 			},
 			"none": {
 				"cost": 11,
-				"power": 1000,
+				"power": 0,
 				"description": "{Deep Freeze (H5)}\n\nFreezes the target, dealing instant cold damage and increasing the non-magical damage it takes for a while.\n\nSpell damage: 10 + 10 x Spell Power; for the next 1 round, physical damage taken is increased by 1 + 1 x Spell Power %"
 			},
 			"basic": {
 				"cost": 11,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Deep Freeze (H5)}\n\nFreezes the target, dealing instant cold damage and increasing the non-magical damage it takes for a while.\n\nSpell damage: 14 + 14 x Spell Power; for the next 1 round, physical damage taken is increased by 3 + 3 x Spell Power %"
 			},
 			"advanced": {
 				"cost": 11,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Deep Freeze (H5)}\n\nFreezes the target, dealing instant cold damage and increasing the non-magical damage it takes for a while.\n\nSpell damage: 15 + 15 x Spell Power; for the next 1 round, physical damage taken is increased by 3 + 3 x Spell Power %"
 			},
 			"expert": {
 				"cost": 11,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Deep Freeze (H5)}\n\nFreezes the target, dealing instant cold damage and increasing the non-magical damage it takes for a while.\n\nSpell damage: 30 + 30 x Spell Power; for the next 1 round, physical damage taken is increased by 3 + 3 x Spell Power %"
 			}
 		}
@@ -4889,22 +4889,22 @@
 			},
 			"none": {
 				"cost": 14,
-				"power": 1000,
+				"power": 0,
 				"description": "{Divine Vengeance (H5)}\n\nCan be cast on an enemy that has killed your troops; the damage depends on how many of your troops the target has killed.\n\nSpell damage: 7 + 1 x Spell Power, multiplied by the square root of the total level of creatures the target has killed this battle"
 			},
 			"basic": {
 				"cost": 14,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Divine Vengeance (H5)}\n\nCan be cast on an enemy that has killed your troops; the damage depends on how many of your troops the target has killed.\n\nSpell damage: 14 + 2 x Spell Power, multiplied by the square root of the total level of creatures the target has killed this battle"
 			},
 			"advanced": {
 				"cost": 14,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Divine Vengeance (H5)}\n\nCan be cast on an enemy that has killed your troops; the damage depends on how many of your troops the target has killed.\n\nSpell damage: 21 + 3 x Spell Power, multiplied by the square root of the total level of creatures the target has killed this battle"
 			},
 			"expert": {
 				"cost": 14,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Divine Vengeance (H5)}\n\nCan be cast on an enemy that has killed your troops; the damage depends on how many of your troops the target has killed.\n\nSpell damage: 28 + 4 x Spell Power, multiplied by the square root of the total level of creatures the target has killed this battle"
 			}
 		}

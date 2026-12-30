@@ -63,9 +63,7 @@ end
 function Script:damageForTarget(targetIndex, mechanics, unit)
 	local sp, lvl = Lib.power(mechanics), Lib.level(mechanics)
 	local raw = Lib.pick(self.base, lvl) + Lib.pick(self.perPower, lvl) * sp
-	local ev = mechanics:getEffectValue() or 0
-	if ev <= 0 then return math.floor(raw) end
-	return math.floor(raw * mechanics:adjustEffectValue(unit) / ev)
+	return require("heroes-memorial:spells/h5SpellLib").adjust(mechanics, unit, raw)
 end
 
 --- Push a single-hex stack steps hexes along dir
