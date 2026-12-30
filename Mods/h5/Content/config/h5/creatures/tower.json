@@ -33,17 +33,17 @@
 			"h5EldritchAura": {
 				"type": "H5_ELDRITCH_AURA_H5C",
 				"val": 1,
-				"description": "{Eldritch Aura}\nAdjacent allies take no\nMagic Strike path damage"
+				"description": "{Eldritch Aura}\nAdjacent allies take no damage from Magic Strike's path."
 			},
 			"h5MagicAttack": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5MagicAttack",
 				"icon": "h5/abilities/h5MagicAttack",
-				"description": "{Magic Strike}\nDamages every stack\nalong the line of fire"
+				"description": "{Magic Strike}\nDamages every stack along the line of fire."
 			},
 			"noDistancePenalty": {
 				"type": "NO_DISTANCE_PENALTY",
-				"description": "{No Range Penalty}\nNo ranged damage penalty"
+				"description": "{No Range Penalty}\nRanged attacks always deal full damage, regardless of distance."
 			},
 			"cast_h5AbMagicFist": {
 				"type": "SPELLCASTER",
@@ -263,7 +263,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -333,18 +333,18 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "any",
 				"val": 75,
-				"description": "{75% Magic Proof}\nSpell damage -75%"
+				"description": "{75% Magic Proof}\nReduces spell damage by 75%."
 			},
 			"immuneToair": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "air",
-				"description": "{Lightning Immunity}\nImmune to Air spells"
+				"description": "{Lightning Immunity}\nImmune to Air spells."
 			},
 			"cast_h5AbLuckGambler": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbLuckGambler",
 				"val": 2,
-				"description": "{Luck Gambler}\nAlly Luck +1-3 or foe\n-1-3, 3 times per battle"
+				"description": "{Luck Gambler}\nChanges the luck of an ally by +1-3 or an enemy by -1-3, 3 times per battle."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -512,7 +512,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "hypnotize",
-					"description": "{Immune to Sleep}\nUnaffected by Sleep"
+					"description": "{Immune to Sleep}\nUnaffected by Sleep."
 				},
 				"values": [
 					false,
@@ -530,7 +530,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -582,7 +582,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbSabotage",
 				"val": 2,
-				"description": "{Sabotage}\nDisables enemy machine 1\nround; needs HP x10 > foe"
+				"description": "{Sabotage}\nDisables an enemy machine for 1 round if its total health x10 is greater."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -759,7 +759,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -860,7 +860,7 @@
 					}
 				],
 				"stacking": "h5FireVulnAura",
-				"description": "{Fire Vulnerability Aura}\nSelf and adjacent stacks\ntake +50% Fire spell dmg"
+				"description": "{Fire Vulnerability Aura}\nThis unit and adjacent units take 50% extra damage from Fire Magic."
 			},
 			"h5FireVulnAuraSelf": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -881,7 +881,7 @@
 					}
 				],
 				"stacking": "h5IceVulnAura",
-				"description": "{Ice Vulnerability Aura}\nSelf and adjacent stacks\ntake +50% Water spell dmg"
+				"description": "{Ice Vulnerability Aura}\nThis unit and adjacent units take 50% extra damage from Water Magic."
 			},
 			"h5IceVulnAuraSelf": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -902,7 +902,7 @@
 					}
 				],
 				"stacking": "h5AirVulnAura",
-				"description": "{Air Vulnerability Aura}\nSelf and adjacent stacks\ntake +50% Air spell dmg"
+				"description": "{Air Vulnerability Aura}\nThis unit and adjacent units take 50% extra damage from Air Magic."
 			},
 			"h5AirVulnAuraSelf": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -914,12 +914,12 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5Elemental": {
 				"type": "H5_ELEMENTAL_H5C",
 				"val": 1,
-				"description": "{Elemental}\nNon-living\nImmune to Mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"nonLiving": {
 				"type": "NON_LIVING"
@@ -1070,7 +1070,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -1151,7 +1151,7 @@
 		"abilities": {
 			"mechanical": {
 				"type": "MECHANICAL",
-				"description": "{Mechanical}\nMechanical creature\nImmune to Mind spells"
+				"description": "{Mechanical}\nMechanical. Immune to mind spells."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY"
@@ -1161,14 +1161,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5EnchantedObsidian",
 				"val": 50,
-				"description": "{Enchanted Obsidian}\nImmune to non-damage spells\nDamage spells heal 50%"
+				"description": "{Enchanted Obsidian}\nImmune to all but damage spells, which heal it for 50% of their damage."
 			},
 			"h5MagicMagnetism": {
 				"icon": "h5/abilities/magicMagnetism",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5MagicMagnetism",
 				"val": 5,
-				"description": "{Magic Magnetism}\nAllies in area spells take\nless; half of it heals"
+				"description": "{Magic Magnetism}\nAllies hit by the same area spell take less damage, and half of that heals this unit."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1329,7 +1329,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1382,13 +1382,13 @@
 					"LB",
 					"RB"
 				],
-				"description": "{Whirlwind}\nHits enemies in front\nand diagonally in front"
+				"description": "{Whirlwind}\nHits enemies in front and diagonally in front."
 			},
 			"cast_h5AbDash": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbDash",
 				"val": 2,
-				"description": "{Dash}\nSkips this action, then\ndouble Speed for 3 rounds"
+				"description": "{Dash}\nSkips this action, then doubles its Speed for 3 rounds."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1571,7 +1571,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1622,17 +1622,17 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nNo melee penalty"
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Mind Control Immunity}\nImmune to Mind spells"
+				"description": "{Mind Control Immunity}\nThis unit cannot be targeted by spells that affect its mind."
 			},
 			"cast_h5AbCallStorm": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbCallStorm",
 				"val": 2,
-				"description": "{Stormcaller}\nStorm cloud for 3 rounds\nDamage, weakens shots"
+				"description": "{Stormcaller}\nA storm cloud deals damage and weakens shots for 3 rounds."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1898,7 +1898,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "air",
-					"description": "{Air Ward}\nImmune to harmful Air spells"
+					"description": "{Air Ward}\nImmune to harmful Air spells."
 				},
 				"values": [
 					false,
@@ -1916,7 +1916,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1934,7 +1934,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1970,7 +1970,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "slow",
-					"description": "{Immune to Slow}\nUnaffected by Slow"
+					"description": "{Immune to Slow}\nUnaffected by Slow."
 				},
 				"values": [
 					false,
@@ -2021,18 +2021,18 @@
 			},
 			"noDistancePenalty": {
 				"type": "NO_DISTANCE_PENALTY",
-				"description": "{No Range Penalty}\nNo ranged damage penalty"
+				"description": "{No Range Penalty}\nRanged attacks always deal full damage, regardless of distance."
 			},
 			"h5MagicAttack": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5MagicAttack",
 				"icon": "h5/abilities/h5MagicAttack",
-				"description": "{Magic Strike}\nDamages every stack\nalong the line of fire"
+				"description": "{Magic Strike}\nDamages every stack along the line of fire."
 			},
 			"h5EnergyChannel": {
 				"type": "CHANGES_SPELL_COST_FOR_ALLY",
 				"val": 2,
-				"description": "{Energy Channel}\nOwn hero's spells\ncost 2 less mana",
+				"description": "{Energy Channel}\nOwn hero's spells cost 2 less mana.",
 				"stacking": "h5AcademyArchMagiExpChangesSpellCostForAlly"
 			},
 			"cast_h5AbMagicFist": {
@@ -2262,7 +2262,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2332,13 +2332,13 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "any",
 				"val": 25,
-				"description": "{25% Magic Proof}\nSpell damage -25%"
+				"description": "{25% Magic Proof}\nReduces spell damage by 25%."
 			},
 			"cast_h5AbRandomCastDark": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbRandomCastDark",
 				"val": 2,
-				"description": "{Random Hex}\nRandom Dark curse on a\nfoe, 3 times per battle"
+				"description": "{Random Hex}\nCasts a random dark curse on an enemy, 3 times per battle."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2506,7 +2506,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -2575,7 +2575,7 @@
 		"abilities": {
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Mind Control Immunity}\nImmune to Mind spells"
+				"description": "{Mind Control Immunity}\nThis unit cannot be targeted by spells that affect its mind."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2738,7 +2738,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "air",
-					"description": "{Air Ward}\nImmune to harmful Air spells"
+					"description": "{Air Ward}\nImmune to harmful Air spells."
 				},
 				"values": [
 					false,
@@ -2774,7 +2774,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -2793,7 +2793,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -2812,7 +2812,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "slow",
-					"description": "{Immune to Slow}\nUnaffected by Slow"
+					"description": "{Immune to Slow}\nUnaffected by Slow."
 				},
 				"values": [
 					false,
@@ -3047,7 +3047,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3133,7 +3133,7 @@
 		"abilities": {
 			"mechanical": {
 				"type": "MECHANICAL",
-				"description": "{Mechanical}\nMechanical creature\nImmune to Mind spells"
+				"description": "{Mechanical}\nMechanical. Immune to mind spells."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY"
@@ -3141,7 +3141,7 @@
 			"immune_slow": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "slow",
-				"description": "{Immune to Slow}\nImmune to Slow"
+				"description": "{Immune to Slow}\nImmune to Slow."
 			},
 			"immune_h5Slow": {
 				"type": "SPELL_IMMUNITY",
@@ -3157,7 +3157,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "any",
 				"val": 50,
-				"description": "{50% Magic Proof}\nSpell damage -50%",
+				"description": "{50% Magic Proof}\nReduces spell damage by 50%.",
 				"stacking": "h5AcademyIronGolemExpSpellDamageReduction"
 			},
 			"h5Growth": {
@@ -3320,7 +3320,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -3374,13 +3374,13 @@
 			},
 			"noDistancePenalty": {
 				"type": "NO_DISTANCE_PENALTY",
-				"description": "{No Range Penalty}\nNo ranged damage penalty"
+				"description": "{No Range Penalty}\nRanged attacks always deal full damage, regardless of distance."
 			},
 			"h5MagicAttack": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5MagicAttack",
 				"icon": "h5/abilities/h5MagicAttack",
-				"description": "{Magic Strike}\nDamages every stack\nalong the line of fire"
+				"description": "{Magic Strike}\nDamages every stack along the line of fire."
 			},
 			"cast_h5AbMagicFist": {
 				"type": "SPELLCASTER",
@@ -3673,13 +3673,13 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "any",
 				"val": 50,
-				"description": "{50% Magic Proof}\nSpell damage -50%"
+				"description": "{50% Magic Proof}\nReduces spell damage by 50%."
 			},
 			"cast_h5AbRandomCastDarkLight": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbRandomCastDarkLight",
 				"val": 2,
-				"description": "{Random Blessing}\nRandom curse on foe or\nblessing on ally, 3/battle"
+				"description": "{Random Blessing}\nCasts a random curse on an enemy or blessing on an ally, 3 times per battle."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3847,7 +3847,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -3866,7 +3866,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "hypnotize",
-					"description": "{Immune to Sleep}\nUnaffected by Sleep"
+					"description": "{Immune to Sleep}\nUnaffected by Sleep."
 				},
 				"values": [
 					false,
@@ -3884,7 +3884,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3936,7 +3936,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbRepair",
 				"val": 2,
-				"description": "{Mend}\nRepairs a machine, heals\n5 HP x Gremlin count"
+				"description": "{Mend}\nRepairs a machine, healing it by 5 hit points per Gremlin."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4129,7 +4129,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4220,7 +4220,7 @@
 			"h5Elemental": {
 				"type": "H5_ELEMENTAL_H5C",
 				"val": 1,
-				"description": "{Elemental}\nNon-living\nImmune to Mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"nonLiving": {
 				"type": "NON_LIVING"
@@ -4232,22 +4232,22 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"immuneToair": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "air",
-				"description": "{Lightning Immunity}\nImmune to Air spells"
+				"description": "{Lightning Immunity}\nImmune to Air spells."
 			},
 			"immuneTofire": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "fire",
-				"description": "{Immune to Fire}\nImmune to Fire spells"
+				"description": "{Immune to Fire}\nImmune to Fire spells."
 			},
 			"immuneTowater": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "water",
-				"description": "{Immune to Water}\nImmune to Water spells"
+				"description": "{Immune to Water}\nImmune to Water spells."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4392,7 +4392,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -4475,7 +4475,7 @@
 		"abilities": {
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4653,7 +4653,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4704,13 +4704,13 @@
 		"abilities": {
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"cast_h5AbDash": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbDash",
 				"val": 2,
-				"description": "{Dash}\nSkips this action, then\ndouble Speed for 3 rounds"
+				"description": "{Dash}\nSkips this action, then doubles its Speed for 3 rounds."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4892,7 +4892,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4939,11 +4939,11 @@
 		"abilities": {
 			"unlimitedRetaliations": {
 				"type": "UNLIMITED_RETALIATIONS",
-				"description": "{Unlimited Retaliations}\nUnlimited retaliations"
+				"description": "{Unlimited Retaliations}\nThis unit can retaliate against an unlimited number of attacks."
 			},
 			"mechanical": {
 				"type": "MECHANICAL",
-				"description": "{Mechanical}\nMechanical creature\nImmune to Mind spells"
+				"description": "{Mechanical}\nMechanical. Immune to mind spells."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY"
@@ -4951,7 +4951,7 @@
 			"immune_slow": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "slow",
-				"description": "{Immune to Slow}\nImmune to Slow"
+				"description": "{Immune to Slow}\nImmune to Slow."
 			},
 			"immune_h5Slow": {
 				"type": "SPELL_IMMUNITY",
@@ -4967,7 +4967,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "any",
 				"val": 75,
-				"description": "{75% Magic Proof}\nSpell damage -75%",
+				"description": "{75% Magic Proof}\nReduces spell damage by 75%.",
 				"stacking": "h5AcademySteelGolemExpSpellDamageReduction"
 			},
 			"h5Growth": {
@@ -5130,7 +5130,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -5181,7 +5181,7 @@
 			"h5Elemental": {
 				"type": "H5_ELEMENTAL_H5C",
 				"val": 1,
-				"description": "{Elemental}\nNon-living\nImmune to Mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"nonLiving": {
 				"type": "NON_LIVING"
@@ -5193,12 +5193,12 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"immuneToair": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "air",
-				"description": "{Lightning Immunity}\nImmune to Air spells"
+				"description": "{Lightning Immunity}\nImmune to Air spells."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5343,7 +5343,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "earth",
-					"description": "{Earth Ward}\nImmune to harmful Earth spells"
+					"description": "{Earth Ward}\nImmune to harmful Earth spells."
 				},
 				"values": [
 					false,
@@ -5432,17 +5432,17 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nNo melee penalty"
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Mind Control Immunity}\nImmune to Mind spells"
+				"description": "{Mind Control Immunity}\nThis unit cannot be targeted by spells that affect its mind."
 			},
 			"cast_h5AbCallLightning": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbCallLightning",
 				"val": 2,
-				"description": "{Call Lightning}\nBolt deals 30 x Titans\nAir damage, no retaliation"
+				"description": "{Call Lightning}\nLightning deals 30 air damage per Titan without retaliation."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5707,7 +5707,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "air",
-					"description": "{Air Ward}\nImmune to harmful Air spells"
+					"description": "{Air Ward}\nImmune to harmful Air spells."
 				},
 				"values": [
 					false,
@@ -5725,7 +5725,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -5743,7 +5743,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -5779,7 +5779,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "slow",
-					"description": "{Immune to Slow}\nUnaffected by Slow"
+					"description": "{Immune to Slow}\nUnaffected by Slow."
 				},
 				"values": [
 					false,

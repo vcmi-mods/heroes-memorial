@@ -30,7 +30,7 @@
 			},
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Retaliation}\nEnemies cannot retaliate"
+				"description": "{No Retaliation}\nEnemies cannot retaliate."
 			}
 		},
 		"graphics": {
@@ -170,7 +170,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -232,7 +232,7 @@
 		"abilities": {
 			"doubleAttack": {
 				"type": "ADDITIONAL_ATTACK",
-				"description": "{Strike Twice}\nAttacks twice",
+				"description": "{Strike Twice}\nThis unit attacks twice.",
 				"val": 1
 			}
 		},
@@ -373,7 +373,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -435,12 +435,12 @@
 		"abilities": {
 			"doubleShot": {
 				"type": "ADDITIONAL_ATTACK",
-				"description": "{Double Shot}\nAttacks twice",
+				"description": "{Double Shot}\nThis unit attacks twice.",
 				"val": 1
 			},
 			"rangedRetaliation": {
 				"type": "RANGED_RETALIATION",
-				"description": "{Return Fire}\nShoots back when shot at"
+				"description": "{Return Fire}\nShoots back when shot at."
 			},
 			"shooter": {
 				"type": "SHOOTER"
@@ -608,7 +608,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -626,7 +626,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -688,7 +688,7 @@
 		"abilities": {
 			"firstStrike": {
 				"type": "FIRST_STRIKE",
-				"description": "{First Strike}\nRetaliates before the attacker strikes"
+				"description": "{First Strike}\nRetaliates before the attacker strikes."
 			}
 		},
 		"graphics": {
@@ -828,7 +828,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -893,7 +893,7 @@
 			},
 			"unlimitedRetaliation": {
 				"type": "UNLIMITED_RETALIATIONS",
-				"description": "{Unlimited Retaliation}\nRetaliates against every attack"
+				"description": "{Unlimited Retaliation}\nRetaliates against every attack."
 			}
 		},
 		"graphics": {
@@ -1034,7 +1034,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4GriffinExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1052,7 +1052,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1114,7 +1114,7 @@
 		"abilities": {
 			"blind": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Blind}\n40% chance to blind the target",
+				"description": "{Blind}\nHas a 40% chance to blind the target.",
 				"subtype": "h4Proc",
 				"val": 40,
 				"addInfo": {
@@ -1264,7 +1264,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1335,12 +1335,12 @@
 			},
 			"magicMirror": {
 				"type": "MAGIC_MIRROR",
-				"description": "{Magic Mirror}\n20% chance to reflect hostile spells",
+				"description": "{Magic Mirror}\nHas a 20% chance to reflect hostile spells.",
 				"val": 20
 			},
 			"casterInfo": {
 				"type": "NONE",
-				"description": "{Spellcaster}\n5 casts per battle (power scales with count); spells: see wiki",
+				"description": "{Spellcaster}\nCasts spells 5 times per battle. Spell power grows with its number.",
 				"icon": "h4/abilities/caster"
 			},
 			"cast_h4Confusion": {
@@ -1535,7 +1535,7 @@
 				"bonus": {
 					"type": "CASTS",
 					"stacking": "h4FaerieDragonExpCasts",
-					"description": "{Practiced Caster}\nCasts per battle grow with rank",
+					"description": "{Practiced Caster}\nCasts per battle grow with rank.",
 					"icon": "h4/abilities/caster"
 				},
 				"values": [
@@ -1555,7 +1555,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4FaerieDragonExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1573,7 +1573,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1622,16 +1622,16 @@
 			},
 			"fireResistance": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
-				"description": "{Fire Resistance}\nImmune to Fire magic; H4 Efreet, Fire\nElementals, Phoenixes deal it half damage",
+				"description": "{Fire Resistance}\nImmune to Fire Magic. Efreet, Fire Elementals and Phoenixes deal half damage to it.",
 				"subtype": "spellSchool.fire"
 			},
 			"breath": {
 				"type": "TWO_HEX_ATTACK_BREATH",
-				"description": "{Breath Attack}\nAlso hits the unit behind the target"
+				"description": "{Breath Attack}\nAlso hits the unit behind the target."
 			},
 			"rebirth": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Rebirth}\n20% of the stack is reborn\nwhen it is wiped out",
+				"description": "{Rebirth}\n20% of the stack is reborn when it is wiped out.",
 				"subtype": "h4Rebirth",
 				"val": 20,
 				"icon": "h4/abilities/rebirth"
@@ -1793,7 +1793,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4PhoenixExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1811,7 +1811,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,

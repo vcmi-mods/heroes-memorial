@@ -162,7 +162,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -224,17 +224,17 @@
 		"abilities": {
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nFull damage in melee"
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"shortRange": {
 				"type": "LIMITED_SHOOTING_RANGE",
-				"description": "{Short Range}\nHalf ranged damage beyond 3 hexes",
+				"description": "{Short Range}\nShots deal half damage to targets more than 3 hexes away.",
 				"val": 99,
 				"addInfo": 3
 			},
 			"rangedStun": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Ranged Stun}\n20% chance on a ranged hit to stun\nthe target for 1 turn",
+				"description": "{Ranged Stun}\nHas a 20% chance on a ranged hit to stun the target for 1 turn.",
 				"subtype": "h4Proc",
 				"val": 20,
 				"addInfo": {
@@ -412,7 +412,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -474,16 +474,16 @@
 		"abilities": {
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nFull damage in melee"
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"infiniteAmmo": {
 				"type": "NONE",
-				"description": "{Unlimited Ammo}\nNever runs out of shots",
+				"description": "{Unlimited Ammo}\nNever runs out of shots.",
 				"icon": "h4/abilities/precision"
 			},
 			"stoneGaze": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Stone Gaze}\nEach medusa has a 10% chance to petrify\nand kill 1 enemy when attacking",
+				"description": "{Stone Gaze}\nEach medusa has a 10% chance to petrify and kill 1 enemy when attacking.",
 				"subtype": "h4DeathStare",
 				"val": 10,
 				"addInfo": {
@@ -662,7 +662,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -680,7 +680,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -742,7 +742,7 @@
 		"abilities": {
 			"block": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Block}\n30% chance to block a melee or ranged attack\nand take no damage from it",
+				"description": "{Block}\nHas a 30% chance to block a melee or ranged attack and take no damage from it.",
 				"subtype": "h4Proc",
 				"val": 30,
 				"addInfo": {
@@ -890,7 +890,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -955,12 +955,12 @@
 			},
 			"fireResistance": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
-				"description": "{Fire Resistance}\nImmune to Fire magic; H4 Efreet, Fire\nElementals, Phoenixes deal it half damage",
+				"description": "{Fire Resistance}\nImmune to Fire Magic. Efreet, Fire Elementals and Phoenixes deal half damage to it.",
 				"subtype": "spellSchool.fire"
 			},
 			"fireShield": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Fire Shield}\nReflects 33% of melee damage taken\nback to the attacker",
+				"description": "{Fire Shield}\nReflects 33% of melee damage taken back to the attacker.",
 				"subtype": "h4FireShield",
 				"val": 33,
 				"icon": "h4/abilities/fireShield"
@@ -1122,7 +1122,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4EfreetExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1140,7 +1140,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1202,7 +1202,7 @@
 		"abilities": {
 			"terror": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Fear}\n25% chance on hit to frighten the target for 2 turns (not mind-immune)",
+				"description": "{Fear}\nHas a 25% chance to frighten the target for 2 turns. Mind immunity protects from it.",
 				"subtype": "h4Proc",
 				"val": 25,
 				"addInfo": {
@@ -1354,7 +1354,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1425,12 +1425,12 @@
 			},
 			"magicImmunity": {
 				"type": "LEVEL_SPELL_IMMUNITY",
-				"description": "{Magic Immunity}\nImmune to all spells",
+				"description": "{Magic Immunity}\nImmune to all spells.",
 				"val": 5
 			},
 			"breath": {
 				"type": "TWO_HEX_ATTACK_BREATH",
-				"description": "{Breath Attack}\nAlso hits the unit behind the target"
+				"description": "{Breath Attack}\nAlso hits the unit behind the target."
 			},
 			"dragon": {
 				"type": "DRAGON_NATURE"
@@ -1574,7 +1574,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4BlackDragonExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1592,7 +1592,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1655,11 +1655,11 @@
 		"abilities": {
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Retaliation}\nEnemies cannot retaliate"
+				"description": "{No Retaliation}\nEnemies cannot retaliate."
 			},
 			"allAround": {
 				"type": "ATTACKS_ALL_ADJACENT",
-				"description": "{Multiple Attack}\nAttacks all adjacent enemies"
+				"description": "{Multiple Attack}\nAttacks all adjacent enemies."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -1805,7 +1805,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4HydraExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1823,7 +1823,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,

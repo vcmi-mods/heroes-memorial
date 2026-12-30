@@ -32,21 +32,21 @@
 				"subtype": "h5AcidBlood",
 				"val": 25,
 				"icon": "h5/abilities/h5AcidBlood",
-				"description": "{Acid Blood}\nWhen hit in melee, sprays\nacid 4 hexes, 25% dmg"
+				"description": "{Acid Blood}\nWhen attacked in melee, acid hits enemies in a 4 hex line for 25% damage."
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"attackAllAdjacent": {
 				"type": "ATTACKS_ALL_ADJACENT",
-				"description": "{Six-Headed Attack}\nAttacks all adjacent enemies"
+				"description": "{Six-Headed Attack}\nAttacks all adjacent enemies."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -293,14 +293,14 @@
 				"subtype": "h5LizardBite",
 				"val": 50,
 				"icon": "h5/abilities/h5LizardBite",
-				"description": "{Lizard Bite}\nJoins ally attacks on\nadjacent foes, 50% dmg"
+				"description": "{Lizard Bite}\nWhen an ally attacks an adjacent enemy, it also bites for 50% damage."
 			},
 			"h5RideByAttack": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5RideByAttack",
 				"val": 25,
 				"icon": "h5/abilities/h5RideByAttack",
-				"description": "{Ride-By Attack}\nFoes beside charge path\ntake 25% damage"
+				"description": "{Ride-By Attack}\nEnemies beside its charge path take 25% damage."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -466,7 +466,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -484,7 +484,7 @@
 			{
 				"bonus": {
 					"type": "RETURN_AFTER_STRIKE",
-					"description": "{Raid}\nReturns to its position after attacking"
+					"description": "{Raid}\nReturns to its position after attacking."
 				},
 				"values": [
 					false,
@@ -531,16 +531,16 @@
 		"abilities": {
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"returnAfterStrike": {
 				"type": "RETURN_AFTER_STRIKE",
-				"description": "{Strike and Return}\nReturns to its position after attacking"
+				"description": "{Strike and Return}\nReturns to its position after attacking."
 			},
 			"immune_curse": {
 				"type": "SPELL_IMMUNITY",
 				"subtype": "curse",
-				"description": "{Immune to Weakness}\nImmune to Weakness"
+				"description": "{Immune to Weakness}\nImmune to Weakness."
 			},
 			"immune_h5Curse": {
 				"type": "SPELL_IMMUNITY",
@@ -786,7 +786,7 @@
 				"subtype": "h5AllyAura",
 				"val": 2,
 				"icon": "h5/abilities/auraBravery",
-				"description": "{Aura of Bravery}\nAdjacent allies have\nat least +1 Morale"
+				"description": "{Aura of Bravery}\nThe morale of adjacent allies never drops below +1."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -947,7 +947,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -965,7 +965,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1020,13 +1020,13 @@
 				"addInfo": [
 					"FF"
 				],
-				"description": "{Fire Breath}\nAlso hits the stack\nbehind the target"
+				"description": "{Fire Breath}\nAlso hits the stack behind the target."
 			},
 			"cast_h5AbIncinerate": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbIncinerate",
 				"val": 2,
-				"description": "{Incinerate}\nHits adjacent foe for 1.5x\ndamage, no retaliation"
+				"description": "{Incinerate}\nDeals 1.5 times normal damage to an adjacent enemy without retaliation."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -1182,7 +1182,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1201,7 +1201,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "fire",
-					"description": "{Fire Ward}\nImmune to harmful Fire spells"
+					"description": "{Fire Ward}\nImmune to harmful Fire spells."
 				},
 				"values": [
 					false,
@@ -1254,7 +1254,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "berserk",
-					"description": "{Immune to Berserk}\nUnaffected by Berserk"
+					"description": "{Immune to Berserk}\nUnaffected by Berserk."
 				},
 				"values": [
 					false,
@@ -1273,7 +1273,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "frostRing",
-					"description": "{Immune to Frost Ring}\nUnaffected by Frost Ring"
+					"description": "{Immune to Frost Ring}\nUnaffected by Frost Ring."
 				},
 				"values": [
 					false,
@@ -1334,7 +1334,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Whip Strike}\nMelee, about 30%: Slow,\nSuffering or Berserk\n(likelier with more total health)"
+				"description": "{Whip Strike}\nHas about a 30% chance to cast Slow, Suffering or Berserk in melee."
 			},
 			"cast_h5AbSlow": {
 				"type": "SPELLCASTER",
@@ -1360,7 +1360,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbInvisibility",
 				"val": 2,
-				"description": "{Invisibility}\nInvisible 3 rounds; no\nretaliation; attack reveals"
+				"description": "{Invisibility}\nInvisible for 3 rounds and draws no retaliation. Attacking reveals it."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1548,7 +1548,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1566,7 +1566,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1619,13 +1619,13 @@
 					"perCreature": 1,
 					"turns": 3
 				},
-				"description": "{Poisonous Attack}\nPoison 3 rounds: 1 dmg\nper attacker each round"
+				"description": "{Poisonous Attack}\nPoisons the target for 3 rounds, 1 damage per creature each round."
 			},
 			"cast_h5AbInvisibility": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbInvisibility",
 				"val": 2,
-				"description": "{Invisibility}\nInvisible 3 rounds; no\nretaliation; attack reveals"
+				"description": "{Invisibility}\nInvisible for 3 rounds and draws no retaliation. Attacking reveals it."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1808,7 +1808,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -1858,7 +1858,7 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{Shooting Penalty}\nShooting damage halved\nNo melee penalty"
+				"description": "{Shooting Penalty}\nShots deal half damage. No melee penalty."
 			},
 			"noDistancePenalty": {
 				"type": "NO_DISTANCE_PENALTY",
@@ -1877,7 +1877,7 @@
 					"perCreature": 1,
 					"turns": 3
 				},
-				"description": "{Poisonous Attack}\nPoison 3 rounds: 1 dmg\nper attacker each round"
+				"description": "{Poisonous Attack}\nPoisons the target for 3 rounds, 1 damage per creature each round."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2045,7 +2045,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2132,7 +2132,7 @@
 			"immuneToAllSpells": {
 				"type": "LEVEL_SPELL_IMMUNITY",
 				"val": 5,
-				"description": "{Magic Immunity}\nImmune to all spells"
+				"description": "{Magic Immunity}\nImmune to all spells."
 			},
 			"h5FireBreath": {
 				"type": "MULTIHEX_UNIT_ATTACK",
@@ -2140,7 +2140,7 @@
 				"addInfo": [
 					"FF"
 				],
-				"description": "{Fire Breath}\nAlso hits the stack\nbehind the target"
+				"description": "{Fire Breath}\nAlso hits the stack behind the target."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -2292,7 +2292,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -2310,7 +2310,7 @@
 			{
 				"bonus": {
 					"type": "RECEPTIVE",
-					"description": "{Receptive}\nCan receive friendly beneficial spells"
+					"description": "{Receptive}\nCan receive friendly beneficial spells."
 				},
 				"values": [
 					false,
@@ -2430,11 +2430,11 @@
 		"abilities": {
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"returnAfterStrike": {
 				"type": "RETURN_AFTER_STRIKE",
-				"description": "{Strike and Return}\nReturns to its position after attacking"
+				"description": "{Strike and Return}\nReturns to its position after attacking."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2613,7 +2613,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "curse",
-					"description": "{Immune to Curse}\nUnaffected by Curse"
+					"description": "{Immune to Curse}\nUnaffected by Curse."
 				},
 				"values": [
 					false,
@@ -2660,17 +2660,17 @@
 		"abilities": {
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"attackAllAdjacent": {
 				"type": "ATTACKS_ALL_ADJACENT",
-				"description": "{Six-Headed Attack}\nAttacks all adjacent enemies"
+				"description": "{Six-Headed Attack}\nAttacks all adjacent enemies."
 			},
 			"h5Regeneration": {
 				"icon": "h5/abilities/regeneration",
@@ -2680,7 +2680,7 @@
 					"min": 22,
 					"max": 37
 				},
-				"description": "{Vitality Regeneration}\nRestores 22-37 HP at\nthe start of each round"
+				"description": "{Vitality Regeneration}\nHeals 22-37 hit points every round."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -2918,7 +2918,7 @@
 				"addInfo": [
 					"FF"
 				],
-				"description": "{Fire Breath}\nAlso hits the stack\nbehind the target"
+				"description": "{Fire Breath}\nAlso hits the stack behind the target."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -3088,7 +3088,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -3106,7 +3106,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -3159,7 +3159,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "berserk",
-					"description": "{Immune to Berserk}\nUnaffected by Berserk"
+					"description": "{Immune to Berserk}\nUnaffected by Berserk."
 				},
 				"values": [
 					false,
@@ -3210,17 +3210,17 @@
 		"abilities": {
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"threeHeadedAttack": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Three-Headed Attack}\nHits enemies in the 3\nhexes in front at once"
+				"description": "{Three-Headed Attack}\nHits enemies in the 3 hexes in front at once."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -3405,7 +3405,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "blind",
-					"description": "{Immune to Blind}\nUnaffected by Blind"
+					"description": "{Immune to Blind}\nUnaffected by Blind."
 				},
 				"values": [
 					false,
@@ -3490,7 +3490,7 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Whip Strike}\nMelee, about 30%: Slow,\nSuffering or Berserk\n(likelier with more total health)"
+				"description": "{Whip Strike}\nHas about a 30% chance to cast Slow, Suffering or Berserk in melee."
 			},
 			"cast_h5AbSlow": {
 				"type": "SPELLCASTER",
@@ -3720,7 +3720,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3738,7 +3738,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -4010,7 +4010,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4082,7 +4082,7 @@
 				"val": 1,
 				"valueType": "AT_LEAST",
 				"stacking": "h5Bravery",
-				"description": "{Bravery}\nMorale is at least +1"
+				"description": "{Bravery}\nMorale never drops below +1."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4243,7 +4243,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4295,14 +4295,14 @@
 			"h5DoubleAttack": {
 				"type": "ADDITIONAL_ATTACK",
 				"val": 1,
-				"description": "{Double Attack}\nAttacks twice"
+				"description": "{Double Attack}\nThis unit attacks twice."
 			},
 			"h5Bravery": {
 				"type": "MORALE",
 				"val": 1,
 				"valueType": "AT_LEAST",
 				"stacking": "h5Bravery",
-				"description": "{Bravery}\nMorale is at least +1"
+				"description": "{Bravery}\nMorale never drops below +1."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -4463,7 +4463,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4513,7 +4513,7 @@
 				"subtype": "h5RiderCharge",
 				"val": 20,
 				"icon": "h5/abilities/h5RiderCharge",
-				"description": "{Rider Charge}\nTarget Defense -20%\nper hex charged"
+				"description": "{Rider Charge}\nEach hex moved before attacking ignores 20% of the target's Defense."
 			},
 			"h5AreaZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4529,7 +4529,7 @@
 				"subtype": "h5LizardBite",
 				"val": 50,
 				"icon": "h5/abilities/h5LizardBite",
-				"description": "{Lizard Bite}\nJoins ally attacks on\nadjacent foes, 50% dmg"
+				"description": "{Lizard Bite}\nWhen an ally attacks an adjacent enemy, it also bites for 50% damage."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -4695,7 +4695,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -4762,7 +4762,7 @@
 				"subtype": "h5RiderCharge",
 				"val": 20,
 				"icon": "h5/abilities/h5RiderCharge",
-				"description": "{Rider Charge}\nTarget Defense -20%\nper hex charged"
+				"description": "{Rider Charge}\nEach hex moved before attacking ignores 20% of the target's Defense."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -4928,7 +4928,7 @@
 			{
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
-					"description": "{Steady Ranks}\nImmune to charge damage bonuses"
+					"description": "{Steady Ranks}\nImmune to charge damage bonuses."
 				},
 				"values": [
 					false,
@@ -4999,7 +4999,7 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{Shooting Penalty}\nShooting damage halved\nNo melee penalty"
+				"description": "{Shooting Penalty}\nShots deal half damage. No melee penalty."
 			},
 			"noDistancePenalty": {
 				"type": "NO_DISTANCE_PENALTY",
@@ -5176,7 +5176,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -5279,7 +5279,7 @@
 		"abilities": {
 			"returnAfterStrike": {
 				"type": "RETURN_AFTER_STRIKE",
-				"description": "{Strike and Return}\nReturns to its position after attacking"
+				"description": "{Strike and Return}\nReturns to its position after attacking."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5423,7 +5423,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,

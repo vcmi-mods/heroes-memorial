@@ -27,12 +27,12 @@
 		"abilities": {
 			"doubleAttack": {
 				"type": "ADDITIONAL_ATTACK",
-				"description": "{Strike Twice}\nAttacks twice",
+				"description": "{Strike Twice}\nThis unit attacks twice.",
 				"val": 1
 			},
 			"berserk": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Berserk}\nUncontrollable: attacks the nearest enemy; never waits or hits allies",
+				"description": "{Berserk}\nCannot be controlled. Attacks the nearest enemy, but never allies.",
 				"subtype": "h4Proc",
 				"addInfo": {
 					"mode": "berserk"
@@ -45,7 +45,7 @@
 			},
 			"fearImmune": {
 				"type": "H4_FEAR_IMMUNE_H4C",
-				"description": "{Fear Immunity}\nImmune to Fear, Terror and fear attacks",
+				"description": "{Fear Immunity}\nImmune to Fear, Terror and fear attacks.",
 				"icon": "h4/abilities/fearImmune"
 			},
 			"kadFearProof": {
@@ -197,7 +197,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -259,11 +259,11 @@
 		"abilities": {
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nFull damage in melee"
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"shortRange": {
 				"type": "LIMITED_SHOOTING_RANGE",
-				"description": "{Short Range}\nHalf ranged damage beyond 3 hexes",
+				"description": "{Short Range}\nShots deal half damage to targets more than 3 hexes away.",
 				"val": 99,
 				"addInfo": 3
 			},
@@ -433,7 +433,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -498,11 +498,11 @@
 			},
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Retaliation}\nEnemies cannot retaliate"
+				"description": "{No Retaliation}\nEnemies cannot retaliate."
 			},
 			"returnAfterStrike": {
 				"type": "RETURN_AFTER_STRIKE",
-				"description": "{Strike and Return}\nReturns to its place after attacking"
+				"description": "{Strike and Return}\nReturns to its place after attacking."
 			}
 		},
 		"graphics": {
@@ -642,7 +642,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -704,7 +704,7 @@
 		"abilities": {
 			"firstStrike": {
 				"type": "FIRST_STRIKE",
-				"description": "{First Strike}\nRetaliates before the attacker strikes"
+				"description": "{First Strike}\nRetaliates before the attacker strikes."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -849,7 +849,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -911,7 +911,7 @@
 		"abilities": {
 			"boulder": {
 				"type": "SPELL_LIKE_ATTACK",
-				"description": "{Area Attack}\nBoulders shatter and hit every unit\naround the target",
+				"description": "{Area Attack}\nShots hit all units around the target.",
 				"subtype": "spell.fireballAbility"
 			},
 			"shooter": {
@@ -1080,7 +1080,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1098,7 +1098,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1117,7 +1117,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4CyclopsExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1162,7 +1162,7 @@
 		"abilities": {
 			"casterInfo": {
 				"type": "NONE",
-				"description": "{Spellcaster}\n1 casts per battle (power scales with count); spells: see wiki",
+				"description": "{Spellcaster}\nCasts spells once per battle. Spell power grows with its number.",
 				"icon": "h4/abilities/caster"
 			},
 			"cast_h4Bloodlust": {
@@ -1366,7 +1366,7 @@
 				"bonus": {
 					"type": "CASTS",
 					"stacking": "h4OgreMageExpCasts",
-					"description": "{Practiced Caster}\nCasts per battle grow with rank",
+					"description": "{Practiced Caster}\nCasts per battle grow with rank.",
 					"icon": "h4/abilities/caster"
 				},
 				"values": [
@@ -1385,7 +1385,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1584,7 +1584,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4BehemothExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1602,7 +1602,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1668,7 +1668,7 @@
 			},
 			"lightning": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"description": "{Lightning Strike}\n20% chance to call lightning on the target;\nimmune to lightning itself",
+				"description": "{Lightning Strike}\nHas a 20% chance to strike the target with lightning. Immune to lightning.",
 				"subtype": "h4Proc",
 				"val": 20,
 				"addInfo": {
@@ -1839,7 +1839,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h4ThunderbirdExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1857,7 +1857,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,

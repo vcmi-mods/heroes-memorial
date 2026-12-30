@@ -14,17 +14,17 @@
 	"H4_STUN_H4C": {
 		"creatureNature": false,
 		"graphics": { "icon": "h4/abilities/stun" },
-		"description": "{Stunned}\nStunned: cannot act or retaliate for now."
+		"description": "{Stunned}\nStunned. This unit cannot act or retaliate."
 	},
 	"H4_FEAR_H4C": {
 		"creatureNature": false,
 		"graphics": { "icon": "h4/abilities/terror" },
-		"description": "{Frightened}\nFrightened: cannot act or retaliate for now."
+		"description": "{Frightened}\nFrightened. This unit cannot act or retaliate."
 	},
 	"H4_FREEZE_H4C": {
 		"creatureNature": false,
 		"graphics": { "icon": "h4/abilities/frozen" },
-		"description": "{Frozen}\nFrozen: cannot act or retaliate for now."
+		"description": "{Frozen}\nFrozen. This unit cannot act or retaliate."
 	},
 	"H4_POISON_H4C": {
 		"creatureNature": false,
@@ -45,7 +45,7 @@
 	"H4_LINE_OF_SIGHT_H4C": {
 		"creatureNature": false,
 		"graphics": { "icon": "h4/abilities/lineOfSight" },
-		"description": "{Line of Sight}\nDeals ${val}% less damage when shooting\npast rocks, trees or other obstacles."
+		"description": "{Line of Sight}\nDeals ${val}% less damage when shooting past rocks, trees or other obstacles."
 	},
 	"H4_LOG_H4C": {
 		"hidden": true,

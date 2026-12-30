@@ -156,7 +156,7 @@
 								"type": "heroes-memorial.h6:H6_ULTIMATE_H6C",
 								"val": 1,
 								"icon": "h6/abilities/mm_Jinx",
-								"description": "{Jinx}\nAt battle start, each enemy stack randomly gets one of Chilled, Frozen, Soaked or Dazed",
+								"description": "{Jinx}\nEach enemy stack is Chilled, Frozen, Soaked or Dazed when battle starts.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],

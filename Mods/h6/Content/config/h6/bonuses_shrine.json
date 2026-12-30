@@ -18,77 +18,77 @@
 	},
 	"H6_ULTIMATE_H6C": {
 		"creatureNature": false,
-		"description": "{H6 Memorial Shrine}\nSkill learned by the hero",
+		"description": "{H6 Memorial Shrine}\nSkill learned by the hero.",
 		"graphics": {
 			"icon": "h6/abilities/mm_Anathema"
 		}
 	},
 	"H6_MM_ANATHEMA_H6C": {
 		"creatureNature": false,
-		"description": "{Anathema}\nDamage -${val}%, Defense -${val}%, Morale and Luck -1, cannot be dispelled",
+		"description": "{Anathema}\nReduces damage and Defense by ${val}%, ${val}%, morale and luck by 1. Cannot be dispelled.",
 		"graphics": {
 			"icon": "h6/abilities/mm_Anathema"
 		}
 	},
 	"H6_MM_CHAOS_H6C": {
 		"creatureNature": false,
-		"description": "{Mark of Chaos}\nThe next ${val} attacks it takes are critical (double damage)",
+		"description": "{Mark of Chaos}\nThe next ${val} attacks against it deal double damage.",
 		"graphics": {
 			"icon": "h6/abilities/mm_MarkOfChaos"
 		}
 	},
 	"H6_MM_DOOM_H6C": {
 		"creatureNature": false,
-		"description": "{Doomed}\nThe whole stack dies in ${val} rounds",
+		"description": "{Doomed}\nThe whole stack dies in ${val} rounds.",
 		"graphics": {
 			"icon": "h6/abilities/mm_Doom"
 		}
 	},
 	"H6_MM_FEIGN_H6C": {
 		"creatureNature": false,
-		"description": "{Feign Death}\nTakes no damage from the first attack and falls; rises next round",
+		"description": "{Feign Death}\nThe first attack deals no damage but knocks it down. Rises the next round.",
 		"graphics": {
 			"icon": "h6/abilities/mm_FeignDeath"
 		}
 	},
 	"H6_MM_FEIGNUP_H6C": {
 		"creatureNature": false,
-		"description": "{Feign Death}\nRisen: Speed +${val} until it acts",
+		"description": "{Feign Death}\nHas risen. Increases Speed by ${val} until it acts.",
 		"graphics": {
 			"icon": "h6/abilities/mm_FeignDeath"
 		}
 	},
 	"H6_MM_SEAL_H6C": {
 		"creatureNature": false,
-		"description": "{Seal of Power}\nStays in the hero's army after battle",
+		"description": "{Seal of Power}\nStays in the hero's army after battle.",
 		"graphics": {
 			"icon": "h6/abilities/mm_SealOfPower"
 		}
 	},
 	"H6_MM_SHADE_H6C": {
 		"creatureNature": false,
-		"description": "{Stalking Shade}\nIllusion: very low damage, no retaliation; adjacent enemies deal -${val}% damage",
+		"description": "{Stalking Shade}\nThis illusion cannot retaliate. Reduces the damage dealt by adjacent enemies by ${val}%.",
 		"graphics": {
 			"icon": "h6/abilities/mm_StalkingShade"
 		}
 	},
 	"H6_MM_SHADED_H6C": {
 		"creatureNature": false,
-		"description": "{Stalking Shade}\nNext to an illusion: damage dealt -${val}%",
+		"description": "{Stalking Shade}\nBeside an illusion. Reduces damage dealt by ${val}%.",
 		"graphics": {
 			"icon": "h6/abilities/mm_StalkingShade"
 		}
 	},
 	"H6_MM_DIVERTED_H6C": {
 		"creatureNature": false,
-		"description": "{Diverted}\nLured by a decoy, loses its next action",
+		"description": "{Diverted}\nLured by a decoy. Loses its next action.",
 		"graphics": {
 			"icon": "h6/abilities/mm_Diversion"
 		}
 	},
 	"H6_MM_TRANSFER_H6C": {
 		"creatureNature": false,
-		"description": "{Dark Transfer}\nActs next",
+		"description": "{Dark Transfer}\nActs next in this round.",
 		"graphics": {
 			"icon": "h6/abilities/mm_DarkTransfer"
 		}

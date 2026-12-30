@@ -35,7 +35,7 @@
 					"attack": 4,
 					"defence": 4
 				},
-				"description": "{Giant Slayer}\nVs. large creatures:\n+4 Attack, +4 Defense"
+				"description": "{Giant Slayer}\nAgainst large creatures, increases Attack and Defense by 4."
 			},
 			"h5Bash": {
 				"icon": "h5/abilities/bash",
@@ -47,11 +47,11 @@
 					"melee": true,
 					"ranged": false
 				},
-				"description": "{Shield Bash}\nMelee, about 30%: no retaliation,\nloses its turn if still due\n(likelier with more total health)"
+				"description": "{Shield Bash}\nMelee attacks have about a 30% chance to stun the target. Grows with total health."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Mind Control Immunity}\nImmune to Mind spells"
+				"description": "{Mind Control Immunity}\nThis unit cannot be targeted by spells that affect its mind."
 			},
 			"h5BattleRage": {
 				"icon": "h5/abilities/battleRage",
@@ -62,7 +62,7 @@
 					"initiative": 2,
 					"turns": 2
 				},
-				"description": "{Battle Rage}\nWhen hurt: +5 Attack,\n+20% Speed for 2 rounds"
+				"description": "{Battle Rage}\nWhen hurt, gains +5 Attack and +20% Speed for 2 rounds."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -273,7 +273,7 @@
 			"immuneTofire": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "fire",
-				"description": "{Immune to Fire}\nImmune to Fire spells"
+				"description": "{Immune to Fire}\nImmune to Fire spells."
 			},
 			"h5MarkOfFire": {
 				"icon": "h5/abilities/markOfFire",
@@ -286,7 +286,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Mark of Fire}\nAbout 20%: target takes 2x\nFire spell dmg, 2 rounds\n(likelier with more total health)"
+				"description": "{Mark of Fire}\nHas about a 20% chance to double Fire Magic damage to it for 2 rounds."
 			},
 			"cast_h5AbDeflectArrows": {
 				"type": "SPELLCASTER",
@@ -594,7 +594,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -612,7 +612,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -664,7 +664,7 @@
 			"h5Armored": {
 				"type": "H5_ARMORED_H5C",
 				"val": 1,
-				"description": "{Armored}\nImmune to all spells and\neffects lowering Defense"
+				"description": "{Armored}\nImmune to all spells and effects lowering Defense."
 			},
 			"immune_h5DisruptingRay": {
 				"type": "SPELL_IMMUNITY",
@@ -688,7 +688,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "h5AbHarpoonStrike",
 				"val": 2,
-				"description": "{Harpoon Strike}\nShoots a foe for damage\nand pulls it 1 hex closer"
+				"description": "{Harpoon Strike}\nShoots an enemy and pulls it 1 hex closer."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -881,7 +881,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -899,7 +899,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -949,7 +949,7 @@
 			"h5Elemental": {
 				"type": "H5_ELEMENTAL_H5C",
 				"val": 1,
-				"description": "{Elemental}\nNon-living\nImmune to Mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"nonLiving": {
 				"type": "NON_LIVING"
@@ -960,7 +960,7 @@
 			"immuneTofire": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "fire",
-				"description": "{Immune to Fire}\nImmune to Fire spells"
+				"description": "{Immune to Fire}\nImmune to Fire spells."
 			},
 			"h5LiquidFlame": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -970,7 +970,7 @@
 					"turns": 2
 				},
 				"icon": "h5/abilities/h5LiquidFlame",
-				"description": "{Liquid Flame}\nLeaves fire 2 rounds;\nentering: 9 x count dmg"
+				"description": "{Liquid Flame}\nLeaves fire under the target for 2 rounds, dealing 9 damage per creature."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -1174,7 +1174,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "water",
-					"description": "{Water Ward}\nImmune to harmful Water spells"
+					"description": "{Water Ward}\nImmune to harmful Water spells."
 				},
 				"values": [
 					false,
@@ -1192,7 +1192,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -1211,7 +1211,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "slow",
-					"description": "{Immune to Slow}\nUnaffected by Slow"
+					"description": "{Immune to Slow}\nUnaffected by Slow."
 				},
 				"values": [
 					false,
@@ -1260,19 +1260,19 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5LargeShield": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"subtype": "damageTypeRanged",
 				"val": 50,
 				"stacking": "h5LargeShield",
-				"description": "{Large Shield}\nRanged damage taken\nis halved"
+				"description": "{Large Shield}\nReduces physical damage from ranged attacks by half."
 			},
 			"h5Armored": {
 				"type": "H5_ARMORED_H5C",
 				"val": 1,
-				"description": "{Armored}\nImmune to all spells and\neffects lowering Defense"
+				"description": "{Armored}\nImmune to all spells and effects lowering Defense."
 			},
 			"immune_h5DisruptingRay": {
 				"type": "SPELL_IMMUNITY",
@@ -1295,14 +1295,14 @@
 			"h5HoldGround": {
 				"type": "H5_HOLD_GROUND_H5C",
 				"val": 1,
-				"description": "{Hold Ground}\nCannot be knocked back,\npulled or displaced"
+				"description": "{Hold Ground}\nCannot be pushed or pulled."
 			},
 			"h5PreparedPosition": {
 				"icon": "h5/abilities/preparedPosition",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5PreparedPosition",
 				"val": 5,
-				"description": "{Prepared Position}\n+5 Defense while on\nits starting hex"
+				"description": "{Prepared Position}\nIncreases Defense by 5 while on its starting hex."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1535,18 +1535,18 @@
 				"subtype": "h5Stormstrike",
 				"val": 100,
 				"icon": "h5/abilities/h5Stormstrike",
-				"description": "{Stormstrike}\nLightning chains to\nadjacent foes, same dmg"
+				"description": "{Stormstrike}\nAfter it attacks, lightning deals the same damage to a chain of adjacent enemies."
 			},
 			"immuneToair": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "air",
-				"description": "{Lightning Immunity}\nImmune to Air spells"
+				"description": "{Lightning Immunity}\nImmune to Air spells."
 			},
 			"cast_h5AbStormbolt": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbStormbolt",
 				"val": 2,
-				"description": "{Storm Bolt}\nRanged chaining Stormstrike\n1/battle, 2 from Rank 6"
+				"description": "{Storm Bolt}\nShoots a chain of lightning, once per battle, 2 times from rank 6."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1779,7 +1779,7 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5BearRoar": {
 				"icon": "h5/abilities/bearRoar",
@@ -1792,7 +1792,7 @@
 					"morale": 1,
 					"health": 10
 				},
-				"description": "{Bear Roar}\nAbout 20%: scares target and\nnear foes; +1 Morale, +10% HP\n(likelier with more total health)"
+				"description": "{Bear Roar}\nHas about a 20% chance to scare enemies and gain +1 morale and +10% health."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1937,7 +1937,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "iceBolt",
-					"description": "{Immune to Ice Bolt}\nUnaffected by Ice Bolt"
+					"description": "{Immune to Ice Bolt}\nUnaffected by Ice Bolt."
 				},
 				"values": [
 					false,
@@ -1956,7 +1956,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "frostRing",
-					"description": "{Immune to Frost Ring}\nUnaffected by Frost Ring"
+					"description": "{Immune to Frost Ring}\nUnaffected by Frost Ring."
 				},
 				"values": [
 					false,
@@ -2049,7 +2049,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Wound}\nAbout 15%: target Speed\n-40% for 2 rounds\n(likelier with more total health)"
+				"description": "{Wound}\nHas about a 15% chance to cut the target's Speed by 40% for 2 rounds."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2234,7 +2234,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2306,7 +2306,7 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nNo melee penalty"
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"h5Wound": {
 				"icon": "h5/abilities/wound",
@@ -2319,7 +2319,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Wound}\nAbout 15%: target Speed\n-40% for 2 rounds\n(likelier with more total health)"
+				"description": "{Wound}\nHas about a 15% chance to cut the target's Speed by 40% for 2 rounds."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2504,7 +2504,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2571,7 +2571,7 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2800,13 +2800,13 @@
 		"abilities": {
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Mind Control Immunity}\nImmune to Mind spells"
+				"description": "{Mind Control Immunity}\nThis unit cannot be targeted by spells that affect its mind."
 			},
 			"cast_h5AbBerserkerRage": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbBerserkerRage",
 				"val": 1,
-				"description": "{Berserker Rage}\nAll Defense to Attack;\nhits nearest, unanswered"
+				"description": "{Berserker Rage}\nTurns all Defense into Attack. Attacks the nearest unit without retaliation."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3019,12 +3019,12 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5Armored": {
 				"type": "H5_ARMORED_H5C",
 				"val": 1,
-				"description": "{Armored}\nImmune to all spells and\neffects lowering Defense"
+				"description": "{Armored}\nImmune to all spells and effects lowering Defense."
 			},
 			"immune_h5DisruptingRay": {
 				"type": "SPELL_IMMUNITY",
@@ -3055,7 +3055,7 @@
 					"ranged": false,
 					"perCell": true
 				},
-				"description": "{Paw Strike}\nAfter moving: about 10% per hex\n(up to 4) to push target 1 hex;\nit loses its turn if still due"
+				"description": "{Paw Strike}\nEach hex moved, up to 4, grants about 10% to push the target 1 hex and end its turn."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3280,7 +3280,7 @@
 		"abilities": {
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Mind Control Immunity}\nImmune to Mind spells"
+				"description": "{Mind Control Immunity}\nThis unit cannot be targeted by spells that affect its mind."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -3493,19 +3493,19 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5LargeShield": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"subtype": "damageTypeRanged",
 				"val": 50,
 				"stacking": "h5LargeShield",
-				"description": "{Large Shield}\nRanged damage taken\nis halved"
+				"description": "{Large Shield}\nReduces physical damage from ranged attacks by half."
 			},
 			"h5Armored": {
 				"type": "H5_ARMORED_H5C",
 				"val": 1,
-				"description": "{Armored}\nImmune to all spells and\neffects lowering Defense"
+				"description": "{Armored}\nImmune to all spells and effects lowering Defense."
 			},
 			"immune_h5DisruptingRay": {
 				"type": "SPELL_IMMUNITY",
@@ -3754,7 +3754,7 @@
 			"h5Elemental": {
 				"type": "H5_ELEMENTAL_H5C",
 				"val": 1,
-				"description": "{Elemental}\nNon-living\nImmune to Mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"nonLiving": {
 				"type": "NON_LIVING"
@@ -3765,14 +3765,14 @@
 			"immuneTofire": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "fire",
-				"description": "{Immune to Fire}\nImmune to Fire spells"
+				"description": "{Immune to Fire}\nImmune to Fire spells."
 			},
 			"fireShield": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "fireShield",
 				"val": 20,
 				"stacking": "fireShield",
-				"description": "{Fire Shield}\nReflects 20% of melee\ndamage to attacker"
+				"description": "{Fire Shield}\nReflects 20% of melee damage to attacker."
 			},
 			"h5FireBreath": {
 				"type": "MULTIHEX_UNIT_ATTACK",
@@ -3780,7 +3780,7 @@
 				"addInfo": [
 					"FF"
 				],
-				"description": "{Fire Breath}\nAlso hits the stack\nbehind the target"
+				"description": "{Fire Breath}\nAlso hits the stack behind the target."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -3950,7 +3950,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "water",
-					"description": "{Water Ward}\nImmune to harmful Water spells"
+					"description": "{Water Ward}\nImmune to harmful Water spells."
 				},
 				"values": [
 					false,
@@ -3985,7 +3985,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -4021,7 +4021,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "slow",
-					"description": "{Immune to Slow}\nUnaffected by Slow"
+					"description": "{Immune to Slow}\nUnaffected by Slow."
 				},
 				"values": [
 					false,
@@ -4076,7 +4076,7 @@
 			"immuneTofire": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "fire",
-				"description": "{Immune to Fire}\nImmune to Fire spells"
+				"description": "{Immune to Fire}\nImmune to Fire spells."
 			},
 			"h5MarkOfFire": {
 				"icon": "h5/abilities/markOfFire",
@@ -4089,13 +4089,13 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Mark of Fire}\nAbout 20%: target takes 2x\nFire spell dmg, 2 rounds\n(likelier with more total health)"
+				"description": "{Mark of Fire}\nHas about a 20% chance to double Fire Magic damage to it for 2 rounds."
 			},
 			"h5CrossAttack": {
 				"type": "SPELL_LIKE_ATTACK",
 				"subtype": "h5AbCrossShot",
 				"val": 0,
-				"description": "{Cross Shot}\nHits target and its ring\nof hexes, friend or foe"
+				"description": "{Cross Shot}\nHits the target and all units around it, friend or foe."
 			},
 			"cast_h5AbDeflectArrows": {
 				"type": "SPELLCASTER",
@@ -4403,7 +4403,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -4453,7 +4453,7 @@
 			"h5Elemental": {
 				"type": "H5_ELEMENTAL_H5C",
 				"val": 1,
-				"description": "{Elemental}\nNon-living\nImmune to Mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"nonLiving": {
 				"type": "NON_LIVING"
@@ -4464,7 +4464,7 @@
 			"immuneTofire": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "fire",
-				"description": "{Immune to Fire}\nImmune to Fire spells"
+				"description": "{Immune to Fire}\nImmune to Fire spells."
 			},
 			"h5FireBreath": {
 				"type": "MULTIHEX_UNIT_ATTACK",
@@ -4472,14 +4472,14 @@
 				"addInfo": [
 					"FF"
 				],
-				"description": "{Fire Breath}\nAlso hits the stack\nbehind the target"
+				"description": "{Fire Breath}\nAlso hits the stack behind the target."
 			},
 			"fireShield": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "fireShield",
 				"val": 40,
 				"stacking": "fireShield",
-				"description": "{Magma Shield}\nReflects 40% of melee\ndamage to attacker"
+				"description": "{Magma Shield}\nReflects 40% of melee damage to attacker."
 			},
 			"dragonNature": {
 				"type": "DRAGON_NATURE"
@@ -4684,7 +4684,7 @@
 				"bonus": {
 					"type": "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype": "water",
-					"description": "{Water Ward}\nImmune to harmful Water spells"
+					"description": "{Water Ward}\nImmune to harmful Water spells."
 				},
 				"values": [
 					false,
@@ -4721,7 +4721,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "slow",
-					"description": "{Immune to Slow}\nUnaffected by Slow"
+					"description": "{Immune to Slow}\nUnaffected by Slow."
 				},
 				"values": [
 					false,
@@ -4773,7 +4773,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "fire",
 				"val": 50,
-				"description": "{50% Fire Proof}\nFire spell damage -50%"
+				"description": "{50% Fire Proof}\nReduces Air Magic damage by 50%."
 			},
 			"h5MarkOfFire": {
 				"icon": "h5/abilities/markOfFire",
@@ -4786,7 +4786,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Mark of Fire}\nAbout 20%: target takes 2x\nFire spell dmg, 2 rounds\n(likelier with more total health)"
+				"description": "{Mark of Fire}\nHas about a 20% chance to double Fire Magic damage to it for 2 rounds."
 			},
 			"cast_h5AbDeflectArrows": {
 				"type": "SPELLCASTER",
@@ -5089,7 +5089,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -5143,19 +5143,19 @@
 				"icon": "h5/abilities/enraged",
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
-				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
+				"description": "{Enrage}\nGains Attack each time an allied stack dies."
 			},
 			"h5LargeShield": {
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"subtype": "damageTypeRanged",
 				"val": 50,
 				"stacking": "h5LargeShield",
-				"description": "{Large Shield}\nRanged damage taken\nis halved"
+				"description": "{Large Shield}\nReduces physical damage from ranged attacks by half."
 			},
 			"h5Armored": {
 				"type": "H5_ARMORED_H5C",
 				"val": 1,
-				"description": "{Armored}\nImmune to all spells and\neffects lowering Defense"
+				"description": "{Armored}\nImmune to all spells and effects lowering Defense."
 			},
 			"immune_h5DisruptingRay": {
 				"type": "SPELL_IMMUNITY",
@@ -5192,7 +5192,7 @@
 					"max": 90
 				},
 				"icon": "h5/abilities/h5ShieldWall",
-				"description": "{Shield Wall}\n-10% damage per hex foe\nmoved to attack, max 90%"
+				"description": "{Shield Wall}\nEach hex the attacker moved reduces its damage by 10%, up to 90%."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5425,7 +5425,7 @@
 				"subtype": "h5Stormstrike",
 				"val": 100,
 				"icon": "h5/abilities/h5Stormstrike",
-				"description": "{Stormstrike}\nLightning chains to\nadjacent foes, same dmg"
+				"description": "{Stormstrike}\nAfter it attacks, lightning deals the same damage to a chain of adjacent enemies."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -5571,7 +5571,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "lightningBolt",
-					"description": "{Immune to Lightning}\nUnaffected by Lightning Bolt"
+					"description": "{Immune to Lightning}\nUnaffected by Lightning Bolt."
 				},
 				"values": [
 					false,
@@ -5590,7 +5590,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "chainLightning",
-					"description": "{Lightning Immunity}\nUnaffected by Chain Lightning"
+					"description": "{Lightning Immunity}\nUnaffected by Chain Lightning."
 				},
 				"values": [
 					false,
@@ -5680,7 +5680,7 @@
 			"immuneTofire": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "fire",
-				"description": "{Immune to Fire}\nImmune to Fire spells"
+				"description": "{Immune to Fire}\nImmune to Fire spells."
 			},
 			"h5Flamewave": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -5690,13 +5690,13 @@
 					"length": 5
 				},
 				"icon": "h5/abilities/h5Flamewave",
-				"description": "{Flamewave}\nMelee, about 40%: fire wave,\nrow N of 5 behind takes 1/N\n(likelier with more total health)"
+				"description": "{Flamewave}\nHas about a 40% chance to send fire 5 rows deep. Row N takes 1/N damage."
 			},
 			"cast_h5AbFlamestrike": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbFlamestrike",
 				"val": 2,
-				"description": "{Flamestrike}\nNext hit 1.2x damage\nand applies Mark of Fire"
+				"description": "{Flamestrike}\nThe next attack deals 1.2x damage and leaves a Mark of Fire."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",

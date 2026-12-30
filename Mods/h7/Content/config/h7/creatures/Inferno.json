@@ -29,7 +29,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -52,7 +52,7 @@
 				},
 				"stacking": "h7Inf_claw",
 				"icon": "h7/abilities/h7InfClaw",
-				"description": "{Cursed Claws}\nWounded living foes can't heal for 2 rounds."
+				"description": "{Cursed Claws}\nLiving creatures it wounds cannot be healed for 2 rounds."
 			}
 		},
 		"graphics": {
@@ -194,7 +194,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -212,7 +212,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,
@@ -259,7 +259,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"hidden": true,
@@ -284,7 +284,7 @@
 				},
 				"stacking": "h7Inf_claw",
 				"icon": "h7/abilities/h7InfClaw",
-				"description": "{Cursed Claws}\nWounded living foes can't heal for 2 rounds."
+				"description": "{Cursed Claws}\nLiving creatures it wounds cannot be healed for 2 rounds."
 			},
 			"h7InfArdent": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -301,7 +301,7 @@
 					},
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Ardent Aura}\nAdjacent foes take +25% Fire damage."
+				"description": "{Ardent Aura}\nAdjacent enemies take 25% extra fire damage."
 			}
 		},
 		"graphics": {
@@ -440,7 +440,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -458,7 +458,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,
@@ -511,7 +511,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -544,14 +544,14 @@
 				"subtype": "h7AbFireNovaArea",
 				"val": 0,
 				"icon": "h7/abilities/h7FireNova",
-				"description": "{Nova}\nIts shot hits all units in 3×3 (friend or foe)."
+				"description": "{Nova}\nShots hit all units in a 3x3 area, friend or foe."
 			},
 			"cast_h7AbInfNova": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbInfNova",
 				"val": 0,
 				"icon": "h7/abilities/h7InfNova",
-				"description": "{Fire Nova}\nOnce: burns all units within 2 hexes; not in melee"
+				"description": "{Fire Nova}\nOnce per battle, burns all units within 2 hexes. Cannot be used beside enemies."
 			},
 			"casts_h7AbInfNova": {
 				"type": "CASTS",
@@ -725,7 +725,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -743,7 +743,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -790,7 +790,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -805,7 +805,7 @@
 			},
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Retaliation}\nIts targets cannot retaliate."
+				"description": "{No Retaliation}\nEnemies cannot retaliate."
 			}
 		},
 		"graphics": {
@@ -947,7 +947,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,
@@ -965,7 +965,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1012,7 +1012,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1027,11 +1027,11 @@
 			},
 			"noRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Retaliation}\nIts targets cannot retaliate."
+				"description": "{No Retaliation}\nEnemies cannot retaliate."
 			},
 			"threeHeads": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Three-Headed Attack}\nAlso hits adjacent foes beside the target."
+				"description": "{Three-Headed Attack}\nAttacks also hit adjacent enemies on both sides of the target."
 			}
 		},
 		"graphics": {
@@ -1170,7 +1170,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,
@@ -1188,7 +1188,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1238,11 +1238,11 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nDeals full damage in melee."
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1260,7 +1260,7 @@
 				"subtype": "h7AbInfWeb",
 				"val": 0,
 				"icon": "h7/abilities/h7InfWeb",
-				"description": "{Infernal Web}\nOnce: 2×2 foes, -30% Att/Def, -1 Spd, 2 rounds"
+				"description": "{Infernal Web}\nOnce per battle, webs a 2x2 area. -30% Attack and Defense and -1 Speed for 2 rounds."
 			},
 			"casts_h7AbInfWeb": {
 				"type": "CASTS",
@@ -1280,7 +1280,7 @@
 				},
 				"stacking": "h7Inf_predator",
 				"icon": "h7/abilities/h7InfPredator",
-				"description": "{Predator}\nHero Power 10+: +10% HP, shoots webbed foes"
+				"description": "{Predator}\nWith hero Power 10 or more, gains +10% health and shoots webbed enemies."
 			},
 			"h7InfPredatorMark": {
 				"type": "H7_INF_PREDATOR_H7C",
@@ -1452,7 +1452,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1470,7 +1470,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1520,7 +1520,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1538,7 +1538,7 @@
 				"subtype": "h7AbInfWeb",
 				"val": 0,
 				"icon": "h7/abilities/h7InfWeb",
-				"description": "{Infernal Web}\nOnce: 2×2 foes, -30% Att/Def, -1 Spd, 2 rounds"
+				"description": "{Infernal Web}\nOnce per battle, webs a 2x2 area. -30% Attack and Defense and -1 Speed for 2 rounds."
 			},
 			"casts_h7AbInfWeb": {
 				"type": "CASTS",
@@ -1558,7 +1558,7 @@
 				},
 				"stacking": "h7Inf_predator",
 				"icon": "h7/abilities/h7InfPredator",
-				"description": "{Predator}\nHero Power 10+: +10% HP, shoots webbed foes"
+				"description": "{Predator}\nWith hero Power 10 or more, gains +10% health and shoots webbed enemies."
 			},
 			"h7InfPredatorMark": {
 				"type": "H7_INF_PREDATOR_H7C",
@@ -1569,7 +1569,7 @@
 				"type": "H7_INF_FEAST_H7C",
 				"val": 95,
 				"icon": "h7/abilities/h7InfFeast",
-				"description": "{Feast}\nHeals 95 HP after each webbed foe acts."
+				"description": "{Feast}\nHeals 95 hit points after each webbed enemy acts."
 			}
 		},
 		"graphics": {
@@ -1733,7 +1733,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1751,7 +1751,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1798,7 +1798,7 @@
 		"abilities": {
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -1814,7 +1814,7 @@
 			"charge": {
 				"type": "JOUSTING",
 				"val": 10,
-				"description": "{Charge}\n+10% damage per hex moved (+20% at max rank).",
+				"description": "{Charge}\nEach hex moved before attacking grants +10% damage, or +20% at top rank.",
 				"stacking": "h7InfernoRavagerExpJousting"
 			},
 			"unfettered": {
@@ -1855,7 +1855,7 @@
 				},
 				"stacking": "h7Inf_enrage",
 				"icon": "h7/abilities/h7InfEnrage",
-				"description": "{Enrage!}\nWhen hurt, all allies gain +8 Defense, 2 rounds"
+				"description": "{Enrage!}\nWhen hurt, all allies gain +8 Defense for 2 rounds."
 			}
 		},
 		"graphics": {
@@ -2012,7 +2012,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2065,11 +2065,11 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nDeals full damage in melee."
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2081,7 +2081,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "fire",
 				"val": 50,
-				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+				"description": "{Fire Immunity}\nImmune to negative Fire spells. Reduces fire damage by half."
 			},
 			"h7SchoolImmunity_fire": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2098,14 +2098,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7ChaosShield",
 				"icon": "h7/abilities/h7ChaosShield",
-				"description": "{Chaos Shield}\nMelee attackers/retaliators get a random curse"
+				"description": "{Chaos Shield}\nCasts a random negative spell on melee attackers."
 			},
 			"cast_h7AbInfHeal": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbInfHeal",
 				"val": 0,
 				"icon": "h7/abilities/h7InfHeal",
-				"description": "{Infernal Healing}\nOnce: heals all allies 4 HP each; can raise"
+				"description": "{Infernal Healing}\nOnce per battle, heals all allies by 4 hit points per creature and raises their dead."
 			},
 			"casts_h7AbInfHeal": {
 				"type": "CASTS",
@@ -2126,7 +2126,7 @@
 				},
 				"stacking": "h7Inf_pact",
 				"icon": "h7/abilities/h7InfPact",
-				"description": "{Infernal Pact}\nHero Attack 10+: +20% HP, shots heal allies"
+				"description": "{Infernal Pact}\nWith hero Attack 10 or more, gains +20% health and its shots heal nearby allies."
 			}
 		},
 		"graphics": {
@@ -2290,7 +2290,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2308,7 +2308,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2326,7 +2326,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2378,7 +2378,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2401,7 +2401,7 @@
 				},
 				"stacking": "h7Inf_sear",
 				"icon": "h7/abilities/h7InfSear",
-				"description": "{Searing Strike}\nLuck-based chance to burn: 3 rounds, 8 each."
+				"description": "{Searing Strike}\nMay burn the target for 3 rounds, 8 damage per creature. Luck raises the chance."
 			},
 			"h7WarfareGuard": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2555,7 +2555,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2573,7 +2573,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2591,7 +2591,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2610,7 +2610,7 @@
 				"bonus": {
 					"type": "GENERAL_DAMAGE_PREMY",
 					"icon": "h7/abilities/h7InfDestruction",
-					"description": "{Power of Ruin}\nDeals more damage"
+					"description": "{Power of Ruin}\nDeals more damage."
 				},
 				"values": [
 					0,
@@ -2663,7 +2663,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2686,11 +2686,11 @@
 				},
 				"stacking": "h7Inf_sear",
 				"icon": "h7/abilities/h7InfSear",
-				"description": "{Searing Strike}\nLuck-based chance to burn: 3 rounds, 8 each."
+				"description": "{Searing Strike}\nMay burn the target for 3 rounds, 8 damage per creature. Luck raises the chance."
 			},
 			"sweep": {
 				"type": "THREE_HEADED_ATTACK",
-				"description": "{Demonic Strike}\nSweeps adjacent foes in front of it."
+				"description": "{Demonic Strike}\nAttacks all adjacent enemies in front of it."
 			},
 			"sweepWide": {
 				"type": "MULTIHEX_ENEMY_ATTACK",
@@ -2716,7 +2716,7 @@
 				"subtype": "h7AbInfVenge",
 				"val": 0,
 				"icon": "h7/abilities/h7InfVenge",
-				"description": "{Vengeance}\nOnce: 30 Fire each to all foes that hurt it"
+				"description": "{Vengeance}\nOnce per battle, deals 30 fire damage per creature to all enemies that hurt it."
 			},
 			"casts_h7AbInfVenge": {
 				"type": "CASTS",
@@ -2875,7 +2875,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2893,7 +2893,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2911,7 +2911,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2930,7 +2930,7 @@
 				"bonus": {
 					"type": "GENERAL_DAMAGE_PREMY",
 					"icon": "h7/abilities/h7InfDestruction",
-					"description": "{Power of Ruin}\nDeals more damage"
+					"description": "{Power of Ruin}\nDeals more damage."
 				},
 				"values": [
 					0,
@@ -2981,11 +2981,11 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nDeals full damage in melee."
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -2997,7 +2997,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "fire",
 				"val": 50,
-				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+				"description": "{Fire Immunity}\nImmune to negative Fire spells. Reduces fire damage by half."
 			},
 			"h7SchoolImmunity_fire": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3015,7 +3015,7 @@
 				"subtype": "h7AbInfFireball",
 				"val": 0,
 				"icon": "h7/abilities/h7InfFireball",
-				"description": "{Fireball}\nIts shot hits all foes in a 3×2 area."
+				"description": "{Fireball}\nShots hit all enemies in a 3x2 area."
 			},
 			"h7WarfareGuard": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3192,7 +3192,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3210,7 +3210,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3228,7 +3228,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -3246,7 +3246,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -3298,11 +3298,11 @@
 			},
 			"noMeleePenalty": {
 				"type": "NO_MELEE_PENALTY",
-				"description": "{No Melee Penalty}\nDeals full damage in melee."
+				"description": "{No Melee Penalty}\nThis ranged unit deals full damage in melee."
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3314,7 +3314,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "fire",
 				"val": 50,
-				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+				"description": "{Fire Immunity}\nImmune to negative Fire spells. Reduces fire damage by half."
 			},
 			"h7SchoolImmunity_fire": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3332,7 +3332,7 @@
 				"subtype": "h7AbInfFireball",
 				"val": 0,
 				"icon": "h7/abilities/h7InfFireball",
-				"description": "{Fireball}\nIts shot hits all foes in a 3×2 area."
+				"description": "{Fireball}\nShots hit all enemies in a 3x2 area."
 			},
 			"h7InfEmpower": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3344,7 +3344,7 @@
 				},
 				"stacking": "h7Inf_empower",
 				"icon": "h7/abilities/h7InfEmpower",
-				"description": "{Fiery Empowerment}\n+1 hero Power per loss, up to +10."
+				"description": "{Fiery Empowerment}\nEach creature lost increases your hero's Power by 1, up to 10."
 			},
 			"h7SanctumTwin": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3518,7 +3518,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage penalty over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3536,7 +3536,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3554,7 +3554,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -3572,7 +3572,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo ranged distance penalty"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -3623,7 +3623,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3649,14 +3649,14 @@
 				},
 				"stacking": "h7Inf_convert",
 				"icon": "h7/abilities/h7InfConvert",
-				"description": "{Abyssal Conversion}\nEach kill adds 1 to your Horned Demon stacks"
+				"description": "{Abyssal Conversion}\nEach kill adds 1 to your Horned Demon stacks."
 			},
 			"cast_h7AbInfGhostCharge": {
 				"type": "SPELLCASTER",
 				"subtype": "h7AbInfGhostCharge",
 				"val": 0,
 				"icon": "h7/abilities/h7InfGhostCharge",
-				"description": "{Ghostly Charge}\nOnce: charge any distance, hit all around"
+				"description": "{Ghostly Charge}\nOnce per battle, charges any distance and attacks all around it."
 			},
 			"casts_h7AbInfGhostCharge": {
 				"type": "CASTS",
@@ -3804,7 +3804,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3822,7 +3822,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3840,7 +3840,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -3891,7 +3891,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"fireResistance": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -3909,7 +3909,7 @@
 				"subtype": "h7AbInfLava",
 				"val": 0,
 				"icon": "h7/abilities/h7InfLava",
-				"description": "{Lava Wave}\nOnce: 28 Fire each to foes in 4×5 ahead"
+				"description": "{Lava Wave}\nOnce per battle, deals 28 fire damage per creature to enemies in a 4x5 area."
 			},
 			"casts_h7AbInfLava": {
 				"type": "CASTS",
@@ -3924,7 +3924,7 @@
 				"subtype": "h7AbInfRevive",
 				"val": 0,
 				"icon": "h7/abilities/h7InfRevive",
-				"description": "{Burning Revival}\nOnce: revive 45 HP each; max HP halved"
+				"description": "{Burning Revival}\nOnce per battle, raises an ally by 45 hit points per creature, but halves its health."
 			},
 			"casts_h7AbInfRevive": {
 				"type": "CASTS",
@@ -4073,7 +4073,7 @@
 			{
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4091,7 +4091,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4109,7 +4109,7 @@
 			{
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
-					"description": "{Magic Resistance}\nMay resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4127,7 +4127,7 @@
 			{
 				"bonus": {
 					"type": "JOUSTING",
-					"description": "{Charge}\nMore damage per hex moved"
+					"description": "{Charge}\nEach hex moved before attacking grants extra damage."
 				},
 				"values": [
 					0,
@@ -4176,7 +4176,7 @@
 			},
 			"demonic": {
 				"type": "heroes-memorial:MEMORIAL_DEMONIC",
-				"description": "{Demonic Blood}\nHalf Fire damage, +25% Light damage taken."
+				"description": "{Demonic Blood}\nReduces fire damage by half. Light damage deals 25% extra damage."
 			},
 			"lightVulnerability": {
 				"type": "SPELL_DAMAGE_REDUCTION",
@@ -4188,7 +4188,7 @@
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "fire",
 				"val": 50,
-				"description": "{Fire Immunity}\nImmune to Fire curses; half Fire damage."
+				"description": "{Fire Immunity}\nImmune to negative Fire spells. Reduces fire damage by half."
 			},
 			"h7SchoolImmunity_fire": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4206,7 +4206,7 @@
 				"subtype": "h7InfWorm",
 				"val": 68,
 				"icon": "h7/abilities/h7InfWorm",
-				"description": "{Abyssal Vitality}\nHeals adjacent allies, burns adjacent foes."
+				"description": "{Abyssal Vitality}\nHeals adjacent allies and burns adjacent enemies."
 			}
 		},
 		"graphics": {

@@ -49,19 +49,19 @@
 				"val": 50,
 				"stacking": "h6NecroSkeletonExpHollow",
 				"icon": "h6/abilities/ab_Hollow_Bones",
-				"description": "{Hollow Bones}\nRanged damage taken -50%"
+				"description": "{Hollow Bones}\nReduces ranged damage taken by 50%."
 			},
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			}
 		},
 		"graphics": {
@@ -305,19 +305,19 @@
 				"val": 50,
 				"stacking": "h6NecroSkeletalSpearmanExpHollow",
 				"icon": "h6/abilities/ab_Hollow_Bones",
-				"description": "{Hollow Bones}\nRanged damage taken -50%"
+				"description": "{Hollow Bones}\nReduces ranged damage taken by 50%."
 			},
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"webbingSpears": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -325,7 +325,7 @@
 				"val": 2,
 				"icon": "h6/abilities/ab_Webbing_Spears",
 				"stacking": "h6WebbingSpears",
-				"description": "{Spear Web}\nHit: target, neighbors -2 Speed for 2 rounds",
+				"description": "{Spear Web}\nAttacks reduce the Speed of the target and its neighbors by 2 for 2 rounds.",
 				"addInfo": {
 					"spell": "heroes-memorial.h6:h6Webbed",
 					"turns": 2,
@@ -575,19 +575,19 @@
 				"val": 20,
 				"stacking": "h6NecroGhoulExpFlesh",
 				"icon": "h6/abilities/ab_Dead_Flesh",
-				"description": "{Dead Flesh}\nAttack damage taken -20%"
+				"description": "{Dead Flesh}\nReduces attack damage taken by 20%."
 			},
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			}
 		},
 		"graphics": {
@@ -745,7 +745,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Scavenger}\nRegains Hit Points each round"
+					"description": "{Scavenger}\nHeals every round."
 				},
 				"values": [
 					0,
@@ -804,19 +804,19 @@
 				"val": 20,
 				"stacking": "h6NecroRavenousExpFlesh",
 				"icon": "h6/abilities/ab_Dead_Flesh",
-				"description": "{Dead Flesh}\nAttack damage taken -20%"
+				"description": "{Dead Flesh}\nReduces attack damage taken by 20%."
 			},
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"rage": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -824,7 +824,7 @@
 				"val": 30,
 				"icon": "h6/abilities/ab_Rage_Against_the_Living",
 				"stacking": "h6Rage",
-				"description": "{Hatred of the Living}\n+30% damage when attacking living creatures",
+				"description": "{Hatred of the Living}\nDeals 30% extra damage to living creatures.",
 				"addInfo": {
 					"val": 30
 				}
@@ -985,7 +985,7 @@
 			{
 				"bonus": {
 					"type": "HP_REGENERATION",
-					"description": "{Scavenger}\nRegains Hit Points each round"
+					"description": "{Scavenger}\nHeals every round."
 				},
 				"values": [
 					0,
@@ -1051,7 +1051,7 @@
 				"val": 25,
 				"stacking": "h6NecroGhostExpIncorporeal",
 				"icon": "h6/abilities/ab_Incorporeal",
-				"description": "{Incorporeal}\nAttack dmg taken -25%\nPasses units/obstacles"
+				"description": "{Incorporeal}\nReduces damage from attacks by 25%. Passes through units and obstacles."
 			},
 			"deathSeal": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1059,7 +1059,7 @@
 				"val": 50,
 				"stacking": "h6DeathSealCarrier",
 				"icon": "h6/abilities/ab_Death_Seal",
-				"description": "{Death Seal}\nHit: foe & living neighbors -50% heal 2 rounds",
+				"description": "{Death Seal}\nThe target and living enemies beside it are healed 50% less for 2 rounds.",
 				"addInfo": {
 					"role": "carrier",
 					"spell": "heroes-memorial.h6:h6DeathSealed",
@@ -1085,19 +1085,19 @@
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			}
 		},
 		"graphics": {
@@ -1317,7 +1317,7 @@
 				"val": 35,
 				"stacking": "h6NecroSpectreExpIncorporeal",
 				"icon": "h6/abilities/ab_Immaterial",
-				"description": "{Intangible}\nAttack dmg taken -35%\nPasses units/obstacles"
+				"description": "{Intangible}\nReduces damage from attacks by 35%. Passes through units and obstacles."
 			},
 			"deathSeal": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1325,7 +1325,7 @@
 				"val": 50,
 				"stacking": "h6DeathSealCarrier",
 				"icon": "h6/abilities/ab_Death_Seal",
-				"description": "{Death Seal}\nHit: foe & living neighbors -50% heal 2 rounds",
+				"description": "{Death Seal}\nThe target and living enemies beside it are healed 50% less for 2 rounds.",
 				"addInfo": {
 					"role": "carrier",
 					"spell": "heroes-memorial.h6:h6DeathSealed",
@@ -1351,25 +1351,25 @@
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"cast_h6AbWail": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbWail",
 				"val": 3,
-				"description": "{Wail}\n2/battle: heals Undead, drains nearby living",
+				"description": "{Wail}\nHeals allied undead and drains life from nearby living enemies, twice per battle.",
 				"icon": "h6/abilities/ab_Wail_of_the_Netherworld"
 			},
 			"casts": {
@@ -1619,7 +1619,7 @@
 				"val": 15,
 				"icon": "h6/abilities/ab_Dark_Embrace",
 				"stacking": "h6DarkEmbrace",
-				"description": "{Dark Embrace}\nHit: target & neighbors +15% Dark, 2 rounds",
+				"description": "{Dark Embrace}\nThe target and its neighbors take 15% extra dark damage for 2 rounds.",
 				"addInfo": {
 					"spell": "heroes-memorial.h6:h6DarkEmbraced",
 					"turns": 2,
@@ -1630,14 +1630,14 @@
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			}
 		},
 		"graphics": {
@@ -1879,7 +1879,7 @@
 				"val": 15,
 				"icon": "h6/abilities/ab_Dark_Embrace",
 				"stacking": "h6DarkEmbrace",
-				"description": "{Dark Embrace}\nHit: target & neighbors +15% Dark, 2 rounds",
+				"description": "{Dark Embrace}\nThe target and its neighbors take 15% extra dark damage for 2 rounds.",
 				"addInfo": {
 					"spell": "heroes-memorial.h6:h6DarkEmbraced",
 					"turns": 2,
@@ -1890,14 +1890,14 @@
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"lifeDrain": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1915,7 +1915,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbLifeDrain",
 				"val": 3,
-				"description": "{Vital Drain}\nCooldown 2, free: 50% dmg heals another Undead",
+				"description": "{Vital Drain}\nHeals another undead ally for 50% of the damage dealt. Recharges for 2 rounds.",
 				"icon": "h6/abilities/ab_Life_Drain",
 				"limiters": [
 					[
@@ -2144,7 +2144,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Deathly Aim}\nNo range penalty"
+					"description": "{Deathly Aim}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -2209,7 +2209,7 @@
 				"val": 5,
 				"icon": "h6/abilities/ab_Aura_of_Putrescence",
 				"stacking": "h6PutrescenceCarrier",
-				"description": "{Aura of Rot}\nAdjacent living -5% max HP/round, 2 rounds, x5",
+				"description": "{Aura of Rot}\nAdjacent living enemies lose 5% health for 2 rounds. Stacks 5 times.",
 				"addInfo": {
 					"role": "carrier",
 					"pct": 5,
@@ -2223,14 +2223,14 @@
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			}
 		},
 		"graphics": {
@@ -2449,7 +2449,7 @@
 				"val": 5,
 				"icon": "h6/abilities/ab_Aura_of_Putrescence",
 				"stacking": "h6PutrescenceCarrierC",
-				"description": "{Aura of Rot}\nAdjacent living -5% max HP/round, 2 rounds, x5",
+				"description": "{Aura of Rot}\nAdjacent living enemies lose 5% health for 2 rounds. Stacks 5 times.",
 				"addInfo": {
 					"role": "carrier",
 					"pct": 5,
@@ -2466,7 +2466,7 @@
 				"val": 0,
 				"propagator": "BATTLE_WIDE",
 				"stacking": "h6PutrescenceZone",
-				"description": "{Contagion}\nRot spreads 1 stack/round to living allies",
+				"description": "{Contagion}\nRotting units pass 1 stack of rot to adjacent living allies every round.",
 				"addInfo": {
 					"role": "zone",
 					"pct": 5,
@@ -2481,7 +2481,7 @@
 				"val": 0,
 				"icon": "h6/abilities/ab_Contagion",
 				"stacking": "h6ContagionShow",
-				"description": "{Contagion}\nRot spreads 1 stack/round to living allies"
+				"description": "{Contagion}\nRotting units pass 1 stack of rot to adjacent living allies every round."
 			},
 			"dotZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2499,20 +2499,20 @@
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"cast_h6AbBreathOfVermin": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbBreathOfVermin",
 				"val": 3,
-				"description": "{Breath of Vermin}\nCooldown 3: area -4 Attack/Defense, Earth dmg",
+				"description": "{Breath of Vermin}\n-4 Attack and Defense in an area, and earth damage. Recharges for 3 rounds.",
 				"icon": "h6/abilities/ab_Breath_of_Vermin",
 				"limiters": [
 					[
@@ -2767,19 +2767,19 @@
 				"val": 20,
 				"stacking": "h6NecroVampireExpLifeDrain",
 				"icon": "h6/abilities/ab_Vampiric_Embrace",
-				"description": "{Vampiric Embrace}\nHeals 20% of dmg dealt to living (can revive)"
+				"description": "{Vampiric Embrace}\nDrains 20% of the damage dealt to living creatures and raises its dead."
 			},
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			}
 		},
 		"graphics": {
@@ -3000,25 +3000,25 @@
 				"val": 25,
 				"stacking": "h6NecroVampireLordExpLifeDrain",
 				"icon": "h6/abilities/ab_Vampiric_Grasp",
-				"description": "{Vampiric Grasp}\nHeals 25% of dmg dealt to living (can revive)"
+				"description": "{Vampiric Grasp}\nDrains 25% of the damage dealt to living creatures and raises its dead."
 			},
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"cast_h6AbOutOfTime": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbOutOfTime",
 				"val": 3,
-				"description": "{Out of Time}\nCooldown 2, free: negates next hit this round",
+				"description": "{Out of Time}\nThe next attack against it this round fails. Recharges for 2 rounds.",
 				"icon": "h6/abilities/ab_Out_of_time",
 				"limiters": [
 					[
@@ -3269,7 +3269,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbSpinnerToSpider",
 				"val": 3,
-				"description": "{Dual Form}\nCooldown 1: to Spider form, counts as Wait",
+				"description": "{Dual Form}\nTurns into a spider. Counts as waiting. Recharges for 1 round.",
 				"icon": "h6/abilities/ab_Dual_Forms",
 				"limiters": [
 					[
@@ -3298,7 +3298,7 @@
 				"val": 20,
 				"icon": "h6/abilities/ab_Baleful_Gaze",
 				"stacking": "h6Gaze",
-				"description": "{Baleful Gaze}\n1st attacker this battle: 20 Dark dmg/unit",
+				"description": "{Baleful Gaze}\nThe 1st unit to attack it takes 20 dark damage per creature first.",
 				"addInfo": {
 					"per": 20,
 					"animation": "h6/necropolis/fx/gaze"
@@ -3309,7 +3309,7 @@
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"dotZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3327,14 +3327,14 @@
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"switchForm": {
 				"type": "SPECIAL_UPGRADE",
@@ -3566,7 +3566,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbWeaverToSpider",
 				"val": 3,
-				"description": "{Dual Form}\nCooldown 1: to Spider form, counts as Wait",
+				"description": "{Dual Form}\nTurns into a spider. Counts as waiting. Recharges for 1 round.",
 				"icon": "h6/abilities/ab_Dual_Forms",
 				"limiters": [
 					[
@@ -3595,7 +3595,7 @@
 				"val": 25,
 				"icon": "h6/abilities/ab_Baleful_Gaze",
 				"stacking": "h6Gaze",
-				"description": "{Baleful Gaze}\n1st attacker this battle: 25 Dark dmg/unit",
+				"description": "{Baleful Gaze}\nThe 1st unit to attack it takes 25 dark damage per creature first.",
 				"addInfo": {
 					"per": 25,
 					"animation": "h6/necropolis/fx/gaze"
@@ -3606,7 +3606,7 @@
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
-				"description": "{Spirit Form}\n-50% damage taken until it first acts"
+				"description": "{Spirit Form}\nReduces damage taken by 50% until its first action."
 			},
 			"dotZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3624,20 +3624,20 @@
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"cast_h6AbDanceOfDecay": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbDanceOfDecay",
 				"val": 3,
-				"description": "{Dance of Decay}\n1/battle: adjacent living foes -10% start HP",
+				"description": "{Dance of Decay}\nAdjacent living enemies lose 10% of their starting health, once per battle.",
 				"icon": "h6/abilities/ab_Dance_of_Decay"
 			},
 			"switchForm": {
@@ -3866,7 +3866,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbSpinnerToHuman",
 				"val": 3,
-				"description": "{Dual Form}\nCooldown 1: to human form, counts as Wait",
+				"description": "{Dual Form}\nTurns into a human. Counts as waiting. Recharges for 1 round.",
 				"icon": "h6/abilities/ab_Dual_Forms",
 				"limiters": [
 					[
@@ -3895,7 +3895,7 @@
 				"val": 10,
 				"icon": "h6/abilities/ab_Venomous_Touch",
 				"stacking": "h6Venom",
-				"description": "{Venomous Touch}\nMelee targets: 10 Earth/unit/round, 3 rounds",
+				"description": "{Venomous Touch}\nUnits it meets in melee take 10 earth damage per creature a round for 3 rounds.",
 				"addInfo": {
 					"per": 10,
 					"turns": 3
@@ -3917,14 +3917,14 @@
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"switchForm": {
 				"type": "SPECIAL_UPGRADE",
@@ -4173,7 +4173,7 @@
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbWeaverToHuman",
 				"val": 3,
-				"description": "{Dual Form}\nCooldown 1: to human form, counts as Wait",
+				"description": "{Dual Form}\nTurns into a human. Counts as waiting. Recharges for 1 round.",
 				"icon": "h6/abilities/ab_Dual_Forms",
 				"limiters": [
 					[
@@ -4202,7 +4202,7 @@
 				"val": 12,
 				"icon": "h6/abilities/ab_Venomous_Touch",
 				"stacking": "h6Venom",
-				"description": "{Venomous Touch}\nMelee targets: 12 Earth/unit/round, 3 rounds",
+				"description": "{Venomous Touch}\nUnits it meets in melee take 12 earth damage per creature a round for 3 rounds.",
 				"addInfo": {
 					"per": 12,
 					"turns": 3
@@ -4224,20 +4224,20 @@
 			"undead": {
 				"type": "UNDEAD",
 				"icon": "h6/abilities/ab_Undead",
-				"description": "{Undead}\nUnaffected by Morale, immune to mind spells"
+				"description": "{Undead}\nImmune to mind spells and morale effects."
 			},
 			"lightWeak": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "spellSchool.lightSchool",
 				"val": -20,
 				"icon": "h6/abilities/ab_Vulnerability_to_Light",
-				"description": "{Light Weakness}\nLight Magic damage taken +20%"
+				"description": "{Light Weakness}\nIncreases Light Magic damage taken by 20%."
 			},
 			"cast_h6AbFreezingWeb": {
 				"type": "SPELLCASTER",
 				"subtype": "spell.h6AbFreezingWeb",
 				"val": 3,
-				"description": "{Freezing Web}\nActive, 1/battle: adjacent foes lose this turn",
+				"description": "{Freezing Web}\nAdjacent enemies cannot act this round, once per battle.",
 				"icon": "h6/abilities/ab_Freezing_Web"
 			},
 			"switchForm": {

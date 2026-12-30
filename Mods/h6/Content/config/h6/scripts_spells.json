@@ -262,7 +262,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Ice Armor}\nMelee attackers are Chilled"
+		"description": "{Ice Armor}\nMelee attackers are Chilled."
 	},
 	"h6SpFireShieldHit": {
 		"implements": "battleEvent",
@@ -281,7 +281,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Fire Shield}\nMelee attackers take ${perCreature} Fire damage per creature"
+		"description": "{Fire Shield}\nMelee attackers take ${perCreature} Fire damage per creature."
 	},
 	"h6SpMoraleGuard": {
 		"implements": "battleEvent",
@@ -293,7 +293,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Burning Determination}\nMorale cannot be lowered by spells"
+		"description": "{Burning Determination}\nMorale cannot be lowered by spells."
 	},
 	"h6SpRetribution": {
 		"implements": "battleEvent",
@@ -309,7 +309,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Retribution Aura}\nMelee attackers take ${val}% of the damage dealt back as Light damage"
+		"description": "{Retribution Aura}\nMelee attackers take ${val}% of the damage dealt back as Light damage."
 	},
 	"h6SpShieldAbsorb": {
 		"implements": "battleEvent",
@@ -331,7 +331,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Celestial Armor}\nAbsorbs ${pct}% of damage taken until its absorb limit is reached"
+		"description": "{Celestial Armor}\nAbsorbs ${pct}% of damage taken until its limit is reached."
 	},
 	"h6SpAgonyTick": {
 		"implements": "battleEvent",
@@ -353,7 +353,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Agony}\nTakes ${val} Dark damage at the start of each turn"
+		"description": "{Agony}\nTakes ${val} Dark damage at the start of each turn."
 	},
 	"h6SpBlockPositive": {
 		"implements": "battleEvent",
@@ -365,7 +365,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Abolish}\nCannot receive beneficial spells"
+		"description": "{Abolish}\nCannot receive beneficial spells."
 	},
 	"h6SpPetrifyBreak": {
 		"implements": "battleEvent",
@@ -381,7 +381,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Petrification}\nPetrification ends as soon as it acts"
+		"description": "{Petrification}\nPetrification ends as soon as it acts."
 	},
 	"h6SpImplosionCap": {
 		"implements": "battleEvent",

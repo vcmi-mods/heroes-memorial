@@ -189,7 +189,7 @@
 								"type": "heroes-memorial.h5:H5_ULTIMATE_H5C",
 								"val": 1,
 								"icon": "h5/abilities/h5UltUnstoppableCharge",
-								"description": "{Unstoppable Charge}\nRetaliation damage +75%, First Strike too.",
+								"description": "{Unstoppable Charge}\nIncreases retaliation damage by 75%, First Strike included.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -356,7 +356,7 @@
 								"type": "GENERAL_DAMAGE_PREMY",
 								"val": 100,
 								"hidden": true,
-								"description": "{Nature's Luck}\nEvery attack is a lucky strike: +100% damage.",
+								"description": "{Nature's Luck}\nEvery attack is a lucky strike and deals 100% more damage.",
 								"duration": "PERMANENT",
 								"stacking": "h5MemorialSanctum_rampart_1"
 							},
@@ -364,7 +364,7 @@
 								"type": "heroes-memorial.h5:H5_ULTIMATE_H5C",
 								"val": 1,
 								"icon": "h5/abilities/h5UltNaturesLuck",
-								"description": "{Nature's Luck}\nEvery attack is a lucky strike, +100% damage;\nno more good or bad luck rolls.",
+								"description": "{Nature's Luck}\nEvery attack is a lucky strike and deals 100% more damage.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -562,7 +562,7 @@
 								"type": "heroes-memorial.h5:H5_ULTIMATE_H5C",
 								"val": 1,
 								"icon": "h5/abilities/h5UltArcaneOmniscience",
-								"description": "{Arcane Omniscience}\nThe hero can cast all level 1-5 spells,\nall at Expert mastery.",
+								"description": "{Arcane Omniscience}\nThe hero can cast all level 1-5 spells at Expert level.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -751,7 +751,7 @@
 								"type": "heroes-memorial.h5:H5_ULTIMATE_H5C",
 								"val": 1,
 								"icon": "h5/abilities/h5UltRageOfElements",
-								"description": "{Elemental Overkill}\nThe hero's Air, Earth, Fire and Water spells\ndeal +30% damage and healing.",
+								"description": "{Elemental Overkill}\nIncreases the damage and healing of the hero's Air, Earth, Fire and Water spells by 30%.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -916,7 +916,7 @@
 								"limiters": [
 									"OPPOSITE_SIDE"
 								],
-								"description": "{Howl of Terror}\nEnemy hero's ultimate skill: Morale -6.",
+								"description": "{Howl of Terror}\nReduces morale by 6 (the enemy hero's ultimate skill).",
 								"duration": "PERMANENT",
 								"stacking": "h5MemorialSanctum_necropolis_0"
 							},
@@ -928,7 +928,7 @@
 								"limiters": [
 									"OPPOSITE_SIDE"
 								],
-								"description": "{Howl of Terror}\nEnemy hero's ultimate skill: Luck -6.",
+								"description": "{Howl of Terror}\nReduces luck by 6 (the enemy hero's ultimate skill).",
 								"duration": "PERMANENT",
 								"stacking": "h5MemorialSanctum_necropolis_1"
 							},
@@ -936,7 +936,7 @@
 								"type": "heroes-memorial.h5:H5_ULTIMATE_H5C",
 								"val": 1,
 								"icon": "h5/abilities/h5UltHowlOfTerror",
-								"description": "{Howl of Terror}\nAll enemy troops get -6 Morale and -6 Luck in combat.",
+								"description": "{Howl of Terror}\nReduces the morale and luck of all enemies by 6.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -1111,7 +1111,7 @@
 								"type": "heroes-memorial.h5:H5_ULTIMATE_H5C",
 								"val": 1,
 								"icon": "h5/abilities/h5UltUrgashCall",
-								"description": "{Urgash's Call}\nAt combat start, each Inferno stack summons\nreinforcements equal to 40% of its size.",
+								"description": "{Urgash's Call}\nAt the start of battle, each Inferno stack summons reinforcements equal to 40% of its size.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],
@@ -1294,7 +1294,7 @@
 								"type": "heroes-memorial.h5:H5_ULTIMATE_H5C",
 								"val": 1,
 								"icon": "h5/abilities/h5UltAbsoluteRage",
-								"description": "{Absolute Rage}\nH5 Orc troops count as Expert Blood Rage,\nand start each combat with 500 Rage.",
+								"description": "{Absolute Rage}\nH5 Orc troops count as having Expert Blood Rage and start each battle with 500 Rage.",
 								"limiters": [
 									"CREATURES_ONLY"
 								],

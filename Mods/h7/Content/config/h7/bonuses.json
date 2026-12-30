@@ -4,7 +4,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7MobileShooter"
 		},
-		"description": "{Mobile Shooter}\nTwo buttons in the action panel:\nShoot then Move, Move then Shoot.",
+		"description": "{Mobile Shooter}\nEach round can shoot and then move, or move and then shoot.",
 		"valueDescriptions": {
 			"1": "Move then Shoot cannot end next to an enemy.",
 			"2": "Shoot then Move or Move then Shoot was used this turn: only the other half is left."
@@ -42,7 +42,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7AuraOfCleansing"
 		},
-		"description": "{Cleansing Aura}\nDefense +${val}; removes one harmful spell at the start of each round."
+		"description": "{Cleansing Aura}\nIncreases Defense by ${val} and removes one negative spell every round."
 	},
 	"H7_AURA_PURITY_H7C": {
 		"creatureNature": false,
@@ -56,35 +56,35 @@
 		"graphics": {
 			"icon": "h7/abilities/h7HeartOfDarkness"
 		},
-		"description": "{Heart of Darkness}\nLight spell damage taken -${val}%."
+		"description": "{Heart of Darkness}\nReduces Light spell damage taken by ${val}%."
 	},
 	"H7_AURA_SHIELD_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SHIELDING"
 		},
-		"description": "{Raise Shields}\nAttack damage taken -${val}%; an adjacent Legionnaire takes the same amount."
+		"description": "{Raise Shields}\nReduces damage from attacks by ${val}%. An adjacent Legionnaire takes as much."
 	},
 	"H7_AURA_SOULFIRE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7Soulfire"
 		},
-		"description": "{Soulfire}\nMorale +1, Speed +${val} until the end of its next action."
+		"description": "{Soulfire}\nIncreases morale by 1 and Speed by ${val} until its next action ends."
 	},
 	"H7_AURA_TREANT_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7TreantSynergy"
 		},
-		"description": "{Treant Symbiosis}\nDefense +${val}."
+		"description": "{Treant Symbiosis}\nIncreases Defense by ${val}."
 	},
 	"H7_AURA_INSPIRE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7InspiringPresence"
 		},
-		"description": "{Inspiration}\nMorale +${val}, Luck +${val}."
+		"description": "{Inspiration}\nIncreases morale by ${val} and luck by ${val}."
 	},
 	"H7_AURA_FIRE_H7C": {
 		"creatureNature": false,
@@ -98,7 +98,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7Defensive"
 		},
-		"description": "{Defensive Stance}\nUnlimited retaliations, immune to flank and rear attacks until its next action."
+		"description": "{Defensive Stance}\nUnlimited retaliations. Cannot be flanked until its next action."
 	},
 	"H7_NO_FLANK_H7C": {
 		"creatureNature": false,
@@ -112,7 +112,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7SeaWarfare"
 		},
-		"description": "{Naval Warfare}\nOn water: Speed +2, Hit Points +3, Attack +6, Defense +6, Damage +3"
+		"description": "{Naval Warfare}\nOn water, gains +2 Speed, +3 health, +6 Attack and Defense, and +3 damage."
 	},
 	"H7_PRIME_IMMUNITY_H7C": {
 		"hidden": true,
@@ -156,14 +156,14 @@
 		"graphics": {
 			"icon": "h7/abilities/h7Incapacitated"
 		},
-		"description": "{Incapacitated}\nCannot act or retaliate until the end of its next action."
+		"description": "{Incapacitated}\nThis unit cannot act or retaliate until its next action ends."
 	},
 	"H7_INCAP_FRAGILE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7Incapacitated"
 		},
-		"description": "{Incapacitated}\nCannot act or retaliate until its next action ends; taking damage breaks it."
+		"description": "{Incapacitated}\nThis unit cannot act or retaliate until its next action ends or it is hurt."
 	},
 	"H7_ACID_H7C": {
 		"creatureNature": false,
@@ -198,42 +198,42 @@
 		"graphics": {
 			"icon": "h7/abilities/h7Rooting"
 		},
-		"description": "{Rooted}\nSpeed -${val}."
+		"description": "{Rooted}\nReduces Speed by ${val}."
 	},
 	"H7_CORRODE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CorrodingVenom"
 		},
-		"description": "{Corrosive Venom}\nDefense -${val} until the end of its next action."
+		"description": "{Corrosive Venom}\nReduces Defense by ${val} until its next action ends."
 	},
 	"H7_DISRUPT_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7HexOfDisruption"
 		},
-		"description": "{Disruption Hex}\nDefense -${val}."
+		"description": "{Disruption Hex}\nReduces Defense by ${val}."
 	},
 	"H7_PESTILENCE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7AuraOfPestilence"
 		},
-		"description": "{Pestilent Miasma}\nAttack -${val}, Speed -1."
+		"description": "{Pestilent Miasma}\nReduces Attack by ${val} and Speed by 1."
 	},
 	"H7_BLOODRAGE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7BloodRage"
 		},
-		"description": "{Blood Rage}\nWith a hero: +6 Attack at battle start, -2 each round and on wait or defend"
+		"description": "{Blood Rage}\nWith a hero, gains +6 Attack. Loses 2 every round and when waiting or defending."
 	},
 	"H7_RAGE_SHOW_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7BloodRage"
 		},
-		"description": "{Blood Rage}\nAttack +${val}."
+		"description": "{Blood Rage}\nIncreases Attack by ${val}."
 	},
 	"H7_RAGE_LV_H7C": {
 		"hidden": true,
@@ -278,7 +278,7 @@
 			"icon": "h7/abilities/h7Rage"
 		},
 		"creatureNature": false,
-		"description": "{Fury}\nUntil its next action ends: damage +${val}, Speed +2, immune to Mind spells."
+		"description": "{Fury}\nGains +${val} damage, +2 Speed and mind immunity until its next action ends."
 	},
 	"H7_MAGIC_ABSORB_H7C": {
 		"graphics": {
@@ -343,7 +343,7 @@
 			"icon": "h7/abilities/h7LivingShelter"
 		},
 		"creatureNature": false,
-		"description": "{Living Shelter}\nDefense +${val}; adjacent empty hexes block enemies until it moves or attacks."
+		"description": "{Living Shelter}\nIncreases Defense by ${val} and blocks adjacent hexes until it moves or attacks."
 	},
 	"H7_ZONE_HIT_H7C": {
 		"hidden": true,
@@ -411,7 +411,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7ThrowingHammer"
 		},
-		"description": "{Throwing Hammer}\nThis shot: Attack +7, no range penalty."
+		"description": "{Throwing Hammer}\nThis shot has +7 Attack and no range penalty."
 	},
 	"H7_LEAF_ARMED_H7C": {
 		"creatureNature": false,
@@ -432,49 +432,49 @@
 		"graphics": {
 			"icon": "h7/abilities/h7InkSpray"
 		},
-		"description": "{Ink Spray}\nThis melee hits the target and the enemies beside it; inked units deal half damage."
+		"description": "{Ink Spray}\nThis attack also hits enemies beside the target. They deal half melee damage."
 	},
 	"H7_STING_ARMED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CripplingSting"
 		},
-		"description": "{Maiming Sting}\nThis melee deals half damage and draws no retaliation; the target cannot retaliate."
+		"description": "{Maiming Sting}\nThis attack deals half damage. No retaliation from either side."
 	},
 	"H7_FERAL_SHOW_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7FeralCharge"
 		},
-		"description": "{Savage Charge}\nThis strike: Attack +${val}, no retaliation;\nown Defense drops to 0 this round."
+		"description": "{Savage Charge}\nThis attack has +${val} Attack without retaliation. Reduces Defense to 0 this round."
 	},
 	"H7_POUNCE_SHOW_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7MightyPounce"
 		},
-		"description": "{Mighty Pounce}\nThis strike hits all adjacent enemies, no retaliation."
+		"description": "{Mighty Pounce}\nThis attack hits all adjacent enemies without retaliation."
 	},
 	"H7_INKED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7InkSpray"
 		},
-		"description": "{Ink Spray}\nMelee and retaliation damage halved until the end of next round."
+		"description": "{Ink Spray}\nReduces melee damage dealt by half until the end of the next round."
 	},
 	"H7_CRIPPLED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CripplingSting"
 		},
-		"description": "{Maiming Sting}\nCannot retaliate until the end of next round."
+		"description": "{Maiming Sting}\nThis unit cannot retaliate until the end of the next round."
 	},
 	"H7_NECRO_RAISE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7NecroRaise"
 		},
-		"description": "{H7 Necromancy}\nWith 4+ stacks of H7 undead, Necromancy raises their H7 counterparts."
+		"description": "{H7 Necromancy}\nWith 4 or more stacks of H7 undead, Necromancy raises their H7 counterparts."
 	},
 	"H7_SOURCE_H7C": {
 		"hidden": true,
@@ -497,35 +497,35 @@
 		"graphics": {
 			"icon": "h7/abilities/h7RuneRadiance"
 		},
-		"description": "{Rune of Radiance}\nAura effects tripled until the end of next round."
+		"description": "{Rune of Radiance}\nTriples aura effects until the end of the next round."
 	},
 	"H7_RUNE_FORTUNE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7RuneFortuneAura"
 		},
-		"description": "{Rune of Fortune Aura}\nLuck +${val}."
+		"description": "{Rune of Fortune Aura}\nIncreases luck by ${val}."
 	},
 	"H7_RUNE_MISFORTUNE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7RuneFortuneAura"
 		},
-		"description": "{Enemy Fortune Rune Aura}\nLuck -${val}."
+		"description": "{Enemy Fortune Rune Aura}\nReduces luck by ${val}."
 	},
 	"H7_RUNE_DESTRUCTION_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7RuneDestructionAura"
 		},
-		"description": "{Rune of Destruction Aura}\nAttack +${val}."
+		"description": "{Rune of Destruction Aura}\nIncreases Attack by ${val}."
 	},
 	"H7_RUNE_RESILIENCE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7RuneResilienceAura"
 		},
-		"description": "{Rune of Resilience Aura}\nDefense +${val}."
+		"description": "{Rune of Resilience Aura}\nIncreases Defense by ${val}."
 	},
 	"H7_RUNE_LOG_H7C": {
 		"hidden": true,
@@ -607,7 +607,7 @@
 			"icon": "h7/spells/h7ShadowCloak/Effect"
 		},
 		"creatureNature": false,
-		"description": "{Shadow Cloak (H7)}\n${val} charges left: attacks miss completely (spell damage still hits)."
+		"description": "{Shadow Cloak (H7)}\nAttacks against this unit miss ${val} more times. Spells still hit."
 	},
 	"H7_CLOAK_HIT_H7C": {
 		"hidden": true,
@@ -621,7 +621,7 @@
 			"icon": "h7/spells/h7HauntingPlague/Effect"
 		},
 		"creatureNature": false,
-		"description": "{Haunted}\nAttack -10 this round; takes ${val} Dark damage at round end."
+		"description": "{Haunted}\nReduces Attack by 10 this round, then takes ${val} dark damage."
 	},
 	"H7_HAUNT_ROUND_H7C": {
 		"hidden": true,
@@ -633,7 +633,7 @@
 			"icon": "h7/spells/h7FaceOfFear/Effect"
 		},
 		"creatureNature": false,
-		"description": "{Fear}\nMorale -${val}."
+		"description": "{Fear}\nReduces morale by ${val}."
 	},
 	"H47_SHOVE_FEAR_H7C": {
 		"hidden": true,
@@ -672,7 +672,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7FatherSkyFury"
 		},
-		"description": "{Sky Wrath}\nBlood Rage +2 at battle start,\nand +2 each time a stack is wiped out."
+		"description": "{Sky Wrath}\nAdds 2 Blood Rage when battle starts and 2 more each time a stack is destroyed."
 	},
 	"H7_RUNE_AURA_H7C": {
 		"hidden": true,
@@ -714,7 +714,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7InfClaw"
 		},
-		"description": "{Unhealable}\nHealing and raising received -${val}%."
+		"description": "{Unhealable}\nReduces healing and resurrection received by ${val}%."
 	},
 	"H7_INF_KISS_H7C": {
 		"creatureNature": false,
@@ -728,14 +728,14 @@
 		"graphics": {
 			"icon": "h7/abilities/h7InfPact"
 		},
-		"description": "{Hero's Inspiration}\n+${val}% HP; extra power active."
+		"description": "{Hero's Inspiration}\nIncreases health by ${val}%. The extra ability is active."
 	},
 	"H7_INF_RAGE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7InfEnrage"
 		},
-		"description": "{Enrage!}\n+${val} Defense."
+		"description": "{Enrage!}\nIncreases Defense by ${val}."
 	},
 	"H7_INF_BURN_H7C": {
 		"creatureNature": false,
@@ -749,42 +749,42 @@
 		"graphics": {
 			"icon": "h7/abilities/h7InfWeb"
 		},
-		"description": "{Infernal Web}\n-${val}% Attack and Defense, -1 Speed."
+		"description": "{Infernal Web}\nReduces Attack and Defense by ${val}% and Speed by 1."
 	},
 	"H7_INF_SCORCHED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7InfRevive"
 		},
-		"description": "{Burning Revival}\nMaximum HP -${val}% until combat ends."
+		"description": "{Burning Revival}\nReduces maximum health by ${val}% until the battle ends."
 	},
 	"H7_INF_PROFANE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7wfProfane"
 		},
-		"description": "{Blasphemy}\nLower Morale, +${val}% Fire damage taken."
+		"description": "{Blasphemy}\nReduces morale. Fire deals ${val}% extra damage."
 	},
 	"H7_INF_SHIELD_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7InfWorm"
 		},
-		"description": "{Molten Armor}\n${val} extra HP, fades after 3 rounds."
+		"description": "{Molten Armor}\nGrants ${val} extra health for 3 rounds."
 	},
 	"H7_INF_FROZEN_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7InfFrozen"
 		},
-		"description": "{Frozen}\nCannot act; next hit +30% and thaws."
+		"description": "{Frozen}\nThis unit cannot act. The next hit deals 30% extra damage and frees it."
 	},
 	"H7_INF_FEAST_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7InfFeast"
 		},
-		"description": "{Feast}\nHeals ${val} HP after each webbed foe acts."
+		"description": "{Feast}\nHeals ${val} hit points after each webbed enemy acts."
 	},
 	"H7_INF_PREDATOR_H7C": {
 		"hidden": true,
@@ -853,35 +853,35 @@
 		"graphics": {
 			"icon": "h7/abilities/h7SanUnluck"
 		},
-		"description": "{Misfortune}\n-${val} Luck."
+		"description": "{Misfortune}\nReduces luck by ${val}."
 	},
 	"H7_SAN_SEA_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SanSea"
 		},
-		"description": "{Restless Sea}\n+${val}% damage."
+		"description": "{Restless Sea}\nIncreases damage by ${val}%."
 	},
 	"H7_SAN_GUARD_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SanGuard"
 		},
-		"description": "{Guardian}\nTaking attack damage for adjacent allies."
+		"description": "{Guardian}\nTakes the attack damage dealt to adjacent allies."
 	},
 	"H7_SAN_GUARDED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SanGuard"
 		},
-		"description": "{Guarded}\nAttack damage goes to the guardian."
+		"description": "{Guarded}\nThe guardian takes the attack damage dealt to this unit."
 	},
 	"H7_SAN_SEAMLESS_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SanSeamless"
 		},
-		"description": "{Seamless Support}\n+${val}% HP; guarding also buffs allies.",
+		"description": "{Seamless Support}\nIncreases health by ${val}%. Guarding also strengthens allies.",
 		"hidden": true
 	},
 	"H7_SAN_COMBO_H7C": {
@@ -896,7 +896,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7SanMaster"
 		},
-		"description": "{Master of Combos}\n+${val}% HP.",
+		"description": "{Master of Combos}\nIncreases hit points by ${val}%.",
 		"hidden": true
 	},
 	"H7_SAN_PREY_H7C": {
@@ -911,63 +911,63 @@
 		"graphics": {
 			"icon": "h7/abilities/h7SanSamurai"
 		},
-		"description": "{Warrior's Resolve}\n+${val}% damage."
+		"description": "{Warrior's Resolve}\nIncreases damage by ${val}%."
 	},
 	"H7_SAN_RESOLVE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SanResolve"
 		},
-		"description": "{Determination}\n+${val}% damage when any ally's morale fails."
+		"description": "{Determination}\nDeals ${val}% extra damage in a round when an ally suffers bad morale."
 	},
 	"H7_SAN_RESOLVED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SanResolve"
 		},
-		"description": "{Determined}\n+${val}% damage until the end of the round."
+		"description": "{Determined}\nDeals ${val}% extra damage until the end of the round."
 	},
 	"H7_SAN_GRUDGE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SanGrudge"
 		},
-		"description": "{Grudge}\nWhen hurt, deals ${val} Air per unit to foes around."
+		"description": "{Grudge}\nWhen hurt, deals ${val} air damage per creature to adjacent enemies."
 	},
 	"H7_SAN_ART_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SanArt"
 		},
-		"description": "{Art of War}\n+${val}% to all stats until the round ends."
+		"description": "{Art of War}\nIncreases all abilities by ${val}% until the end of the round."
 	},
 	"H7_SAN_MATCHLESS_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SanMatchless"
 		},
-		"description": "{Matchless}\n+${val}% to all stats until the round ends."
+		"description": "{Matchless}\nIncreases all abilities by ${val}% until the end of the round."
 	},
 	"H7_SAN_MEDITATE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SanMeditate"
 		},
-		"description": "{Meditation}\nNext attack: +${val}% damage, +3 Luck."
+		"description": "{Meditation}\nThe next attack gains +${val}% damage and +3 luck."
 	},
 	"H7_SAN_JUDGE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SanGlory"
 		},
-		"description": "{Glory of the Sanctuary}\nTakes extra damage from foes with a Bubble."
+		"description": "{Glory of the Sanctuary}\nEnemies with a Bubble deal extra damage to this unit."
 	},
 	"H7_SAN_MANEUVER_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7SanManeuver"
 		},
-		"description": "{Tactical Maneuver}\nCan move after a skill or Strike then Move."
+		"description": "{Tactical Maneuver}\nCan move again after using a skill or attacking."
 	},
 	"H7_SAN_PROBUBBLE_H7C": {
 		"creatureNature": false,
@@ -1028,98 +1028,98 @@
 		"graphics": {
 			"icon": "h7/abilities/h7CfxProvoke"
 		},
-		"description": "{Provocation}\n-${val}% damage until its next action ends."
+		"description": "{Provocation}\nReduces damage dealt by ${val}% until its next action ends."
 	},
 	"H7_CFX_DRAIN_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CfxDrain"
 		},
-		"description": "{Soul Drain}\nTakes ${val} Water per Alchemist each round."
+		"description": "{Soul Drain}\nTakes ${val} water damage per Alchemist every round."
 	},
 	"H7_CFX_EARTHEN_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CfxEarthen"
 		},
-		"description": "{Earthiness}\n+${val} Defense, +22 HP, strikes first."
+		"description": "{Earthiness}\nGains +${val} Defense and +22 health and strikes first."
 	},
 	"H7_CFX_FLEET_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CfxFleet"
 		},
-		"description": "{Fast as the Wind}\n+${val} Speed until the round ends."
+		"description": "{Fast as the Wind}\nIncreases Speed by ${val} until the end of the round."
 	},
 	"H7_CFX_AMPLIFY_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CfxAmplify"
 		},
-		"description": "{Magical Reinforcement}\nHero has +${val} Power this round."
+		"description": "{Magical Reinforcement}\nIncreases the hero's Power by ${val} this round."
 	},
 	"H7_CFX_RIFT_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CfxRift"
 		},
-		"description": "{Temporal Rift}\nAfter round 2, revives ${val}% of losses."
+		"description": "{Temporal Rift}\nAfter the second round, raises ${val}% of its losses."
 	},
 	"H7_CFX_SHADOW_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CfxShadow"
 		},
-		"description": "{Shadow of Death}\n-${val}% maximum HP."
+		"description": "{Shadow of Death}\nReduces maximum health by ${val}%."
 	},
 	"H7_CFX_OBSTRUCT_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CfxQuake"
 		},
-		"description": "{Obstruction}\n-${val} Speed."
+		"description": "{Obstruction}\nReduces Speed by ${val}."
 	},
 	"H7_CFX_PARANOIA_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CfxParanoia"
 		},
-		"description": "{Paranoia}\n-${val} Luck."
+		"description": "{Paranoia}\nReduces luck by ${val}."
 	},
 	"H7_CFX_CIRCLE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CfxCircle"
 		},
-		"description": "{Circle of Protection}\n-${val}% spell damage taken."
+		"description": "{Circle of Protection}\nReduces damage from spells by ${val}%."
 	},
 	"H7_CFX_ERASED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CfxErase"
 		},
-		"description": "{Elementary Deletion}\nMagic immunities and resistances are gone."
+		"description": "{Elementary Deletion}\nRemoves magic immunity and resistance."
 	},
 	"H7_CFX_TEAR_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CfxTear"
 		},
-		"description": "{Tear of the Phoenix}\nCannot be healed by a Phoenix again yet."
+		"description": "{Tear of the Phoenix}\nA Phoenix cannot heal this unit again yet."
 	},
 	"H7_CFX_REVERSED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CfxReversal"
 		},
-		"description": "{Reversal of Elements}\n+${val}% damage from the opposing school."
+		"description": "{Reversal of Elements}\nThe opposing school deals ${val}% extra damage."
 	},
 	"H7_CFX_WEAKEN_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7wfMagicWeaken"
 		},
-		"description": "{Magic Weakening}\n+${val}% elemental and Prime damage taken."
+		"description": "{Magic Weakening}\nElemental and Prime Magic deal ${val}% extra damage."
 	},
 	"H7_CFX_MIRROR_H7C": {
 		"hidden": true,
@@ -1142,11 +1142,11 @@
 			}
 		},
 		"valueDescriptions": {
-			"1": "{Natural Earth}\nShots slow foes by 2 Speed for 2 rounds.",
-			"2": "{Natural Fire}\nShots burn foes for 2-4 per unit, 2 rounds.",
-			"3": "{Natural Water}\nAllies next to the target heal 2-4 per unit.",
+			"1": "{Natural Earth}\nShots reduce the target's Speed by 2 for 2 rounds.",
+			"2": "{Natural Fire}\nShots burn the target for 2-4 damage per creature for 2 rounds.",
+			"3": "{Natural Water}\nShots heal allies beside the target by 2-4 hit points per creature.",
 			"4": "{Natural Air}\nShots ignore the target's Defense.",
-			"5": "{Natural Prime}\nShots cost foes 2 Luck for 2 rounds."
+			"5": "{Natural Prime}\nShots reduce the target's luck by 2 for 2 rounds."
 		}
 	},
 	"H7_LOG_N75_H7C": {
@@ -1236,63 +1236,63 @@
 		"graphics": {
 			"icon": "h7/abilities/h7N75Amplify"
 		},
-		"description": "{Magical Boost}\n+${val}% damage."
+		"description": "{Magical Boost}\nIncreases damage by ${val}%."
 	},
 	"H7_N75_VIGOR_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Vigor"
 		},
-		"description": "{Secret Ability}\nHero is strong enough: +${val}% HP."
+		"description": "{Secret Ability}\nThe hero meets the requirement. Increases health by ${val}%."
 	},
 	"H7_N75_ROOTED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Tail"
 		},
-		"description": "{Maiming Sting}\nCannot move until the end of next round."
+		"description": "{Maiming Sting}\nThis unit cannot move until the end of the next round."
 	},
 	"H7_N75_WARDED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Ward"
 		},
-		"description": "{Storm Eagle Immunity}\n-${val}% spell damage taken."
+		"description": "{Storm Eagle Immunity}\nReduces damage from spells by ${val}%."
 	},
 	"H7_N75_CHARGED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Static"
 		},
-		"description": "{Charged}\nSlowed; takes ${val} Air damage next round."
+		"description": "{Charged}\nReduces Speed. Takes ${val} air damage in the next round."
 	},
 	"H7_N75_PERFECT_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Perfect"
 		},
-		"description": "{Perfect Shot}\n+${val}% damage."
+		"description": "{Perfect Shot}\nIncreases damage by ${val}%."
 	},
 	"H7_N75_SCORCHED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Brazier"
 		},
-		"description": "{Living Brazier}\n-${val}% Attack, -1 Speed."
+		"description": "{Living Brazier}\nReduces Attack by ${val}% and Speed by 1."
 	},
 	"H7_N75_BRAMBLE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Bramble"
 		},
-		"description": "{Bramble Armor}\n+${val}% Defense and HP, +1 Morale."
+		"description": "{Bramble Armor}\nIncreases Defense and health by ${val}% and morale by 1."
 	},
 	"H7_N75_PROTECT_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Protect"
 		},
-		"description": "{Protector}\nMore HP; takes ${val}% of damage to allies."
+		"description": "{Protector}\nIncreases health. Takes ${val}% of the damage dealt to allies."
 	},
 	"H7_N75_SHIELDED_H7C": {
 		"creatureNature": false,
@@ -1314,14 +1314,14 @@
 		"graphics": {
 			"icon": "h7/abilities/h7N75Prophet"
 		},
-		"description": "{Prophet's Luck}\n+${val} Luck for the rest of the battle."
+		"description": "{Prophet's Luck}\nIncreases luck by ${val} until the battle ends."
 	},
 	"H7_N75_ZOMBIE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Zombify"
 		},
-		"description": "{Zombification}\nCounts as undead, +25% Light damage taken."
+		"description": "{Zombification}\nCounts as undead. Light damage deals 25% extra damage."
 	},
 	"H7_N75_BLOOD_H7C": {
 		"creatureNature": false,
@@ -1335,35 +1335,35 @@
 		"graphics": {
 			"icon": "h7/abilities/h7N75Void"
 		},
-		"description": "{Void Cleansing}\n-1 Morale until next round ends."
+		"description": "{Void Cleansing}\nReduces morale by 1 until the end of the next round."
 	},
 	"H7_N75_FURY_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Fury"
 		},
-		"description": "{Battle Fury}\n+${val} Attack, +${val} damage."
+		"description": "{Battle Fury}\nIncreases Attack by ${val} and damage by ${val}."
 	},
 	"H7_N75_FRENZY_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Frenzy"
 		},
-		"description": "{Frenzy}\n+${val} Speed, +${val} Luck."
+		"description": "{Frenzy}\nIncreases Speed by ${val} and luck by ${val}."
 	},
 	"H7_N75_SOULWARD_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Soul"
 		},
-		"description": "{Soul Ward}\n-${val}% damage taken until its next turn ends."
+		"description": "{Soul Ward}\nReduces damage taken by ${val}% until its next turn ends."
 	},
 	"H7_N75_GRUDGE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Grudge"
 		},
-		"description": "{Barbarian Wrath}\nSky Daughters always strike it luckily."
+		"description": "{Barbarian Wrath}\nSky Daughters are always lucky against it."
 	},
 	"H7_N75_PURE_H7C": {
 		"creatureNature": false,
@@ -1377,7 +1377,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7N75Runes"
 		},
-		"description": "{Runic Might}\n+${val} Attack and Defense."
+		"description": "{Runic Might}\nIncreases Attack and Defense by ${val}."
 	},
 	"H7_N75_SMITTEN_H7C": {
 		"creatureNature": false,
@@ -1391,14 +1391,14 @@
 		"graphics": {
 			"icon": "h7/abilities/h7N75Radiance"
 		},
-		"description": "{Solar Radiance}\n+${val}% spell damage taken."
+		"description": "{Solar Radiance}\nSpells deal ${val}% extra damage."
 	},
 	"H7_N75_CALTROP_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Blockade"
 		},
-		"description": "{Blockade}\n-1 Speed; moving costs ${val} Prime damage."
+		"description": "{Blockade}\nReduces Speed by 1. Takes ${val} prime damage when it moves."
 	},
 	"H7_N75_SIPHON_H7C": {
 		"creatureNature": false,
@@ -1419,28 +1419,28 @@
 		"graphics": {
 			"icon": "h7/abilities/h7N75Storm"
 		},
-		"description": "{Forest Storm}\n${val}% chance to miss when shooting."
+		"description": "{Forest Storm}\nHas a ${val}% chance to miss when shooting."
 	},
 	"H7_N75_SCORCH_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Strafe"
 		},
-		"description": "{Aerial Assault}\nTakes ${val} Earth damage each round."
+		"description": "{Aerial Assault}\nTakes ${val} earth damage every round."
 	},
 	"H7_N75_GROUNDED_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Tempest"
 		},
-		"description": "{Elemental Storm}\nCannot move."
+		"description": "{Elemental Storm}\nThis unit cannot move."
 	},
 	"H7_N75_REGEN_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Eternal"
 		},
-		"description": "{Eternal Life}\nRecovers up to ${val} HP each round."
+		"description": "{Eternal Life}\nHeals up to ${val} hit points every round."
 	},
 	"H7_N75_EMBALM_H7C": {
 		"creatureNature": false,
@@ -1458,7 +1458,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7N75LoneWolf"
 		},
-		"description": "{Lone Wolf}\nNo ally beside it: +${val}% HP, +1 Speed."
+		"description": "{Lone Wolf}\nWith no ally beside it, gains +${val}% health and +1 Speed."
 	},
 	"H7_N75_CONTAGION_H7C": {
 		"creatureNature": false,
@@ -1472,21 +1472,21 @@
 		"graphics": {
 			"icon": "h7/abilities/h7N75Excite"
 		},
-		"description": "{Excitement}\n+${val} Speed."
+		"description": "{Excitement}\nIncreases Speed by ${val}."
 	},
 	"H7_N75_FATAL_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Fatal"
 		},
-		"description": "{Fatal Blow}\nNext melee attack: ${val} Fire per unit."
+		"description": "{Fatal Blow}\nThe next melee attack deals ${val} fire damage per creature."
 	},
 	"H7_N75_ROSE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Rose"
 		},
-		"description": "{Climbing Rose}\n-${val}% Defense, -2 Speed."
+		"description": "{Climbing Rose}\nReduces Defense by ${val}% and Speed by 2."
 	},
 	"H7_N75_WEAKEN_H7C": {
 		"creatureNature": false,
@@ -1500,7 +1500,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7N75Revenge"
 		},
-		"description": "{Forest Vengeance}\n-${val} Attack and Defense."
+		"description": "{Forest Vengeance}\nReduces Attack and Defense by ${val}."
 	},
 	"H7_N75_WITHER_H7C": {
 		"creatureNature": false,
@@ -1514,21 +1514,21 @@
 		"graphics": {
 			"icon": "h7/abilities/h7N75Rekindle"
 		},
-		"description": "{Fiery Renewal}\n+${val} Morale, recovers HP each round."
+		"description": "{Fiery Renewal}\nIncreases morale by ${val} and heals every round."
 	},
 	"H7_N75_FORTUNE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75Fortune"
 		},
-		"description": "{Luck of the Leprechaun}\n+${val} Luck."
+		"description": "{Luck of the Leprechaun}\nIncreases luck by ${val}."
 	},
 	"H7_AURA_ANTIMAGIC_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7N75AntiMagic"
 		},
-		"description": "{Anti-Magic Shield}\n-${val}% spell damage taken."
+		"description": "{Anti-Magic Shield}\nReduces damage from spells by ${val}%."
 	},
 	"H7_GUILD75_LOG_H7C": {
 		"hidden": true,
@@ -1546,14 +1546,14 @@
 		"graphics": {
 			"icon": "h7/abilities/h7BloomHeal"
 		},
-		"description": "{Gift of the Flower}\nEach round heals adjacent allies ${val} HP."
+		"description": "{Gift of the Flower}\nHeals adjacent allies by ${val} hit points every round."
 	},
 	"H7_BLOOM_SHARE_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7BloomShare"
 		},
-		"description": "{Shelter of the Flower}\nTakes ${val}% of hits on adjacent allies."
+		"description": "{Shelter of the Flower}\nTakes ${val}% of the attack damage dealt to adjacent allies."
 	},
 	"H7_LOG_COV_H7C": {
 		"hidden": true,
@@ -1582,49 +1582,49 @@
 		"graphics": {
 			"icon": "h7/abilities/h7CovCommand"
 		},
-		"description": "{Orders at Sea}\n+${val} Morale."
+		"description": "{Orders at Sea}\nIncreases morale by ${val}."
 	},
 	"H7_COV_LORD_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CovHunter"
 		},
-		"description": "{Blessing of the Sea}\n+${val}% HP."
+		"description": "{Blessing of the Sea}\nIncreases hit points by ${val}%."
 	},
 	"H7_COV_ABSORB_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CovAbsorb"
 		},
-		"description": "{Damage Absorption}\nNext attack deals +${val}% damage."
+		"description": "{Damage Absorption}\nThe next attack deals ${val}% extra damage."
 	},
 	"H7_COV_BULWARK_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CovBulwark"
 		},
-		"description": "{Living Bulwark}\n+${val} Defense."
+		"description": "{Living Bulwark}\nIncreases Defense by ${val}."
 	},
 	"H7_COV_HUNT_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CovHunt"
 		},
-		"description": "{Hunter's Mark}\nTakes +${val}% attack damage."
+		"description": "{Hunter's Mark}\nAttacks deal ${val}% extra damage to this unit."
 	},
 	"H7_COV_MIST_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CovMist"
 		},
-		"description": "{Mist Assassin}\nTakes no damage, deals +${val}%."
+		"description": "{Mist Assassin}\nThis unit cannot be hurt and deals ${val}% extra damage."
 	},
 	"H7_COV_PRISON_H7C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h7/abilities/h7CovPrison"
 		},
-		"description": "{Abyssal Prison}\nRooted; ${val} Water per Fangarm each round."
+		"description": "{Abyssal Prison}\nThis unit cannot move. Each round takes ${val} water damage per Fangarm."
 	},
 	"H7_COV_PRISONHEAL_H7C": {
 		"hidden": true,

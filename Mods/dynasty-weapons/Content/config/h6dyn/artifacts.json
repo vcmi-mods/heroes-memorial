@@ -88,7 +88,7 @@
 				"val": 85,
 				"stacking": "h6dynShield_angelicAlliance",
 				"addInfo": {
-					"text": "{Celestial Armor}\nAbsorbs up to 85 damage taken",
+					"text": "{Celestial Armor}\nAbsorbs up to 85 damage.",
 					"icon": "h6dyn/spells/h6dynResurrection/Effect",
 					"anim": "h6dyn/fx/celestial_armor"
 				},
@@ -130,7 +130,7 @@
 				"val": 85,
 				"stacking": "h6dynShield_angelicAlliance",
 				"addInfo": {
-					"text": "{Celestial Armor}\nAbsorbs up to 85 damage taken",
+					"text": "{Celestial Armor}\nAbsorbs up to 85 damage.",
 					"icon": "h6dyn/spells/h6dynResurrection/Effect",
 					"anim": "h6dyn/fx/celestial_armor"
 				},
@@ -178,7 +178,7 @@
 				"val": 85,
 				"stacking": "h6dynShield_angelicAlliance",
 				"addInfo": {
-					"text": "{Celestial Armor}\nAbsorbs up to 85 damage taken",
+					"text": "{Celestial Armor}\nAbsorbs up to 85 damage.",
 					"icon": "h6dyn/spells/h6dynResurrection/Effect",
 					"anim": "h6dyn/fx/celestial_armor"
 				},
@@ -2449,7 +2449,7 @@
 				"stacking": "h6dynRoundGrowth_swordOfTheWolf",
 				"addInfo": {
 					"every": 3,
-					"text": "{Soul of the Wolf}\n+1 Attack every 3 rounds",
+					"text": "{Soul of the Wolf}\nIncreases Attack by 1 every 3 rounds.",
 					"icon": "h6dyn/spells/h6dynWolfsJaws/Effect"
 				},
 				"hidden": true
@@ -2798,7 +2798,7 @@
 							"turns": 1
 						}
 					},
-					"text": "{Prepare to Board}\nRound 1: Morale +2, Speed +3",
+					"text": "{Prepare to Board}\nIncreases morale by 2 and Speed by 3 in the first round.",
 					"icon": "h6dyn/spells/h6dynFreeRum/Effect",
 					"anim": "h6dyn/fx/free_rum"
 				},
@@ -2857,7 +2857,7 @@
 							"turns": 1
 						}
 					},
-					"text": "{Prepare to Board}\nRound 1: Morale +2, Speed +3",
+					"text": "{Prepare to Board}\nIncreases morale by 2 and Speed by 3 in the first round.",
 					"icon": "h6dyn/spells/h6dynFreeRum/Effect",
 					"anim": "h6dyn/fx/free_rum"
 				},
@@ -2999,7 +2999,7 @@
 				"val": 1,
 				"stacking": "h6dynEnemyDeath_swordOfNemesis",
 				"addInfo": {
-					"text": "{Dust to Dust}\nAttack +1 per enemy stack wiped out",
+					"text": "{Dust to Dust}\nIncreases Attack by 1 for each enemy stack wiped out.",
 					"icon": "h6dyn/spells/h6dynBurningHeart/Effect"
 				},
 				"hidden": true,
@@ -3050,7 +3050,7 @@
 				"val": 1,
 				"stacking": "h6dynEnemyDeath_swordOfNemesis",
 				"addInfo": {
-					"text": "{Dust to Dust}\nAttack +1 per enemy stack wiped out",
+					"text": "{Dust to Dust}\nIncreases Attack by 1 for each enemy stack wiped out.",
 					"icon": "h6dyn/spells/h6dynBurningHeart/Effect"
 				},
 				"hidden": true,
@@ -3170,7 +3170,7 @@
 							"turns": 4
 						}
 					},
-					"text": "{Path of Duality}\nFirst 4 rounds: damage +10%, damage taken -10%",
+					"text": "{Path of Duality}\nDeals 10% more and takes 10% less damage in the first 4 rounds.",
 					"icon": "h6dyn/spells/h6dynWheelOfFortune/Effect"
 				},
 				"hidden": true
@@ -3227,7 +3227,7 @@
 							"turns": 4
 						}
 					},
-					"text": "{Path of Duality}\nFirst 4 rounds: damage +10%, damage taken -10%",
+					"text": "{Path of Duality}\nDeals 10% more and takes 10% less damage in the first 4 rounds.",
 					"icon": "h6dyn/spells/h6dynWheelOfFortune/Effect"
 				},
 				"hidden": true
@@ -3289,7 +3289,7 @@
 							"turns": 4
 						}
 					},
-					"text": "{Journey of Duality}\nFirst 4 rounds: damage +20%, damage taken -20%",
+					"text": "{Journey of Duality}\nDeals 20% more and takes 20% less damage in the first 4 rounds.",
 					"icon": "h6dyn/spells/h6dynWheelOfFortune/Effect"
 				},
 				"hidden": true
@@ -4192,7 +4192,7 @@
 				"val": 40,
 				"stacking": "h6dynFocus_staffOfAshasEightfold",
 				"addInfo": {
-					"text": "{Magic Focus}\nSpell damage taken +40%",
+					"text": "{Magic Focus}\nTakes 40% more damage from spells.",
 					"icon": "h6dyn/spells/h6dynMasterOfMagic/Effect"
 				},
 				"hidden": true,
@@ -4956,7 +4956,7 @@
 				"addInfo": {
 					"turns": 4,
 					"chill": true,
-					"text": "{Frost Armor}\nAbsorbs up to 112 dmg, freezes melee foes",
+					"text": "{Frost Armor}\nAbsorbs up to 112 damage and freezes melee attackers.",
 					"icon": "h6dyn/spells/h6dynCallOfTheDepths/Effect",
 					"anim": "h6dyn/fx/ice_armor"
 				},
@@ -5264,7 +5264,7 @@
 							"turns": 3
 						}
 					},
-					"text": "{Grounded}\nSpeed halved",
+					"text": "{Grounded}\nSpeed is halved.",
 					"icon": "h6dyn/spells/h6dynLightningRod/Effect"
 				},
 				"hidden": true,
@@ -5319,7 +5319,7 @@
 							"turns": 3
 						}
 					},
-					"text": "{Grounded}\nSpeed halved",
+					"text": "{Grounded}\nSpeed is halved.",
 					"icon": "h6dyn/spells/h6dynLightningRod/Effect"
 				},
 				"hidden": true,
@@ -5379,7 +5379,7 @@
 							"turns": 3
 						}
 					},
-					"text": "{Grounded}\nSpeed halved",
+					"text": "{Grounded}\nSpeed is halved.",
 					"icon": "h6dyn/spells/h6dynLightningRod/Effect"
 				},
 				"hidden": true,
@@ -5907,7 +5907,7 @@
 				"stacking": "h6dynLastStand_staffOfCrystalRoses",
 				"addInfo": {
 					"pct": 20,
-					"text": "{Leander's Resolve}\nDamage taken -30%",
+					"text": "{Leander's Resolve}\nTakes 30% less damage.",
 					"icon": "h6dyn/spells/h6dynThornsOfRemorse/Effect"
 				},
 				"hidden": true
@@ -5953,7 +5953,7 @@
 				"stacking": "h6dynLastStand_staffOfCrystalRoses",
 				"addInfo": {
 					"pct": 20,
-					"text": "{Leander's Resolve}\nDamage taken -30%",
+					"text": "{Leander's Resolve}\nTakes 30% less damage.",
 					"icon": "h6dyn/spells/h6dynThornsOfRemorse/Effect"
 				},
 				"hidden": true

@@ -21,7 +21,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Aura of Cleansing}\nSelf and adjacent allies +${val} Defense; dispels one negative spell per round"
+		"description": "{Aura of Cleansing}\nIt and adjacent allies gain +${val} Defense and lose 1 negative spell every round."
 	},
 	"h7AuraOfPurity": {
 		"implements": "battleEvent",
@@ -33,7 +33,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Aura of Purity}\nSelf and adjacent allies can't be targeted by negative spells"
+		"description": "{Aura of Purity}\nIt and adjacent allies cannot be targeted by bad spells."
 	},
 	"h7HeartOfDarkness": {
 		"implements": "battleEvent",
@@ -45,7 +45,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Heart of Darkness}\nSelf and adjacent allies take -${val}% Light spell damage"
+		"description": "{Heart of Darkness}\nIt and adjacent allies take ${val}% less Light Magic damage."
 	},
 	"h7SHIELDING": {
 		"implements": "battleEvent",
@@ -57,7 +57,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Shielding}\nAdjacent allies take -${val}% damage; the Legionnaire takes as much"
+		"description": "{Shielding}\nReduces damage to adjacent allies by ${val}%. The Legionnaire takes as much."
 	},
 	"h7Soulfire": {
 		"implements": "battleEvent",
@@ -69,7 +69,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Soulfire}\nAdjacent allies +1 Morale, +${val} Speed until the end of their next turn"
+		"description": "{Soulfire}\nAdjacent allies gain +1 morale and +${val} Speed until their next turn ends."
 	},
 	"h7InspiringPresence": {
 		"implements": "battleEvent",
@@ -81,7 +81,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Inspiring Presence}\nSelf and adjacent allies +${val} Morale, +${val} Luck"
+		"description": "{Inspiring Presence}\nIt and adjacent allies gain +${val} morale and +${val} luck."
 	},
 	"h7AuraOfFire": {
 		"implements": "battleEvent",
@@ -93,7 +93,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Aura of Fire}\nSelf and adjacent allies are immune to negative Water spells"
+		"description": "{Aura of Fire}\nSelf and adjacent allies are immune to negative Water spells."
 	},
 	"h7TreantSynergy": {
 		"implements": "battleEvent",
@@ -109,7 +109,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Treant Symbiosis}\nSelf and adjacent allies +${val} Defense; heals adjacent Treants after acting"
+		"description": "{Treant Symbiosis}\nIt and adjacent allies gain +${val} Defense. Heals adjacent Treants after acting."
 	},
 	"h7GiftOfLife": {
 		"implements": "battleEvent",
@@ -121,7 +121,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Gift of Life}\nAfter acting, heals adjacent First Aid Tent ${val}×Dryad count HP"
+		"description": "{Gift of Life}\nAfter acting, heals an adjacent First Aid Tent by ${val} hit points per Dryad."
 	},
 	"h7SchoolImmunity": {
 		"implements": "battleEvent",
@@ -165,7 +165,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Prime Immunity}\nImmune to negative Prime spells; takes 50% less Prime damage"
+		"description": "{Prime Immunity}\nImmune to negative Prime spells. Reduces prime damage by 50%."
 	},
 	"h7MagmaBlood": {
 		"implements": "battleEvent",
@@ -177,7 +177,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Magma Blood}\nImmune to negative Fire spells; one Fire spell kills at most one"
+		"description": "{Magma Blood}\nImmune to negative Fire spells. A Fire spell can kill only one creature at most."
 	},
 	"h7Unfettered": {
 		"implements": "battleEvent",
@@ -201,7 +201,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Nimble}\n+${val} Defense when attacked or retaliated on by big creatures"
+		"description": "{Nimble}\nGains +${val} Defense against two-hex units."
 	},
 	"h7DwarvenShieldwall": {
 		"implements": "battleEvent",
@@ -213,7 +213,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Dwarven Shieldwall}\n+${val} Defense vs non-rear attacks; can't be disabled by them"
+		"description": "{Dwarven Shieldwall}\nIncreases Defense by ${val} except against attacks from behind, which alone can stun it."
 	},
 	"h7Defensive": {
 		"implements": "battleEvent",
@@ -225,7 +225,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Defensive Stance}\nWhen defending: unlimited retaliation, no flank or rear attacks, until next turn"
+		"description": "{Defensive Stance}\nAfter defending, gains unlimited retaliations and cannot be flanked."
 	},
 	"h7StatusTick": {
 		"implements": "battleEvent",
@@ -279,7 +279,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Breath of Light}\nCrit: foes hit lose their next turn."
+		"description": "{Breath of Light}\nLucky strikes make all enemies hit lose their next turn."
 	},
 	"h7Bash": {
 		"implements": "battleEvent",
@@ -321,7 +321,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Bash}\nCrit: target can't retaliate and loses its next turn."
+		"description": "{Bash}\nLucky strikes make the target lose its next turn without retaliation."
 	},
 	"h7SweepingBash": {
 		"implements": "battleEvent",
@@ -363,7 +363,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Sweeping Bash}\nCrit: foes hit lose their next turn."
+		"description": "{Sweeping Bash}\nLucky strikes make all enemies hit lose their next turn."
 	},
 	"h7BlindingLight": {
 		"implements": "battleEvent",
@@ -405,7 +405,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Blinding Light}\nCrit: target loses its next turn."
+		"description": "{Blinding Light}\nLucky strikes make the target lose its next turn."
 	},
 	"h7Mesmerize": {
 		"implements": "battleEvent",
@@ -447,7 +447,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Mesmerize}\nCrit: target loses its next turn; damage frees it."
+		"description": "{Mesmerize}\nLucky strikes make the target lose its next turn unless it is hurt."
 	},
 	"h7Petrification": {
 		"implements": "battleEvent",
@@ -489,7 +489,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Petrification}\nCrit: target loses its next turn; damage frees it."
+		"description": "{Petrification}\nLucky strikes make the target lose its next turn unless it is hurt."
 	},
 	"h7AcidDot": {
 		"implements": "battleEvent",
@@ -518,7 +518,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Acid Breath}\nFoes hit take 50% of this damage next round, 25% the round after."
+		"description": "{Acid Breath}\nThe target takes 50% and then 25% of the damage again in the next 2 rounds."
 	},
 	"h7AcidSpit": {
 		"implements": "battleEvent",
@@ -547,7 +547,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Acid Breath}\nFoes hit take 50% of this damage next round, 25% the round after."
+		"description": "{Acid Breath}\nThe target takes 50% and then 25% of the damage again in the next 2 rounds."
 	},
 	"h7WitheringVenom": {
 		"implements": "battleEvent",
@@ -573,7 +573,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Withering Venom}\nFoes hit take growing Dark damage at the start of each round."
+		"description": "{Withering Venom}\nThe target takes growing dark damage every round."
 	},
 	"h7PoisonedBlades": {
 		"implements": "battleEvent",
@@ -599,7 +599,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Poisoned Blades}\nFoes hit take growing Dark damage at the start of each round."
+		"description": "{Poisoned Blades}\nThe target takes growing dark damage every round."
 	},
 	"h7Rooting": {
 		"implements": "battleEvent",
@@ -618,7 +618,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Rooting}\nFoes hit are slowed; on a crit they can't move at all."
+		"description": "{Rooting}\nAttacks slow the target. Lucky strikes stop it from moving."
 	},
 	"h7CorrodingVenom": {
 		"implements": "battleEvent",
@@ -630,7 +630,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Corroding Venom}\nActive attack: target -${val} Defense until the end of its next turn."
+		"description": "{Corroding Venom}\nReduces the target's Defense by ${val} until the end of its next turn."
 	},
 	"h7HexOfDisruption": {
 		"implements": "battleEvent",
@@ -646,7 +646,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Hex of Disruption}\nShots give the target and adjacent foes -${val} Defense."
+		"description": "{Hex of Disruption}\nShots reduce the Defense of the target and adjacent enemies by ${val}."
 	},
 	"h7MagicTouch": {
 		"implements": "battleEvent",
@@ -658,7 +658,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Magic Touch}\nAttacks put a random negative spell on the target."
+		"description": "{Magic Touch}\nAttacks cast a random negative spell on the target."
 	},
 	"h7ChaosShield": {
 		"implements": "battleEvent",
@@ -670,7 +670,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Chaos Shield}\nFoes that attack or retaliate on it in melee get a random negative spell."
+		"description": "{Chaos Shield}\nCasts a random negative spell on melee attackers."
 	},
 	"h7Stranglehold": {
 		"implements": "battleEvent",
@@ -682,7 +682,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Stranglehold}\nGrabs single-hex foes when attacking or retaliating."
+		"description": "{Stranglehold}\nHolds one-hex enemies when it attacks or retaliates."
 	},
 	"h7EntanglingRoots": {
 		"implements": "battleEvent",
@@ -694,7 +694,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Entangling Roots}\nFoes hit can't move until the Ancient Treant moves or dies."
+		"description": "{Entangling Roots}\nThe target cannot move until the Ancient Treant moves or dies."
 	},
 	"h7FatalStrike": {
 		"implements": "battleEvent",
@@ -706,7 +706,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Deadly Strike}\nHits kill at least 1 foe, except commanders and bosses."
+		"description": "{Deadly Strike}\nEach attack kills at least 1 creature, except commanders and bosses."
 	},
 	"h7Backstab": {
 		"implements": "battleEvent",
@@ -718,7 +718,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Backstab}\nMelee vs a foe already hit by allies this round: +${val}% damage."
+		"description": "{Backstab}\nDeals ${val}% extra melee damage to enemies already hit by allies this round."
 	},
 	"h7AuraOfPestilence": {
 		"implements": "battleEvent",
@@ -740,7 +740,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Aura of Pestilence}\nAt round start, damages and weakens adjacent foes."
+		"description": "{Aura of Pestilence}\nEach round damages and weakens adjacent enemies."
 	},
 	"h7BloodRage": {
 		"implements": "battleEvent",
@@ -764,7 +764,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Opportunity Retaliation}\nRetaliates on a foe meleeing an adjacent ally if adjacent, 1/round"
+		"description": "{Opportunity Retaliation}\nOnce per round, retaliates against an adjacent enemy that attacks an adjacent ally."
 	},
 	"h7PiercingShot": {
 		"implements": "battleEvent",
@@ -789,7 +789,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Piercing Shot}\nShots pierce the whole line, hitting all units on it (allies too)."
+		"description": "{Piercing Shot}\nShots pierce all units in a line, even allies."
 	},
 	"h7PiercingShotApprentice": {
 		"implements": "battleEvent",
@@ -801,7 +801,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Piercing Shot}\nShots pierce the whole line, dealing Fire damage to all on it (allies too)."
+		"description": "{Piercing Shot}\nShots deal fire damage to all units in a line, even allies."
 	},
 	"h7DoubleShot": {
 		"implements": "battleEvent",
@@ -813,7 +813,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Double Shot}\nKills 1+: shoots again; target may retaliate first."
+		"description": "{Double Shot}\nShoots again after killing at least 1 creature. The target may retaliate between shots."
 	},
 	"h7OpportunityAttack": {
 		"implements": "battleEvent",
@@ -825,7 +825,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Opportunity Attack}\nIf not blocked, shoots foes hit in melee (${val}%, 1/round)."
+		"description": "{Opportunity Attack}\nOnce per round, shoots an enemy attacked in melee by an ally for ${val}% damage."
 	},
 	"h7Wild": {
 		"implements": "battleEvent",
@@ -837,7 +837,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Wild}\nAfter being meleed, until next turn: strikes twice, crits root"
+		"description": "{Wild}\nAfter being attacked in melee, attacks twice until its next turn ends."
 	},
 	"h7Rage": {
 		"implements": "battleEvent",
@@ -856,7 +856,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Rage}\nAfter being shot, until its next turn ends: +${damage} damage, +${speed} Speed, Mind immunity"
+		"description": "{Rage}\nWhen shot, +${damage} damage, +${speed} Speed and mind immunity until its turn ends."
 	},
 	"h7HammerOfArkath": {
 		"implements": "battleEvent",
@@ -868,7 +868,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Hammer of Arkath}\nActive melee: units next to target take ${val}% as Fire (both sides)"
+		"description": "{Hammer of Arkath}\nMelee attacks deal ${val}% fire damage to all units around the target."
 	},
 	"h7Maneuver": {
 		"implements": "battleEvent",
@@ -880,7 +880,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Evasive Maneuver}\nIn melee: steps back first, then shoots back (${val}%), 1/round"
+		"description": "{Evasive Maneuver}\nOnce per round, steps back from melee and shoots the attacker for ${val}% damage."
 	},
 	"h7MobileShooter": {
 		"implements": "battleEvent",
@@ -892,7 +892,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Mobile Shooter}\nMove without attacking: shoots nearest foe after (not if blocked)"
+		"description": "{Mobile Shooter}\nAfter moving without attacking, shoots the nearest enemy."
 	},
 	"h7LongRange": {
 		"implements": "battleEvent",
@@ -904,7 +904,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Long Reach}\nSingle-hex targets cannot retaliate."
+		"description": "{Long Reach}\nOne-hex targets cannot retaliate."
 	},
 	"h7MagicAbsorption": {
 		"implements": "battleEvent",
@@ -916,7 +916,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Magic Absorption}\nSpell damage taken is added to its next attack as Prime damage"
+		"description": "{Magic Absorption}\nThe next attack adds the spell damage it has taken as prime damage."
 	},
 	"h7SoulFlayingBreath": {
 		"implements": "battleEvent",
@@ -935,7 +935,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Soul Flaying Breath}\nBreath hits foes on hexes 3-${range} of the line, -${step}% per hex (Dark)."
+		"description": "{Soul Flaying Breath}\nIts breath hits up to ${range} hexes away, losing ${step}% per hex from the 3rd."
 	},
 	"h7ArcaneWings": {
 		"implements": "battleEvent",
@@ -947,7 +947,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Arcane Wings}\nAt round end, each adjacent foe gets a random negative spell."
+		"description": "{Arcane Wings}\nAt the end of each round casts a random negative spell on adjacent enemies."
 	},
 	"h7FireBreath": {
 		"implements": "battleEvent",
@@ -963,7 +963,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Fire Breath}\nHit hexes burn until next round's end: ${val}×count Fire dmg to foes"
+		"description": "{Fire Breath}\nLeaves fire for 1 round, dealing ${val} damage per creature to enemies."
 	},
 	"h7TrailOfFire": {
 		"implements": "battleEvent",
@@ -979,7 +979,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Trail of Fire}\nPath burns until next round's end: ${val}×count Fire dmg to foes in it"
+		"description": "{Trail of Fire}\nIts path burns for 1 round, dealing ${val} damage per creature to enemies."
 	},
 	"h7ManaDrain": {
 		"implements": "battleEvent",
@@ -1446,7 +1446,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Throwing Hammer}\nOnly 1 shot; refunded if the hammer kills nothing."
+		"description": "{Throwing Hammer}\nHas 1 shot. The hammer returns if it kills nothing."
 	},
 	"h7NecroRaise": {
 		"implements": "battleEvent",
@@ -1470,7 +1470,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Rune Aura}\nAn H7 Memorial rune stone is on the battlefield: keeps its aura."
+		"description": "{Rune Aura}\nA rune stone is on the battlefield and keeps its aura."
 	},
 	"h7RuneShield": {
 		"implements": "battleEvent",
@@ -1486,7 +1486,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Fortune Rune Shield}\nCan absorb ${val} more attack and spell damage; gone when used up."
+		"description": "{Fortune Rune Shield}\nAbsorbs ${val} more damage from attacks and spells."
 	},
 	"h7RuneStoneEffect": {
 		"implements": "spellEffect",
@@ -1800,7 +1800,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Lightning Reflexes (H7)}\nStrikes an extra time in melee; extra hit Attack ${val}."
+		"description": "{Lightning Reflexes (H7)}\nAttacks one more time in melee. The extra attack has ${val} Attack."
 	},
 	"core:damageCalculator": {
 		"patches": {
@@ -2209,7 +2209,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Regeneration}\nRestores ${val} HP at the start of each round; can revive the dead."
+		"description": "{Regeneration}\nHeals ${val} hit points every round and raises its dead."
 	},
 	"h7PoisonSprayTick": {
 		"implements": "battleEvent",
@@ -2312,7 +2312,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Wasp Swarm}\nLuck -2 until turn end, then jumps to another unit of that side (${val} left)"
+		"description": "{Wasp Swarm}\nReduces luck by 2 for a turn, then jumps to an ally of this unit. ${val} jumps left."
 	},
 	"h7ImplosionEcho": {
 		"implements": "battleEvent",
@@ -2337,7 +2337,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Implosion Echo}\nAt next round start, takes ${val}% of its total HP then as damage."
+		"description": "{Implosion Echo}\nTakes ${val}% of its total health as damage at the start of the next round."
 	},
 	"h7TimeStasisEnd": {
 		"implements": "battleEvent",
@@ -2381,7 +2381,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Summon Elemental (H7)}\nCount +${val} at the start of each round."
+		"description": "{Summon Elemental (H7)}\nGrows by ${val} every round."
 	},
 	"h7FireSentry": {
 		"implements": "battleEvent",
@@ -2393,7 +2393,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Fire Sentry (H7)}\nRound end: shoots 2 nearest foes; counters each round's first shooter"
+		"description": "{Fire Sentry (H7)}\nEach round shoots the 2 nearest enemies and returns fire at the first shooter."
 	},
 	"h7Frenzy": {
 		"implements": "spellEffect",
@@ -3017,7 +3017,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Celestial Armor (H7)}\nCan absorb ${val} more attack and spell damage; ends when used up or expired."
+		"description": "{Celestial Armor (H7)}\nAbsorbs ${val} more damage from attacks and spells."
 	},
 	"h7Retribution": {
 		"implements": "battleEvent",
@@ -3053,7 +3053,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Elrath's Touch (Resurrection (H7))}\nRestores ${val} HP at the start of each round; can resurrect."
+		"description": "{Elrath's Touch (Resurrection (H7))}\nHeals ${val} hit points every round and raises its dead."
 	},
 	"h7PurgeCurse": {
 		"implements": "battleEvent",
@@ -3065,7 +3065,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Curse (Expunge (H7))}\nCan't gain buffs; any buff cast on it is removed at once."
+		"description": "{Curse (Expunge (H7))}\nThis unit cannot receive good spells."
 	},
 	"h7FaceOfFear": {
 		"implements": "battleEvent",
@@ -3090,7 +3090,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Face of Fear (H7)}\nAttacks frighten foes (Morale -${val}, 3 rounds); melee knocks back ${range} hexes"
+		"description": "{Face of Fear (H7)}\nAttacks reduce morale by ${val} for 3 rounds. Melee attacks drive enemies back ${range} hexes."
 	},
 	"h7Martyr": {
 		"implements": "battleEvent",
@@ -3102,7 +3102,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Martyr (H7)}\n${val}% of the damage it takes is borne by the Martyr; Morale +1."
+		"description": "{Martyr (H7)}\nThe Martyr takes ${val}% of the damage dealt to this unit. Increases morale by 1."
 	},
 	"h7MartyrEnd": {
 		"implements": "battleEvent",
@@ -3133,7 +3133,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Shadow Cloak (H7)}\nAttacks miss completely until charges run out or it expires (not spells)"
+		"description": "{Shadow Cloak (H7)}\nAttacks against it miss until the charges run out. Spells still hit."
 	},
 	"h7ImageGuard": {
 		"implements": "battleEvent",
@@ -3145,7 +3145,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Shadow Cloak (Image)}\nDoes not vanish on the first attack (spell damage still hits)."
+		"description": "{Shadow Cloak (Image)}\nThe first attack does not end this. Spells still hit."
 	},
 	"h7HauntingPlague": {
 		"implements": "battleEvent",
@@ -3420,7 +3420,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Freezing Orb}\nRound end: moves next to foes; adjacent foes take ${val} Water dmg, slowed"
+		"description": "{Freezing Orb}\nEach round moves beside enemies, slows them and deals ${val} water damage."
 	},
 	"h7IceStrikeProc": {
 		"implements": "battleEvent",
@@ -3436,7 +3436,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Ice Strike (H7)}\nOn attack and retaliation, foes hit take ${val} extra Water damage."
+		"description": "{Ice Strike (H7)}\nAttacks and retaliations deal ${val} extra water damage."
 	},
 	"h7FogShroudBreak": {
 		"implements": "battleEvent",
@@ -3460,7 +3460,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Victorious Streak}\n+${val}% damage on extra turns from high Morale."
+		"description": "{Victorious Streak}\nDeals ${val}% extra damage on turns granted by good morale."
 	},
 	"h7EternalServitude": {
 		"implements": "battleEvent",
@@ -3472,7 +3472,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Eternal Servitude}\nAfter an active attack, revives ${val}% of its dead (not on retaliation)."
+		"description": "{Eternal Servitude}\nRaises ${val}% of its dead after attacking."
 	},
 	"h7Coordination": {
 		"implements": "battleEvent",
@@ -3484,7 +3484,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Coordination}\nFirst unretaliated melee each round: attacks the target again at once"
+		"description": "{Coordination}\nThe first melee attack each round without retaliation strikes twice."
 	},
 	"h7FatherSkyFury": {
 		"implements": "battleEvent",
@@ -3508,7 +3508,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Nature's Luck}\nAlways lucky vs foes already hit 2+ times by its side."
+		"description": "{Nature's Luck}\nAlways lucky against enemies already hit 2 or more times by its allies."
 	},
 	"h7RuneScattering": {
 		"implements": "battleEvent",
@@ -3520,7 +3520,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Rune of Scattering}\n${val}% of melee damage to foes in aura is shared by other foes in it"
+		"description": "{Rune of Scattering}\nEnemies in the aura share ${val}% of the melee damage dealt to any of them."
 	},
 	"h7SanctumTwin": {
 		"implements": "battleEvent",
@@ -3551,7 +3551,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Mobile Shooter}\nRound marker for Shoot then Move\nand Move then Shoot (hidden)"
+		"description": "{Mobile Shooter}\nRound marker for Shoot then Move and Move then Shoot (hidden)."
 	},
 	"h7ShootThenMoveAction": {
 		"implements": "battleAction",
@@ -3701,7 +3701,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Abyssal Vitality}\nHeals adjacent allies, burns adjacent foes."
+		"description": "{Abyssal Vitality}\nHeals adjacent allies and burns adjacent enemies."
 	},
 	"h7InfSkill": {
 		"implements": "spellEffect",
@@ -4056,7 +4056,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Glory of the Sanctuary}\n75% per round for a Bubble; bonus damage with it."
+		"description": "{Glory of the Sanctuary}\nHas a 75% chance to gain a Bubble every round, which grants extra damage."
 	},
 	"h7SanSkill": {
 		"implements": "spellEffect",
@@ -4268,7 +4268,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Reversal of Elements}\n+25% damage from the opposing school.\n+1 Power per Knowledge, up to +5."
+		"description": "{Reversal of Elements}\nThe opposing school deals 25% more. Each Knowledge adds 1 Power, up to 5."
 	},
 	"h7CfxSkill": {
 		"implements": "spellEffect",
@@ -4842,7 +4842,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Anti-Magic Shield}\nIt and adjacent allies take less magic damage"
+		"description": "{Anti-Magic Shield}\nIt and adjacent allies take less magic damage."
 	},
 	"h7N75MercPower": {
 		"implements": "spellEffect",
@@ -5012,7 +5012,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Vampirism (H7)}\nHeals ${val} HP per hit; cannot resurrect."
+		"description": "{Vampirism (H7)}\nHeals ${val} hit points each time it deals damage."
 	},
 	"h7IceArmorEvent": {
 		"implements": "battleEvent",
@@ -5040,7 +5040,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Healing Spring (H7)}\nRestores ${val} HP each round; can resurrect."
+		"description": "{Healing Spring (H7)}\nHeals ${val} hit points every round and raises its dead."
 	},
 	"h7CovTrait": {
 		"implements": "battleEvent",

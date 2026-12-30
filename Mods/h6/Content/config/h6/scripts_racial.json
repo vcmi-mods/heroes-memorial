@@ -79,7 +79,7 @@
 		"script": "combat/h6RcGateOpen",
 		"patches": [],
 		"priority": 0,
-		"description": "{Infernal Gate}\nOpens at the start of the next round, summoning demons",
+		"description": "{Infernal Gate}\nOpens at the start of the next round, summoning demons.",
 		"schema": {
 			"type": "object",
 			"properties": {

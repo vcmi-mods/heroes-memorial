@@ -32,12 +32,12 @@
 			},
 			"blockRetaliation": {
 				"type": "BLOCKS_RETALIATION",
-				"description": "{No Enemy Retaliation}\nNo enemy retaliation"
+				"description": "{No Enemy Retaliation}\nEnemies cannot retaliate against this unit's melee attacks."
 			},
 			"h5Elemental": {
 				"type": "H5_ELEMENTAL_H5C",
 				"val": 1,
-				"description": "{Elemental}\nNon-living\nImmune to Mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"nonLiving": {
 				"type": "NON_LIVING"
@@ -48,7 +48,7 @@
 			"immuneToair": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "air",
-				"description": "{Lightning Immunity}\nImmune to Air spells"
+				"description": "{Lightning Immunity}\nImmune to Air spells."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -214,7 +214,7 @@
 						"spell": "airShield",
 						"level": 2
 					},
-					"description": "{Eternal Air Shield}\nStarts each battle with Air Shield on itself"
+					"description": "{Eternal Air Shield}\nStarts each battle with Air Shield on itself."
 				},
 				"values": [
 					false,
@@ -278,7 +278,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5CursingAttack": {
 				"type": "SPELL_AFTER_ATTACK",
@@ -288,7 +288,7 @@
 					1,
 					2
 				],
-				"description": "{Cursing Attack}\nCasts Weakness on the\ntarget when attacking"
+				"description": "{Cursing Attack}\nCasts Weakness on the target when attacking."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -440,7 +440,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -526,7 +526,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5CursingAttack": {
 				"type": "SPELL_AFTER_ATTACK",
@@ -536,7 +536,7 @@
 					1,
 					2
 				],
-				"description": "{Cursing Attack}\nCasts Weakness on the\ntarget when attacking"
+				"description": "{Cursing Attack}\nCasts Weakness on the target when attacking."
 			},
 			"h5DeadlyStrike": {
 				"icon": "h5/abilities/deadlyStrike",
@@ -546,7 +546,7 @@
 				"addInfo": {
 					"share": 50
 				},
-				"description": "{Deadly Strike}\n25% chance to deal half\nof target's total HP"
+				"description": "{Deadly Strike}\nHas a 25% chance to destroy half of the target's total health."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -698,7 +698,7 @@
 			{
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
-					"description": "{No Retaliation}\nEnemy cannot retaliate when attacked"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -784,12 +784,12 @@
 		"abilities": {
 			"unlimitedRetaliations": {
 				"type": "UNLIMITED_RETALIATIONS",
-				"description": "{Unlimited Retaliations}\nUnlimited retaliations"
+				"description": "{Unlimited Retaliations}\nThis unit can retaliate against an unlimited number of attacks."
 			},
 			"h5Elemental": {
 				"type": "H5_ELEMENTAL_H5C",
 				"val": 1,
-				"description": "{Elemental}\nNon-living\nImmune to Mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"nonLiving": {
 				"type": "NON_LIVING"
@@ -800,13 +800,13 @@
 			"immuneToearth": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "earth",
-				"description": "{Immune to Earth}\nImmune to Earth spells"
+				"description": "{Immune to Earth}\nImmune to Earth spells."
 			},
 			"h5MagicProof": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "any",
 				"val": 50,
-				"description": "{50% Magic Proof}\nSpell damage -50%"
+				"description": "{50% Magic Proof}\nReduces spell damage by 50%."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -950,7 +950,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "lightningBolt",
-					"description": "{Immune to Lightning}\nUnaffected by Lightning Bolt"
+					"description": "{Immune to Lightning}\nUnaffected by Lightning Bolt."
 				},
 				"values": [
 					false,
@@ -969,7 +969,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "chainLightning",
-					"description": "{Lightning Immunity}\nUnaffected by Chain Lightning"
+					"description": "{Lightning Immunity}\nUnaffected by Chain Lightning."
 				},
 				"values": [
 					false,
@@ -1055,7 +1055,7 @@
 			"h5Elemental": {
 				"type": "H5_ELEMENTAL_H5C",
 				"val": 1,
-				"description": "{Elemental}\nNon-living\nImmune to Mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"nonLiving": {
 				"type": "NON_LIVING"
@@ -1066,14 +1066,14 @@
 			"immuneTofire": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "fire",
-				"description": "{Immune to Fire}\nImmune to Fire spells"
+				"description": "{Immune to Fire}\nImmune to Fire spells."
 			},
 			"fireShield": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "fireShield",
 				"val": 20,
 				"stacking": "fireShield",
-				"description": "{Fire Shield}\nReflects 20% of melee\ndamage to attacker"
+				"description": "{Fire Shield}\nReflects 20% of melee damage to attacker."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1312,7 +1312,7 @@
 			{
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
-					"description": "{Sharpshooter}\nNo penalty for long-range shots"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1347,7 +1347,7 @@
 			{
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1421,7 +1421,7 @@
 					"perCreature": 4,
 					"turns": 10
 				},
-				"description": "{Poisonous Attack}\nPoison 10 rounds: 4 dmg\nper attacker each round"
+				"description": "{Poisonous Attack}\nPoisons the target for 10 rounds, 4 damage per creature each round."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -1583,7 +1583,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "poison",
-					"description": "{Immune to Poison}\nUnaffected by Poison"
+					"description": "{Immune to Poison}\nUnaffected by Poison."
 				},
 				"values": [
 					false,
@@ -1601,7 +1601,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1648,7 +1648,7 @@
 		"abilities": {
 			"undead": {
 				"type": "UNDEAD",
-				"description": "{Undead}\nUndead creature"
+				"description": "{Undead}\nUndead creature."
 			},
 			"h5HexingAttack": {
 				"icon": "h5/abilities/hexingAttack",
@@ -1666,7 +1666,7 @@
 					"melee": true,
 					"ranged": true
 				},
-				"description": "{Hexing Attack}\nAfter attacking, casts a\nrandom Expert curse"
+				"description": "{Hexing Attack}\nAfter attacking, casts a random Expert curse."
 			},
 			"cast_h5AbForgetfulness": {
 				"type": "SPELLCASTER",
@@ -1921,14 +1921,14 @@
 			"immuneTofire": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "fire",
-				"description": "{Immune to Fire}\nImmune to Fire spells"
+				"description": "{Immune to Fire}\nImmune to Fire spells."
 			},
 			"fireShield": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "fireShield",
 				"val": 20,
 				"stacking": "fireShield",
-				"description": "{Fire Shield}\nReflects 20% of melee\ndamage to attacker"
+				"description": "{Fire Shield}\nReflects 20% of melee damage to attacker."
 			},
 			"rebirth": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1937,7 +1937,7 @@
 				"addInfo": {
 					"guaranteed": true
 				},
-				"description": "{Revival}\nRevives in full once all\ndie, 1/battle"
+				"description": "{Revival}\nOnce per battle, rises at full strength when destroyed."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
@@ -2116,7 +2116,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "iceBolt",
-					"description": "{Immune to Ice Bolt}\nUnaffected by Ice Bolt"
+					"description": "{Immune to Ice Bolt}\nUnaffected by Ice Bolt."
 				},
 				"values": [
 					false,
@@ -2135,7 +2135,7 @@
 				"bonus": {
 					"type": "SPELL_IMMUNITY",
 					"subtype": "frostRing",
-					"description": "{Immune to Frost Ring}\nUnaffected by Frost Ring"
+					"description": "{Immune to Frost Ring}\nUnaffected by Frost Ring."
 				},
 				"values": [
 					false,
@@ -2153,7 +2153,7 @@
 			{
 				"bonus": {
 					"type": "MIND_IMMUNITY",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -2218,7 +2218,7 @@
 			"h5Elemental": {
 				"type": "H5_ELEMENTAL_H5C",
 				"val": 1,
-				"description": "{Elemental}\nNon-living\nImmune to Mind spells"
+				"description": "{Elemental}\nNot alive. Immune to mind spells."
 			},
 			"nonLiving": {
 				"type": "NON_LIVING"
@@ -2229,7 +2229,7 @@
 			"immuneTowater": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"subtype": "water",
-				"description": "{Immune to Water}\nImmune to Water spells"
+				"description": "{Immune to Water}\nImmune to Water spells."
 			},
 			"cast_h5AbIceBolt": {
 				"type": "SPELLCASTER",
@@ -2510,13 +2510,13 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5PackHunter",
 				"icon": "h5/abilities/h5PackHunter",
-				"description": "{Pack Hunter}\nAllied Wolf stacks next to\nthe target strike it too"
+				"description": "{Pack Hunter}\nAllied Wolf stacks next to the target strike it too."
 			},
 			"cast_h5AbHowl": {
 				"type": "SPELLCASTER",
 				"subtype": "h5AbHowl",
 				"val": 2,
-				"description": "{Howl}\nSummons as many Wolves,\n1/battle"
+				"description": "{Howl}\nOnce per battle, summons an equal number of wolves."
 			},
 			"h5Growth": {
 				"type": "H5_GROWTH_H5C",
