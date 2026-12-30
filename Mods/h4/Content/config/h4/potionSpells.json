@@ -258,7 +258,7 @@
 			"water": false
 		},
 		"level": 1,
-		"power": 0,
+		"power": 13,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -297,22 +297,22 @@
 			},
 			"none": {
 				"cost": 0,
-				"power": 1000,
+				"power": 15,
 				"description": "{Holy Water (Holy Word)}\n\nSplashed on an undead enemy stack: works as Holy Word (H4), 15 + 13 x Spell Power magic damage, undead only. Shares its single use with Holy Water (Bless)."
 			},
 			"basic": {
 				"cost": 0,
-				"power": 1000,
+				"power": 15,
 				"description": "{Holy Water (Holy Word)}\n\nSplashed on an undead enemy stack: works as Holy Word (H4), 15 + 13 x Spell Power magic damage, undead only. Shares its single use with Holy Water (Bless)."
 			},
 			"advanced": {
 				"cost": 0,
-				"power": 1000,
+				"power": 30,
 				"description": "{Holy Water (Holy Word)}\n\nSplashed on an undead enemy stack: works as Holy Word (H4), 15 + 13 x Spell Power magic damage, undead only. Shares its single use with Holy Water (Bless)."
 			},
 			"expert": {
 				"cost": 0,
-				"power": 1000,
+				"power": 45,
 				"description": "{Holy Water (Holy Word)}\n\nSplashed on an undead enemy stack: works as Holy Word (H4), 15 + 13 x Spell Power magic damage, undead only. Shares its single use with Holy Water (Bless)."
 			}
 		},
@@ -342,7 +342,7 @@
 			"water": false
 		},
 		"level": 1,
-		"power": 0,
+		"power": 10,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -378,22 +378,22 @@
 			},
 			"none": {
 				"cost": 0,
-				"power": 1000,
+				"power": 10,
 				"description": "{Vial of Kreegan Fire}\n\nA fiery blast on the target hex and the ring around it (3x3), as Fireball (H4): 10 + 10 x Spell Power magic damage."
 			},
 			"basic": {
 				"cost": 0,
-				"power": 1000,
+				"power": 10,
 				"description": "{Vial of Kreegan Fire}\n\nA fiery blast on the target hex and the ring around it (3x3), as Fireball (H4): 10 + 10 x Spell Power magic damage."
 			},
 			"advanced": {
 				"cost": 0,
-				"power": 1000,
+				"power": 20,
 				"description": "{Vial of Kreegan Fire}\n\nA fiery blast on the target hex and the ring around it (3x3), as Fireball (H4): 10 + 10 x Spell Power magic damage."
 			},
 			"expert": {
 				"cost": 0,
-				"power": 1000,
+				"power": 30,
 				"description": "{Vial of Kreegan Fire}\n\nA fiery blast on the target hex and the ring around it (3x3), as Fireball (H4): 10 + 10 x Spell Power magic damage."
 			}
 		},

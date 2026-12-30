@@ -103,9 +103,49 @@ function Lib.duration(durBase, durPer, level, sp)
 end
 
 --- Adjusts the original H5 damage by the engine's spell damage flow (school reduction, magic reduction, vulnerability, the hero's spell bonus etc.).
---- The engine can only adjust the mechanics' own effect value, so the ratio "after / before adjustment" is used.
+--- Large effect values (trigger spells and creature abilities use 1000, encoded casts 1000000+): the ratio "after / before adjustment" of the mechanics' own effect value is used.
+--- Spell book spells carry their real damage as effect value (shown by the engine in the spell description), or 0 when the engine cannot express the formula,
+--- so there raw goes through the spell's damage flow directly.
+local function ownUnit(mechanics)
+	local side = mechanics:getCasterSide()
+	return mechanics:getBattle():getUnitsIf(function(x) return x:getSide() == side end)[1]
+end
+
+--- Creature casters have no spell bonuses of their own: only the target's reductions count (engine order: school, all spells, vulnerability to this spell, damage cap)
+local function resisted(mechanics, unit, raw)
+	local spell = mechanics:getSpell()
+	if unit:isInvincible() then return 0 end
+	local v = math.floor(raw)
+	local reductions = unit:getBonuses({ type = "SPELL_DAMAGE_REDUCTION" })
+	local function isAny(b) local s = b:getSubtype(); return s == "any" or s == "spellSchool.any" end
+	for _, school in ipairs(spell:getSchools()) do
+		local m = reductions:filter(function(b) return not isAny(b) and LIBRARY:getSpellSchoolByName(b:getSubtype()) == school end)
+		if m:size() > 0 then v = math.floor(v * (100 - m:totalValue()) / 100); break end
+	end
+	if spell:isMagical() then
+		local m = reductions:filter(isAny)
+		if m:size() > 0 then v = math.floor(v * (100 - m:totalValue()) / 100) end
+	end
+	local key = spell:getJsonKey()
+	local more = unit:getBonuses({ type = "MORE_DAMAGE_FROM_SPELL" }):filter(function(b)
+		local s = b:getSubtype()
+		return s == key or "core:" .. tostring(s) == key
+	end)
+	if more:size() > 0 then v = math.floor(v * (100 + more:totalValue()) / 100) end
+	local cap = unit:getBonusesValue({ type = "DAMAGE_RECEIVED_CAP" })
+	if cap > 0 then v = math.min(v, math.floor(unit:getMaxHealth() * cap / 100)) end
+	return math.max(0, v)
+end
+
 function Lib.adjust(mechanics, unit, raw)
 	local ev = mechanics:getEffectValue() or 0
+	if ev < 1000 then
+		local ok, v = pcall(function()
+			if not mechanics:getHeroCaster() then return resisted(mechanics, unit, raw) end
+			return mechanics:getSpell():adjustDamage(mechanics:getBattle(), ownUnit(mechanics), unit, math.floor(raw))
+		end)
+		if ok and v then return v end
+	end
 	if ev <= 0 then return math.floor(raw) end
 	local adj = mechanics:adjustEffectValue(unit)
 	return math.floor(raw * adj / ev)

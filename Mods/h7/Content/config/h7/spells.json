@@ -2628,22 +2628,22 @@
 			},
 			"none": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Lightning Bolt (H7)}\n\nDeals Air damage to the chosen enemy stack.\n\nDamage: 50 + 10×Spell Power"
 			},
 			"basic": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Lightning Bolt (H7)}\n\nDeals Air damage to the chosen enemy stack.\n\nDamage: 65 + 13×Spell Power"
 			},
 			"advanced": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Lightning Bolt (H7)}\n\nDeals Air damage to the chosen enemy stack.\n\nDamage: 85 + 17×Spell Power"
 			},
 			"expert": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Lightning Bolt (H7)}\n\nDeals Air damage to the chosen enemy stack. The target's Speed drops to 1 for 1 round; other enemy stacks adjacent to the target take 75 + 15×Spell Power Air damage.\n\nDamage: 130 + 26×Spell Power",
 				"battleEffects": {
 					"aSplash": {
@@ -2751,22 +2751,22 @@
 			},
 			"none": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Cyclone (H7)}\n\nSummons a cyclone: all stacks in the area (friend or foe) take Air damage, and survivors are hurled to a random free hex within 4 hexes of the cast center (war machines are not moved).\n\nDamage: 45 + 9×Spell Power"
 			},
 			"basic": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Cyclone (H7)}\n\nSummons a cyclone: all stacks in the area (friend or foe) take Air damage, and survivors are hurled to a random free hex within 4 hexes of the cast center (war machines are not moved).\n\nDamage: 65 + 13×Spell Power"
 			},
 			"advanced": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Cyclone (H7)}\n\nSummons a cyclone: all stacks in the area (friend or foe) take Air damage, and survivors are hurled to a random free hex within 4 hexes of the cast center (war machines are not moved).\n\nDamage: 90 + 18×Spell Power"
 			},
 			"expert": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Cyclone (H7)}\n\nSummons a cyclone: all stacks in the area (friend or foe) take Air damage, and survivors are hurled to a random free hex within 4 hexes of the cast center (war machines are not moved). The area grows to the center and the adjacent ring, and single-hex stacks take double damage.\n\nDamage: 180 + 36×Spell Power",
 				"range": "0,1"
 			}
@@ -3017,22 +3017,22 @@
 			},
 			"none": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Chain Lightning (H7)}\n\nLightning strikes the chosen stack, then jumps to the stack nearest the previous target, hitting 4 stacks in total; damage halves with each jump. Each stack is hit only once, ties are chosen at random, and your own stacks can be hit too.\n\nFirst target damage: 45 + 9×Spell Power"
 			},
 			"basic": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Chain Lightning (H7)}\n\nLightning strikes the chosen unit, then the unit nearest to the previous target, 4 units in all, with damage halved on each jump; each unit is hit only once, ties are chosen at random, and friendly units can be hit too.\n\nFirst target damage: 65 + 13×Spell Power"
 			},
 			"advanced": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Chain Lightning (H7)}\n\nLightning strikes the chosen unit, then the unit nearest to the previous target, 4 units in all, with damage halved on each jump; each unit is hit only once, ties are chosen at random, and friendly units can be hit too.\n\nFirst target damage: 135 + 27×Spell Power"
 			},
 			"expert": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Chain Lightning (H7)}\n\nLightning strikes the chosen unit, then the unit nearest to the previous target, 4 units in all, with damage halved on each jump; each unit is hit only once, ties are chosen at random, and friendly units can be hit too.\n\nFirst target damage: 270 + 54×Spell Power"
 			}
 		}
@@ -3803,22 +3803,22 @@
 			},
 			"none": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Rock Spikes (H7)}\n\nAll stacks (friend or foe) on the target hex and the ring around it take Earth damage.\n\nEarth damage: 40 + 8×Spell Power"
 			},
 			"basic": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Rock Spikes (H7)}\n\nAll stacks (friend or foe) on the target hex and the ring around it take Earth damage.\n\nEarth damage: 60 + 12×Spell Power"
 			},
 			"advanced": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Rock Spikes (H7)}\n\nAll stacks (friend or foe) on the target hex and the ring around it take Earth damage.\n\nEarth damage: 80 + 16×Spell Power"
 			},
 			"expert": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Rock Spikes (H7)}\n\nAll stacks (friend or foe) on the target hex and the ring around it take Earth damage.\n\nEarth damage: 160 + 32×Spell Power\nExpert: the stack on the target hex takes double damage."
 			}
 		}
@@ -3889,22 +3889,22 @@
 			},
 			"none": {
 				"cost": 25,
-				"power": 1000,
+				"power": 0,
 				"description": "{Earthquake (H7)}\n\nAll non-flying stacks on the battlefield (both sides, except arrow towers) take Earth damage. In a siege, each wall section, arrow tower, gate and keep takes 1 point of damage, or 2 if already damaged.\n\nDeals 20 + 4×Spell Power Earth damage to stacks."
 			},
 			"basic": {
 				"cost": 25,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Earthquake (H7)}\n\nAll non-flying stacks on the battlefield (both sides, except arrow towers) take Earth damage. In a siege, each wall section, arrow tower, gate and keep takes 1 point of damage, or 2 if already damaged.\n\nDeals 30 + 6×Spell Power Earth damage to stacks."
 			},
 			"advanced": {
 				"cost": 25,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Earthquake (H7)}\n\nAll non-flying stacks on the battlefield (both sides, except arrow towers) take Earth damage. In a siege, each wall section, arrow tower, gate and keep takes 1 point of damage, or 2 if already damaged.\n\nDeals 40 + 8×Spell Power Earth damage to stacks."
 			},
 			"expert": {
 				"cost": 25,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Earthquake (H7)}\n\nAll non-flying stacks on the battlefield (both sides, except arrow towers) take Earth damage. In a siege, each wall section, arrow tower, gate and keep takes 1 point of damage, or 2 if already damaged.\n\nDeals 80 + 16×Spell Power Earth damage to stacks.\nExpert: enemies take double damage."
 			}
 		}
@@ -3969,22 +3969,22 @@
 			},
 			"none": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Poison Cloud (H7)}\n\nPlaces a poison cloud on the target hex and the ring around it for 3 rounds; at the start of each later round it grows by one ring (max 7×7). Stacks in the cloud when it is cast or at the start of each round, and stacks that end a move in it, take Earth damage (both sides); each stack is hit at most once per round. Undead, non-living and mechanical creatures and war machines are immune.\n\nCloud damage: 30 + 6×Spell Power (Earth)"
 			},
 			"basic": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Poison Cloud (H7)}\n\nPlaces a poison cloud on the target hex and the ring around it for 3 rounds; at the start of each later round it grows by one ring (max 7×7). Stacks in the cloud when it is cast or at the start of each round, and stacks that end a move in it, take Earth damage (both sides); each stack is hit at most once per round. Undead, non-living and mechanical creatures and war machines are immune.\n\nCloud damage: 45 + 9×Spell Power (Earth)"
 			},
 			"advanced": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Poison Cloud (H7)}\n\nPlaces a poison cloud on the target hex and the ring around it for 3 rounds; at the start of each later round it grows by one ring (max 7×7). Stacks in the cloud when it is cast or at the start of each round, and stacks that end a move in it, take Earth damage (both sides); each stack is hit at most once per round. Undead, non-living and mechanical creatures and war machines are immune.\n\nCloud damage: 90 + 18×Spell Power (Earth)"
 			},
 			"expert": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Poison Cloud (H7)}\n\nPlaces a poison cloud on the target hex and the ring around it for 3 rounds; at the start of each later round it grows by one ring (max 7×7). Stacks in the cloud when it is cast or at the start of each round, and stacks that end a move in it, take Earth damage (both sides); each stack is hit at most once per round. Undead, non-living and mechanical creatures and war machines are immune.\n\nCloud damage: 150 + 30×Spell Power (Earth)"
 			}
 		}
@@ -4052,22 +4052,22 @@
 			},
 			"none": {
 				"cost": 40,
-				"power": 1000,
+				"power": 0,
 				"description": "{Wasp Swarm (H7)}\n\nSends a Wasp Swarm at the target enemy stack: it immediately takes physical damage (Magic Resistance does not apply) and gets Luck -2 until the end of its current action. When it finishes acting, the swarm moves to another stack on its side (preferring ones not yet stung), dealing the same damage to the new target and lowering its Luck.\n\nEach sting deals 45 + 9×Spell Power physical damage, striking enemy targets 3 times in total."
 			},
 			"basic": {
 				"cost": 40,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Wasp Swarm (H7)}\n\nSends a Wasp Swarm at the target enemy stack: it immediately takes physical damage (Magic Resistance does not apply) and gets Luck -2 until the end of its current action. When it finishes acting, the swarm moves to another stack on its side (preferring ones not yet stung), dealing the same damage to the new target and lowering its Luck.\n\nEach sting deals 50 + 10×Spell Power physical damage, striking enemy targets 4 times in total."
 			},
 			"advanced": {
 				"cost": 40,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Wasp Swarm (H7)}\n\nSends a Wasp Swarm at the target enemy stack: it immediately takes physical damage (Magic Resistance does not apply) and gets Luck -2 until the end of its current action. When it finishes acting, the swarm moves to another stack on its side (preferring ones not yet stung), dealing the same damage to the new target and lowering its Luck.\n\nEach sting deals 65 + 14×Spell Power physical damage, striking enemy targets 6 times in total."
 			},
 			"expert": {
 				"cost": 40,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Wasp Swarm (H7)}\n\nSends a Wasp Swarm at the target enemy stack: it immediately takes physical damage (Magic Resistance does not apply) and gets Luck -2 until the end of its current action. When it finishes acting, the swarm moves to another stack on its side (preferring ones not yet stung), dealing the same damage to the new target and lowering its Luck.\n\nEach sting deals 85 + 19×Spell Power physical damage, striking enemy targets 8 times in total."
 			}
 		}
@@ -4157,22 +4157,22 @@
 			},
 			"none": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Implosion (H7)}\n\nDeals a percentage of the target's current total Hit Points as damage; other stacks within 3 hexes of the target (both sides, except war machines) are pulled 1 hex closer. Bosses take half damage; so do creatures with Prime Immunity, which are also not pulled and suffer no aftershock.\n\nDamage: 1% + 1%×Spell Power of the target's current total Hit Points (max 30%), up to 150 + 60×Spell Power points."
 			},
 			"basic": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Implosion (H7)}\n\nDeals a percentage of the target's current total Hit Points as damage; other stacks within 3 hexes of the target (both sides, except war machines) are pulled 1 hex closer. Bosses take half damage; so do creatures with Prime Immunity, which are also not pulled and suffer no aftershock.\n\nDamage: 2% + 1.25%×Spell Power of the target's current total Hit Points (max 45%), up to 200 + 75×Spell Power points."
 			},
 			"advanced": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Implosion (H7)}\n\nDeals a percentage of the target's current total Hit Points as damage; other stacks within 3 hexes of the target (both sides, except war machines) are pulled 1 hex closer. Bosses take half damage; so do creatures with Prime Immunity, which are also not pulled and suffer no aftershock.\n\nDamage: 3% + 1.5%×Spell Power of the target's current total Hit Points (max 60%), up to 250 + 90×Spell Power points."
 			},
 			"expert": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Implosion (H7)}\n\nDeals a percentage of the target's current total Hit Points as damage; other stacks within 3 hexes of the target (both sides, except war machines) are pulled 1 hex closer. Bosses take half damage; so do creatures with Prime Immunity, which are also not pulled and suffer no aftershock.\n\nDamage: 5% + 2%×Spell Power of the target's current total Hit Points (max 75%), up to 300 + 100×Spell Power points.\nExpert: at the start of the next round the target takes damage again, equal to 3% + 1.5%×Spell Power of its total Hit Points at that time (max 60%), up to 150 + 50×Spell Power points.",
 				"battleEffects": {
 					"directDamage": {
@@ -4311,22 +4311,22 @@
 			},
 			"none": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Fire Bolt (H7)}\n\nSingle-target Fire damage spell.\n\nFire damage: 30 + 10×Spell Power"
 			},
 			"basic": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Fire Bolt (H7)}\n\nSingle-target Fire damage spell.\n\nFire damage: 36 + 12×Spell Power"
 			},
 			"advanced": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Fire Bolt (H7)}\n\nSingle-target Fire damage spell.\n\nFire damage: 45 + 15×Spell Power"
 			},
 			"expert": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Fire Bolt (H7)}\n\nSingle-target Fire damage spell.\n\nFire damage: 60 + 20×Spell Power\nExpert: Burning for 3 rounds: takes 30 + 10×Spell Power Fire damage after its first action each round",
 				"battleEffects": {
 					"burn": {
@@ -4582,22 +4582,22 @@
 			},
 			"none": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Fire Wall (H7)}\n\nPlaces a vertical Fire Wall 5 hexes long on the target hex (the target hex, two above and two below; hexes occupied by stacks or obstacles are skipped), lasting until the end of this round.\n\nStacks entering, passing through or standing on the Fire Wall take 17 + 10×Spell Power Fire damage (flying stacks are hurt only where they land)"
 			},
 			"basic": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Fire Wall (H7)}\n\nPlaces a vertical Fire Wall 5 hexes long on the target hex (the target hex, two above and two below; hexes occupied by stacks or obstacles are skipped), lasting until the end of this round.\n\nStacks entering, passing through or standing on the Fire Wall take 29 + 13×Spell Power Fire damage (flying stacks are hurt only where they land)"
 			},
 			"advanced": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Fire Wall (H7)}\n\nPlaces a vertical Fire Wall 5 hexes long on the target hex (the target hex, two above and two below; hexes occupied by stacks or obstacles are skipped), lasting until the end of this round.\n\nStacks entering, passing through or standing on the Fire Wall take 42 + 17×Spell Power Fire damage (flying stacks are hurt only where they land)"
 			},
 			"expert": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Fire Wall (H7)}\n\nPlaces a vertical Fire Wall 5 hexes long on the target hex (the target hex, two above and two below; hexes occupied by stacks or obstacles are skipped), lasting until the end of this round.\n\nStacks entering, passing through or standing on the Fire Wall take 56.5 + 26×Spell Power Fire damage (flying stacks are hurt only where they land)\nExpert: stacks passing through are stopped on the wall; damaged stacks also Burn for 3 rounds: 30 + 10×Spell Power Fire damage after their first action each round",
 				"battleEffects": {
 					"obstacle": {
@@ -4972,22 +4972,22 @@
 			},
 			"none": {
 				"cost": 25,
-				"power": 1000,
+				"power": 0,
 				"description": "{Fireball (H7)}\n\nDeals Fire damage to all stacks on the target hex and the ring around it, friend or foe.\n\nFire damage: 24 + 10×Spell Power"
 			},
 			"basic": {
 				"cost": 25,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Fireball (H7)}\n\nDeals Fire damage to all stacks on the target hex and the ring around it, friend or foe.\n\nFire damage: 33 + 14×Spell Power"
 			},
 			"advanced": {
 				"cost": 25,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Fireball (H7)}\n\nDeals Fire damage to all stacks on the target hex and the ring around it, friend or foe.\n\nFire damage: 42 + 20×Spell Power"
 			},
 			"expert": {
 				"cost": 25,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Fireball (H7)}\n\nDeals Fire damage to all stacks on the target hex and the ring around it, friend or foe.\n\nFire damage: 84 + 40×Spell Power\nExpert: Burning for 3 rounds: takes 30 + 10×Spell Power Fire damage after its first action each round",
 				"battleEffects": {
 					"burn": {
@@ -5086,22 +5086,22 @@
 			},
 			"none": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Armageddon (H7)}\n\nDeals Fire damage to all units on the battlefield, friend or foe.\n\nFire damage: 21 + 7×Spell Power"
 			},
 			"basic": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Armageddon (H7)}\n\nDeals Fire damage to all units on the battlefield, friend or foe.\n\nFire damage: 36 + 12×Spell Power"
 			},
 			"advanced": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Armageddon (H7)}\n\nDeals Fire damage to all units on the battlefield, friend or foe.\n\nFire damage: 75 + 25×Spell Power"
 			},
 			"expert": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Armageddon (H7)}\n\nDeals Fire damage to all units on the battlefield, friend or foe.\n\nFire damage: 150 + 40×Spell Power"
 			}
 		}
@@ -5346,22 +5346,22 @@
 			},
 			"none": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Soul Conflagration (H7)}\n\nAll enemy stacks on the target hex and the ring around it take damage; each of your own stacks in the area adds another share of damage. Your own stacks are unharmed. Originally a Prime spell: stacks immune to Prime take half damage.\n\nEach enemy stack takes (5 + 4×Spell Power) × (1 + 0.4 × your stacks in the area) damage"
 			},
 			"basic": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Soul Conflagration (H7)}\n\nAll enemy stacks on the target hex and the ring around it take damage; each of your own stacks in the area adds another share of damage. Your own stacks are unharmed. Originally a Prime spell: stacks immune to Prime take half damage.\n\nEach enemy stack takes (10 + 5×Spell Power) × (1 + 0.6 × your stacks in the area) damage"
 			},
 			"advanced": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Soul Conflagration (H7)}\n\nAll enemy stacks on the target hex and the ring around it take damage; each of your own stacks in the area adds another share of damage. Your own stacks are unharmed. Originally a Prime spell: stacks immune to Prime take half damage.\n\nEach enemy stack takes (20 + 8×Spell Power) × (1 + 1 × your stacks in the area) damage"
 			},
 			"expert": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Soul Conflagration (H7)}\n\nAll enemy stacks on the target hex and the ring around it take damage; each of your own stacks in the area adds another share of damage. Your own stacks are unharmed. Originally a Prime spell: stacks immune to Prime take half damage.\n\nEach enemy stack takes (40 + 14×Spell Power) × (1 + 1.6 × your stacks in the area) damage"
 			}
 		}
@@ -5527,22 +5527,22 @@
 			},
 			"none": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Sunbeam (H7)}\n\nFires a beam of sunlight that deals Light damage to the target enemy stack.\n\nDeals 30 + 10×Spell Power Light damage."
 			},
 			"basic": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Sunbeam (H7)}\n\nFires a beam of sunlight that deals Light damage to the target enemy stack.\n\nDeals 36 + 12×Spell Power Light damage."
 			},
 			"advanced": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Sunbeam (H7)}\n\nFires a beam of sunlight that deals Light damage to the target enemy stack.\n\nDeals 45 + 15×Spell Power Light damage."
 			},
 			"expert": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Sunbeam (H7)}\n\nFires a beam of sunlight that deals Light damage to the target enemy stack.\n\nDeals 60 + 20×Spell Power Light damage.\nExpert: the target's Attack and Defense are each reduced by 0.5×Spell Power (rounded) for 3 rounds.",
 				"battleEffects": {
 					"debuff": {
@@ -5983,22 +5983,22 @@
 			},
 			"none": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Sunburst (H7)}\n\nFires beams in six directions from the chosen hex; each beam hits the first enemy stack it meets. Allies do not block the beams; obstacles and walls do. An enemy on the center hex is also hurt.\n\nEach enemy stack hit takes 21 + 7×Spell Power Light damage."
 			},
 			"basic": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Sunburst (H7)}\n\nFires beams in six directions from the chosen hex; each beam hits the first enemy stack it meets. Allies do not block the beams; obstacles and walls do. An enemy on the center hex is also hurt.\n\nEach enemy stack hit takes 27 + 9×Spell Power Light damage."
 			},
 			"advanced": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Sunburst (H7)}\n\nFires beams in six directions from the chosen hex; each beam hits the first enemy stack it meets. Allies do not block the beams; obstacles and walls do. An enemy on the center hex is also hurt.\n\nEach enemy stack hit takes 39 + 13×Spell Power Light damage."
 			},
 			"expert": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Sunburst (H7)}\n\nFires beams in six directions from the chosen hex; each beam hits the first enemy stack it meets. Allies do not block the beams; obstacles and walls do. An enemy on the center hex is also hurt.\n\nEach enemy stack hit takes 78 + 26×Spell Power Light damage.\nExpert: struck enemies have their Attack and Defense each reduced by 0.5×Spell Power (rounded) for 3 rounds."
 			}
 		}
@@ -7473,7 +7473,7 @@
 			},
 			"none": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Frost Arrow (H7)}\n\nDeals Water damage to the target enemy stack.\n\nDamage: 100 + 8×Spell Power",
 				"battleEffects": {
 					"directDamage": {
@@ -7495,7 +7495,7 @@
 			},
 			"basic": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Frost Arrow (H7)}\n\nDeals Water damage to the target enemy stack.\n\nDamage: 130 + 11×Spell Power",
 				"battleEffects": {
 					"directDamage": {
@@ -7517,7 +7517,7 @@
 			},
 			"advanced": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Frost Arrow (H7)}\n\nDeals Water damage to the target enemy stack.\n\nDamage: 170 + 14×Spell Power",
 				"battleEffects": {
 					"directDamage": {
@@ -7539,7 +7539,7 @@
 			},
 			"expert": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Frost Arrow (H7)}\n\nDeals Water damage to the target enemy stack.\n\nDamage: 260 + 21×Spell Power\nExpert: the struck stack gets -3 Speed for 3 rounds.",
 				"battleEffects": {
 					"directDamage": {
@@ -7809,7 +7809,7 @@
 			},
 			"none": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Ice Circle (H7)}\n\nDeals Water damage to all stacks in the ring of 6 hexes around the target hex (not the center hex).\n\nDamage: 100 + 7×Spell Power",
 				"battleEffects": {
 					"directDamage": {
@@ -7831,7 +7831,7 @@
 			},
 			"basic": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Ice Circle (H7)}\n\nDeals Water damage to all stacks in the ring of 6 hexes around the target hex (not the center hex).\n\nDamage: 140 + 9×Spell Power",
 				"battleEffects": {
 					"directDamage": {
@@ -7853,7 +7853,7 @@
 			},
 			"advanced": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Ice Circle (H7)}\n\nDeals Water damage to all stacks in the ring of 6 hexes around the target hex (not the center hex).\n\nDamage: 200 + 13×Spell Power",
 				"battleEffects": {
 					"directDamage": {
@@ -7875,7 +7875,7 @@
 			},
 			"expert": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Ice Circle (H7)}\n\nDeals Water damage to all stacks in the ring of 6 hexes around the target hex (not the center hex).\n\nDamage: 400 + 26×Spell Power\nExpert: struck stacks get -3 Speed for 3 rounds.",
 				"battleEffects": {
 					"directDamage": {
@@ -8105,7 +8105,7 @@
 			},
 			"none": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Tsunami (H7)}\n\nA huge wave sweeps the battlefield from the caster's side: all stacks in a band spanning the whole battlefield, centered on the target hex's row with 2 rows above and below (5 rows in all), take Water damage, and surviving single-hex stacks are pushed 2 hexes away from the caster's side.\n\nDamage: 40 + 4×Spell Power",
 				"battleEffects": {
 					"tsunami": {
@@ -8131,7 +8131,7 @@
 			},
 			"basic": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Tsunami (H7)}\n\nA huge wave sweeps the battlefield from the caster's side: all stacks in a band spanning the whole battlefield, centered on the target hex's row with 2 rows above and below (5 rows in all), take Water damage, and surviving single-hex stacks are pushed 2 hexes away from the caster's side.\n\nDamage: 64 + 7×Spell Power",
 				"battleEffects": {
 					"tsunami": {
@@ -8157,7 +8157,7 @@
 			},
 			"advanced": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Tsunami (H7)}\n\nA huge wave sweeps the battlefield from the caster's side: all stacks in a band spanning the whole battlefield, centered on the target hex's row with 2 rows above and below (5 rows in all), take Water damage, and surviving single-hex stacks are pushed 2 hexes away from the caster's side.\n\nDamage: 120 + 12×Spell Power",
 				"battleEffects": {
 					"tsunami": {
@@ -8183,7 +8183,7 @@
 			},
 			"expert": {
 				"cost": 50,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Tsunami (H7)}\n\nA huge wave sweeps the battlefield from the caster's side: all stacks in a band spanning the whole battlefield, centered on the target hex's row with 2 rows above and below (5 rows in all), take Water damage, and surviving single-hex stacks are pushed 2 hexes away from the caster's side.\n\nDamage: 280 + 20×Spell Power",
 				"battleEffects": {
 					"tsunami": {
@@ -9565,22 +9565,22 @@
 			},
 			"none": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Purifying Mud (H7)}\n\nDeals Earth damage to a foe and removes 1 random beneficial spell from it.\n\nDamage: 40 + 10 × Power"
 			},
 			"basic": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Purifying Mud (H7)}\n\nDeals Earth damage to a foe and removes 1 random beneficial spell from it.\n\nDamage: 60 + 9 × Power"
 			},
 			"advanced": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Purifying Mud (H7)}\n\nDeals Earth damage to a foe and removes 1 random beneficial spell from it.\n\nDamage: 75 + 12 × Power"
 			},
 			"expert": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Purifying Mud (H7)}\n\nDeals Earth damage to a foe and removes 2 random beneficial spells from it.\n\nDamage: 140 + 16 × Power"
 			}
 		}
@@ -9656,22 +9656,22 @@
 			},
 			"none": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Torment (H7)}\n\nDeals Fire damage to a foe and torments it: no good or bad luck for 2 rounds.\n\nDamage: 6.5 + 2 × Power"
 			},
 			"basic": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Torment (H7)}\n\nDeals Fire damage to a foe and torments it: no good or bad luck for 2 rounds.\n\nDamage: 7.5 + 3 × Power"
 			},
 			"advanced": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Torment (H7)}\n\nDeals Fire damage to a foe and torments it: no good or bad luck for 2 rounds.\n\nDamage: 10 + 3 × Power"
 			},
 			"expert": {
 				"cost": 15,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Torment (H7)}\n\nDeals Fire damage to a foe and torments it: Luck -2 for 4 rounds.\n\nDamage: 11.5 + 4 × Power",
 				"battleEffects": {
 					"luck": {
@@ -9700,7 +9700,7 @@
 			"water": true
 		},
 		"level": 2,
-		"power": 0,
+		"power": 16,
 		"defaultGainChance": 0,
 		"gainChance": {},
 		"flags": {
@@ -9762,22 +9762,22 @@
 			},
 			"none": {
 				"cost": 15,
-				"power": 1000,
+				"power": 1,
 				"description": "{Healing Freeze (H7)}\n\nDeals Water damage to a foe; it cannot be healed or raised for 2 rounds (constructs only take the damage).\n\nDamage: 1 + 16 × Power"
 			},
 			"basic": {
 				"cost": 15,
-				"power": 1000,
+				"power": 1,
 				"description": "{Basic Healing Freeze (H7)}\n\nDeals Water damage to a foe; it cannot be healed or raised for 2 rounds (constructs only take the damage).\n\nDamage: 1 + 16 × Power"
 			},
 			"advanced": {
 				"cost": 15,
-				"power": 1000,
+				"power": 1,
 				"description": "{Advanced Healing Freeze (H7)}\n\nDeals Water damage to a foe; it cannot be healed or raised for 2 rounds (constructs only take the damage).\n\nDamage: 1 + 16 × Power"
 			},
 			"expert": {
 				"cost": 15,
-				"power": 1000,
+				"power": 1,
 				"description": "{Expert Healing Freeze (H7)}\n\nDeals Water damage to a foe; it cannot be healed or raised for 2 rounds (constructs only take the damage).\n\nDamage: 1 + 16 × Power\nExpert: affects all foes within 2 hexes of the target.",
 				"range": "0-2"
 			}
@@ -9849,22 +9849,22 @@
 			},
 			"none": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Ice Spear (H7)}\n\nAn ice spear pierces the chosen hex and the two behind it, dealing Water damage to every unit in line, friend or foe. Foes have a 30% chance to freeze: they lose 1 action and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds.\n\nDamage: 40 + 3 × Power"
 			},
 			"basic": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Ice Spear (H7)}\n\nAn ice spear pierces the chosen hex and the two behind it, dealing Water damage to every unit in line, friend or foe. Foes have a 30% chance to freeze: they lose 1 action and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds.\n\nDamage: 56 + 5 × Power"
 			},
 			"advanced": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Ice Spear (H7)}\n\nAn ice spear pierces the chosen hex and the two behind it, dealing Water damage to every unit in line, friend or foe. Foes have a 30% chance to freeze: they lose 1 action and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds.\n\nDamage: 80 + 7 × Power"
 			},
 			"expert": {
 				"cost": 20,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Ice Spear (H7)}\n\nAn ice spear pierces the chosen hex and the two behind it, dealing Water damage to every unit in line, friend or foe. Foes have a 60% chance to freeze: they lose 1 action and take +30% damage from the next hit, which thaws them; then they cannot be frozen for 2 rounds.\n\nDamage: 160 + 11 × Power"
 			}
 		}
@@ -10195,22 +10195,22 @@
 			},
 			"none": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 1 round.\n\nDamage: 40 + 10 × Power"
 			},
 			"basic": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 1 round.\n\nDamage: 60 + 9 × Power"
 			},
 			"advanced": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 2 rounds.\n\nDamage: 75 + 12 × Power"
 			},
 			"expert": {
 				"cost": 10,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Infection (H7)}\n\nDeals Earth damage to a foe and halves the healing and raising it receives for 3 rounds.\n\nDamage: 140 + 16 × Power"
 			}
 		}
@@ -13513,22 +13513,22 @@
 			},
 			"none": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Meteor Shower (H7)}\n\nMeteors strike all enemy units, war machines included, without harming allies.\n\nEach enemy unit takes 10-35 + 5 x Spell Power Fire damage."
 			},
 			"basic": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Basic Meteor Shower (H7)}\n\nMeteors strike all enemy units, war machines included, without harming allies.\n\nEach enemy unit takes 30-50 + 7 x Spell Power Fire damage."
 			},
 			"advanced": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Advanced Meteor Shower (H7)}\n\nMeteors strike all enemy units, war machines included, without harming allies.\n\nEach enemy unit takes 50-65 + 9 x Spell Power Fire damage."
 			},
 			"expert": {
 				"cost": 30,
-				"power": 1000,
+				"power": 0,
 				"description": "{Expert Meteor Shower (H7)}\n\nMeteors strike all enemy units, war machines included, without harming allies.\n\nEach enemy unit takes 70-80 + 11 x Spell Power Fire damage.\nExpert: targets take +30% Fire damage for 2 rounds.",
 				"battleEffects": {
 					"zvuln": {
