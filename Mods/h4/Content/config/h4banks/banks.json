@@ -1327,13 +1327,9 @@
 							}
 						],
 						"resources": {
-							"gold": 5200
+							"gold": 7200
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotStrength",
-							"heroes-memorial.h4:h4PotResistance",
-							"heroes-memorial.h4:h4PotPoison",
-							"heroes-memorial.h4:h4PotPoison",
 							{
 								"class": "TREASURE"
 							},
@@ -1379,13 +1375,9 @@
 							}
 						],
 						"resources": {
-							"gold": 5200
+							"gold": 7200
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotRestoration",
-							"heroes-memorial.h4:h4PotStrength",
-							"heroes-memorial.h4:h4PotChokingGas",
-							"heroes-memorial.h4:h4PotHolyWater",
 							{
 								"class": "TREASURE"
 							},
@@ -1431,13 +1423,9 @@
 							}
 						],
 						"resources": {
-							"gold": 5200
+							"gold": 7450
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotPoison",
-							"heroes-memorial.h4:h4PotKreeganFire",
-							"heroes-memorial.h4:h4PotSmoke",
-							"heroes-memorial.h4:h4PotSmoke",
 							{
 								"class": "TREASURE"
 							},
@@ -1483,13 +1471,9 @@
 							}
 						],
 						"resources": {
-							"gold": 5200
+							"gold": 7200
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotSpeed",
-							"heroes-memorial.h4:h4PotPoison",
-							"heroes-memorial.h4:h4PotQuickness",
-							"heroes-memorial.h4:h4PotSpeed",
 							{
 								"class": "TREASURE"
 							},
@@ -1535,13 +1519,9 @@
 							}
 						],
 						"resources": {
-							"gold": 5200
+							"gold": 7950
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotImmortality",
-							"heroes-memorial.h4:h4PotChokingGas",
-							"heroes-memorial.h4:h4PotKreeganFire",
-							"heroes-memorial.h4:h4PotQuickness",
 							{
 								"class": "TREASURE"
 							},
@@ -1587,13 +1567,9 @@
 							}
 						],
 						"resources": {
-							"gold": 5200
+							"gold": 7450
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotKreeganFire",
-							"heroes-memorial.h4:h4PotResistance",
-							"heroes-memorial.h4:h4PotSpeed",
-							"heroes-memorial.h4:h4PotDespair",
 							{
 								"class": "TREASURE"
 							},
@@ -1639,13 +1615,9 @@
 							}
 						],
 						"resources": {
-							"gold": 5200
+							"gold": 7200
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotSpeed",
-							"heroes-memorial.h4:h4PotMirth",
-							"heroes-memorial.h4:h4PotChokingGas",
-							"heroes-memorial.h4:h4PotSmoke",
 							{
 								"class": "TREASURE"
 							},
@@ -1691,13 +1663,9 @@
 							}
 						],
 						"resources": {
-							"gold": 5200
+							"gold": 7200
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotCold",
-							"heroes-memorial.h4:h4PotDespair",
-							"heroes-memorial.h4:h4PotStrength",
-							"heroes-memorial.h4:h4PotHealing",
 							{
 								"class": "TREASURE"
 							},
@@ -1743,13 +1711,9 @@
 							}
 						],
 						"resources": {
-							"gold": 11600
+							"gold": 13600
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotHolyWater",
-							"heroes-memorial.h4:h4PotResistance",
-							"heroes-memorial.h4:h4PotResistance",
-							"heroes-memorial.h4:h4PotStrength",
 							{
 								"class": "TREASURE"
 							},
@@ -1798,13 +1762,9 @@
 							}
 						],
 						"resources": {
-							"gold": 11600
+							"gold": 13600
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotFireResistance",
-							"heroes-memorial.h4:h4PotRestoration",
-							"heroes-memorial.h4:h4PotCold",
-							"heroes-memorial.h4:h4PotCold",
 							{
 								"class": "TREASURE"
 							},
@@ -1853,13 +1813,9 @@
 							}
 						],
 						"resources": {
-							"gold": 11600
+							"gold": 13850
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotCold",
-							"heroes-memorial.h4:h4PotHealth",
-							"heroes-memorial.h4:h4PotPoison",
-							"heroes-memorial.h4:h4PotAcid",
 							{
 								"class": "TREASURE"
 							},
@@ -1908,13 +1864,9 @@
 							}
 						],
 						"resources": {
-							"gold": 11600
+							"gold": 13850
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotBinding",
-							"heroes-memorial.h4:h4PotPoison",
-							"heroes-memorial.h4:h4PotAcid",
-							"heroes-memorial.h4:h4PotLuck",
 							{
 								"class": "TREASURE"
 							},
@@ -1963,13 +1915,9 @@
 							}
 						],
 						"resources": {
-							"gold": 11600
+							"gold": 13600
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotQuickness",
-							"heroes-memorial.h4:h4PotMirth",
-							"heroes-memorial.h4:h4PotHolyWater",
-							"heroes-memorial.h4:h4PotFireResistance",
 							{
 								"class": "TREASURE"
 							},
@@ -2018,13 +1966,9 @@
 							}
 						],
 						"resources": {
-							"gold": 11600
+							"gold": 13600
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotStrength",
-							"heroes-memorial.h4:h4PotResistance",
-							"heroes-memorial.h4:h4PotBinding",
-							"heroes-memorial.h4:h4PotRestoration",
 							{
 								"class": "TREASURE"
 							},
@@ -2073,13 +2017,9 @@
 							}
 						],
 						"resources": {
-							"gold": 11600
+							"gold": 13600
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotQuickness",
-							"heroes-memorial.h4:h4PotHealing",
-							"heroes-memorial.h4:h4PotSmoke",
-							"heroes-memorial.h4:h4PotStrength",
 							{
 								"class": "TREASURE"
 							},
@@ -2128,13 +2068,9 @@
 							}
 						],
 						"resources": {
-							"gold": 11600
+							"gold": 13600
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotChokingGas",
-							"heroes-memorial.h4:h4PotStrength",
-							"heroes-memorial.h4:h4PotStrength",
-							"heroes-memorial.h4:h4PotHealth",
 							{
 								"class": "TREASURE"
 							},
@@ -2183,13 +2119,9 @@
 							}
 						],
 						"resources": {
-							"gold": 27900
+							"gold": 30150
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotHolyWater",
-							"heroes-memorial.h4:h4PotAcid",
-							"heroes-memorial.h4:h4PotStrength",
-							"heroes-memorial.h4:h4PotSpeed",
 							{
 								"class": "TREASURE"
 							},
@@ -2238,13 +2170,9 @@
 							}
 						],
 						"resources": {
-							"gold": 27900
+							"gold": 29900
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotHealth",
-							"heroes-memorial.h4:h4PotSmoke",
-							"heroes-memorial.h4:h4PotChokingGas",
-							"heroes-memorial.h4:h4PotQuickness",
 							{
 								"class": "TREASURE"
 							},
@@ -2293,13 +2221,9 @@
 							}
 						],
 						"resources": {
-							"gold": 27900
+							"gold": 30150
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotResistance",
-							"heroes-memorial.h4:h4PotKreeganFire",
-							"heroes-memorial.h4:h4PotCold",
-							"heroes-memorial.h4:h4PotHolyWater",
 							{
 								"class": "TREASURE"
 							},
@@ -2348,13 +2272,9 @@
 							}
 						],
 						"resources": {
-							"gold": 27900
+							"gold": 30150
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotDespair",
-							"heroes-memorial.h4:h4PotKreeganFire",
-							"heroes-memorial.h4:h4PotSpeed",
-							"heroes-memorial.h4:h4PotRestoration",
 							{
 								"class": "TREASURE"
 							},
@@ -2403,13 +2323,9 @@
 							}
 						],
 						"resources": {
-							"gold": 27900
+							"gold": 30400
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotImmortality",
-							"heroes-memorial.h4:h4PotCold",
-							"heroes-memorial.h4:h4PotSmoke",
-							"heroes-memorial.h4:h4PotStrength",
 							{
 								"class": "TREASURE"
 							},
@@ -2458,13 +2374,9 @@
 							}
 						],
 						"resources": {
-							"gold": 27900
+							"gold": 30150
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotFireResistance",
-							"heroes-memorial.h4:h4PotDespair",
-							"heroes-memorial.h4:h4PotAcid",
-							"heroes-memorial.h4:h4PotRestoration",
 							{
 								"class": "TREASURE"
 							},
@@ -2513,13 +2425,9 @@
 							}
 						],
 						"resources": {
-							"gold": 27900
+							"gold": 30400
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotImmortality",
-							"heroes-memorial.h4:h4PotPoison",
-							"heroes-memorial.h4:h4PotMirth",
-							"heroes-memorial.h4:h4PotChokingGas",
 							{
 								"class": "TREASURE"
 							},
@@ -2568,13 +2476,9 @@
 							}
 						],
 						"resources": {
-							"gold": 27900
+							"gold": 30400
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotPoison",
-							"heroes-memorial.h4:h4PotMirth",
-							"heroes-memorial.h4:h4PotImmortality",
-							"heroes-memorial.h4:h4PotResistance",
 							{
 								"class": "TREASURE"
 							},
@@ -2623,13 +2527,9 @@
 							}
 						],
 						"resources": {
-							"gold": 44200
+							"gold": 46200
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotDespair",
-							"heroes-memorial.h4:h4PotPoison",
-							"heroes-memorial.h4:h4PotBinding",
-							"heroes-memorial.h4:h4PotBinding",
 							{
 								"class": "TREASURE"
 							},
@@ -2678,13 +2578,9 @@
 							}
 						],
 						"resources": {
-							"gold": 44200
+							"gold": 46700
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotCold",
-							"heroes-memorial.h4:h4PotKreeganFire",
-							"heroes-memorial.h4:h4PotAcid",
-							"heroes-memorial.h4:h4PotPoison",
 							{
 								"class": "TREASURE"
 							},
@@ -2733,13 +2629,9 @@
 							}
 						],
 						"resources": {
-							"gold": 44200
+							"gold": 46450
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotKreeganFire",
-							"heroes-memorial.h4:h4PotResistance",
-							"heroes-memorial.h4:h4PotDespair",
-							"heroes-memorial.h4:h4PotBinding",
 							{
 								"class": "TREASURE"
 							},
@@ -2788,13 +2680,9 @@
 							}
 						],
 						"resources": {
-							"gold": 44200
+							"gold": 46450
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotAcid",
-							"heroes-memorial.h4:h4PotFireResistance",
-							"heroes-memorial.h4:h4PotHealing",
-							"heroes-memorial.h4:h4PotHolyWater",
 							{
 								"class": "TREASURE"
 							},
@@ -2843,13 +2731,9 @@
 							}
 						],
 						"resources": {
-							"gold": 44200
+							"gold": 46450
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotHealing",
-							"heroes-memorial.h4:h4PotDespair",
-							"heroes-memorial.h4:h4PotAcid",
-							"heroes-memorial.h4:h4PotMirth",
 							{
 								"class": "TREASURE"
 							},
@@ -2898,13 +2782,9 @@
 							}
 						],
 						"resources": {
-							"gold": 44200
+							"gold": 46200
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotMirth",
-							"heroes-memorial.h4:h4PotFireResistance",
-							"heroes-memorial.h4:h4PotSmoke",
-							"heroes-memorial.h4:h4PotHealth",
 							{
 								"class": "TREASURE"
 							},
@@ -2953,13 +2833,9 @@
 							}
 						],
 						"resources": {
-							"gold": 44200
+							"gold": 46200
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotHealing",
-							"heroes-memorial.h4:h4PotHolyWater",
-							"heroes-memorial.h4:h4PotQuickness",
-							"heroes-memorial.h4:h4PotHealing",
 							{
 								"class": "TREASURE"
 							},
@@ -3008,13 +2884,9 @@
 							}
 						],
 						"resources": {
-							"gold": 44200
+							"gold": 46450
 						},
 						"artifacts": [
-							"heroes-memorial.h4:h4PotChokingGas",
-							"heroes-memorial.h4:h4PotMirth",
-							"heroes-memorial.h4:h4PotFireResistance",
-							"heroes-memorial.h4:h4PotKreeganFire",
 							{
 								"class": "TREASURE"
 							},
@@ -10364,12 +10236,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2000
+							"gold": 3000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotStrength",
-							"heroes-memorial.h4:h4PotStrength"
-						]
+						"artifacts": []
 					},
 					{
 						"message": "In a secret chamber beneath the temple you find the following treasure.",
@@ -10400,12 +10269,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2000
+							"gold": 3000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotLuck",
-							"heroes-memorial.h4:h4PotResistance"
-						]
+						"artifacts": []
 					},
 					{
 						"message": "In a secret chamber beneath the temple you find the following treasure.",
@@ -10436,12 +10302,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2000
+							"gold": 3000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotChokingGas",
-							"heroes-memorial.h4:h4PotMirth"
-						]
+						"artifacts": []
 					},
 					{
 						"message": "In a secret chamber beneath the temple you find the following treasure.",
@@ -10472,12 +10335,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2000
+							"gold": 3000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotHealing",
-							"heroes-memorial.h4:h4PotQuickness"
-						]
+						"artifacts": []
 					},
 					{
 						"message": "In a secret chamber beneath the temple you find the following treasure.",
@@ -10508,12 +10368,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2000
+							"gold": 3250
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotAcid",
-							"heroes-memorial.h4:h4PotHealth"
-						]
+						"artifacts": []
 					},
 					{
 						"message": "In a secret chamber beneath the temple you find the following treasure.",
@@ -10544,12 +10401,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2000
+							"gold": 3000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotHolyWater",
-							"heroes-memorial.h4:h4PotPoison"
-						]
+						"artifacts": []
 					},
 					{
 						"message": "In a secret chamber beneath the temple you find the following treasure.",
@@ -10580,12 +10434,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2000
+							"gold": 3000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotQuickness",
-							"heroes-memorial.h4:h4PotChokingGas"
-						]
+						"artifacts": []
 					},
 					{
 						"message": "In a secret chamber beneath the temple you find the following treasure.",
@@ -10616,12 +10467,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2000
+							"gold": 3250
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotAcid",
-							"heroes-memorial.h4:h4PotBinding"
-						]
+						"artifacts": []
 					},
 					{
 						"message": "In a secret chamber beneath the temple you find the following treasure.",
@@ -10652,12 +10500,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2500
+							"gold": 3500
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotLuck",
-							"heroes-memorial.h4:h4PotDespair"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4CelestialArmor"
 						]
@@ -10691,12 +10536,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2500
+							"gold": 3500
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotMirth",
-							"heroes-memorial.h4:h4PotFireResistance"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4HolyRetribution"
 						]
@@ -10730,12 +10572,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2500
+							"gold": 3750
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotAcid",
-							"heroes-memorial.h4:h4PotLuck"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4DivineProtection"
 						]
@@ -10769,12 +10608,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2500
+							"gold": 3750
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotKreeganFire",
-							"heroes-memorial.h4:h4PotFireResistance"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4HolyArmor"
 						]
@@ -10808,12 +10644,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2500
+							"gold": 3750
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotAcid",
-							"heroes-memorial.h4:h4PotSpeed"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4MassBless"
 						]
@@ -10847,12 +10680,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2500
+							"gold": 3500
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotQuickness",
-							"heroes-memorial.h4:h4PotDespair"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4Martyr"
 						]
@@ -10886,12 +10716,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2500
+							"gold": 3500
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotHolyWater",
-							"heroes-memorial.h4:h4PotHealing"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4MassHealing"
 						]
@@ -10925,12 +10752,9 @@
 							}
 						],
 						"resources": {
-							"gold": 2500
+							"gold": 3500
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotPoison",
-							"heroes-memorial.h4:h4PotHealth"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4HolyWord"
 						]
@@ -10964,13 +10788,9 @@
 							}
 						],
 						"resources": {
-							"gold": 3500
+							"gold": 5250
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotQuickness",
-							"heroes-memorial.h4:h4PotStrength",
-							"heroes-memorial.h4:h4PotAcid"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4MassHealing"
 						]
@@ -11004,13 +10824,9 @@
 							}
 						],
 						"resources": {
-							"gold": 3500
+							"gold": 5000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotFireResistance",
-							"heroes-memorial.h4:h4PotSmoke",
-							"heroes-memorial.h4:h4PotChokingGas"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4Heal"
 						]
@@ -11044,13 +10860,9 @@
 							}
 						],
 						"resources": {
-							"gold": 3500
+							"gold": 5500
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotStrength",
-							"heroes-memorial.h4:h4PotImmortality",
-							"heroes-memorial.h4:h4PotRestoration"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4GuardianAngel"
 						]
@@ -11084,13 +10896,9 @@
 							}
 						],
 						"resources": {
-							"gold": 3500
+							"gold": 5000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotSpeed",
-							"heroes-memorial.h4:h4PotFireResistance",
-							"heroes-memorial.h4:h4PotRestoration"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4ProtectionFromNature"
 						]
@@ -11124,13 +10932,9 @@
 							}
 						],
 						"resources": {
-							"gold": 3500
+							"gold": 5000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotMirth",
-							"heroes-memorial.h4:h4PotLuck",
-							"heroes-memorial.h4:h4PotRestoration"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4Prayer"
 						]
@@ -11164,13 +10968,9 @@
 							}
 						],
 						"resources": {
-							"gold": 3500
+							"gold": 5000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotSmoke",
-							"heroes-memorial.h4:h4PotFireResistance",
-							"heroes-memorial.h4:h4PotResistance"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4ProtectionFromChaos"
 						]
@@ -11204,13 +11004,9 @@
 							}
 						],
 						"resources": {
-							"gold": 3500
+							"gold": 5500
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotKreeganFire",
-							"heroes-memorial.h4:h4PotAcid",
-							"heroes-memorial.h4:h4PotResistance"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4ProtectionFromNature"
 						]
@@ -11244,13 +11040,9 @@
 							}
 						],
 						"resources": {
-							"gold": 3500
+							"gold": 5000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotHealth",
-							"heroes-memorial.h4:h4PotStrength",
-							"heroes-memorial.h4:h4PotChokingGas"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4SongOfPeace"
 						]
@@ -11284,12 +11076,9 @@
 							}
 						],
 						"resources": {
-							"gold": 4000
+							"gold": 5000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotHealing",
-							"heroes-memorial.h4:h4PotStrength"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4MassHealing"
 						],
@@ -11331,12 +11120,9 @@
 							}
 						],
 						"resources": {
-							"gold": 4000
+							"gold": 5250
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotPoison",
-							"heroes-memorial.h4:h4PotKreeganFire"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4DivineIntervention"
 						],
@@ -11378,12 +11164,9 @@
 							}
 						],
 						"resources": {
-							"gold": 4000
+							"gold": 5250
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotCold",
-							"heroes-memorial.h4:h4PotKreeganFire"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4MassExorcism"
 						],
@@ -11425,12 +11208,9 @@
 							}
 						],
 						"resources": {
-							"gold": 4000
+							"gold": 5000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotCold",
-							"heroes-memorial.h4:h4PotResistance"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4Regeneration"
 						],
@@ -11472,12 +11252,9 @@
 							}
 						],
 						"resources": {
-							"gold": 4000
+							"gold": 5000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotChokingGas",
-							"heroes-memorial.h4:h4PotHealing"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4MassProtectionFromNature"
 						],
@@ -11519,12 +11296,9 @@
 							}
 						],
 						"resources": {
-							"gold": 4000
+							"gold": 5000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotResistance",
-							"heroes-memorial.h4:h4PotBinding"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4MassProtectionFromDeath"
 						],
@@ -11566,12 +11340,9 @@
 							}
 						],
 						"resources": {
-							"gold": 4000
+							"gold": 5500
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotCold",
-							"heroes-memorial.h4:h4PotImmortality"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4MassExorcism"
 						],
@@ -11613,12 +11384,9 @@
 							}
 						],
 						"resources": {
-							"gold": 4000
+							"gold": 5000
 						},
-						"artifacts": [
-							"heroes-memorial.h4:h4PotResistance",
-							"heroes-memorial.h4:h4PotSpeed"
-						],
+						"artifacts": [],
 						"scrolls": [
 							"heroes-memorial.h4:h4Sanctuary"
 						],

@@ -1,0 +1,62 @@
+{
+	"heroes-memorial.h4:h4PotStrength": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotSpeed": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotHealth": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotLuck": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotMirth": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotResistance": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotFireResistance": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotCold": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotQuickness": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotPoison": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotImmortality": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotHealing": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotRestoration": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotHolyWater": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotKreeganFire": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotDespair": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotAcid": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotSmoke": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotChokingGas": {
+		"class": "TREASURE"
+	},
+	"heroes-memorial.h4:h4PotBinding": {
+		"class": "TREASURE"
+	}
+}
