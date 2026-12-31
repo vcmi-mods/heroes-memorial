@@ -1,0 +1,33 @@
+{
+	"heroes-memorial.h4:h4PotionShop": {
+		"types": {
+			"h4PotionShop": {
+				"rmg": {
+					"value": 1500,
+					"rarity": 40,
+					"zoneLimit": 1
+				}
+			}
+		}
+	},
+	"heroes-memorial.h4:h4PotMana": {
+		"types": {
+			"h4PotMana": {
+				"rmg": {
+					"value": 600,
+					"rarity": 15
+				}
+			}
+		}
+	},
+	"heroes-memorial.h4:h4PotEndurance": {
+		"types": {
+			"h4PotEndurance": {
+				"rmg": {
+					"value": 600,
+					"rarity": 15
+				}
+			}
+		}
+	}
+}

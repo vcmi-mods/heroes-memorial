@@ -5,7 +5,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Potion of Strength",
@@ -50,7 +50,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Potion of Speed",
@@ -94,7 +94,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Potion of Health",
@@ -139,7 +139,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Potion of Luck",
@@ -183,7 +183,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Potion of Mirth",
@@ -227,7 +227,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Potion of Resistance",
@@ -271,7 +271,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Potion of Fire Resistance",
@@ -315,7 +315,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Potion of Cold",
@@ -373,7 +373,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Potion of Quickness",
@@ -425,7 +425,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Vial of Poison",
@@ -464,7 +464,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 1000,
 		"text": {
 			"name": "Potion of Immortality",
@@ -516,7 +516,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Potion of Healing",
@@ -553,7 +553,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Potion of Restoration",
@@ -590,7 +590,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Holy Water",
@@ -639,7 +639,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 750,
 		"text": {
 			"name": "Vial of Kreegan Fire",
@@ -676,7 +676,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Vial of Cloud of Despair",
@@ -713,7 +713,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 750,
 		"text": {
 			"name": "Vial of Acid",
@@ -750,7 +750,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Vial of Blinding Smoke",
@@ -787,7 +787,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Vial of Choking Gas",
@@ -824,7 +824,7 @@
 			"HERO"
 		],
 		"slot": "MISC",
-		"class": "TREASURE",
+		"class": "SPECIAL",
 		"value": 500,
 		"text": {
 			"name": "Vial of Binding Liquid",

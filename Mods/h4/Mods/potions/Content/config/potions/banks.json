@@ -1,0 +1,926 @@
+{
+	"core:creatureBank": {
+		"types": {
+			"h4BankAcademy": {
+				"rewards": {
+					"modify@1": {
+						"resources": {
+							"gold": 5200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotStrength",
+							"heroes-memorial.h4:h4PotResistance",
+							"heroes-memorial.h4:h4PotPoison",
+							"heroes-memorial.h4:h4PotPoison",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							}
+						]
+					},
+					"modify@2": {
+						"resources": {
+							"gold": 5200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotRestoration",
+							"heroes-memorial.h4:h4PotStrength",
+							"heroes-memorial.h4:h4PotChokingGas",
+							"heroes-memorial.h4:h4PotHolyWater",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							}
+						]
+					},
+					"modify@3": {
+						"resources": {
+							"gold": 5200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotPoison",
+							"heroes-memorial.h4:h4PotKreeganFire",
+							"heroes-memorial.h4:h4PotSmoke",
+							"heroes-memorial.h4:h4PotSmoke",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							}
+						]
+					},
+					"modify@4": {
+						"resources": {
+							"gold": 5200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotSpeed",
+							"heroes-memorial.h4:h4PotPoison",
+							"heroes-memorial.h4:h4PotQuickness",
+							"heroes-memorial.h4:h4PotSpeed",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							}
+						]
+					},
+					"modify@5": {
+						"resources": {
+							"gold": 5200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotImmortality",
+							"heroes-memorial.h4:h4PotChokingGas",
+							"heroes-memorial.h4:h4PotKreeganFire",
+							"heroes-memorial.h4:h4PotQuickness",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							}
+						]
+					},
+					"modify@6": {
+						"resources": {
+							"gold": 5200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotKreeganFire",
+							"heroes-memorial.h4:h4PotResistance",
+							"heroes-memorial.h4:h4PotSpeed",
+							"heroes-memorial.h4:h4PotDespair",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							}
+						]
+					},
+					"modify@7": {
+						"resources": {
+							"gold": 5200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotSpeed",
+							"heroes-memorial.h4:h4PotMirth",
+							"heroes-memorial.h4:h4PotChokingGas",
+							"heroes-memorial.h4:h4PotSmoke",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							}
+						]
+					},
+					"modify@8": {
+						"resources": {
+							"gold": 5200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotCold",
+							"heroes-memorial.h4:h4PotDespair",
+							"heroes-memorial.h4:h4PotStrength",
+							"heroes-memorial.h4:h4PotHealing",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							}
+						]
+					},
+					"modify@9": {
+						"resources": {
+							"gold": 11600
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotHolyWater",
+							"heroes-memorial.h4:h4PotResistance",
+							"heroes-memorial.h4:h4PotResistance",
+							"heroes-memorial.h4:h4PotStrength",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@10": {
+						"resources": {
+							"gold": 11600
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotFireResistance",
+							"heroes-memorial.h4:h4PotRestoration",
+							"heroes-memorial.h4:h4PotCold",
+							"heroes-memorial.h4:h4PotCold",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@11": {
+						"resources": {
+							"gold": 11600
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotCold",
+							"heroes-memorial.h4:h4PotHealth",
+							"heroes-memorial.h4:h4PotPoison",
+							"heroes-memorial.h4:h4PotAcid",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@12": {
+						"resources": {
+							"gold": 11600
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotBinding",
+							"heroes-memorial.h4:h4PotPoison",
+							"heroes-memorial.h4:h4PotAcid",
+							"heroes-memorial.h4:h4PotLuck",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@13": {
+						"resources": {
+							"gold": 11600
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotQuickness",
+							"heroes-memorial.h4:h4PotMirth",
+							"heroes-memorial.h4:h4PotHolyWater",
+							"heroes-memorial.h4:h4PotFireResistance",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@14": {
+						"resources": {
+							"gold": 11600
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotStrength",
+							"heroes-memorial.h4:h4PotResistance",
+							"heroes-memorial.h4:h4PotBinding",
+							"heroes-memorial.h4:h4PotRestoration",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@15": {
+						"resources": {
+							"gold": 11600
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotQuickness",
+							"heroes-memorial.h4:h4PotHealing",
+							"heroes-memorial.h4:h4PotSmoke",
+							"heroes-memorial.h4:h4PotStrength",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@16": {
+						"resources": {
+							"gold": 11600
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotChokingGas",
+							"heroes-memorial.h4:h4PotStrength",
+							"heroes-memorial.h4:h4PotStrength",
+							"heroes-memorial.h4:h4PotHealth",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@17": {
+						"resources": {
+							"gold": 27900
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotHolyWater",
+							"heroes-memorial.h4:h4PotAcid",
+							"heroes-memorial.h4:h4PotStrength",
+							"heroes-memorial.h4:h4PotSpeed",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@18": {
+						"resources": {
+							"gold": 27900
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotHealth",
+							"heroes-memorial.h4:h4PotSmoke",
+							"heroes-memorial.h4:h4PotChokingGas",
+							"heroes-memorial.h4:h4PotQuickness",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@19": {
+						"resources": {
+							"gold": 27900
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotResistance",
+							"heroes-memorial.h4:h4PotKreeganFire",
+							"heroes-memorial.h4:h4PotCold",
+							"heroes-memorial.h4:h4PotHolyWater",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@20": {
+						"resources": {
+							"gold": 27900
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotDespair",
+							"heroes-memorial.h4:h4PotKreeganFire",
+							"heroes-memorial.h4:h4PotSpeed",
+							"heroes-memorial.h4:h4PotRestoration",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@21": {
+						"resources": {
+							"gold": 27900
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotImmortality",
+							"heroes-memorial.h4:h4PotCold",
+							"heroes-memorial.h4:h4PotSmoke",
+							"heroes-memorial.h4:h4PotStrength",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@22": {
+						"resources": {
+							"gold": 27900
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotFireResistance",
+							"heroes-memorial.h4:h4PotDespair",
+							"heroes-memorial.h4:h4PotAcid",
+							"heroes-memorial.h4:h4PotRestoration",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@23": {
+						"resources": {
+							"gold": 27900
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotImmortality",
+							"heroes-memorial.h4:h4PotPoison",
+							"heroes-memorial.h4:h4PotMirth",
+							"heroes-memorial.h4:h4PotChokingGas",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@24": {
+						"resources": {
+							"gold": 27900
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotPoison",
+							"heroes-memorial.h4:h4PotMirth",
+							"heroes-memorial.h4:h4PotImmortality",
+							"heroes-memorial.h4:h4PotResistance",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@25": {
+						"resources": {
+							"gold": 44200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotDespair",
+							"heroes-memorial.h4:h4PotPoison",
+							"heroes-memorial.h4:h4PotBinding",
+							"heroes-memorial.h4:h4PotBinding",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@26": {
+						"resources": {
+							"gold": 44200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotCold",
+							"heroes-memorial.h4:h4PotKreeganFire",
+							"heroes-memorial.h4:h4PotAcid",
+							"heroes-memorial.h4:h4PotPoison",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@27": {
+						"resources": {
+							"gold": 44200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotKreeganFire",
+							"heroes-memorial.h4:h4PotResistance",
+							"heroes-memorial.h4:h4PotDespair",
+							"heroes-memorial.h4:h4PotBinding",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@28": {
+						"resources": {
+							"gold": 44200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotAcid",
+							"heroes-memorial.h4:h4PotFireResistance",
+							"heroes-memorial.h4:h4PotHealing",
+							"heroes-memorial.h4:h4PotHolyWater",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@29": {
+						"resources": {
+							"gold": 44200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotHealing",
+							"heroes-memorial.h4:h4PotDespair",
+							"heroes-memorial.h4:h4PotAcid",
+							"heroes-memorial.h4:h4PotMirth",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@30": {
+						"resources": {
+							"gold": 44200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotMirth",
+							"heroes-memorial.h4:h4PotFireResistance",
+							"heroes-memorial.h4:h4PotSmoke",
+							"heroes-memorial.h4:h4PotHealth",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@31": {
+						"resources": {
+							"gold": 44200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotHealing",
+							"heroes-memorial.h4:h4PotHolyWater",
+							"heroes-memorial.h4:h4PotQuickness",
+							"heroes-memorial.h4:h4PotHealing",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					},
+					"modify@32": {
+						"resources": {
+							"gold": 44200
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotChokingGas",
+							"heroes-memorial.h4:h4PotMirth",
+							"heroes-memorial.h4:h4PotFireResistance",
+							"heroes-memorial.h4:h4PotKreeganFire",
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "TREASURE"
+							},
+							{
+								"class": "MAJOR"
+							}
+						]
+					}
+				}
+			},
+			"h4BankTempleOfLight": {
+				"rewards": {
+					"modify@1": {
+						"resources": {
+							"gold": 2000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotStrength",
+							"heroes-memorial.h4:h4PotStrength"
+						]
+					},
+					"modify@2": {
+						"resources": {
+							"gold": 2000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotLuck",
+							"heroes-memorial.h4:h4PotResistance"
+						]
+					},
+					"modify@3": {
+						"resources": {
+							"gold": 2000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotChokingGas",
+							"heroes-memorial.h4:h4PotMirth"
+						]
+					},
+					"modify@4": {
+						"resources": {
+							"gold": 2000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotHealing",
+							"heroes-memorial.h4:h4PotQuickness"
+						]
+					},
+					"modify@5": {
+						"resources": {
+							"gold": 2000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotAcid",
+							"heroes-memorial.h4:h4PotHealth"
+						]
+					},
+					"modify@6": {
+						"resources": {
+							"gold": 2000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotHolyWater",
+							"heroes-memorial.h4:h4PotPoison"
+						]
+					},
+					"modify@7": {
+						"resources": {
+							"gold": 2000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotQuickness",
+							"heroes-memorial.h4:h4PotChokingGas"
+						]
+					},
+					"modify@8": {
+						"resources": {
+							"gold": 2000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotAcid",
+							"heroes-memorial.h4:h4PotBinding"
+						]
+					},
+					"modify@9": {
+						"resources": {
+							"gold": 2500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotLuck",
+							"heroes-memorial.h4:h4PotDespair"
+						]
+					},
+					"modify@10": {
+						"resources": {
+							"gold": 2500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotMirth",
+							"heroes-memorial.h4:h4PotFireResistance"
+						]
+					},
+					"modify@11": {
+						"resources": {
+							"gold": 2500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotAcid",
+							"heroes-memorial.h4:h4PotLuck"
+						]
+					},
+					"modify@12": {
+						"resources": {
+							"gold": 2500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotKreeganFire",
+							"heroes-memorial.h4:h4PotFireResistance"
+						]
+					},
+					"modify@13": {
+						"resources": {
+							"gold": 2500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotAcid",
+							"heroes-memorial.h4:h4PotSpeed"
+						]
+					},
+					"modify@14": {
+						"resources": {
+							"gold": 2500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotQuickness",
+							"heroes-memorial.h4:h4PotDespair"
+						]
+					},
+					"modify@15": {
+						"resources": {
+							"gold": 2500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotHolyWater",
+							"heroes-memorial.h4:h4PotHealing"
+						]
+					},
+					"modify@16": {
+						"resources": {
+							"gold": 2500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotPoison",
+							"heroes-memorial.h4:h4PotHealth"
+						]
+					},
+					"modify@17": {
+						"resources": {
+							"gold": 3500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotQuickness",
+							"heroes-memorial.h4:h4PotStrength",
+							"heroes-memorial.h4:h4PotAcid"
+						]
+					},
+					"modify@18": {
+						"resources": {
+							"gold": 3500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotFireResistance",
+							"heroes-memorial.h4:h4PotSmoke",
+							"heroes-memorial.h4:h4PotChokingGas"
+						]
+					},
+					"modify@19": {
+						"resources": {
+							"gold": 3500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotStrength",
+							"heroes-memorial.h4:h4PotImmortality",
+							"heroes-memorial.h4:h4PotRestoration"
+						]
+					},
+					"modify@20": {
+						"resources": {
+							"gold": 3500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotSpeed",
+							"heroes-memorial.h4:h4PotFireResistance",
+							"heroes-memorial.h4:h4PotRestoration"
+						]
+					},
+					"modify@21": {
+						"resources": {
+							"gold": 3500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotMirth",
+							"heroes-memorial.h4:h4PotLuck",
+							"heroes-memorial.h4:h4PotRestoration"
+						]
+					},
+					"modify@22": {
+						"resources": {
+							"gold": 3500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotSmoke",
+							"heroes-memorial.h4:h4PotFireResistance",
+							"heroes-memorial.h4:h4PotResistance"
+						]
+					},
+					"modify@23": {
+						"resources": {
+							"gold": 3500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotKreeganFire",
+							"heroes-memorial.h4:h4PotAcid",
+							"heroes-memorial.h4:h4PotResistance"
+						]
+					},
+					"modify@24": {
+						"resources": {
+							"gold": 3500
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotHealth",
+							"heroes-memorial.h4:h4PotStrength",
+							"heroes-memorial.h4:h4PotChokingGas"
+						]
+					},
+					"modify@25": {
+						"resources": {
+							"gold": 4000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotHealing",
+							"heroes-memorial.h4:h4PotStrength"
+						]
+					},
+					"modify@26": {
+						"resources": {
+							"gold": 4000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotPoison",
+							"heroes-memorial.h4:h4PotKreeganFire"
+						]
+					},
+					"modify@27": {
+						"resources": {
+							"gold": 4000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotCold",
+							"heroes-memorial.h4:h4PotKreeganFire"
+						]
+					},
+					"modify@28": {
+						"resources": {
+							"gold": 4000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotCold",
+							"heroes-memorial.h4:h4PotResistance"
+						]
+					},
+					"modify@29": {
+						"resources": {
+							"gold": 4000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotChokingGas",
+							"heroes-memorial.h4:h4PotHealing"
+						]
+					},
+					"modify@30": {
+						"resources": {
+							"gold": 4000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotResistance",
+							"heroes-memorial.h4:h4PotBinding"
+						]
+					},
+					"modify@31": {
+						"resources": {
+							"gold": 4000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotCold",
+							"heroes-memorial.h4:h4PotImmortality"
+						]
+					},
+					"modify@32": {
+						"resources": {
+							"gold": 4000
+						},
+						"artifacts": [
+							"heroes-memorial.h4:h4PotResistance",
+							"heroes-memorial.h4:h4PotSpeed"
+						]
+					}
+				}
+			}
+		}
+	}
+}
