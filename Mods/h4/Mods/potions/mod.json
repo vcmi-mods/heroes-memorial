@@ -1,0 +1,21 @@
+{
+	"name": "Heroes IV Memorial: Potions and Apothecary",
+	"description": "Puts the Heroes IV potions and the Memorial Apothecary into the game: 20 potions among the random treasure artifacts, the Potions of Mana and Endurance and the Apothecary on random maps, and potions as rewards in the Academy of Magi and the Temple of Light. Switch it off to keep the potions out; the two banks then give gold of the same value.",
+	"chinese": {
+		"name": "英雄无敌4纪念版：药水和药剂坊",
+		"description": "让英雄无敌4的药水和纪念药剂坊出现在游戏里：20种药水进入普通级宝物的随机池，随机地图上有魔力药水、耐力药水和药剂坊，魔法师学院和光明圣殿的奖励里也有药水。关掉后这些都不再出现，两座宝屋改给同等价值的金币。"
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Artifacts",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"artifacts": [
+		"config/potions/artifacts.json"
+	],
+	"objects": [
+		"config/potions/objects.json",
+		"config/potions/banks.json"
+	]
+}

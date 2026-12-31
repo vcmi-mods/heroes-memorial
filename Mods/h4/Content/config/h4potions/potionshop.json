@@ -8,11 +8,6 @@
 			"h4PotionShop": {
 				"name": "H4 Memorial Apothecary",
 				"aiValue": 1500,
-				"rmg": {
-					"value": 1500,
-					"rarity": 40,
-					"zoneLimit": 1
-				},
 				"sounds": {
 					"ambient": [
 						"LOOPMERC"
@@ -2488,10 +2483,6 @@
 			"h4PotMana": {
 				"name": "Potion of Mana",
 				"aiValue": 600,
-				"rmg": {
-					"value": 600,
-					"rarity": 15
-				},
 				"sounds": {
 					"removal": [
 						"PICKUP01",
@@ -2535,10 +2526,6 @@
 			"h4PotEndurance": {
 				"name": "Potion of Endurance",
 				"aiValue": 600,
-				"rmg": {
-					"value": 600,
-					"rarity": 15
-				},
 				"sounds": {
 					"removal": [
 						"PICKUP01",
