@@ -49,7 +49,7 @@
 		"graphics": {
 			"icon": "h7/abilities/h7AuraOfPurity"
 		},
-		"description": "{Aura of Purity}\nCannot be targeted by harmful spells."
+		"description": "{Aura of Purity}\nImmune to harmful status spells. Damage spells still hurt."
 	},
 	"H7_AURA_HEARTDARK_H7C": {
 		"creatureNature": false,

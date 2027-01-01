@@ -33,7 +33,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Aura of Purity}\nIt and adjacent allies cannot be targeted by bad spells."
+		"description": "{Aura of Purity}\nIt and adjacent allies are immune to harmful status spells. Damage spells still hurt them."
 	},
 	"h7HeartOfDarkness": {
 		"implements": "battleEvent",
