@@ -1,0 +1,427 @@
+// Tells the Dynasty Weaponsmith which classes of highlands-town.03heritage are Might and which are Magic (Magic classes are kept away from weapons 1-17, Might classes from 18-32)
+{
+	"heroes-memorial.dynasty-weapons:h6DynastyForge": {
+		"types": {
+			"h6DynastyForge": {
+				"rewards": {
+					"modify@1": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@2": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@3": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@4": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@5": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@6": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@7": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@8": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@9": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@10": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@11": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@12": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@13": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@14": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@15": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@16": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@17": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bpyromancer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@18": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@19": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@20": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@21": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@22": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@23": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@24": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@25": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@26": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@27": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@28": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@29": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@30": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@31": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@32": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"highlands-town.03heritage:bwarlord"
+										]
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

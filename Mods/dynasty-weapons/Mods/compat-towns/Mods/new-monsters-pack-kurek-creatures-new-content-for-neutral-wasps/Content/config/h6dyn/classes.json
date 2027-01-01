@@ -1,0 +1,232 @@
+// Tells the Dynasty Weaponsmith which classes of new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps are Might and which are Magic (Magic classes are kept away from weapons 1-17, Might classes from 18-32)
+{
+	"heroes-memorial.dynasty-weapons:h6DynastyForge": {
+		"types": {
+			"h6DynastyForge": {
+				"rewards": {
+					"modify@1": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@2": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@3": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@4": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@5": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@6": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@7": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@8": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@9": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@10": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@11": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@12": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@13": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@14": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@15": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@16": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@17": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler"
+										]
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

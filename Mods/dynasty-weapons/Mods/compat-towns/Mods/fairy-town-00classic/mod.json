@@ -1,0 +1,17 @@
+{
+	"name": "Dynasty Weaponsmith: Fairy: 00 Classic",
+	"description": "Takes effect when Fairy: 00 Classic is installed: its Might heroes get Might weapons from the Dynasty Weaponsmith, its Magic heroes Magic ones.",
+	"chinese": {
+		"name": "王朝武器匠·仙境 00 Classic",
+		"description": "装了仙境 00 Classic时生效：它的力量型英雄在王朝武器匠领力量型武器，魔法型英雄领魔法型武器。"
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"fairy-town.00classic"
+	],
+	"objects": [
+		"config/h6dyn/classes.json"
+	]
+}

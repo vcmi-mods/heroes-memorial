@@ -1,0 +1,232 @@
+// Tells the Dynasty Weaponsmith which classes of andruids-expansion.minotaur warlock are Might and which are Magic (Magic classes are kept away from weapons 1-17, Might classes from 18-32)
+{
+	"heroes-memorial.dynasty-weapons:h6DynastyForge": {
+		"types": {
+			"h6DynastyForge": {
+				"rewards": {
+					"modify@1": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@2": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@3": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@4": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@5": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@6": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@7": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@8": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@9": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@10": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@11": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@12": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@13": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@14": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@15": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@16": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@17": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"andruids-expansion.minotaur warlock:minoWarlock"
+										]
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"name": "Dynasty Weaponsmith: Immortal Cultivation Heroes: Doupo Chapter",
+	"description": "Takes effect when Immortal Cultivation Heroes: Doupo Chapter is installed: its Might heroes get Might weapons from the Dynasty Weaponsmith, its Magic heroes Magic ones.",
+	"chinese": {
+		"name": "王朝武器匠·修仙英雄：斗破篇",
+		"description": "装了修仙英雄：斗破篇时生效：它的力量型英雄在王朝武器匠领力量型武器，魔法型英雄领魔法型武器。"
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"immortal-cultivation-heroes.xianheroes3"
+	],
+	"objects": [
+		"config/h6dyn/classes.json"
+	]
+}

@@ -1,0 +1,221 @@
+// Tells the Dynasty Weaponsmith which classes of the-lost-tales are Might and which are Magic (Magic classes are kept away from weapons 1-17, Might classes from 18-32)
+{
+	"heroes-memorial.dynasty-weapons:h6DynastyForge": {
+		"types": {
+			"h6DynastyForge": {
+				"rewards": {
+					"modify@18": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@19": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@20": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@21": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@22": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@23": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@24": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@25": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@26": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@27": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@28": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@29": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@30": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@31": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@32": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"the-lost-tales:doomKnightHero",
+											"the-lost-tales:rolandKnightHero"
+										]
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
