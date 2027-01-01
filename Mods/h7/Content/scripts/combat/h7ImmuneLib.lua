@@ -29,6 +29,23 @@ M.CANDIDATES = {
 	"h7PoisonCloud", "h7HauntingPlague", "h7TimeControl", "h7TimeStasis", "h7FogShroud", "h7LightningBurst", "h7Frenzy",
 	"h7SunBeam", "h7FrostBolt", "h7CircleOfWinter", "h7Implosion",
 	"h7Curse", "h7HealingFreeze", "h7Infection", "h7PurifyingMud", "h7Torment", "h7IceSpear",
+	-- Heroes IV hero spells (skipped when that submod is off)
+	"heroes-memorial.h4:h4AbHypnotize", "heroes-memorial.h4:h4Cowardice", "heroes-memorial.h4:h4BindFlyer", "heroes-memorial.h4:h4Blind", "heroes-memorial.h4:h4Berserk",
+	"heroes-memorial.h4:h4Hypnotize", "heroes-memorial.h4:h4Curse", "heroes-memorial.h4:h4Poison", "heroes-memorial.h4:h4RayOfSuffering", "heroes-memorial.h4:h4Weakness",
+	"heroes-memorial.h4:h4Cancellation", "heroes-memorial.h4:h4Slow", "heroes-memorial.h4:h4Sorrow", "heroes-memorial.h4:h4Aging", "heroes-memorial.h4:h4MagicLeech",
+	"heroes-memorial.h4:h4MassCurse", "heroes-memorial.h4:h4MassWeakness", "heroes-memorial.h4:h4Plague", "heroes-memorial.h4:h4Terror", "heroes-memorial.h4:h4EvilHour",
+	"heroes-memorial.h4:h4MassSorrow", "heroes-memorial.h4:h4MassCancellation", "heroes-memorial.h4:h4Confusion", "heroes-memorial.h4:h4Misfortune", "heroes-memorial.h4:h4SpellShackle",
+	"heroes-memorial.h4:h4CloudOfConfusion", "heroes-memorial.h4:h4MassMisfortune", "heroes-memorial.h4:h4SongOfPeace", "heroes-memorial.h4:h4OrderSlow", "heroes-memorial.h4:h4PowerDrain",
+	"heroes-memorial.h4:h4StealEnchantment", "heroes-memorial.h4:h4Banish", "heroes-memorial.h4:h4Forgetfulness", "heroes-memorial.h4:h4MassSlow", "heroes-memorial.h4:h4StealAllEnchantments",
+	-- Heroes V hero spells (skipped when that submod is off)
+	"heroes-memorial.h5:h5Curse", "heroes-memorial.h5:h5Slow", "heroes-memorial.h5:h5DisruptingRay", "heroes-memorial.h5:h5Plague", "heroes-memorial.h5:h5Weakness",
+	"heroes-memorial.h5:h5Forgetfulness", "heroes-memorial.h5:h5Berserk", "heroes-memorial.h5:h5Blind", "heroes-memorial.h5:h5Hypnotize",
+	-- Heroes VI hero spells (skipped when that submod is off)
+	"heroes-memorial.h6:h6SpFrozenGround", "heroes-memorial.h6:h6SpSlow", "heroes-memorial.h6:h6SpMassSlow", "heroes-memorial.h6:h6SpStormWinds", "heroes-memorial.h6:h6SpGrounded",
+	"heroes-memorial.h6:h6SpDisruption", "heroes-memorial.h6:h6SpMeditation", "heroes-memorial.h6:h6SpBlindness", "heroes-memorial.h6:h6SpAgony", "heroes-memorial.h6:h6SpDespair",
+	"heroes-memorial.h6:h6SpWeakness", "heroes-memorial.h6:h6SpPurge", "heroes-memorial.h6:h6SpMassAgony", "heroes-memorial.h6:h6SpMassDespair", "heroes-memorial.h6:h6SpMassWeakness",
+	"heroes-memorial.h6:h6SpPuppetMaster", "heroes-memorial.h6:h6SpTerror", "heroes-memorial.h6:h6SpTimeStasis", "heroes-memorial.h6:h6SpSoulMark", "heroes-memorial.h6:h6MmAnathema",
+	"heroes-memorial.h6:h6MmMarkOfChaos", "heroes-memorial.h6:h6MmDoom", "heroes-memorial.h6:h6MmDiversion",
 }
 
 --- The 8 former Prime spells (now in the four schools: Air Time Control/Fortune, Water Teleport/Dispel, Earth Implosion/Time Stasis, Fire Summon Elemental/Soul Fire)

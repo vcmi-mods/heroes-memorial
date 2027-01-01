@@ -498,7 +498,7 @@
 				"subtype": "h7AuraOfPurity",
 				"val": 1,
 				"icon": "h7/abilities/h7AuraOfPurity",
-				"description": "{Aura of Purity}\nIt and adjacent allies are immune to curses."
+				"description": "{Aura of Purity}\nIt and adjacent allies are immune to harmful status spells. Damage spells still hurt them."
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2895,7 +2895,7 @@
 				"subtype": "h7AuraOfPurity",
 				"val": 1,
 				"icon": "h7/abilities/h7AuraOfPurity",
-				"description": "{Aura of Purity}\nIt and adjacent allies are immune to curses."
+				"description": "{Aura of Purity}\nIt and adjacent allies are immune to harmful status spells. Damage spells still hurt them."
 			},
 			"h7AuraZone": {
 				"type": "BATTLE_EVENT_TRIGGER",
