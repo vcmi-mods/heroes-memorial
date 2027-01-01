@@ -1,4 +1,4 @@
-// Dynasty Weaponsmith: claiming and upgrading weapons share one rewards table (selectRandom). The first 32 entries are claims, the next 128 upgrades; compat submods use modify@1-32 to add classes to the heroClasses of the first 32, so the order must not change.
+// Dynasty Weaponsmith: claiming and upgrading weapons share one rewards table (selectRandom). The first 32 entries are claims, the next 128 upgrades; the first 17 are Might weapons, the next 15 Magic ones. Each claim excludes the classes of the other affinity through the first noneOf entry, so a class listed nowhere (an unknown mod town) can claim any of the 32. Compat submods use modify@ to add their Magic classes to entries 1-17 and their Might classes to 18-32, so the order must not change.
 // visitMode is bonus, but this object grants no bonus at all: to the engine and the AI it always counts as "not visited", so every visit is judged again by the limiters, and the AI re-evaluates each time and comes back to upgrade (unlimited would be put in alreadyVisited by Nullkiller2, which then never returns). Do not add bonuses to these rewards, or heroes receiving them would count as having visited.
 {
 	"h6DynastyForge": {
@@ -31,18 +31,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -213,18 +203,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -395,18 +375,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -577,18 +547,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -759,18 +719,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -941,18 +891,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -1123,18 +1063,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -1305,18 +1235,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -1487,18 +1407,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -1669,18 +1579,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -1851,18 +1751,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -2033,18 +1923,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -2215,18 +2095,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -2397,18 +2267,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -2579,18 +2439,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -2761,18 +2611,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -2943,18 +2783,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"knight",
-								"ranger",
-								"alchemist",
-								"demoniac",
-								"deathknight",
-								"overlord",
-								"barbarian",
-								"beastmaster",
-								"planeswalker"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "cleric", "druid", "wizard", "heretic", "necromancer", "warlock", "battlemage", "witch", "elementalist" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -3125,18 +2955,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -3307,18 +3127,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -3489,18 +3299,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -3671,18 +3471,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -3853,18 +3643,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -4035,18 +3815,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -4217,18 +3987,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -4399,18 +4159,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -4581,18 +4331,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -4763,18 +4503,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -4945,18 +4675,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -5127,18 +4847,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -5309,18 +5019,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -5491,18 +5191,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -5673,18 +5363,8 @@
 					{
 						"limiter": {
 							"heroLevel": 10,
-							"heroClasses": [
-								"cleric",
-								"druid",
-								"wizard",
-								"heretic",
-								"necromancer",
-								"warlock",
-								"battlemage",
-								"witch",
-								"elementalist"
-							],
 							"noneOf": [
+								{ "heroClasses": [ "knight", "ranger", "alchemist", "demoniac", "deathknight", "overlord", "barbarian", "beastmaster", "planeswalker" ] },
 								{ "artifacts": [ "h6dynAngelicAlliance1" ] },
 								{ "artifacts": [ "h6dynArachne1" ] },
 								{ "artifacts": [ "h6dynAssassinsBlade1" ] },
@@ -7773,7 +7453,7 @@
 						"message": "{Dynasty Weaponsmith}\n\nThe weaponsmith puts your Nameless Staff back into the furnace and quenches it anew. When it comes out, it has awakened: %s."
 					}
 				],
-				"onEmptyMessage": "{Dynasty Weaponsmith}\n\nThe weaponsmith shakes his head.\n\nIf you have no Dynasty Weapon yet: “I give Dynasty Weapons only to Might or Magic heroes of level 10 or higher. If you are not yet level 10, come back when you have grown a little more; if you are already past level 10, then I simply have no weapon that suits your path.”\n\nIf you already carry a Dynasty Weapon: “It is still asleep. Bring it back when you have grown a little more (level 14, 18, 22, 26). A weapon already awakened to level 5 has nothing more to learn from me.”",
+				"onEmptyMessage": "{Dynasty Weaponsmith}\n\nThe weaponsmith shakes his head.\n\nIf you have no Dynasty Weapon yet: “I give Dynasty Weapons only to heroes of level 10 or higher. Come back when you have grown a little more.”\n\nIf you already carry a Dynasty Weapon: “It is still asleep. Bring it back when you have grown a little more (level 14, 18, 22, 26). A weapon already awakened to level 5 has nothing more to learn from me.”",
 				"templates": {
 					"h6DynastyForge": {
 						"animation": "h6dyn/objects/h6DynastyForge/map.json",

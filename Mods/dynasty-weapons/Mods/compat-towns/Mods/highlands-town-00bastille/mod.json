@@ -1,0 +1,17 @@
+{
+	"name": "Dynasty Weaponsmith: Highlands: Bastille Original",
+	"description": "Takes effect when Highlands: Bastille Original is installed: its Might heroes get Might weapons from the Dynasty Weaponsmith, its Magic heroes Magic ones.",
+	"chinese": {
+		"name": "王朝武器匠·堡垒 Bastille Original",
+		"description": "装了堡垒 Bastille Original时生效：它的力量型英雄在王朝武器匠领力量型武器，魔法型英雄领魔法型武器。"
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"highlands-town.00bastille"
+	],
+	"objects": [
+		"config/h6dyn/classes.json"
+	]
+}

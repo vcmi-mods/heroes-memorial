@@ -1,0 +1,444 @@
+// Tells the Dynasty Weaponsmith which classes of ruins-town.01ancestral are Might and which are Magic (Magic classes are kept away from weapons 1-17, Might classes from 18-32)
+{
+	"heroes-memorial.dynasty-weapons:h6DynastyForge": {
+		"types": {
+			"h6DynastyForge": {
+				"rewards": {
+					"modify@1": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@2": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@3": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@4": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@5": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@6": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@7": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@8": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@9": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@10": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@11": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@12": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@13": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@14": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@15": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@16": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@17": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:runemaster_092",
+											"ruins-town.01ancestral:hermit_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@18": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@19": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@20": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@21": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@22": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@23": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@24": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@25": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@26": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@27": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@28": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@29": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@30": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@31": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@32": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"ruins-town.01ancestral:guardian_092"
+										]
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

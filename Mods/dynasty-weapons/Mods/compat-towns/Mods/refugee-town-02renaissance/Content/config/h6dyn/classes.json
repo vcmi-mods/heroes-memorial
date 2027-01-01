@@ -1,0 +1,427 @@
+// Tells the Dynasty Weaponsmith which classes of refugee-town.02renaissance are Might and which are Magic (Magic classes are kept away from weapons 1-17, Might classes from 18-32)
+{
+	"heroes-memorial.dynasty-weapons:h6DynastyForge": {
+		"types": {
+			"h6DynastyForge": {
+				"rewards": {
+					"modify@1": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@2": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@3": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@4": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@5": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@6": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@7": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@8": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@9": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@10": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@11": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@12": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@13": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@14": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@15": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@16": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@17": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcEnchanter"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@18": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@19": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@20": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@21": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@22": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@23": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@24": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@25": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@26": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@27": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@28": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@29": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@30": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@31": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@32": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"refugee-town.02renaissance:rfghcWanderer"
+										]
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

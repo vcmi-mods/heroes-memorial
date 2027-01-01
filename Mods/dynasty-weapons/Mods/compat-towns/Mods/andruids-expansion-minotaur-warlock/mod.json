@@ -1,0 +1,17 @@
+{
+	"name": "Dynasty Weaponsmith: Andruid's Expansion: Minotaur Warlock",
+	"description": "Takes effect when Andruid's Expansion: Minotaur Warlock is installed: its Might heroes get Might weapons from the Dynasty Weaponsmith, its Magic heroes Magic ones.",
+	"chinese": {
+		"name": "王朝武器匠·安德鲁扩展：牛头人术士",
+		"description": "装了安德鲁扩展：牛头人术士时生效：它的力量型英雄在王朝武器匠领力量型武器，魔法型英雄领魔法型武器。"
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"andruids-expansion.minotaur warlock"
+	],
+	"objects": [
+		"config/h6dyn/classes.json"
+	]
+}

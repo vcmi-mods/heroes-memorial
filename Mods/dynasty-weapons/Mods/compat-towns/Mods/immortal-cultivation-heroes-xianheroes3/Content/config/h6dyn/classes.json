@@ -1,0 +1,266 @@
+// Tells the Dynasty Weaponsmith which classes of immortal-cultivation-heroes.xianheroes3 are Might and which are Magic (Magic classes are kept away from weapons 1-17, Might classes from 18-32)
+{
+	"heroes-memorial.dynasty-weapons:h6DynastyForge": {
+		"types": {
+			"h6DynastyForge": {
+				"rewards": {
+					"modify@18": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@19": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@20": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@21": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@22": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@23": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@24": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@25": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@26": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@27": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@28": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@29": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@30": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@31": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@32": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"immortal-cultivation-heroes.xianheroes3:clxy",
+											"immortal-cultivation-heroes.xianheroes3:clxyx",
+											"immortal-cultivation-heroes.xianheroes3:clyc",
+											"immortal-cultivation-heroes.xianheroes3:clmds",
+											"immortal-cultivation-heroes.xianheroes3:clxxe"
+										]
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

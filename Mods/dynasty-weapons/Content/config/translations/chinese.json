@@ -513,7 +513,7 @@
 	"artifact.heroes-memorial.dynasty-weapons.h6dynWillOfUrgash5.name": "{#7FD8C8|鄂加斯的意志（5级）}",
 	"mapObject.heroes-memorial.dynasty-weapons.h6DynastyForge.h6DynastyForge.description": "{王朝武器匠}\n\n英雄无敌6的王朝武器在这里沉睡。10 级以上、身上没有王朝武器的英雄来访，按英雄是力量型还是魔法型，随机得到一把对应类型的 1 级王朝武器，放进主手（主手已经有东西时放进背包；身上已经带着任何一把王朝武器，不论几级、在主手还是背包，就不能再领）。之后英雄每到 14、18、22、26 级，带着武器回到任意一座王朝武器匠，可把武器升一级。",
 	"mapObject.heroes-memorial.dynasty-weapons.h6DynastyForge.h6DynastyForge.name": "王朝武器匠",
-	"mapObject.heroes-memorial.dynasty-weapons.h6DynastyForge.h6DynastyForge.onEmpty": "{王朝武器匠}\n\n武器匠摇摇头。\n\n要是你还没有王朝武器：“王朝武器只交给 10 级以上的力量型或魔法型英雄。还不到 10 级的话，等你再成长一些再来；要是你已经过了 10 级，那就是我这里没有合你这一路的武器。”\n\n要是你已经带着王朝武器：“它还在沉睡。等你再成长一些（14、18、22、26 级）再带它来吧。已经觉醒到 5 级的武器，我这里也没有什么能再教它的了。”",
+	"mapObject.heroes-memorial.dynasty-weapons.h6DynastyForge.h6DynastyForge.onEmpty": "{王朝武器匠}\n\n武器匠摇摇头。\n\n要是你还没有王朝武器：“王朝武器只交给 10 级以上的英雄。等你再成长一些再来吧。”\n\n要是你已经带着王朝武器：“它还在沉睡。等你再成长一些（14、18、22、26 级）再带它来吧。已经觉醒到 5 级的武器，我这里也没有什么能再教它的了。”",
 	"mapObject.heroes-memorial.dynasty-weapons.h6DynastyForge.h6DynastyForge.rewards.0": "{王朝武器匠}\n\n武器匠端详你良久，从架上取下一把沉睡的王朝武器交给你：%s。\n\n王朝武器会随主人成长：英雄到 14、18、22、26 级时，带着它回到任意一座王朝武器匠，就能把它升一级（最高 5 级）。身上已经带着王朝武器的英雄，不能再领新的一把。",
 	"mapObject.heroes-memorial.dynasty-weapons.h6DynastyForge.h6DynastyForge.rewards.1": "{王朝武器匠}\n\n武器匠端详你良久，从架上取下一把沉睡的王朝武器交给你：%s。\n\n王朝武器会随主人成长：英雄到 14、18、22、26 级时，带着它回到任意一座王朝武器匠，就能把它升一级（最高 5 级）。身上已经带着王朝武器的英雄，不能再领新的一把。",
 	"mapObject.heroes-memorial.dynasty-weapons.h6DynastyForge.h6DynastyForge.rewards.10": "{王朝武器匠}\n\n武器匠端详你良久，从架上取下一把沉睡的王朝武器交给你：%s。\n\n王朝武器会随主人成长：英雄到 14、18、22、26 级时，带着它回到任意一座王朝武器匠，就能把它升一级（最高 5 级）。身上已经带着王朝武器的英雄，不能再领新的一把。",
