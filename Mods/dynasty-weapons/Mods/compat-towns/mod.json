@@ -1,0 +1,11 @@
+{
+	"name": "Dynasty Weaponsmith: Mod Towns and Heroes",
+	"description": "One submod for each town or hero mod in the VCMI mod list. Each takes effect only when that mod is installed, and tells the Dynasty Weaponsmith which of its heroes are Might and which are Magic. Leave them all on. Heroes of mods not listed here get a random weapon of either kind.",
+	"chinese": {
+		"name": "王朝武器匠·其他城镇和英雄",
+		"description": "官方 mod 列表里的每个城镇、英雄 mod 各有一个子模组，装了对应 mod 才生效，告诉王朝武器匠哪些英雄是力量型、哪些是魔法型。全部开着就行。没列到的 mod，英雄随机领一把，两类都可能。"
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility"
+}

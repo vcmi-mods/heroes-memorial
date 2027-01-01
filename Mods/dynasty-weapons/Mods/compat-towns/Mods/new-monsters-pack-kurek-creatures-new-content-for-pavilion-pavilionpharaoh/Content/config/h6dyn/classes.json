@@ -1,0 +1,206 @@
+// Tells the Dynasty Weaponsmith which classes of new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh are Might and which are Magic (Magic classes are kept away from weapons 1-17, Might classes from 18-32)
+{
+	"heroes-memorial.dynasty-weapons:h6DynastyForge": {
+		"types": {
+			"h6DynastyForge": {
+				"rewards": {
+					"modify@18": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@19": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@20": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@21": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@22": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@23": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@24": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@25": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@26": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@27": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@28": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@29": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@30": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@31": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					},
+					"modify@32": {
+						"limiter": {
+							"noneOf": {
+								"modify@1": {
+									"heroClasses": {
+										"appendItems": [
+											"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh"
+										]
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
